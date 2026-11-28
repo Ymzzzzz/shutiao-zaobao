@@ -1,0 +1,112 @@
+{
+  "id": "n7a8cc6af6d53",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "三星测试拍照后可改角度的Recompose功能",
+  "original_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "summary": "The Verge报道，Android Authority在三星One UI 9.5测试版的Photo Editor中发现Recompose相关代码，或可在拍照后改变角度和透视，再由云端生成式AI补全缺失画面。",
+  "facts": [
+    {
+      "text": "Android Authority在One UI 9.5测试版的三星Photo Editor中发现名为Recompose的功能代码，建立在现有Move工具之上。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Android Authority称，该功能会利用深度图把照片转成三维渲染，用户改变视角后，再由云端生成式AI补全缺失部分。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "is_primary": false,
+      "published_at": "2026-11-29T02:54:58+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T02:54:58+08:00",
+  "updated_at": "2026-11-29T02:54:58+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "三星测试拍照后可改角度的Recompose功能",
+  "lead_zh": "Android Authority在One UI 9.5测试版中发现名为Recompose的功能代码，或可在拍照后改变照片角度和透视，并调用生成式AI补全缺失部分。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Verge报道，Android Authority在One UI **9.5**测试版中发现名为Recompose的功能代码，该代码位于三星Photo Editor应用中，并建立在现有Move工具之上。用户或可在Move与Recompose之间切换。相关文案包括：用单指拖动以改变透视，用两指平移、缩放和旋转；以及移动滑块，让背景物体显得更近或更远。Photo Assistant的移动和擦除设置也提到，可以“改变照片的角度和透视”。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "功能据说如何工作",
+      "paras": [
+        "据Android Authority称，该功能会借助名为Spatial Core的独立应用，利用深度图把照片转成三维渲染。用户在三维中改变视角后，Photo Editor再把图像传到云端，由生成式AI补全缺失的部分。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/93be52686c2a35d85b492b7926da1a21bdac4a2d.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Terrence O'Brien",
+    "author_title_zh": "",
+    "published_at": "2026-11-28",
+    "title_en": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "title_zh": "三星正在测试一项可改变已拍照片角度的功能",
+    "dek_en": "A new AI Recompose feature for One UI could let you reframe photos in 3D.",
+    "dek_zh": "One UI的一项新AI Recompose功能可能让你以3D方式重新构图照片。",
+    "word_count_zh": 263,
+    "read_minutes": 1,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Android Authority在One UI 9.5的测试版中发现了与一项名为Recompose的功能相关的代码，该功能可能让你在拍照之后改变照片的角度。这段代码属于三星的Photo Editor应用，并建立在现有的Move工具之上。用户将能够在Move和Recompose之间切换，后者关联的文本字符串写道：",
+        "en": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The code is part of Samsung’s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:"
+      },
+      {
+        "t": "p",
+        "zh": "用一根手指拖动以改变视角。用两根手指平移、缩放和旋转。",
+        "en": "Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate."
+      },
+      {
+        "t": "p",
+        "zh": "以及：",
+        "en": "And:"
+      },
+      {
+        "t": "p",
+        "zh": "移动此滑块，使背景物体看起来更近或更远。",
+        "en": "Move this slider to make background objects appear closer or farther away."
+      },
+      {
+        "t": "p",
+        "zh": "Photo Assistant的移动和擦除设置也写明，你可以「改变照片的角度和透视」。",
+        "en": "The Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”"
+      },
+      {
+        "t": "p",
+        "zh": "Android Authority称，该功能通过一个独立的Spatial Core应用，利用深度图将照片变成3D渲染。用户随后可以在3D中改变视角，再由Photo Editor把图像发送到云端，在那里会用生成式AI填补图像中缺失的部分。",
+        "en": "Android Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map. Users can then change the perspective in 3D before Photo Editor sends the image to the cloud, where generative AI would be used to fill in the missing parts of the image."
+      }
+    ]
+  }
+}

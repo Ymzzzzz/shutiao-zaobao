@@ -1,0 +1,71 @@
+{
+  "id": "n964c87b5f052",
+  "category": "AI公司与融资",
+  "importance": 1,
+  "verified": false,
+  "title": "机器人公司Embo种子轮融资1.1亿美元",
+  "original_title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+  "summary": "机器人AI公司Embo完成1.1亿美元种子轮融资，由Andreessen Horowitz领投。公司称将用海量互联网视频预训练世界模型，再在仿真中练习运动技能，并在人形机器人机队上微调。",
+  "facts": [
+    {
+      "text": "机器人AI公司Embo宣布获得1.1亿美元种子轮融资，由Andreessen Horowitz领投，Khosla Ventures、DST Global和Nvidia参投。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+    },
+    {
+      "text": "该公司称，统一模型先在大量互联网视频上预训练，学习物体和物理交互，再在仿真中练习运动技能，并在人形机器人机队的经验上微调。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Embo称，团队曾参与Dreamer、VideoGPT和Diffusion Forcing等工作，成员来自Google DeepMind、Meta Superintelligence Labs、Nvidia Cosmos、加州大学伯克利分校和麻省理工学院等。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "is_primary": false,
+      "published_at": "2026-11-28T18:48:18+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T18:48:18+08:00",
+  "updated_at": "2026-11-28T18:48:18+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "机器人公司Embo种子轮融资1.1亿美元",
+  "lead_zh": "机器人AI公司Embo宣布完成1.1亿美元种子轮融资，由安里森·霍洛维茨领投，拟打造面向机器人的世界模型，先用互联网视频学习物理世界，再在仿真中练习技能。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，机器人AI公司Embo宣布完成**1.1亿美元**种子轮融资，由Andreessen Horowitz领投，Khosla Ventures、DST Global和Nvidia参投，用于打造面向日常机器人的AI模型。该公司称，统一模型先在大量互联网视频上作为世界模型预训练，学习物体和物理交互，再在仿真中练习运动技能，并在人形机器人机队的经验上微调。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Embo称，团队曾参与Dreamer、VideoGPT和Diffusion Forcing等工作，并带来在Google DeepMind、Meta Superintelligence Labs、Nvidia Cosmos、加州大学伯克利分校和麻省理工学院的经验。公司表示，今天的机器人往往在陌生环境中失败，它将从零开始用强化学习训练模型，以应对这一问题。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

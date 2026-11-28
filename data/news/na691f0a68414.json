@@ -1,0 +1,72 @@
+{
+  "id": "na691f0a68414",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "xAI联创创办Epochal，90天做出互联网时光机",
+  "original_title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+  "summary": "xAI联创张国栋、戴自航与Manuel Kroiss创办Epochal，称用90天做成Time Portal，覆盖1996年至2026年、收录超1万亿历史网页，并配有防“剧透”的搜索、读取和沙箱机制。",
+  "facts": [
+    {
+      "text": "xAI联创张国栋、戴自航与另一位联创Manuel Kroiss宣布创办Epochal，并称用90天从零搭建互联网时光机Time Portal。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513507.html"
+    },
+    {
+      "text": "该系统据介绍覆盖1996年至2026年约30年互联网历史，追踪超7万亿个URL，收录超1万亿历史网页，时间粒度可到分钟级。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513507.html"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据彭博社称，张国栋还自掏1亿美元（约6.66亿元人民币）投入这家新公司。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513507.html"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "is_primary": false,
+      "published_at": "2026-11-28T20:53:02+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T20:53:02+08:00",
+  "updated_at": "2026-11-28T20:53:02+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "xAI联创创办Epochal，90天做出互联网时光机",
+  "lead_zh": "xAI华人联创张国栋、戴自航与Manuel Kroiss创办Epochal，称用90天搭建Time Portal，覆盖1996年至2026年互联网历史，收录超1万亿历史网页。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，xAI华人联创张国栋、戴自航与另一位联创Manuel Kroiss宣布创办Epochal，并称仅用**90**天从零搭建出互联网时光机Time Portal。该系统据介绍覆盖**1996年至2026年**约**30**年互联网历史，追踪超**7万亿**个URL，收录超**1万亿**历史网页，时间粒度可到分钟级，用于让AI回到过去检索资料，再以真实历史结果检验预测。为防止模型看到“未来”信息，系统配有搜索、网页读取和沙箱：搜索只返回历史内容，点开的是旧版快照，运行环境的系统时钟和软件包等也会拨回目标时刻。",
+        "在网页读取上，Time Portal不会采用晚于指定时刻的快照。文中举例，哪怕最近的快照只来自**72**秒后的未来，系统也拒绝使用，宁可退回更早的版本；若没有更早版本，就返回查无此页。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "资金与定位",
+      "paras": [
+        "据彭博社报道，张国栋还自掏**1亿美元**（约**6.66亿元**人民币）投入这家新公司。张国栋称，这台万亿网页规模的互联网时光机目前还只是新团队的一个热身项目。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

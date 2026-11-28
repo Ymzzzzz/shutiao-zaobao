@@ -1,0 +1,67 @@
+{
+  "id": "n44d977182863",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "电信用8192张昇腾训出2850亿参数模型并开源",
+  "original_title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+  "summary": "中国电信发布Xing4.1-Preview，称用8192张昇腾910C与MindSpore从头训练，总参数2850亿、激活170亿，支持百万token上下文，并开源权重与约32页技术报告。",
+  "facts": [
+    {
+      "text": "中国电信发布开源模型Xing4.1-Preview，采用MoE架构，总参数2850亿、单token激活170亿，支持百万token上下文，训练使用8192张昇腾910C和昇思MindSpore。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513535.html"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据中国电信称，该模型已在内部TeleAgent场景开展大规模试用，并已开放模型权重和API。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513535.html"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "is_primary": false,
+      "published_at": "2026-11-28T22:12:50+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T22:12:50+08:00",
+  "updated_at": "2026-11-28T22:12:50+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "电信用8192张昇腾训出2850亿参数模型并开源",
+  "lead_zh": "中国电信发布开源模型Xing4.1-Preview，称以8192张昇腾910C和MindSpore从头训练，总参数2850亿、激活170亿，并公开约32页技术报告。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，中国电信发布开源模型Xing4.1-Preview，称其从头到尾依靠**8192**张昇腾910C和昇思MindSpore训练完成，并公开约**32**页技术报告。该模型采用MoE架构，总参数**2850亿**，单token激活**170亿**参数，支持百万token上下文，主打代码编程和长程复杂Agent任务。团队在报告中写道，总参数需低于3000亿、单token激活低于200亿，以兼顾复杂任务能力与多次调用时的速度。",
+        "文中称，在SuperCLUE于2026年11月发布的榜单上，该模型在智能体场景获**96.2**分，与Hy3并列第三，距榜首差**0.4**分；代码场景获**73.3**分，同样排第三，高出第四名DeepSeek-V4-Flash-0731约**10**分。报告还提到，把网络做得更宽更浅后，大规模训练吞吐约提高**10%**；在256K上下文仿真中，相关组合比纯MLA基线的预填充吞吐最高提升**4.68**倍。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据中国电信披露，Xing4.1-Preview已在内部TeleAgent场景开展大规模试用。对外部开发者，官方已开放模型权重并提供API，除原生MindSpore格式外，还提供转换好的PyTorch格式，支持通过Transformers、SGLang、vLLM等工具部署。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

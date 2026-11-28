@@ -1,0 +1,66 @@
+{
+  "id": "n1d5964ea37e5",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "上海海思介绍融入星闪与端侧AI的Hi-OHOS",
+  "original_title": "将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台",
+  "summary": "上海海思在南京举行的开源鸿蒙技术大会上介绍Hi-OHOS。该平台基于开源鸿蒙，把星闪硬总线与分布式软总线结合，并将端侧NPU推理、AI ISP和超高清编解码等能力下沉为系统级框架。",
+  "facts": [
+    {
+      "text": "2026开源鸿蒙技术大会在南京举行，上海海思重点介绍了基于开源鸿蒙构建的统一操作系统平台Hi-OHOS。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/033/928.htm"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据官方称，该平台将星闪联接、端侧AI、超高清音视频三大生态能力融入开源鸿蒙，面向智慧家庭、消费电子、汽车电子三大产业场景。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/033/928.htm"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/033/928.htm",
+      "is_primary": false,
+      "published_at": "2026-11-28T17:05:48+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T17:05:48+08:00",
+  "updated_at": "2026-11-28T17:05:48+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "上海海思介绍融入星闪与端侧AI的Hi-OHOS",
+  "lead_zh": "在2026开源鸿蒙技术大会上，上海海思介绍基于开源鸿蒙的统一操作系统平台Hi-OHOS，称将星闪联接、端侧AI和超高清音视频能力融入系统，面向家庭、消费电子和汽车电子。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家报道，2026开源鸿蒙技术大会在南京举行，上海海思在会上重点介绍了基于开源鸿蒙构建的统一操作系统平台Hi-OHOS。官方把它定位为面向智慧家庭、消费电子、汽车电子等场景、助力大量物联网终端做“轻智能”升级的系统底座，并把星闪联接、端侧AI和超高清音视频作为纳入系统的三项能力。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "官方怎么说",
+      "paras": [
+        "据官方称，重构海量物联网终端需要系统原生的联接、计算、感知和交互能力：分布式软总线结合星闪硬总线，实现跨品牌跨品类互联；AI能力内建于系统框架，使轻量终端也具备完整AI能力；系统级框架统一适配视觉、声学、IMU等传感器件；交互界面可随无屏、小屏到大屏等形态弹性伸缩。介绍还称，端侧NPU推理、AI ISP等能力将下沉为系统级框架，超高清编解码和菁彩视听等能力则适配进系统媒体管线。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "img/b7c6f18918e65c7d34764696149f21f1a66e6740.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/11/db055532-caf4-48a4-a672-352ae93736fe.jpg?x-bce-process=image/format,f_auto",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

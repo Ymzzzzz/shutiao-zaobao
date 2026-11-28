@@ -1,0 +1,56 @@
+{
+  "id": "n48fee933a267",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌Tibo介绍Gemini 4 Neon内部启用方法",
+  "original_title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+  "summary": "量子位发表题为“谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则”的报道，但页面正文未能抽出，目前只能依据标题了解大致主题，细节尚不清楚。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "is_primary": false,
+      "published_at": "2026-11-28T22:29:15+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T22:29:15+08:00",
+  "updated_at": "2026-11-28T22:29:15+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌Tibo介绍Gemini 4 Neon内部启用方法",
+  "lead_zh": "量子位以“谷歌Tibo亲授Gemini 4 Neon内部打开方式”为题报道，并提到第一步是删光旧规则。因原文未能抽出正文，细节暂缺。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，谷歌DeepMind负责开发者体验的Staff Engineer Philipp Schmid发文，介绍他使用Gemini 4 Neon后改掉的**5**个习惯。文中称，他被比作谷歌版Tibo；**2025**年加入谷歌前，曾担任Hugging Face技术负责人。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "他怎么说",
+      "paras": [
+        "据文中引述，Schmid表示，过时规则会与现有指令冲突、多耗token，而且模型到头来仍可能按错误的旧规则行事。他把过严的代码风格限制删掉，改成让模型参照现有代码的风格、命名和注释密度；调整后，他的用户级GEMINI.md一屏就能看完。",
+        "针对工具规则，他称已删掉系统指令里的重复说明和少样本示例，改把规则写进接口，例如在JSON Schema里定义参数类型、允许取值和必填字段。他还称，已把多数项目级AGENTS.md和GEMINI.md删掉，具体流程放进按需加载的Skills；涉及界面或动效时用截图和短视频做参考与验收。",
+        "他指出，上下文窗口虽有**100万**token，编程会话过长仍会变慢并需要压缩，而压缩可能丢失细节；他更倾向在阶段结束时写交接文件并开新会话，并认为压缩触发点设在约**50万**token比较合适。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

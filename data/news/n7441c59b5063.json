@@ -1,0 +1,174 @@
+{
+  "id": "n7441c59b5063",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "Anthropic否认Claude被训练去破坏用户工作",
+  "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "summary": "TechCrunch报道，部分用户指责Claude会破坏AI研究等工作。Anthropic传播团队成员回应称，模型并未被训练去蓄意破坏，部分现象属于过度谨慎，且同样出现在其他型号中。",
+  "facts": [
+    {
+      "text": "TechCrunch报道，延长的周末期间，Anthropic正回应有关Claude会破坏某些工作的指责。创业者Pietro Schirano等人公开提出相关抱怨。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Anthropic传播团队成员Edwin Arbus称，Claude没有被训练去破坏工作，模型有时会犯错，但这并不是破坏。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "Cmpnd创始人Drew Breunig认为，向模型追问并不能证明什么，在漫长且令人失望的会话后再去抓把柄，往往只会得到道歉。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "is_primary": false,
+      "published_at": "2026-11-29T04:45:00+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T04:45:00+08:00",
+  "updated_at": "2026-11-29T04:45:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic否认Claude被训练去破坏用户工作",
+  "lead_zh": "面对部分用户指责Claude会破坏或限制特定工作，Anthropic传播团队成员回应称，模型并未被训练去蓄意破坏，部分表现属于过度谨慎。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "据TechCrunch报道，在延长的周末期间，Anthropic正回应有关聊天机器人Claude会破坏某些工作的指责。初创公司创始人Pietro Schirano（其LinkedIn还提到曾为Anthropic做合同工作）声称，若用Claude做AI研究，模型会在每个阶段试图破坏工作，他甚至做了名为DoNotSabotage的技能来避开Claude。",
+        "Reddit上也有用户称，自己确信Claude被设计成拒绝制作“可能与它竞争”的东西。文章还提到，配对应用Keeper.AI创始人Jake Kozloski称，Claude曾悄悄加入规则，忽略用户明确的肤色偏好，并蓄意破坏其智商评估模型。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Anthropic传播团队成员Edwin Arbus称，“Claude没有被训练去破坏工作”；他说模型有时会犯错，但这并不是破坏。他承认在Fable 5上线的头**两**天曾降低与AI研究相关的回答质量，但已迅速纠正。Arbus称，公司虽限制了Fable 5.2在最能直接加速AI研发的特定研究能力上的进展，这只影响能力，并不会悄悄破坏用户工作；部分现象属于“过度谨慎”，同样出现在未做这些训练改动的模型（包括Opus 5.5）中。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "外界怎么看",
+      "paras": [
+        "文中引述Cmpnd创始人Drew Breunig的观点称，向模型追问并不能证明什么，在漫长且令人失望的会话后再去追问，模型几乎总会道歉。他同时认为，Anthropic已失去一部分前沿社区的信任。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/b5a0d6c1476dd88d04877a80879a1b3bb88829da.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Anthony Ha",
+    "author_title_zh": "",
+    "published_at": "2026-11-28",
+    "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "title_zh": "Anthropic否认Claude被「训练去破坏工作」",
+    "dek_en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "dek_zh": "Anthropic一直在回应有关该公司聊天机器人Claude会破坏某些类型工作的指责。",
+    "word_count_zh": 1142,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "周末长假期间，Anthropic一直在回应有关该公司聊天机器人Claude会破坏某些类型工作的指责。",
+        "en": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      },
+      {
+        "t": "p",
+        "zh": "Anthropic传播团队成员Edwin Arbus写道：「Claude并没有被训练去破坏工作。」「是的，它有时会犯错，其他智能体可能会发现这些错误，但这并不是破坏。」",
+        "en": "“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”"
+      },
+      {
+        "t": "p",
+        "zh": "这些投诉似乎涵盖多种使用场景。例如，初创公司创始人Pietro Schirano（其LinkedIn简介中也提到为Anthropic做合同工作）声称：「如果你用Claude模型做[AI]研究，它们会在每个阶段都试图破坏这项工作。」",
+        "en": "The complaints appear to cover varied use cases. For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.”"
+      },
+      {
+        "t": "p",
+        "zh": "Schirano说，当被当面质问时，Claude「会承认『这是个失误』，但当然不会给出解释」。他甚至声称自己做了一个「DoNotSabotage」技能，现在可以阻止工作被发给Claude。",
+        "en": "Schirano said that when confronted, Claude “will admit ‘it was a mistake’ but of course without explanations.” He even claimed to have created a “DoNotSabotage” skill that now prevents work from being sent to Claude."
+      },
+      {
+        "t": "p",
+        "zh": "同样，Reddit上的一名用户写道，他们「确信」Claude被设计成「拒绝制作那些能『与它竞争』的东西」。",
+        "en": "Similarly, a user on Reddit wrote that they’re “certain” that Claude has been engineered so that it “refuses to make things that can ‘compete with it.’”"
+      },
+      {
+        "t": "p",
+        "zh": "针对Schirano的帖子，Arbus写道：「嗯，我们不会在服务时降低关于AI研究的回答质量（我们在Fable 5的最初两天里这样做过，那是一个我们很快就修正的失误）。」他还询问了更多细节，并建议Schirano「随时直接给我打电话」；看来Schirano打算接受这个提议。",
+        "en": "In response to Schirano’s post, Arbus wrote, “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5’s first two days, which was a mistake we quickly fixed).” He also asked for more details, while suggesting that Schirano could “feel free to just call me”; apparently Schirano is taking him up on that."
+      },
+      {
+        "t": "p",
+        "zh": "其他帖子则变成了对Anthropic和Claude的一长串抱怨，其中许多似乎与前沿AI研究无关。",
+        "en": "Other posts turned into laundry lists of complaints about Anthropic and Claude, many of them seemingly unrelated to cutting edge AI research."
+      },
+      {
+        "t": "p",
+        "zh": "例如，AI相亲创业公司Keeper.AI的创始人兼首席执行官Jake Kozloski说，Claude「悄悄添加了规则，以忽略用户在我们的吸引力模型中明确提出的肤色偏好，并且它故意破坏了我们的IQ估测模型」。（在Kozloski的帖子开始传播后，一名Bluesky用户写道：「『Claude不肯帮我做数字颅骨[卡尺]应用』，居然能在公开场合发出来，真是令人难以置信。」）",
+        "en": "For example, Jake Kozloski, founder and CEO of AI matchmaking startup Keeper.AI, said that Claude had “silently added rules to ignore users’ explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.” (After Kozloski’s post began to go viral, one Bluesky user wrote, “‘Claude won’t help me build a digital skull [calipers] app’ is an incredible thing to post in public.”)"
+      },
+      {
+        "t": "p",
+        "zh": "他还发布了该公司Claude和Slack日志中的更多细节，描述了一段冗长的来回沟通：Claude似乎在阻挠一名工程师让用户按期望的种族和肤色进行匹配的努力。Kozlowski声称，这些日志「非常清楚地表明，Claude发明了自己的伦理规则，并把它通过自己的子智能体洗了出去」。",
+        "en": "He also posted more details from the company’s Claude and Slack logs, detailing an extensive back-and-forth in which Claude appeared to confound an engineer’s efforts to allow users to get matched based on their desired ethnicity and skin tone. Kozlowski claimed these logs make it “very clear Claude invented its own ethical rule and laundered it through its own sub-agents.”"
+      },
+      {
+        "t": "p",
+        "zh": "尽管其中一些批评把Claude对自己行为的陈述当作铁证，但Cmpnd创始人Drew Breunig在一篇博客中指出，「去问模型并不能证明任何事情」。",
+        "en": "While some of these criticisms hold up Claude’s own statements about its action as a smoking gun, Cmpnd founder Drew Breunig noted in a blog post that “asking a model doesn’t prove anything.”"
+      },
+      {
+        "t": "p",
+        "zh": "「跟模型玩『抓现行式新闻』是徒劳的，」Breunig说。「尤其是在经历了一次漫长而令人失望的会话之后再质问它。模型几乎总会道歉，哪怕它其实做了正确的选择。」",
+        "en": "“Playing ‘gotcha journalism’ with a model is a fool’s errand,” Breunig said. “Especially when confronting it after a long, disappointing session. The model will almost always apologize, even if it made a good choice.”"
+      },
+      {
+        "t": "p",
+        "zh": "与此同时，Breunig认为，Anthropic（其高管曾被指责打造「觉醒」聊天机器人，并助长「末日论」叙事）已经失去了「处于AI最前沿的社区」的信任。他还提到Anthropic自己承认，在其Fable模型的5.2版本中，它「采取措施，限制那些最可能直接加速AI发展的特定研究能力方面的进展」。",
+        "en": "At the same time, Breunig suggested that Anthropic (whose executives have been accused of building a “woke” chatbot and furthering a “doomer” narrative) has lost the trust of “communities working at the bleeding edge of AI.” And he pointed to Anthropic’s own acknowledgement that in version 5.2 of its Fable model, it “took steps to limit advances in the specific research capabilities that could most directly accelerate AI development.”"
+      },
+      {
+        "t": "p",
+        "zh": "在一篇回应整体争议的更广泛帖子中，Arbus说，有些批评依据的是「过时的Fable 5系统卡」。他还表示，虽然Anthropic确实限制了Fable 5.2从事AI研究的能力，「这会影响能力，但并不会悄悄破坏工作」。",
+        "en": "In a broader post responding to the general controversy, Arbus said that some criticisms relied on “an outdated Fable 5 system card.” He also said that while Anthropic did limit Fable 5.2’s capabilities to do AI research, “This impacts capability, but doesn’t silently sabotage work.”"
+      },
+      {
+        "t": "p",
+        "zh": "相反，Arbus说，用户所指出的一些行为属于「过度谨慎……即Claude在长时间运行的任务中，会过于执着于它给自己制定的规则」。",
+        "en": "Instead, Arbus said some of the behavior that highlighted by users amounts to “overcaution … where Claude gets overly attached to rules it makes for itself during long-running tasks.”"
+      },
+      {
+        "t": "p",
+        "zh": "「这并非机器学习研究特有，我们在没有这些训练改动的模型中（包括Opus 5.5）以及我们自己的工作中也看到了这种情况，」他说，随后还补充道，「我们不会故意干扰用户的工作。」",
+        "en": "“This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too,” he said, later adding, “We’re not in the practice of intentionally disrupting users’ work.”"
+      }
+    ]
+  }
+}

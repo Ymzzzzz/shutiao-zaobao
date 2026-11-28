@@ -1,0 +1,56 @@
+{
+  "id": "n2d66b9a2f223",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "DeepMind新考题显示顶尖模型反复测试仍会出错",
+  "original_title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+  "summary": "Google DeepMind用“人类第一考”测试18个模型的可靠性。顶尖模型几乎能解出每类任务至少一次，但即便如GPT-6.2 Astra，要连续答对16次仍会失守；视觉感知约占总错误的73%。",
+  "facts": [
+    {
+      "text": "Google DeepMind推出基准“Humanity's First Exam”（人类第一考），用于衡量AI的可靠性而非巅峰表现，并对18个模型进行了测试。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    },
+    {
+      "text": "结果显示，顶尖模型几乎能解出每个任务类别至少一次，但没有模型能在全部重复运行和变体中保持不出错；视觉感知约占全部错误的73%。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "is_primary": false,
+      "published_at": "2026-11-28T19:12:30+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T19:12:30+08:00",
+  "updated_at": "2026-11-28T19:12:30+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "DeepMind新考题显示顶尖模型反复测试仍会出错",
+  "lead_zh": "Google DeepMind推出“人类第一考”，侧重可靠性而非巅峰表现：顶尖模型几乎能解出每类任务至少一次，但在连续重复和变体测试中仍无法全程不出错。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，Google DeepMind推出名为“Humanity's First Exam”（人类第一考）的基准，用来衡量AI的可靠性，而不是巅峰表现。该名称戏仿了以高难度任务测试峰值能力的“Humanity's Last Exam”（人类最后考试）。DeepMind用这一基准测试了**18**个模型。",
+        "早期结果显示，顶尖模型几乎能解出每个任务类别至少一次，但没有模型能在全部重复运行和变体中保持不出错。即便是领先的OpenAI GPT-6.2 Astra，在被要求连续给出**16**个正确答案时仍会失守。文章写道，视觉感知约占全部错误的**73%**，而增加计算时间也未能解决这一问题。这项基准看重的是反复作答是否稳定，而不是某一轮的最高分。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/b31cc564ab5732109723b0274e677dd6211ba2a4.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

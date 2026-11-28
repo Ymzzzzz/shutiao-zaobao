@@ -1,0 +1,57 @@
+{
+  "id": "ncea2bfced0d9",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "黎曼猜想精简版Lean证明通过两组独立验证",
+  "original_title": "最新：黎曼猜想证明通过独立验证！",
+  "summary": "量子位报道，约7.6万行的黎曼猜想Lean精简版证明已由MIT和滑铁卢大学研究人员独立验证，794个模块编译通过，六种检查全部通过。克莱数学研究所官网仍将该猜想标为未决。",
+  "facts": [
+    {
+      "text": "约7.6万行的黎曼猜想Lean精简版证明，已由麻省理工学院和滑铁卢大学的研究人员分别独立验证。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513484.html"
+    },
+    {
+      "text": "滑铁卢大学方面称794个模块全部编译成功，并交由Lean内核复核，零拒绝；MIT在两台机器上各跑一遍完整流程，导出的约5.17GB证明文件逐字节一致。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513484.html"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
+      "is_primary": false,
+      "published_at": "2026-11-28T20:42:37+08:00"
+    }
+  ],
+  "published_at": "2026-11-28T20:42:37+08:00",
+  "updated_at": "2026-11-28T20:42:37+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "黎曼猜想精简版Lean证明通过两组独立验证",
+  "lead_zh": "量子位报道，约7.6万行的黎曼猜想Lean精简版证明已通过麻省理工学院和滑铁卢大学研究人员的独立验证，六种检查全部通过。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，约**7.6万**行的黎曼猜想Lean精简版证明，已通过麻省理工学院和滑铁卢大学研究人员的独立验证。两组人员各自下载同一份代码，从头编译并核对它所证明的定理和依赖的公理。滑铁卢大学的Michael Rubinstein团队称，**794**个模块全部编译成功，并逐个交给Lean内核复核，零拒绝。MIT数学系研究人员Andrew Sutherland在断网隔离环境中，于两台机器上各跑一遍完整流程，两台机器各自导出约**5.17GB**的证明文件，结果逐字节一致。",
+        "检查确认，相关五项定理全部匹配，范围包括经典黎曼猜想及其对狄利克雷L函数的推广，且只依赖Lean的**三**条标准公理。两组还把导出的证明交给Lean默认内核、严格版内核，以及nanoda、lean4lean、con-leche、con-ron等工具复核，六种检查全部通过。",
+        "Sutherland还用该证明在Lean中推出Schoenfeld误差界，追加验证涉及**206292**项形式化声明，端到端耗时约**2小时26分钟**。精简版于北京时间**11月26日**凌晨公开，由Anthropic研究员Luke Sernau与同事及Claude重写。不过截至报道时，克莱数学研究所官网仍将黎曼猜想标为“Active”。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
