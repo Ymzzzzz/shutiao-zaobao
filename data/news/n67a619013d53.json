@@ -1,0 +1,77 @@
+{
+  "id": "n67a619013d53",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "流形空间新模型在RoboDojo-Sim主榜排名第一",
+  "original_title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+  "summary": "流形空间推出的WorldScape Policy 2.5-Preview在RoboDojo-Sim主榜以36.05分排名第一，无需Agent辅助。团队还称，端侧Flash版本在RTX 4090上将动作块推理从约1秒降至40毫秒以内。",
+  "facts": [
+    {
+      "text": "Manifold AI（流形空间）的WorldScape Policy 2.5-Preview在RoboDojo-Sim主榜评测中以36.05分的宏观成功率位列第一，并在Bench2Dex纯视觉模型赛道拿下第一。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513753.html"
+    },
+    {
+      "text": "RoboDojo由香港大学多媒体实验室等近20所机构发起，包含42个仿真任务和18个真机任务；Bench2Dex由上海交大、复旦、港大等7家机构提出，覆盖12种机械臂与灵巧手组合和26项长程任务。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513753.html"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据量子位介绍，该模型在记忆类别中取得62.94分、成功率62.22%；团队还称在RTX 4090部署测试中，动作块推理耗时从约1秒缩短至40毫秒以内。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513753.html"
+    },
+    {
+      "text": "据量子位称，在某上市物流科技公司的多步骤拣选场景中，项目团队用1周完成方案设计到上线，工作站稳态节拍约500件/小时、峰值680件/小时，并持续运转3天0失误。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513753.html"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "is_primary": false,
+      "published_at": "2026-11-29T22:27:14+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T22:27:14+08:00",
+  "updated_at": "2026-11-29T22:27:14+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "流形空间新模型在RoboDojo-Sim主榜排名第一",
+  "lead_zh": "流形空间发布的新版世界动作模型在机器人仿真主榜上以36.05分排名第一，并在双手灵巧操作基准的纯视觉赛道同样位列第一。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，流形空间发布的世界动作模型WorldScape Policy 2.5-Preview，在新一轮RoboDojo-Sim主榜评测中以**36.05**分的宏观成功率位列第一，并在双手灵巧操作基准Bench2Dex的纯视觉赛道同样拿下第一。报道称该成绩无需智能体辅助。",
+        "这套评测由香港大学多媒体实验室等近**20**所机构发起，包含**42**个仿真任务和**18**个真机任务；双手基准则由上海交通大学、复旦大学、香港大学等**7**家机构提出，覆盖**12**种机械臂与灵巧手组合、**26**项长程任务。文章还提到，相关方案在智能体榜单更新一个月后仍排第一。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "团队怎么说",
+      "paras": [
+        "据报道，该预览模型在记忆类别中取得**62.94**分，成功率**62.22%**。团队称构建了约1万个任务、10万小时的跨层配对数据；训练至25万步时，上下文学习在已见和未见任务上的成功率分别为**88%**和**66%**，对比方案则为62%和28%。端侧版本在RTX 4090测试中，把每个动作块推理从约1秒缩短至**40**毫秒以内。报道还称，在某上市物流科技公司的多步骤拣选场景中，团队用1周完成从方案到上线，稳态节拍约**500**件/小时、峰值**680**件/小时，并持续运转3天0失误。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

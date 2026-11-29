@@ -1,0 +1,72 @@
+{
+  "id": "n7faddfc9a125",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "业余天文爱好者用AI在NASA旧数据中寻找系外行星",
+  "original_title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+  "summary": "两名业余爱好者分别用OpenAI Codex和GPT-6.2 Astra检索NASA公开数据。Codex流水线在开普勒约10万颗恒星中标出逾200个信号；另一人从约1900万颗恒星中筛出49个候选，其中最强的一个已交给TESS团队跟进。",
+  "facts": [
+    {
+      "text": "两名业余天文爱好者使用OpenAI的工具，在NASA太空望远镜的旧公开数据中搜寻可能的新行星信号。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    },
+    {
+      "text": "其中一人让Codex扫描开普勒任务约10万颗恒星的光变曲线，程序报告了200多个信号，其中包括10个此前已确认的行星；另一人用GPT-6.2 Astra在TESS等档案约1900万颗恒星的数据中设计搜索，第一轮得到49个候选。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据SETI研究所负责国际项目的Vishal Gajjar称，他在一次独立搜索中也找到了那两个突出信号，初步检查令人鼓舞，但还需要可能耗时数月甚至数年的后续观测来确认信号背后是什么。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "is_primary": false,
+      "published_at": "2026-11-29T17:35:23+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T17:35:23+08:00",
+  "updated_at": "2026-11-29T17:35:23+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "业余天文爱好者用AI在NASA旧数据中寻找系外行星",
+  "lead_zh": "两名业余天文爱好者用OpenAI的工具在开普勒和TESS的公开数据中搜寻行星信号，SETI研究所的研究者独立确认了其中两个候选，后续还需观测验证。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，两名业余天文爱好者使用OpenAI的工具，在NASA太空望远镜的旧公开数据中搜寻可能的新行星。其中一人让Codex扫描开普勒任务约**10万**颗恒星的光变曲线，程序报告了**200**多个信号，包括**10**个此前已确认的行星。两个目标尤为突出：KIC 5689121亮度每隔**13.8**天下降，若为行星则直径约为地球的**2.4**倍；KIC 6691030的下降周期为**4.8**天，大小可能小于海王星。",
+        "另一人让GPT-6.2 Astra在TESS等档案约**1900万**颗恒星的数据中设计搜索，第一轮得到**49**个候选。他把其中最强的一个交给TESS任务研究人员，后者计划进一步查看。OpenAI在**11**月中旬发布该模型，并将其宣传为面向科学家的最强模型。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "专家怎么看",
+      "paras": [
+        "SETI研究所的天文学家Vishal Gajjar说，他在一次独立搜索中也找到了这两个信号，初步检查令人鼓舞，但还需要可能耗时数月甚至数年的后续观测来确认信号背后是什么。报道同时提醒，双星互食和仪器温度波动也可能造成类似的亮度下降。迄今已确认的系外行星超过**6400**颗。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/0ab9738b1ebbb4ed24ec28ca989925c0993c9651.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/openai-astra-exoplanets-05-tess-kepler-map.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

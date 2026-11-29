@@ -1,0 +1,83 @@
+{
+  "id": "n25dea78c542f",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "GPT-6.2用22分钟帮史学家找到1808年画册作者",
+  "original_title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+  "summary": "威尔弗里德·劳雷尔大学教授马克·汉弗莱斯把一部1808年匿名写生簿交给GPT-6.2 Astra，模型在22分钟内给出作者姓名。他随后在家族档案中找到与画作吻合的旅行日记，Claude Fable 5.2用约35分钟也识别出同一人。",
+  "facts": [
+    {
+      "text": "加拿大威尔弗里德·劳雷尔大学历史教授马克·汉弗莱斯2022年在耶鲁大学图书馆目录中发现一部记录1808年从蒙特利尔往返威廉堡的匿名写生簿，多年未能确定作者。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    },
+    {
+      "text": "他在10月下旬通过ChatGPT Windows应用测试尚未公开发布的GPT-6.2 Astra，模型在22分钟后给出了路易-盖伊-夏尔-纪尧姆·德·罗昂-沙博的名字。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据汉弗莱斯称，他随后从一份法国家族档案和克利夫兰州立大学档案中取得沙博旅行日记的两部分，笔迹、路线和日期均吻合；6月18日的条目记录他画了圣约瑟夫堡，描写与写生簿中的视角一致。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    },
+    {
+      "text": "据The Decoder称，用同一提示再次试验时，Anthropic的Claude Fable 5.2大约用35分钟也识别出沙博，但没有找到那本旅行日记。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "斯沃斯莫尔学院历史学教授蒂莫西·伯克认为，考订文献来源和作者只是历史分析的前提，生成式AI未必能承担解释工作。里贾纳大学教授唐妮卡·贝利斯则把AI智能体比作谷歌，可以检索和建立联系，但判断发现的价值仍要靠人。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "is_primary": false,
+      "published_at": "2026-11-29T18:14:12+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T18:14:12+08:00",
+  "updated_at": "2026-11-29T18:14:12+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "GPT-6.2用22分钟帮史学家找到1808年画册作者",
+  "lead_zh": "加拿大历史学家马克·汉弗莱斯用GPT-6.2 Astra，在22分钟内为一部匿名1808年写生簿找到作者，并顺带发现此前不为人知的旅行日记。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，加拿大威尔弗里德·劳雷尔大学历史教授马克·汉弗莱斯在**2022**年于耶鲁大学图书馆目录中，发现一部记录**1808**年从蒙特利尔往返威廉堡的匿名写生簿，多年未能确定作者。他在**10**月下旬通过ChatGPT应用试用尚未公开发布的GPT-6.2 Astra，把写生簿数字化页面和自己的一篇论文交给模型，并给出两名候选人。",
+        "**22**分钟后，模型给出路易-盖伊-夏尔-纪尧姆·德·罗昂-沙博（**1780**–**1875**）的名字，此人当时在加拿大任英军军官。汉弗莱斯随后取得沙博旅行日记的两部分，称笔迹、路线和日期均吻合；**6月18日**的条目记录他画了圣约瑟夫堡，描写与写生簿视角一致。日记第二部分约**162**页，此前不为皮毛贸易研究者所知。用同一提示试验时，Claude Fable 5.2大约用**35**分钟也识别出同一人，但没有找到这本日记。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "史学界怎么看",
+      "paras": [
+        "汉弗莱斯认为，历史学可能正接近数学在大约一年前被AI解开未决问题后经历的转折。斯沃斯莫尔学院教授蒂莫西·伯克反驳说，考订文献来源和作者只是历史分析的前提，生成式AI未必能承担解释工作。里贾纳大学教授唐妮卡·贝利斯则把AI智能体比作搜索引擎：可以检索并建立联系，但判断发现的价值仍要靠人。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/a9e84cd84efdedee16ec79a6342485a30fb00dcf.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

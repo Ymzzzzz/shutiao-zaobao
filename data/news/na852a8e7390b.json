@@ -1,0 +1,72 @@
+{
+  "id": "na852a8e7390b",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "密码专家组拟发表声明，AI实验室或有理论突破",
+  "original_title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+  "summary": "Anthropic工程师Steve Weis分享了由21名专家组成的密码事件评估组链接，其网站列出一份尚未发布的声明。计算机科学家Scott Aaronson称，AI实验室即将公布一项不会立即危及现行密码系统的理论突破。",
+  "facts": [
+    {
+      "text": "Anthropic工程师Steve Weis分享了密码事件评估组CIRG的链接。该组织有21名来自斯坦福、麻省理工和约翰斯·霍普金斯等机构的密码专家，网站上列出一份尚未发布的“即将发表的声明”。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    },
+    {
+      "text": "Weis随后在X上补充称，他只是想介绍这个与Anthropic无关的独立评估组，其帖文不应被理解为任何形式的宣布或刻意含糊其词。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据曾在OpenAI做过研究的计算机科学家Scott Aaronson在博客中称，他掌握的具体信息显示，AI实验室即将公布一项理论密码分析突破，但不会让目前已部署的密码系统立刻陷入危险。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "is_primary": false,
+      "published_at": "2026-11-30T03:04:31+08:00"
+    }
+  ],
+  "published_at": "2026-11-30T03:04:31+08:00",
+  "updated_at": "2026-11-30T03:04:31+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "密码专家组拟发表声明，AI实验室或有理论突破",
+  "lead_zh": "Anthropic工程师分享了一个21人密码事件评估组的链接，其网站列出尚未发布的声明；计算机科学家Aaronson则称AI实验室即将公布理论密码分析突破。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，围绕AI实验室与密码学的重大发布，近日出现更多迹象。Anthropic工程师Steve Weis分享了密码事件评估组（CIRG）的链接。该组织有**21**名来自斯坦福、麻省理工和约翰斯·霍普金斯等机构的密码专家，自称可就如何披露破译、与受影响方沟通以及规划密码韧性提供建议。其网站上还列有一份尚未发布的“即将发表的声明”。",
+        "Weis随后在X上补充说，他只是想介绍这个“独立评估组”，该组织与Anthropic无关，“我的帖子不应被理解为任何形式的宣布，或是故意含糊其词的发帖。”"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "与此同时，曾在OpenAI做过研究的计算机科学家Scott Aaronson在博客中再次表示，他掌握的具体信息显示，AI实验室即将公布一项“理论密码分析突破”。他称，这一突破不会让目前已部署的密码系统立刻陷入危险，但他也听到过关于更深远破译的传言，并认为若传言属实会很危险。Aaronson还提到，近期有证明表明VP不等于VNP，这是朝向著名的P对NP问题迈出的一步。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/fbe332d7e20b12ca7c30445928c26c73b40279d5.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

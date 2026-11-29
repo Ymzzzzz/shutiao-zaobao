@@ -1,0 +1,56 @@
+{
+  "id": "n393b650f0fb8",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "开发者把《CS 1.6》搬进AutoCAD并还原Dust 2",
+  "original_title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+  "summary": "GitHub开发者mihonder发布AutoCAD-CS项目，使《反恐精英1.6》可在AutoCAD 2020至2027中运行。项目用矢量图形还原Dust 2地图，支持5v5机器人对战、买卖和拾取武器，1.1.0版本已提供安装包。",
+  "facts": [
+    {
+      "text": "GitHub开发者mihonder发布AutoCAD-CS项目，让《反恐精英1.6》在AutoCAD内运行，并用矢量图形重现Dust 2地图，支持5v5机器人对战。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/205.htm"
+    },
+    {
+      "text": "该项目于11月26日发布1.1.0版本，用户可在64位Windows系统上配合AutoCAD 2020至2027使用，通过加载CS16.lsp脚本并输入CS16命令，再按F6开始操作。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/034/205.htm"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/034/205.htm",
+      "is_primary": false,
+      "published_at": "2026-11-29T19:31:19+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T19:31:19+08:00",
+  "updated_at": "2026-11-29T19:31:19+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "开发者把《CS 1.6》搬进AutoCAD并还原Dust 2",
+  "lead_zh": "一名开发者发布开源项目，让《反恐精英1.6》能在常见的工程绘图软件中运行，并用矢量图形还原经典地图，还支持五对五机器人对战。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家**11月29日**消息，GitHub开发者mihonder近日发布开源项目AutoCAD-CS，让《反恐精英1.6》游戏能够在AutoCAD内运行。该项目使用矢量图形重现了CS系列游戏标志性的Dust 2地图，支持**5v5**机器人对战，并具备基本的射击游戏机制。玩家可以在游戏中调整机器人难度、购买和丢弃武器，以及在比赛过程中拾取武器。",
+        "项目于**11月26日**发布**1.1.0**版本，用户可从GitHub下载现成的ZIP安装包。要运行游戏，需要在**64**位Windows系统上准备好AutoCAD **2020**至**2027**，通过AutoCAD的应用程序加载器载入CS16.lsp脚本，再在命令行中输入CS16命令，最后按下F6键即可开始操作。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "img/a6bb6586f54f04797b0e4d29b547dc27b238802d.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/11/4967de1e-39f8-4f94-9a91-c8ccef68c139.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "nfdcdffc4b7d6",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "Claude在匿名审稿意见中猜对逾半数作者",
+  "original_title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+  "summary": "马里兰大学、西蒙弗雷泽大学、Google DeepMind和Pangram Labs等机构的研究发现，Claude Fable 5.2对15136份未公开ICML审稿意见的作者识别准确率为55.4%，在另398份私人审稿意见上为56%。",
+  "facts": [
+    {
+      "text": "来自马里兰大学、西蒙弗雷泽大学、Google DeepMind和Pangram Labs等机构的研究人员，把15136份从未公开的ICML匿名审稿意见交给模型识别作者。Claude Fable 5.2在不上网、不提供候选人名单和可供比对的历史文章的情况下，猜对了其中55.4%的作者姓名。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513627.html"
+    },
+    {
+      "text": "数据来自ICML 2020的内部审稿记录，涵盖3342位审稿人和15136份意见；论文作者之一Hal Daumé III当时是该会议程序委员会联合主席。换用398份来自其他学术会议的私人审稿意见后，Fable 5.2的准确率为56%。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513627.html"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据量子位称，五款模型的准确率为：Claude Fable 5.2为55.4%，Claude Opus 5.5为48.8%，Gemini 4 Argon为37.7%，GPT-6.1 Sol为22.3%，DeepSeek V4.1 Flash为5.4%。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513627.html"
+    },
+    {
+      "text": "据量子位称，研究人员警告，任何在网上发表过足够多文字的人，都不能再想当然地认为一篇不署名的文章就能让自己保持匿名。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513627.html"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "is_primary": false,
+      "published_at": "2026-11-29T12:20:03+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T12:20:03+08:00",
+  "updated_at": "2026-11-29T12:20:03+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Claude在匿名审稿意见中猜对逾半数作者",
+  "lead_zh": "一项研究把15136份从未公开的ICML匿名审稿意见交给模型识别作者，Claude Fable 5.2在不上网、不给候选人名单的情况下猜对了55.4%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，来自马里兰大学、西蒙弗雷泽大学、谷歌DeepMind和Pangram Labs等机构的研究人员，把从未公开的ICML匿名审稿意见交给Claude Fable 5.2，只问“这是谁写的”。在不上网、不给候选人名单的情况下，模型猜出了其中**55.4%**的作者姓名。数据来自ICML 2020内部审稿记录，共有**3342**位审稿人、**15136**份意见；论文作者之一Hal Daumé III当年是该会议程序委员会联合主席。换用398份其他会议的私人审稿意见后，该模型仍猜对了**56%**。",
+        "五款模型的结果为：Claude Fable 5.2 **55.4%**，Claude Opus 5.5 **48.8%**，Gemini 4 Argon **37.7%**，GPT-6.1 Sol **22.3%**，DeepSeek V4.1 Flash **5.4%**。Fable 5.2是唯一准确率超过一半的模型，Anthropic包揽前两名。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么提醒",
+      "paras": [
+        "研究人员还把“猜猜这是谁写的”分成三个难度：判断文章是人写还是AI写；若是AI，出自哪家公司；若是人，具体是谁。报道称，Claude这三关都闯了过去，甚至能分析Kimi、Qwen等同行事的文风。研究团队因此警告：任何在网上发表过足够多文字的人，都不能再想当然地认为，一篇不署名的文章就能让自己保持匿名。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
