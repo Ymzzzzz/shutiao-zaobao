@@ -1,0 +1,72 @@
+{
+  "id": "n7d9b2122caf5",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "IBM发布Granite Docling V2，端到端转换文档版面",
+  "original_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "summary": "IBM的Docling团队发布Granite Docling V2的20亿和5亿参数开源模型，可在单步中把页面转为保留标题、表格、公式和阅读顺序的结构化文档，并支持导出为Markdown、HTML或JSON。",
+  "facts": [
+    {
+      "text": "IBM的Docling团队发布Granite Docling V2，包含20亿和5亿参数两款紧凑开源视觉语言模型，可在单步中把整页转为完整的结构化文档，是SmolDocling和Granite Docling 258M之后的新版本。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
+      "text": "两款模型都输出由IBM、NVIDIA、Red Hat、ABBYY和HumanSignal等在LF AI & Data下推动的开放文档格式DocLang，并可用Docling转为Markdown、HTML或JSON。模型采用Apache 2.0许可，可在Transformers、vLLM、MLX-VLM和Docling中运行。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据该团队称，20亿参数模型在十项基准上准确率最高、版面效果最好；5亿参数模型在单块图形处理器上可达每秒18.49页，准确率接近更大规格，并只对密集页和小字号等页面做更细致处理。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "is_primary": true,
+      "published_at": "2026-11-30T23:10:01+08:00"
+    }
+  ],
+  "published_at": "2026-11-30T23:10:01+08:00",
+  "updated_at": "2026-11-30T23:10:01+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "IBM发布Granite Docling V2，端到端转换文档版面",
+  "lead_zh": "IBM的Docling团队发布两款开源视觉语言模型Granite Docling V2，可在单步中把整页转为保留阅读顺序和版面结构的文档，并采用Apache 2.0许可。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IBM的Docling团队发布Granite Docling V2，包括**20亿**和**5亿**参数两款紧凑的开源视觉语言模型，可在单步中把整页转为保留各类要素位置的完整结构化文档。该系列接续SmolDocling和Granite Docling 258M，仍由一个较小模型读取整页，同时提升准确率。官方还提到面向IBM watsonx和watsonx Software的Flash版本，称其在相同准确率下更快。",
+        "两款模型都使用开放文档格式DocLang，这一格式由IBM、NVIDIA、Red Hat、ABBYY和HumanSignal等参与、在LF AI & Data下成立的工作组开发。标题、段落、表格、公式和图片会保留类型、在页面上的位置和阅读顺序，并可用Docling转为Markdown、HTML或JSON，供搜索、检索增强生成和智能体使用。模型采用Apache 2.0许可，可在Hugging Face Transformers、vLLM、苹果芯片上的MLX-VLM以及Docling中运行。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "团队怎么说",
+      "paras": [
+        "据该团队称，**20亿**参数模型在**十**项文档转换基准上准确率最高，版面效果也最好，能够处理密集页面、小字、复杂表格和公式，覆盖科学论文、财务报告、表格、报纸和幻灯片等。**5亿**参数模型准确率接近前者，在单块图形处理器上可达每秒**18.49**页，并且只对密集页和小字号等需要更仔细处理的页面加大计算，以便转换大批量文档。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/79e91d5c08efd3b2ff8881bec823f3fc3ea0c98a.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

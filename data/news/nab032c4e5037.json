@@ -1,0 +1,72 @@
+{
+  "id": "nab032c4e5037",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "亚马逊发布工具追踪微调算力，对照欧盟人工智能法案",
+  "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+  "summary": "亚马逊云科技撰文介绍，如何在SageMaker AI上用开源的Fine-Tuning FLOPs Meter记录大模型微调的训练算力，并与欧盟人工智能法案相关指南中的指示性门槛进行比较。",
+  "facts": [
+    {
+      "text": "亚马逊云科技介绍开源工具Fine-Tuning FLOPs Meter，可在SageMaker AI的训练任务中记录大模型微调所消耗的浮点运算次数，并把结果保存为JSON记录，以便对照欧盟委员会指南中的指示性门槛。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+    },
+    {
+      "text": "文中写明，通用人工智能模型提供者义务自2025年8月2日起适用，欧盟委员会可自2026年8月2日起执法；2025年8月2日前已投放市场的模型最迟到2027年8月2日需符合要求。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据AWS Machine Learning Blog称，委员会2025年7月发布的指南以修改所用算力是否超过原模型训练算力的三分之一等作为指示性标准，用于判断微调方是否可能变为通用模型提供者；指南本身并不具有法律约束力。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "is_primary": true,
+      "published_at": "2026-12-01T02:55:54+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T02:55:54+08:00",
+  "updated_at": "2026-12-01T02:55:54+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊发布工具追踪微调算力，对照欧盟人工智能法案",
+  "lead_zh": "亚马逊云科技介绍开源工具Fine-Tuning FLOPs Meter，可在SageMaker AI微调大模型时记录训练算力，并与欧盟委员会指南中的指示性门槛对照。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊云科技发布技术博文，介绍如何在SageMaker AI上为大型语言模型微调设置浮点运算次数追踪。作者Shukhrat Khodjaev与Alexander Tselikov展示开源工具包Fine-Tuning FLOPs Meter，可在托管训练任务中用一项配置开关测量微调算力，并对照欧盟委员会指南中的门槛，同时保留JSON记录。文中还说明，SageMaker训练任务负责资源供给、扩展和集群管理，并可与CloudTrail、CloudWatch等治理功能集成。",
+        "文章梳理了时间表：通用人工智能模型提供者义务自**2025年8月2日**起适用，委员会可自**2026年8月2日**起执法，包括罚款；**2025年8月2日**前已投放市场的模型最迟到**2027年8月2日**需符合要求。作者强调，客户越来越多地做领域微调，因而关心训练任务是否会触发新的合规义务。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "文章怎么说",
+      "paras": [
+        "据该文介绍，法案本身并未写明微调到何种程度会使下游使用者变成通用模型提供者，但委员会在**2025年7月**发布的指南给出了指示性标准：只有在修改显著改变模型的通用性、能力或系统性风险时，修改方才可能成为提供者；其中常用的算力口径是修改所用算力超过原模型训练算力的三分之一。文章写明这些指南并不具有法律约束力，但委员会表示将据此执法。文中门槛来自指南而非法案正文。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/41531c952d7fe5e8481979a2aa3ceb04ec8b4c9f.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/05/12/ml-20303.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

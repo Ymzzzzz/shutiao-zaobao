@@ -1,0 +1,78 @@
+{
+  "id": "n75b8ecfe3cd0",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "亚马逊推出带AI智能体的企业文档表格和幻灯片",
+  "original_title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "summary": "Ars Technica报道，亚马逊在AWS Quick中推出企业文档、表格和幻灯片应用，强调智能体可主动跟踪修改并显示光标位置。文档预览于12月开放，表格和幻灯片于1月开放，订阅起步价为每用户每月3美元。",
+  "facts": [
+    {
+      "text": "亚马逊宣布为企业推出文字处理、表格和演示文稿应用Quick Docs、Quick Sheets和Quick Slides，它们属于2025年10月上线的企业人工智能助手AWS Quick。Quick Docs将于12月开放预览，另外两款将于1月开放预览，使用者需拥有AWS Quick订阅，面向企业客户的起步价为每用户每月3美元。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    },
+    {
+      "text": "官方介绍，智能体可以保持数据更新、留言或回复留言，并做可追踪的修改；Quick还带有自己的光标，员工可看到智能体正在何处工作。亚马逊在2025年已停用较早的云端协作产品WorkDocs。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据亚马逊称，销售负责人可以让智能体根据前一周邮件里的顾客反馈更新幻灯片中的某一段，财务同事也可以让智能体把聊天里商定的新价格写入表格。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "报道指出，微软、谷歌以及OpenAI和Anthropic已提供带智能体的办公工具，亚马逊需要证明自己能更好理解业务内容、跨应用关联信息并清楚记录修改，才能脱颖而出。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "is_primary": false,
+      "published_at": "2026-12-01T04:13:36+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T04:13:36+08:00",
+  "updated_at": "2026-12-01T04:13:36+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊推出带AI智能体的企业文档表格和幻灯片",
+  "lead_zh": "亚马逊宣布为企业推出Quick Docs、Quick Sheets和Quick Slides，智能体可主动改稿、留言并显示工作位置，预览将从12月起分批开放，需订阅AWS Quick。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊宣布为企业推出自己的文字处理、电子表格和演示文稿应用，分别名为Quick Docs、Quick Sheets和Quick Slides。它们属于**2025年10月**上线的企业人工智能助手AWS Quick，该产品已包含智能体、工作流自动化和生成式聊天机器人。Quick Docs将于**12月**开放预览，Quick Sheets和Quick Slides将于**1月**开放预览；使用者必须拥有AWS Quick订阅，面向亚马逊云科技企业客户的起步价为每用户每月**3美元**。",
+        "与许多面向企业的办公套件类似，这些云端应用也带有智能体。报道称，亚马逊更强调让智能体承担核心任务并主动改稿。官方介绍，智能体可以保持数据更新、留言或回复留言，并做可追踪的修改；Quick还带有自己的光标，员工能看到智能体正在何处工作。亚马逊较早的云端协作产品WorkDocs于**2014**年面向公众提供，并在**2025**年停用。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司与评论",
+      "paras": [
+        "据亚马逊称，智能体可跟踪项目进度和此前已作的决定，回答问题并给出建议，还能标出可能影响当前草稿的新邮件或突发新闻。官方举例说，销售负责人可以让智能体根据前一周邮件里的顾客反馈更新幻灯片中的某一段，财务同事也可以让智能体把聊天里商定的新价格写入表格。AWS市场负责人Julia White对彭博社表示，人工智能“给了我们在一个过去并非重点的领域去领先的许可”。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    }
+  ],
+  "image_url": "img/e8e4611f52004e576f100fd37ae87019b596d550.jpg",
+  "image_source": "Ars Technica",
+  "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/amazon-640x359.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

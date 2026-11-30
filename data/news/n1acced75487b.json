@@ -1,0 +1,72 @@
+{
+  "id": "n1acced75487b",
+  "category": "政策与安全",
+  "importance": 1,
+  "verified": true,
+  "title": "谷歌开源GenFocal，用机器学习做区域气候风险评估",
+  "original_title": "Bringing climate risk into focus with GenFocal",
+  "summary": "谷歌研究介绍GenFocal，该框架把约100公里的粗网格气候模拟映射为约25公里、每两小时一次的区域天气，用于评估飓风和持续湿热等局地风险，相关论文发表于《自然·机器智能》。",
+  "facts": [
+    {
+      "text": "谷歌研究科学家Leonardo Zepeda-Núñez与Ignacio Lopez-Gomez介绍GenFocal，这是一个端到端的概率机器学习框架，把粗分辨率的全球气候模拟直接映射为清晰的局地天气轨迹，相关论文发表于《自然·机器智能》。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    },
+    {
+      "text": "该模型在气候模拟和历史天气再分析数据上训练，可生成约25公里网格、每两小时一次的区域天气，用于捕捉飓风和持续多日的湿热热浪等复杂灾害，而不必承担区域物理模拟的计算成本。官方同时在GitHub开源该工具。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌研究称，传统降尺度要么计算成本过高，要么会破坏温度、湿度和风在时空上的协同变化；由于气候模拟与历史天气不存在逐日对应，直接配对训练的方法往往难以刻画复杂环境风险。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "is_primary": true,
+      "published_at": "2026-12-01T03:25:53+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T03:25:53+08:00",
+  "updated_at": "2026-12-01T03:25:53+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌开源GenFocal，用机器学习做区域气候风险评估",
+  "lead_zh": "谷歌研究在《自然·机器智能》发表GenFocal，用概率机器学习把粗网格气候预估映射为约25公里、每两小时一次的区域天气轨迹，并在GitHub开源。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌研究科学家Leonardo Zepeda-Núñez与Ignacio Lopez-Gomez介绍了名为GenFocal的端到端概率机器学习框架。相关论文《Regional climate risk assessment from climate models using probabilistic machine learning》发表于《自然·机器智能》。该框架把粗分辨率的全球气候模拟直接映射为更清晰的局地天气轨迹，并已在GitHub开源，以便复现和推广。",
+        "官方写道，全球气候模式常以大约**100**公里的网格运行，会抹平海岸线、山谷和飓风等局地灾害。GenFocal在气候模拟和历史天气再分析数据上训练，可生成约**25**公里网格、每**2**小时一次的区域天气，用于评估飓风风力、相邻城市是否会在同一下午出现用电高峰，以及连续**5**天闷热潮湿等风险，而不必承担区域物理模拟的计算成本。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么说",
+      "paras": [
+        "据两位研究者介绍，传统降尺度面临权衡：高分辨率区域气候模式能更好刻画地形和风暴，但难以在数百组数十年模拟上承担计算成本；统计降尺度更便宜，却会扭曲温度、湿度和风在时空上的协同变化。他们还指出，自由运行的气候模拟与历史天气不存在逐日对应，因此不能像清晰化模糊照片那样直接配对训练，现有一些直接降尺度方法常依赖简化统计规则，难以捕捉湿热热浪等复杂风险。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/f4901442b86172e3c999755a6b141dec0493d9a5.jpg",
+  "image_source": "Google Research Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

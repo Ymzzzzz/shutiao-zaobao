@@ -1,0 +1,72 @@
+{
+  "id": "n3032eb2f1af8",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Arm展示端侧AI：手机本地即可运行语音合成模型",
+  "original_title": "Edge AI in wonderland",
+  "summary": "Arm撰文回顾深圳Create活动上的端侧人工智能演示：Qwen3-TTS 0.6B可在vivo X300上用说话者自己的声音生成10种语言，同时介绍了3100万参数的Phonon-31M和Arm AI门户。",
+  "facts": [
+    {
+      "text": "Arm的Gian Marco Iodice在深圳举行的Arm Create活动上介绍端侧人工智能进展，并展示Arm AI门户如何让针对Arm设备预先优化的模型更易获取。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+    },
+    {
+      "text": "他演示了在vivo X300安卓手机上直接运行Qwen3-TTS 0.6B Base，用自己的声音生成包括普通话在内的开场白。该模型可用使用者自己的声音生成10种语言的语音，另有Custom Voice版本可控制语调和表情。文中还提到Gradium的3100万参数语音合成模型Phonon-31M。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Iodice称，端侧人工智能的意义在于把智能带在身边，即使在机场、飞机、火车或网络不稳、缓慢甚至中断的地方，设备也不会突然失去这些能力。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "is_primary": true,
+      "published_at": "2026-11-30T19:16:32+08:00"
+    }
+  ],
+  "published_at": "2026-11-30T19:16:32+08:00",
+  "updated_at": "2026-11-30T19:16:32+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Arm展示端侧AI：手机本地即可运行语音合成模型",
+  "lead_zh": "Arm的Gian Marco Iodice在深圳活动上介绍端侧人工智能进展，并演示在vivo X300手机本地运行Qwen3-TTS 0.6B，用自己的声音生成包括中文在内的语音。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Arm的Gian Marco Iodice撰文回顾在深圳举行的Arm Create活动。他在会上介绍端侧人工智能的进展，并展示Arm AI门户如何让针对Arm设备预先优化的模型更易获取。为了演示这些能力，他用自己的声音、以普通话开始演讲，语音由在vivo X300安卓手机上直接运行的Qwen3-TTS 0.6B Base生成。",
+        "文章介绍，Qwen3-TTS 0.6B Base可以用使用者自己的声音生成**10**种语言的语音，包括英语、中文、日语和意大利语。若需要开箱即用、并能根据上下文控制语调和表现力，则有Qwen3-TTS 0.6B Custom Voice版本，可选择更符合应用场景的声音和说话风格。文中还提到，Gradium的Phonon-31M只有**3100万**参数，却能生成较为自然的语音。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据Iodice称，他关注端侧人工智能的原因很直接：这意味着可以把智能带在身边。他写道，想象自己坐在机场、飞机、火车上，或走到网络不可靠、缓慢甚至中断的地方，设备也不会突然变得无用，而仍携带可随时调用的智能。他认为，近年来语音合成模型正变得更小、更快，也更能生成自然、接近真人的多语言语音，Qwen3-TTS只是开源社区中这类模型的一个例子。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/df2cfc7f2aa8fed6d78b7eb66d78f9c5a1fc1540.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

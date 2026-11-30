@@ -1,0 +1,78 @@
+{
+  "id": "n408cb429bd67",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "大学理事会称SAT考生数据遭疑似AI辅助攻击泄露",
+  "original_title": "The College Board says SAT test taker data was breached with help from AI",
+  "summary": "The Verge报道，大学理事会确认发生数据泄露，SAT和大学先修课程相关人员的姓名与电子邮箱暴露。该机构称攻击者可能使用了复杂的人工智能工具，并已暂停新开账户和部分助学申请功能。",
+  "facts": [
+    {
+      "text": "大学理事会表示发生数据泄露，与SAT和大学先修课程相关的学生及专业人士的姓名和电子邮箱被暴露。该机构称没有证据显示试题成绩和内容仓库遭到不当访问，攻击者在部分情况下可能提交了密码重置请求。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    },
+    {
+      "text": "在调查期间，大学理事会已暂停新开账户，临时停用受影响账户，并暂停学生用于申请助学金的CSS Profile；现有用户需设置新密码才能重新登录。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据大学理事会称，攻击者可能使用了“复杂的人工智能工具”来进入用于创建账户和申请助学金的系统。该机构对NPR表示，事件“带有由ARTEX促成的特征”，这是一个开源人工智能平台。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "报道援引路透社称，许多网络安全公司在10月因人工智能相关原因看到事件增加30%到100%，部分公司因事件激增开始拒绝客户。联邦调查局近日也表示，这类工具使部分入侵从最初锁定目标到获得高权限可在三小时内完成。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "is_primary": false,
+      "published_at": "2026-12-01T04:32:52+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T04:32:52+08:00",
+  "updated_at": "2026-12-01T04:32:52+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "大学理事会称SAT考生数据遭疑似AI辅助攻击泄露",
+  "lead_zh": "大学理事会表示，与SAT和大学先修课程相关的学生及专业人士姓名和电子邮箱在数据泄露中暴露，攻击者可能使用了“复杂的人工智能工具”。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Verge转述NPR的报道称，大学理事会确认发生数据泄露，与SAT和大学先修课程相关的学生及专业人士的姓名和电子邮箱被暴露。该机构在博文中说，没有证据显示试题成绩和内容仓库遭到不当访问，但攻击者在部分情况下可能提交了密码重置请求。",
+        "在调查期间，大学理事会已暂停新开账户，临时停用受影响账户，并暂停学生用来申请助学金的CSS Profile。现有用户需要设置新密码才能重新登录。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据大学理事会称，攻击者可能使用了“复杂的人工智能工具”来进入用于创建账户和申请助学金的系统。该机构对NPR表示，事件“带有由ARTEX促成的特征”。报道称，ARTEX是一个正被越来越多用于网络攻击的开源人工智能平台；微软和亚马逊已就此发出警告，联邦调查局近日也表示，这类工具使黑客能更快行动，部分入侵从最初锁定目标到获得高权限可在**三小时**内完成。报道还援引路透社称，许多网络安全公司在**10月**因人工智能相关原因看到事件增加**30%**到**100%**，部分公司因事件激增开始拒绝客户。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/d2de5993808a81bdb36cdce125b262cc36fdba57.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

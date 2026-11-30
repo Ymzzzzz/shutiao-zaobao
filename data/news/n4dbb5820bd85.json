@@ -1,0 +1,72 @@
+{
+  "id": "n4dbb5820bd85",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Ai2发布开源小模型套件Olmicro，参数从2.75亿到27亿",
+  "original_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "summary": "艾伦人工智能研究所发布Olmicro，包含五款2.75亿至27亿参数的开源基础模型，采用混合架构，上下文最长可达6.4万个标记，并公开1707个中间检查点及训练数据与代码。",
+  "facts": [
+    {
+      "text": "艾伦人工智能研究所发布Olmicro，包含五款完全开源的基础语言模型，参数量为2.75亿、4.5亿、8.1亿、14亿和27亿，上下文长度最长可达6.4万个标记，并公开模型、中间检查点、训练数据、代码和评估结果。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "text": "这些模型采用混合架构，约80%为循环的Gated DeltaNet层、20%为全注意力层，并且不使用位置编码。预训练标记数随规模从4230亿到5.07万亿不等，中期训练和长上下文扩展各再加入1000亿个标记。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Hugging Face Blog称，最大的Olmicro 2.7B在较少训练标记的情况下可与同规模的强开源基础模型相比；最小模型在单台八卡NVIDIA B300节点上预训练约需一天，2.7B在16台同类节点上约需一周。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "is_primary": true,
+      "published_at": "2026-12-01T00:17:39+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T00:17:39+08:00",
+  "updated_at": "2026-12-01T00:17:39+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Ai2发布开源小模型套件Olmicro，参数从2.75亿到27亿",
+  "lead_zh": "艾伦人工智能研究所发布五款完全开源的基础语言模型Olmicro，参数量从2.75亿到27亿，并公开中间检查点、训练数据和代码。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "艾伦人工智能研究所发布Olmicro，这是一套五款完全开源的基础语言模型，参数量为**2.75亿**、4.5亿、8.1亿、14亿和**27亿**，面向研究和实验。官方表示将公开全部训练过程，包括模型、中间检查点、训练数据、代码和评估结果。Olmicro是“Beyond the Model”系列四次发布中的第一项，该系列计划用一周时间推出完全开放的研究发布。",
+        "所有规格共用同一套三阶段配方：预训练标记数随规模从**4230亿**到**5.07万亿**不等，中期训练再加入1000亿个经过整理的标记，长上下文扩展又加入1000亿个标记，使上下文长度达到**6.4万**。架构上，约**80%**为循环的Gated DeltaNet层、**20%**为全注意力层，并且不使用位置编码。三个阶段、五个规格共发布**1707**个中间检查点。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "机构怎么说",
+      "paras": [
+        "据介绍，最大的Olmicro 2.7B在训练标记明显少于多数同类模型的情况下，仍可与同规模的强开源基础模型相比；五款模型都支持最长**6.4万**标记的上下文，混合架构也降低了处理长输入所需的内存。官方称，最小的**2.75亿**参数模型在单台八卡NVIDIA B300节点上预训练约需一天，**27亿**参数模型在**16**台同类节点上约需一周，并展示即使最小规格也可在相对较少的计算下通过后期训练显著提升数学推理能力。在OlmoBaseEval上，Olmicro 2.7B在五个任务簇上的平均分为**56.5**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/893ffd1483c2d8d9e4aa5d8ab57380ac3b0d98f0.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,78 @@
+{
+  "id": "need62689a4a9",
+  "category": "政策与安全",
+  "importance": 1,
+  "verified": false,
+  "title": "Anthropic推迟下一代模型预训练六周并设14天等待期",
+  "original_title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "summary": "Ars Technica报道，Dario Amodei宣布把下一代模型预训练推迟六周，称这是为了加强内部安全和对齐，而非回应某一事件，同时试验14天等待期以限制递归自我改进。",
+  "facts": [
+    {
+      "text": "Anthropic首席执行官Dario Amodei发文宣布，将下一代模型的预训练周期从11月推迟到1月，共计约六周。他称这并非针对某一具体安全事件，而是为了有更多时间修复内部系统中新发现的安全问题、用自研代码替换第三方依赖，并达到更高的对齐和安全标准。若1月仍达不到目标，发布还将再推迟。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    },
+    {
+      "text": "Amodei说，已有数十名技术员工从预训练转至对齐、安全、监测和防护项目，目前又有100多名员工在做类似调整。公司还计划建立限制更严的计算集群，使模型权重更难被窃取，并试验在训练结束后设置14天等待期，期间不将新模型用于改进未来模型能力的研究。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Amodei称，这一有限延迟有助于阻止最极端的“完全递归自我改进”，即模型一训练完就立即、自主地着手改进后继模型；他认为当前模型还做不到这一点，但前沿模型在不久的将来或许有此能力。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "报道指出，Amodei主张立法规定60至90天的强制间隔，目前14天的自愿等待期短于这一目标；文中还提到，OpenAI在9月也曾实施约六周的训练暂停。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "is_primary": false,
+      "published_at": "2026-12-01T01:22:08+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T01:22:08+08:00",
+  "updated_at": "2026-12-01T01:22:08+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic推迟下一代模型预训练六周并设14天等待期",
+  "lead_zh": "Anthropic首席执行官Dario Amodei宣布，将下一代模型的预训练从11月推迟到1月，并试验在训练结束后设置14天等待期，期间不用新模型去改进未来模型。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Ars Technica报道，Anthropic首席执行官Dario Amodei在后续博文中宣布，将下一代模型的预训练周期从**11月**推迟到**1月**，约**六周**。他称这并非针对某一具体安全事件，而是一项“预防性”安排，以便有更多时间修复内部系统中新发现的安全问题、用自研代码替换第三方依赖，并达到比过去更高的对齐和安全标准。若这些目标在**1月**仍未达到，该模型的发布还将再推迟。",
+        "Amodei说，已有数十名技术员工从预训练转至对齐、安全、监测和防护项目，目前又有**100**多名员工在做类似调整。他同时提到，推迟训练也可用来建立“限制更严的计算集群”，使模型权重更难被窃取。公司还试验一项自愿的“限速”措施：在模型训练结束后设置**14**天等待期，期间不把新模型用于旨在改进未来模型能力的研究。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司与评论",
+      "paras": [
+        "据Amodei称，即便是这一“有限延迟”，也有助于阻止最极端的“完全递归自我改进”，即模型一训练完就立即、自主地着手改进后继模型。他认为这种循环危险且不明智，当前模型还做不到，但前沿模型在不久的将来或许有此能力。他同时主张，立法应规定**60**至**90**天的强制间隔，以便人类保持在开发循环中并开展更充分的安全测试。报道指出，目前**14**天的自愿等待期短于这一目标，并提到OpenAI在**9月**也曾实施约**六周**的训练暂停。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    }
+  ],
+  "image_url": "img/87a78916787956a1753ed796454458406c817cfa.jpg",
+  "image_source": "Ars Technica",
+  "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

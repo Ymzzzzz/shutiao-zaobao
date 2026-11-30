@@ -1,0 +1,72 @@
+{
+  "id": "nfae327530c38",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "有研究者称Anthropic将公布Claude发现的格密码结果",
+  "original_title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+  "summary": "The Decoder报道，密码研究者Nadim Kobeissi称Anthropic将于本周公布由Claude发现的密码分析结果，涉及面向后量子场景的格基方案，但认为目前不会危及RSA或主流加密货币。",
+  "facts": [
+    {
+      "text": "The Decoder在11月30日的更新中称，密码研究者Nadim Kobeissi表示，Anthropic计划本周公布一项密码分析结果，并称该结果似乎完全是通过提示Claude得到的。Kobeissi说自己已收到文稿。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    },
+    {
+      "text": "安全研究者Jack Cable在社交媒体上发布了论文标题，称其涉及ML-KEM、Falcon和ML-DSA等格基加密方法，这些方法旨在最终替代RSA并抵御量子计算机攻击。早先还有报道称，密码事件审查组网站列出了尚未发表的“即将发布声明”。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Kobeissi称，这一发现很重要，但不会影响仍广泛使用的RSA，也不会威胁比特币和以太坊等主要加密货币。Jack Cable则表示，目前广泛使用的加密方法对今天的攻击者“暂时仍然安全”。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "is_primary": false,
+      "published_at": "2026-12-01T03:10:31+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T03:10:31+08:00",
+  "updated_at": "2026-12-01T03:10:31+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "有研究者称Anthropic将公布Claude发现的格密码结果",
+  "lead_zh": "有密码研究者称，该公司计划本周公布一项据称靠提示对话模型得到的格基密码分析结果，主要涉及面向后量子场景的加密方案。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder在**11月30日**的更新中报道，密码研究者Nadim Kobeissi表示，Anthropic计划在本周公布一项密码分析结果，并称该结果似乎完全是通过提示Claude得到的。Kobeissi说自己已收到文稿。安全研究者Jack Cable则在社交媒体上发布了论文标题，称其涵盖ML-KEM、Falcon和ML-DSA等基于格的加密方法，这些方法旨在最终替代RSA，并用于抵御未来量子计算机的攻击。",
+        "在此之前，已有迹象显示相关声明即将到来。Anthropic工程师Steve Weis分享了密码事件审查组的链接，该小组由斯坦福、麻省理工学院和约翰斯·霍普金斯等机构的**21**名密码专家组成，称会就如何披露破译、与受影响方沟通以及规划密码韧性提供建议，其网站当时列有尚未发表的“即将发布声明”。计算机科学家Scott Aaronson也在博客中重申，他掌握具体信息，认为人工智能实验室即将发布“理论密码分析方面的突破”。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据Kobeissi称，这一发现很重要，但不会影响互联网上仍在使用的较老加密方法RSA，以他的看法也不会威胁比特币和以太坊等主要加密货币。Cable则表示，目前广泛使用的加密方法对今天的攻击者“暂时仍然安全”，因此该结果的意义在于长期规划，而不是今天的网络安全。Aaronson也写道，这一突破不会让任何当前已部署的密码系统立刻陷入危险，不过他同时提到，还听到了关于更深远破译的传言。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/fbe332d7e20b12ca7c30445928c26c73b40279d5.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

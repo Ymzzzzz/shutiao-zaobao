@@ -1,0 +1,72 @@
+{
+  "id": "nc4edadac23ce",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "微软研究发现模型“遗忘”后对抗提问仍可找回信息",
+  "original_title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+  "summary": "微软研究院撰文称，对六种常见机器遗忘方法的对照评估显示，它们在标准测试中看似有效，但对Llama-3.2-3B-Instruct的对抗尝试仍有72.8%至84.3%能找回目标信息。",
+  "facts": [
+    {
+      "text": "微软研究院与马萨诸塞大学阿默斯特分校合作，在统一框架下比较了六种常见的机器遗忘方法，并引入攻击成功率来衡量对抗性提示能否找回目标信息。相关论文题为Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation。",
+      "source": "Microsoft Research Blog",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    },
+    {
+      "text": "研究使用TOFU基准中200位虚构作者的材料，在Llama-3.2-3B-Instruct上训练后再做遗忘。结果显示，看起来遗忘效果最好的方法，在对抗尝试中仍有72.8%至84.3%能暴露目标信息，接近从未尝试遗忘的模型87.5%的比例。",
+      "source": "Microsoft Research Blog",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据微软研究院称，自称权威或插入系统式指令等对抗提示最有效，而用其他七种语言提出同样问题的泄露率大约只有3%；高遗忘分数本身并不足以说明目标信息已难以被恢复。",
+      "source": "Microsoft Research Blog",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Microsoft Research Blog",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "is_primary": true,
+      "published_at": "2026-12-01T01:00:54+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T01:00:54+08:00",
+  "updated_at": "2026-12-01T01:00:54+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "微软研究发现模型“遗忘”后对抗提问仍可找回信息",
+  "lead_zh": "微软研究院与马萨诸塞大学阿默斯特分校的对照实验显示，在标准测试中表现良好的机器遗忘方法，在对抗性提问下仍经常暴露本应被忘掉的信息。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "微软研究院与马萨诸塞大学阿默斯特分校合作，测试大模型在被要求“遗忘”特定信息后，这些信息是否真的难以再被取出。研究在统一评测框架下比较了**6**种常见机器遗忘方法，并引入攻击成功率，衡量对抗性提问找回目标信息的比例。相关论文题为Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation。",
+        "为了明确模型究竟学过什么，研究使用TOFU基准：其中有**200**位虚构作者，每人配有合成传记和**20**组问答。团队在Llama-3.2-3B-Instruct上训练这些材料后再做遗忘。结果显示，在标准、直白的提问中表现最好的方法，面对对抗尝试时仍有**72.8%**至**84.3%**能暴露目标信息，接近从未尝试遗忘的模型**87.5%**的比例。"
+      ],
+      "sources": [
+        "Microsoft Research Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么说",
+      "paras": [
+        "据微软研究院称，自称权威或插入系统式指令这类对抗提示最有效，而把同样的问题改用其他**7**种语言提出时，泄露率大约只有**3%**。文章强调，机器遗忘的目标是让模型在指定数据上的表现接近从未学过这些数据，但这并不保证某个事实已从参数中抹去，也不等于满足法律或监管要求。研究认为，仅看当前遗忘基准上的高分可能造成虚假的安全感，对抗压力测试应作为补充。"
+      ],
+      "sources": [
+        "Microsoft Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/eb45ed95eded6edf66eec0cb393c602ce370d83a.jpg",
+  "image_source": "Microsoft Research Blog",
+  "image_origin_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-TWLIFB-1200x627-1.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

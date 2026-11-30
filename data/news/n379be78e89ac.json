@@ -1,0 +1,78 @@
+{
+  "id": "n379be78e89ac",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "报道称Anthropic新研究或冲击后量子密码而非现行加密",
+  "original_title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+  "summary": "《连线》报道，Anthropic即将公布的密码学研究据信聚焦格基后量子加密，而非目前广泛使用的方案。知情人士预计文章可能很快发表，但现有公开信息尚不足以支持“今日加密已破”的判断。",
+  "facts": [
+    {
+      "text": "《连线》报道，在经过一周的传言后，Anthropic一项新的密码分析进展正逐渐显出轮廓。一个自称密码事件审查组的专家团体建立了网站，并预留了关于该公司发现的“即将发布声明”。熟悉该研究的消息源对《连线》表示，预计可能最早于当天发表。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    },
+    {
+      "text": "在正式披露前，已有线索包括一则后来被删除的麻省理工学院会议活动提及，以及在部分密码专业人士中流传的论文标题，表明这项工作聚焦所谓格基密码系统。这类系统常被作为目前广泛使用方案的后量子替代。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据《连线》称，根据目前已知信息，这项研究至多关系到量子计算机已经能够破译密码之后的技术路线，而不等于今天的即时通讯、银行账户或加密货币钱包保密性已被破坏。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "作者Andy Greenberg和Lily Hay Newman写道，近期人工智能连续取得数学突破，很容易让人担心下一步会危及现代社会所依赖的加密，但就已掌握的公开细节而言，尚不足以支持那种末日式判断。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "is_primary": false,
+      "published_at": "2026-12-01T02:02:03+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T02:02:03+08:00",
+  "updated_at": "2026-12-01T02:02:03+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "报道称Anthropic新研究或冲击后量子密码而非现行加密",
+  "lead_zh": "《连线》报道，外界盛传的Anthropic密码学进展，根据目前公开线索主要针对格基后量子方案，并不意味着今天广泛使用的加密已被攻破。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "《连线》报道，在经过一周的传言后，Anthropic一项新的密码分析进展正逐渐显出轮廓。一个自称密码事件审查组的专家团体建立了网站，并预留了关于该公司发现的“即将发布声明”。熟悉该研究的消息源对《连线》表示，预计可能最早于当天发表。在正式披露前，已有线索包括一则后来被删除的麻省理工学院会议活动提及，以及在部分密码专业人士中流传的论文标题。",
+        "这些线索表明，这项工作聚焦所谓格基密码系统。报道写到，此类系统常被作为椭圆曲线密码等目前广泛使用方案的后量子替代，用于在未来量子计算机能够破译现有算法时继续提供保护。"
+      ],
+      "sources": [
+        "WIRED"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "报道怎么看",
+      "paras": [
+        "据《连线》称，尽管一些评论把这一进展理解为今天广泛使用的加密已被攻破，但就目前公开已知的信息而言，情况并非如此。作者Andy Greenberg和Lily Hay Newman写道，这项发现据报特别关系到一个假想前提：已经出现能够破译密码的量子计算机，而多数密码学家仍认为那至少还需要数年。因此，它至多意味着后量子路线图上出现了逼近的威胁，而不等于即时通讯、银行账户或加密货币钱包的保密性在今天已被破坏。报道也提醒，最终结论仍有待论文正式发表。"
+      ],
+      "sources": [
+        "WIRED"
+      ]
+    }
+  ],
+  "image_url": "img/231264f43255046ab2be4b76cd8e1862caac20fe.jpg",
+  "image_source": "WIRED",
+  "image_origin_url": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

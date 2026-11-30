@@ -1,0 +1,98 @@
+{
+  "id": "nedc6d3799d60",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌为搜索服务记录新增AI训练退出选项",
+  "original_title": "We're rolling out a new model training control for Search Services History.",
+  "summary": "谷歌宣布为搜索服务记录增加更细的控制：用户可以继续开启相关历史记录，同时选择退出，不让搜索、地图和购物中的未来活动被用于训练生成式人工智能模型。该设置将在未来数月内推出。",
+  "facts": [
+    {
+      "text": "谷歌推出一项新设置，使用户可以在保持搜索服务记录开启的同时，选择不把搜索服务中的未来活动用于训练生成式人工智能模型。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "text": "官方写明，这里的搜索服务包括谷歌搜索、地图和购物；该设置将在未来数月内向全球陆续推出，用户可在搜索服务记录页面查看和管理。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，这一更新旨在让用户对其数据拥有更细粒度的控制，可在保留历史记录的同时决定未来活动是否用于生成式人工智能模型训练。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "is_primary": true,
+      "published_at": "2026-11-30T23:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-11-30T23:00:00+08:00",
+  "updated_at": "2026-11-30T23:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌为搜索服务记录新增AI训练退出选项",
+  "lead_zh": "谷歌推出新设置，用户可在保留搜索、地图和购物记录的同时，选择不把未来活动用于训练生成式人工智能模型，并将在未来数月内向全球推出。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌正在推出一项新的模型训练控制设置，用于管理搜索服务记录。官方介绍，用户可以继续开启搜索服务记录，同时选择退出，不让自己在搜索服务中的未来活动被用于训练生成式人工智能模型。这里所说的搜索服务包括谷歌搜索、地图和购物。",
+        "官方还写明，这一新设置将在未来数月内向全球陆续推出。用户若要查看并管理相关选项，可前往搜索服务记录页面进行设置。该说明由Courtney Rose于**11月30日**发布。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌称，这项更新的重点是让用户获得更细粒度的数据控制：不必为了退出生成式人工智能模型训练而关闭搜索服务记录，也可以在保留搜索、地图和购物等历史记录的同时，自行决定未来活动是否被用于训练。官方建议用户前往搜索服务记录页面检查并更新自己的设置。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/186275e3aef0826598288b7f034b8ab6cdc8f7e8.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "By Courtney Rose",
+    "author_title_zh": "",
+    "published_at": "2026-11-30",
+    "title_en": "We're rolling out a new model training control for Search Services History.",
+    "title_zh": "我们正在为搜索服务记录推出新的模型训练控制。",
+    "dek_en": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "dek_zh": "用一项新设置管理你的谷歌数据：你可以退出人工智能训练，同时保留搜索、地图和购物记录。去更新你的设置。",
+    "word_count_zh": 141,
+    "read_minutes": 1,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "我们正在推出一项新设置，让你能够更精细地控制自己的数据。有了这次更新，你可以保持搜索服务记录处于开启状态，同时选择不把你未来在搜索服务（包括 Google 搜索、地图和购物）中的活动用于训练生成式人工智能模型。这项新设置将在未来数月内向全球推出。",
+        "en": "We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months."
+      },
+      {
+        "t": "p",
+        "zh": "要查看并管理你的设置，请访问你的搜索服务记录页面。",
+        "en": "To review and manage your settings, visit your Search Services History page."
+      }
+    ]
+  }
+}

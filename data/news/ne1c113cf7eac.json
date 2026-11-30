@@ -1,0 +1,216 @@
+{
+  "id": "ne1c113cf7eac",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "Smart Biz iT用OpenAI的dot为小企业打造网络教练",
+  "original_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "summary": "OpenAI介绍底特律公司Smart Biz iT的案例：创始人Shawn Thornton用名为Alfred的dot处理任务和跟进事项，帮助小团队在服务客户的同时推进网络安全产品SecuriNav。",
+  "facts": [
+    {
+      "text": "总部位于底特律的Smart Biz iT帮助初创公司和小企业保护数据并准备安全审查，同时把相关经验做成网络安全教练产品SecuriNav，为业主提供按优先级排列的安全计划。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    {
+      "text": "创始人Shawn Thornton把名为Alfred的dot当作参谋，用于整理请求、安排日程、跟踪跟进事项，并协调SecuriNav的产品开发；团队还用ChatGPT处理安全架构、控件与证据审阅等工作。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Shawn Thornton称，他的dot会过滤噪音、只呈送真正需要他处理的事项，并曾在上线前发现支付流程假定顾客已有账户、导致新用户无法完成注册到付款的问题。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "is_primary": true,
+      "published_at": "2026-11-30T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-11-30T08:00:00+08:00",
+  "updated_at": "2026-11-30T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Smart Biz iT用OpenAI的dot为小企业打造网络教练",
+  "lead_zh": "底特律公司Smart Biz iT介绍，创始人用名为Alfred的dot统筹客户工作和产品开发，并据此打造面向小企业的网络安全教练SecuriNav。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI介绍底特律公司Smart Biz iT的客户故事。该公司帮助初创企业和小企业保护数据并准备安全审查，同时把这些经验做成网络安全教练SecuriNav，用浅白语言为没有安全团队的业主列出应优先处理的事项，例如保护电子邮箱、在人员离职时收回权限，以及检查备份是否真正可用。",
+        "创始人Shawn Thornton把名为Alfred的dot当作参谋，用来整理请求、安排日程、跟踪跟进，并协调产品开发。团队同时使用ChatGPT处理安全架构、审查安全控件与证据、排障和规划修复。文中举例，Thornton曾让Alfred收集内部安全审查所需证据，对方会另开任务并回报哪些内容已核实、哪些仍需人工核对。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Thornton称，在使用dot之前，他常在多个对话之间跳转并手工传递信息；现在可以把想到的事项直接交给dot同时处理。他还表示，Alfred曾在上线前发现支付流程假定顾客已有账户，导致首次使用的顾客无法从注册走到付款，使团队得以在新顾客遇到该问题前修好流程。他称，ChatGPT Business Premium和这些dot帮助小团队把SecuriNav推进到测试阶段。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/f1f10468781a6edcf76ee41fac8120c808b57503.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-11-24",
+    "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "title_zh": "Smart Biz iT 用 dots 为小企业打造网络安全教练",
+    "dek_en": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "dek_zh": "创始人 Shawn Thornton 的 dot 负责统筹任务和跟进、发现问题，帮助他的小团队在服务客户的同时开发 SecuriNav。",
+    "word_count_zh": 1302,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Shawn Thornton 一边打造一款网络安全产品，一边经营支撑该产品的服务业务。在总部位于底特律的 Smart Biz iT，他的团队帮助初创公司和小型企业保护数据，并为安全审查做准备。现在，他们正把这些专长转化为 SecuriNav，这是他们的网络安全教练，可为企业主提供一份按优先级排列的安全计划。",
+        "en": "Shawn Thornton is building a cybersecurity product while running the services business behind it. At Detroit-based ⁠(opens in a new window)Smart Biz iT⁠(opens in a new window), his team helps startups and small businesses protect their data and prepare for security reviews. Now they’re turning that expertise into SecuriNav⁠(opens in a new window), their cyber coach that gives business owners a prioritized security plan."
+      },
+      {
+        "t": "p",
+        "zh": "Shawn 把他的 dot 命名为 Alfred，当作参谋长来帮助管理客户工作和 SecuriNav 的开发。",
+        "en": "Shawn uses his dot, which he named Alfred, as a chief of staff to help manage client work and SecuriNav development."
+      },
+      {
+        "t": "p",
+        "zh": "“我的 dot 会过滤掉噪音，把真正需要我关注的事情带到我面前。决定还是由我来做，但我可以把更多时间花在客户身上，以及那些需要我来拍板的产品决策上。”",
+        "en": "“My dot filters out the noise and brings me the things that actually need my attention. I still make the calls, but I get to spend more of my time with clients and on the product decisions that need me.”"
+      },
+      {
+        "t": "h",
+        "zh": "用 dots 处理客户工作和产品开发",
+        "en": "Using dots for client work and product development"
+      },
+      {
+        "t": "p",
+        "zh": "Shawn 表示，团队把 ChatGPT 用于客户工作，包括安全架构、审阅安全控制和证据、排查问题，以及规划修复方案。",
+        "en": "Shawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes."
+      },
+      {
+        "t": "p",
+        "zh": "在有 dots 之前，Shawn 常常在多个人工智能对话之间跳来跳去，跟踪进度，并把信息从一次对话带到下一次。要让工作推进，需要太多手工操作。",
+        "en": "Before dots, Shawn was often jumping between AI chats, tracking progress, and carrying information from one conversation to the next. Keeping work moving required too much manual work."
+      },
+      {
+        "t": "p",
+        "zh": "现在，Shawn 用他的 dot 来整理收到的请求、安排日程、跟踪跟进事项，并协调 SecuriNav 的产品开发。",
+        "en": "Now Shawn uses his dot to sort incoming requests, organize his schedule, keep track of follow-ups, and coordinate SecuriNav product development."
+      },
+      {
+        "t": "p",
+        "zh": "“我非常喜欢这一点：我忙碌的企业主大脑可以把想到的事情丢给我的 dot，它能同时处理好几件事，而不需要我去管理每一个单独的对话。”",
+        "en": "“I really love that my busy business-owner brain can dump things on my dot as they come to mind, and it can work on several things at once without me having to manage every separate chat.”"
+      },
+      {
+        "t": "p",
+        "zh": "Shawn 仍然设定优先级并做出决定。Alfred 让这件事变得更容易：它会收集信息，并把已经可以审阅或需要 Shawn 判断的内容带回来。他说：“我不必不停地在五个地方检查，才能知道哪些事情需要做决定或跟进。”",
+        "en": "Shawn still sets the priorities and makes the decisions. Alfred makes it easier by gathering information and bringing back what’s ready for review or needs Shawn’s judgment. He says, “I don’t have to keep checking five places to know what needs a decision or a follow-up.”"
+      },
+      {
+        "t": "p",
+        "zh": "例如，Shawn 让 Alfred 为一次内部安全审查收集证据。Alfred 开启了一项单独任务，并带回一份清晰的摘要，说明它能够核实什么、哪些仍需要人工检查。Shawn 不必再跟踪另一个对话，或自己把结果拼凑起来。",
+        "en": "For example, Shawn asked Alfred to gather evidence for an internal security review. Alfred opened a separate task and came back with a clear summary of what it could verify and what still needed a human check. Shawn didn’t have to follow another chat or piece together the results himself."
+      },
+      {
+        "t": "p",
+        "zh": "在团队准备推出 SecuriNav 时，Alfred 注意到支付流程假定客户已经有账户。首次使用的客户无法从注册一路走到付款。Alfred 在上线前发现了这个缺陷，让团队有机会在新客户遇到之前修好支付流程。",
+        "en": "While the team was getting SecuriNav ready for launch, Alfred noticed that the payment flow assumed customers already had an account. A first-time customer couldn’t get all the way from signing up to paying. Alfred caught the bug before launch, giving the team a chance to fix the payment flow before new customers encountered it."
+      },
+      {
+        "t": "p",
+        "zh": "“ChatGPT Business Premium 和我们的 dots 让我们这个小团队更容易把 SecuriNav 做到测试版，”Shawn 说。“它们帮助我们塑造产品、协调工作，并审阅我们做出来的东西。”",
+        "en": "“ChatGPT Business Premium and our dots made it easier for our small team to get SecuriNav to beta,” said Shawn. “They helped us shape the product, coordinate the work, and review what we built.”"
+      },
+      {
+        "t": "h",
+        "zh": "把网络安全专长变成企业主能够执行的计划",
+        "en": "Turning cybersecurity expertise into a plan owners can follow"
+      },
+      {
+        "t": "p",
+        "zh": "Smart Biz iT 会向客户提出务实的问题，比如：“如果明天有人进入了你的企业邮箱，你知道第一步该做什么吗？” Alfred 帮助把这些问题变成一次简短检查，以及一份企业主真正能够逐步执行的计划。",
+        "en": "Smart Biz iT asks clients practical questions like, “If someone got into your business email tomorrow, would you know what to do first?” Alfred helped turn those questions into a short checkup and a plan a business owner can actually work through."
+      },
+      {
+        "t": "p",
+        "zh": "大多数小企业没有可以求助的安全团队。正因为如此，Smart Biz iT 打造了 SecuriNav，一款网络安全教练，帮助企业主决定先处理什么，并用浅显的语言带他们一步步完成。",
+        "en": "Most small businesses don’t have a security team to call. That’s why Smart Biz iT built SecuriNav, a cyber coach that helps owners decide what to tackle first and walks them through it in plain language."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/7be36f009adb31b7e2b025518db4938f7f60d0e4.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/7IwEEPPoJQQVnVMf33jW8B/471feddcf0a2ef56046245cbfc20321e/embedded-1.png?w=3840&q=90&fm=webp",
+        "caption_zh": "SecuriNav 首页演示，展示小型企业的安全概览。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 851
+      },
+      {
+        "t": "p",
+        "zh": "SecuriNav 帮助企业主在当下做出应对，并处理那些能降低安全问题发生可能的日常工作，比如保护电子邮箱、在有人离职时移除访问权限，或检查备份是否真的有效。企业主可以一次完成一个步骤，并在离开后再从停下的地方继续。",
+        "en": "SecuriNav helps owners respond in the moment and handle the everyday work that makes security issues less likely, like securing email, removing access when someone leaves, or checking that backups actually work. Owners can work through one step at a time and come back to where they left off."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/a66de3bd253bcdce89865467903a6f3ee5fdb804.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/AWaBC4TqAgLOkz7BLcc4o/4ec8956f4dc410ff104006edbc741485/embedded-2.png?w=3840&q=90&fm=webp",
+        "caption_zh": "SecuriNav「我的计划」演示，展示按优先级排列的安全任务。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 813
+      },
+      {
+        "t": "h",
+        "zh": "Smart Biz iT 希望接下来交给 dots 的工作",
+        "en": "What Smart Biz iT hopes to delegate to dots next"
+      },
+      {
+        "t": "p",
+        "zh": "Shawn 希望未来在现有安排之上，再配备专门负责工程、市场营销和安全架构的 dots，并由他的参谋长 dot 来协调。他还设想为每个客户配备一个专属 dot，带有该账户的上下文和准则。",
+        "en": "Shawn hopes to build on his setup in the future with dots dedicated to engineering, marketing, and security architecture, coordinated through his chief-of-staff dot. He also imagines a dedicated dot for each client, with the context and guidelines for that account."
+      },
+      {
+        "t": "p",
+        "zh": "Smart Biz iT 更长远的使命，是让强大的网络安全为小企业所及，使它们能够保护自己的客户、赢得信任，并追求更大的机会。SecuriNav 是朝这一目标迈出的一步：让更多没有自有安全团队的创始人也能获得实用的安全指导。对 Shawn 而言，帮助小企业成功也与底特律的未来相连：“我相信，当小企业兴旺时，底特律也会兴旺。”",
+        "en": "Smart Biz iT’s larger mission is to put strong cybersecurity within reach of small businesses, so they can protect their customers, earn trust, and pursue bigger opportunities. SecuriNav is a step toward that ambition: making practical security guidance available to more founders without a security team of their own. For Shawn, helping small businesses succeed also connects to Detroit’s future: “I believe when small businesses thrive, Detroit thrives.”"
+      },
+      {
+        "t": "h",
+        "zh": "加入工作的新时代",
+        "en": "Join the new era of work"
+      },
+      {
+        "t": "h",
+        "zh": "获取 OpenAI for Business 更新",
+        "en": "Get OpenAI for Business updates"
+      },
+      {
+        "t": "p",
+        "zh": "产品更新、实用指南、即将举行的活动，以及更多内容。",
+        "en": "Product updates, practical guides, upcoming events, and more."
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "nbfe2889e22df",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌Antigravity负责人谈多智能体如何改写软件工程",
+  "original_title": "How agents are reshaping software engineering",
+  "summary": "谷歌DeepMind的Antigravity负责人Varun Mohan介绍，产品已接入Gemini 4 Neon、Hydrogen和Carbon，并上线Orchestrator与/swarm等智能体功能，用于长程编程、测试和多人协作。",
+  "facts": [
+    {
+      "text": "Varun Mohan领导谷歌DeepMind的Antigravity。近几周团队在该产品中上线了Gemini 4 Neon、Hydrogen和Carbon，以及Orchestrator、/swarm和远程智能体等功能，覆盖桌面应用、命令行和IDE扩展。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "text": "官方称Antigravity的插件市场可让智能体直接调用超过50种开发工具、云服务和MCP服务器；远程智能体可在云虚拟机中独立运行，并支持从手机或桌面浏览器异步查看进度。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "text": "Mohan表示，在Terminal-Bench 4.0上，Orchestrator在接近Carbon成功率的同时，完成任务快19%，占用配额少24%。谷歌内部有超过10万名员工每天使用Antigravity和Gemini 4。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Varun Mohan称，Antigravity已被用来开发并监控其自身，能够对自身的运行框架和产品体验进行迭代；他认为软件工程的目标从来不是逐行敲语法，而是解决问题并交付可用系统。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "is_primary": true,
+      "published_at": "2026-12-01T01:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T01:00:00+08:00",
+  "updated_at": "2026-12-01T01:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌Antigravity负责人谈多智能体如何改写软件工程",
+  "lead_zh": "谷歌编程助手负责人介绍，团队已把新一代模型的三个版本与编排器、群体协作和远程智能体一并上线，用于跨代码仓库的长程编程与验证。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌DeepMind的Antigravity由Varun Mohan负责。近几周，该团队在这一产品中上线了Gemini 4 Neon、Hydrogen和Carbon，并加入Orchestrator、/swarm和远程智能体等功能，使开发者可以在桌面应用、命令行和IDE扩展里完成长程编程、测试和多智能体工作流。",
+        "官方介绍，早期编码工具多停留在单轮补全和短对话，如今工程师会把跨整个代码库的更长任务交给子智能体。插件市场可让智能体直接调用超过**50**种开发工具、云服务和MCP服务器；远程智能体可在云虚拟机中独立运行重构或功能开发，开发者离开电脑后仍可从手机或浏览器查看进度，回来时看到已通过的测试和待审的拉取请求。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Mohan介绍，Neon负责日常代码工作，Carbon承担最重的推理和验证，Hydrogen则提供带**4**档思考深度的快速执行。他称静态路由会在第一轮就锁定模型，难以应对任务中途变难；Orchestrator可在同一任务里动态切换Carbon与Hydrogen。官方称，在Terminal-Bench 4.0上，Orchestrator在接近Carbon成功率的同时，完成任务快**19%**、占用配额少**24%**。他还表示，超过**10万**名谷歌员工每天在大型生产代码库中使用该工具，五周内部测试直接塑造了/swarm。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/2f955714978bccba1c1660b003c478911ca9e9a8.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 6,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Lindsay Schneider",
+    "author_title_zh": "撰稿人",
+    "published_at": "2026-11-30",
+    "title_en": "How agents are reshaping software engineering",
+    "title_zh": "智能体如何改写软件工程",
+    "dek_en": "Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where software development is headed next, and more.",
+    "dek_zh": "谷歌 Antigravity 负责人 Varun Mohan 分享他如何使用 Antigravity、团队如何在同一任务中协调多个前沿模型、软件开发接下来会走向何方，以及更多内容。",
+    "word_count_zh": 2111,
+    "read_minutes": 6,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Varun Mohan 多年来一直在为开发者打造工具，如今在 Google DeepMind 领导 Google Antigravity。过去几周，他的团队在 Antigravity 中上线了 Gemini 4 Neon、Hydrogen 和 Carbon，同时推出 Orchestrator、/swarm 和远程智能体（Remote Agents）等新的智能体功能。这些能力合在一起，让开发者可以在 Antigravity 桌面应用、命令行界面（CLI）和 IDE 扩展中，在同一处完成长程编程、测试和多智能体工作流。",
+        "en": "Varun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google DeepMind. Over the past few weeks, his team rolled out Gemini 4 Neon, Hydrogen, and Carbon in Antigravity alongside new agentic features including Orchestrator, /swarm, and Remote Agents. Together, they give builders one place to run long-horizon coding, testing, and multi-agent workflows across the Antigravity desktop app, command-line interface (CLI), and IDE extensions."
+      },
+      {
+        "t": "p",
+        "zh": "我们与 Varun 进行了交流，了解他如何在自己的工作中使用 Antigravity，他的团队如何在同一任务中协调多个前沿模型，为什么代码库需要为智能体测试与迭代而设计，以及软件开发接下来会走向何方。",
+        "en": "We caught up with Varun to hear how he uses Antigravity in his own work, how his team coordinates multiple frontier models inside a single task, why codebases need to be designed for agent testing and refinement, and where software development is headed next."
+      },
+      {
+        "t": "p",
+        "zh": "你现在在日常工作中是如何亲自使用 Antigravity 的？",
+        "en": "How are you personally using Antigravity in your own day-to-day work right now?"
+      },
+      {
+        "t": "p",
+        "zh": "VM：我用 Antigravity 来开发并监控 Antigravity。我可以很轻松地根据反馈进行迭代，并直接对代码库做出修改，因为我们也为 Antigravity 做了检测和接入，使它能够运行自身，并对自己的运行框架（harness）和产品体验进行迭代，这非常有元（meta）意味！这款产品也让我能更轻松地做复杂的数据分析，从而了解用户遇到的问题，以及哪些方面有效、哪些方面无效。",
+        "en": "VM: I use Antigravity to build and monitor Antigravity. I’m very easily able to iterate on feedback and make changes directly to the codebase since we’ve also instrumented Antigravity to be able to run itself and iterate on both its own harness and product experience, which is very meta! The product has also made it much easier for me to do complicated data analysis to understand issues from our users and what’s working versus what’s not."
+      },
+      {
+        "t": "p",
+        "zh": "随着编程助手正变成自主智能体，日常软件工程发生了怎样的变化？",
+        "en": "How has day-to-day software engineering changed now that coding assistants are becoming autonomous agents?"
+      },
+      {
+        "t": "p",
+        "zh": "早期的人工智能编程工具围绕单轮自动补全和简短对话片段构建。你停留在单个文件里，向模型发出提示，再亲手把每一步拼接起来。现在，我看到工程师会把跨整个代码仓库的、更长也更杂乱的任务交出去，由子智能体承担大量多步骤的具体工作。",
+        "en": "Early AI coding tools were built around single-turn autocomplete and short chat snippets. You stayed inside a single file, prompted the model, and manually stitched every step together yourself. Now, I see engineers handing off much longer, messier tasks across entire repositories with subagents taking care of a lot of the multi-step legwork."
+      },
+      {
+        "t": "p",
+        "zh": "你不再逐行思考，而是在任务层面思考。借助 Antigravity 的插件市场（Plugin Marketplace），智能体可以直接从超过 50 种开发工具、云服务和 MCP 服务器中获取上下文。而远程智能体可以在云虚拟机中独立运行，你可以启动一次重构或功能开发，离开笔记本电脑，再用手机或桌面浏览器异步查看进度，回来时看到已通过的测试和一份待你审阅的拉取请求。",
+        "en": "Instead of thinking line by line, you’re thinking at the task level. With Antigravity’s Plugin Marketplace, agents can pull context directly across more than 50 developer tools, cloud services, and MCP servers. And with Remote Agents running independently in cloud virtual machines, you can kick off a refactor or feature build, step away from your laptop, check progress asynchronously from a mobile or desktop browser, and come back to passed tests and a pull request ready for your review."
+      },
+      {
+        "t": "p",
+        "zh": "Antigravity 如何把 Gemini 4 Neon、Hydrogen 和 Carbon 结合在一起？",
+        "en": "How does Antigravity bring Gemini 4 Neon, Hydrogen, and Carbon together?"
+      },
+      {
+        "t": "p",
+        "zh": "在我们看来，没有任何一个模型适合长任务中的每一轮。Gemini 4 Neon 是我们在广泛代码库上的日常主力，Carbon 负责最重的推理和验证，Hydrogen 则提供快速执行，并有四个可调节的思考层级。",
+        "en": "The way we think about it, no single model is right for every turn of a long task. Gemini 4 Neon is our everyday workhorse across broad codebases, Carbon handles the heaviest reasoning and verification, and Hydrogen gives you fast execution with four adjustable thinking levels."
+      },
+      {
+        "t": "p",
+        "zh": "很多工具走了一条捷径：在提示前放一个静态的“模型路由器”，在第一轮就猜测任务难度，并把整个会话锁定在单一模型上。这在更长的任务上会失效，因为随着新的依赖暴露出来，复杂度会在中途发生变化。",
+        "en": "A lot of tools take the shortcut of putting a static “model router” in front of your prompt that guesses task difficulty on turn one and locks the whole session into a single model. That breaks down on longer tasks, because complexity shifts mid-flight as new dependencies surface."
+      },
+      {
+        "t": "p",
+        "zh": "相反，我们构建了 Orchestrator，它能在同一任务中动态切换 Carbon 和 Hydrogen。Carbon 可以梳理架构并制定计划，再交给 Hydrogen 写代码、更新软件包并运行测试——如果 Hydrogen 遇到意外阻力，Carbon 会再次介入。在 Terminal-Bench 4.0 上，Orchestrator 在接近 Carbon 成功率的同时，完成任务快 19%，占用配额少 24%。",
+        "en": "Instead, we built Orchestrator, which dynamically switches between Carbon and Hydrogen inside a single task. Carbon can map the architecture and build a plan, then hand it off to Hydrogen to write code, update packages, and run tests — stepping back in if Hydrogen hits unexpected friction. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/650cba77002a199d621fce097e690324e35342df.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/antigravity_orchestra_walkthrough_resized_copy.mp4",
+        "caption_zh": "谷歌 Antigravity 模型菜单中选择 Orchestrator，并输入一段 JavaScript 验证提示的屏幕录制。",
+        "source": "Google AI Blog",
+        "w": 750,
+        "h": 296
+      },
+      {
+        "t": "p",
+        "zh": "当一项任务超出单次会话的范围，例如一次跨越数十个文件的迁移时，/swarm 会在隔离的工作区中协调一组并行智能体，使修改不会互相冲突，并配有验证智能体来运行测试并对差异提出质疑。你可以让 Carbon 主导架构和验证，同时让更快的模型并行处理常规修改。",
+        "en": "When a task outgrows a single session, like a migration spanning dozens of files, /swarm coordinates a team of parallel agents in isolated workspaces so edits never collide, paired with verifier agents that run tests and challenge diffs. You can assign Carbon to lead architecture and verification while faster models handle routine edits in parallel."
+      },
+      {
+        "t": "p",
+        "zh": "所谓为了让智能体能够测试并改进软件而去设计软件，到底是什么意思？",
+        "en": "What does it mean to design software so agents can test and refine it?"
+      },
+      {
+        "t": "p",
+        "zh": "这是我和团队花很多时间思考的问题。几十年来，我们设计代码仓库、构建系统和文档，完全是围绕人的使用习惯。如今，智能体是否可靠，取决于你给它用来验证自身工作的反馈循环。如果你的测试套件需要 45 分钟才能跑完，或者本地环境很脆弱，智能体就无法有效自我纠正。",
+        "en": "This is something I spend a lot of time thinking about with my team. For decades, we designed repositories, build systems, and documentation purely around human ergonomics. Today, an agent is only as reliable as the feedback loops you give it to verify its own work. If your test suite takes 45 minutes to run or local environments are brittle, agents can’t self-correct effectively."
+      },
+      {
+        "t": "p",
+        "zh": "从 Antigravity 中获益最多的团队，会投入精力让自己的代码库变得可验证。快速、确定性的测试，清晰的编译和 lint 信号，隔离的测试环境，以及可复用技能和持续更新的规范等明确的仓库上下文，能让智能体自己写代码、跑测试，并在你打开差异之前就捕获回归。良好的软件工程规范，对智能体来说会成为巨大的倍增器。",
+        "en": "The teams getting the most out of Antigravity invest in making their codebases verifiable. Fast, deterministic tests, clean compiler and lint signals, isolated test environments, and clear repository context like reusable skills and living specs let an agent write code, run tests, and catch regressions on its own before you ever open the diff. Good software engineering hygiene turns out to be an enormous multiplier for agents."
+      },
+      {
+        "t": "p",
+        "zh": "真实世界的代码库与基准测试有何不同，谷歌的内部使用又如何塑造了 Antigravity？",
+        "en": "How do real-world codebases differ from benchmarks, and how has Google’s internal use shaped Antigravity?"
+      },
+      {
+        "t": "p",
+        "zh": "传统编程基准干净、自成一体、没有歧义：通常只有一个孤立的缺陷，以及预先写好的测试来给它打分。真实的生产工程看起来非常不同。你要处理当前差异之外的隐性约定、跨服务依赖、规模化下的性能权衡，还要判断需求何时规定得不够明确。",
+        "en": "Traditional coding benchmarks are clean, self-contained, and unambiguous: There’s usually one isolated bug and a pre-written test waiting to grade it. Real production engineering looks very different. You’re dealing with implicit contracts outside the immediate diff, cross-service dependencies, performance trade-offs at scale, and knowing when requirements are underspecified."
+      },
+      {
+        "t": "p",
+        "zh": "每天有超过 100,000 名谷歌员工在庞大的生产代码仓库中使用 Antigravity 和 Gemini 4 进行开发，这是我们最有价值的试验场。例如，针对复杂的多包迁移和跨子系统根因调查的五周内部测试，直接塑造了 /swarm。工程师明确表示他们不想要一个不透明的黑箱，这促成了我们内置的 Swarm 界面，其中有实时留言板、智能体名册和可交互的轨迹图，让你可以在任何时点检查并引导任何一个智能体。同样来自日常开发者的反馈，也推动了 Orchestrator 的双向重新规划，以及 Hydrogen 细粒度的思考层级控制。",
+        "en": "Having more than 100,000 Googlers build with Antigravity and Gemini 4 every day across massive production repositories has been our most valuable proving ground. For example, five weeks of internal testing on complex multi-package migrations and cross-subsystem root-cause investigations directly shaped /swarm. Engineers made it clear they didn’t want an opaque black box, which led to our built-in Swarm UI with a live message board, agent roster, and interactive trajectory graph so you can inspect and steer any agent at any point. That same daily builder feedback drove Orchestrator’s bidirectional re-planning and Hydrogen’s granular thinking-level controls."
+      },
+      {
+        "t": "video",
+        "poster": "",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/swarm-blog-02-sidepane-tabs.mp4",
+        "caption_zh": "谷歌 Antigravity 的 Swarm 侧边栏在看板（Board）、成员名册（Members）和智能体关系图（Graph）选项卡之间切换的屏幕录制。",
+        "source": "Google AI Blog",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "t": "p",
+        "zh": "展望未来，你在软件工程中最期待的是什么？",
+        "en": "Looking ahead, what are you most looking forward to in software engineering?"
+      },
+      {
+        "t": "p",
+        "zh": "逐行敲语法从来不是软件工程的终极目标。解决真实问题并交付有用的系统，才是。随着更好的工具承担重复的样板代码和底层配管工作，我很高兴开发者可以把更多时间花在构建中有创造性的部分：定义架构、做出产品判断、拆解难题，并审阅已经过验证的结果。",
+        "en": "Typing syntax line by line was never the ultimate goal of software engineering. Solving real problems and shipping useful systems is. With better tools handling repetitive boilerplate and plumbing, I love that developers get to spend more time on the creative parts of building: defining architecture, exercising product judgment, decomposing hard problems, and reviewing verified outcomes."
+      },
+      {
+        "t": "p",
+        "zh": "最让我兴奋的，是缩短一个雄心勃勃的想法与可靠、可投入生产的软件之间的距离。当你把强大的模型与为真实工程打造的运行框架配对时，开发者可以承担更有雄心的项目，并把时间真正花在设计系统上，而不是与工具较劲。",
+        "en": "What excites me most is shrinking the distance between an ambitious idea and reliable, production-ready software. When you pair strong models with a harness built for real engineering, developers can take on much more ambitious projects and spend their time actually designing systems instead of fighting tooling."
+      },
+      {
+        "t": "p",
+        "zh": "对于第一次尝试以智能体优先的工具的开发者，你想分享的一条建议是什么？",
+        "en": "What’s one piece of advice you’d share with a builder trying agent-first tools for the first time?"
+      },
+      {
+        "t": "p",
+        "zh": "用非常有雄心的提示去建立对模型能力的直觉。大多数人会尝试向模型要很小的事情——但真正的力量出现在你能够对大型组件进行迭代，同时给模型明确的方式来验证其输出时。经验法则是：试着做一件你觉得智能体不可能替你完成的事，看看能走多远！",
+        "en": "Build intuition for the capabilities of the models by prompting very ambitiously. Most people try to ask the model for small things — but the power comes when you can iterate over large components while giving the model clear ways to verify its output. Rule of thumb: Try to do something you feel it would not be possible for the agent to do for you and see how far you get!"
+      },
+      {
+        "t": "p",
+        "zh": "开始使用 Google Antigravity。",
+        "en": "Get started with Google Antigravity."
+      }
+    ]
+  }
+}

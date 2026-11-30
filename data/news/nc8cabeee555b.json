@@ -1,0 +1,72 @@
+{
+  "id": "nc8cabeee555b",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI新模型20分钟解开加拿大素描本作者之谜",
+  "original_title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+  "summary": "TechCrunch报道，历史学家Mark Humphries借助ChatGPT 6.2 Astra，在20分钟内根据档案线索确认一本1808年素描本的作者是法国贵族德沙博子爵，并认为这显示出模型在非数学领域的突破潜力。",
+  "facts": [
+    {
+      "text": "加拿大劳里埃大学教授Mark Humphries在提前使用ChatGPT 6.2 Astra时，用约20分钟找到一本描绘1808年五大湖沿岸景象的匿名素描本的可能作者：鲜为人知的法国贵族德沙博子爵。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    },
+    {
+      "text": "模型发现2014年一篇关于法国大革命流亡者的博士论文脚注提到了德沙博的日记，这些日记已在两家档案馆数字化。Humphries核对后，在一则日记中看到对其中一幅画的详细描述，从而确认作者身份。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Humphries称，这件事看起来很像11个月前数学领域的情形，最让他感兴趣，也坦率地说让他感到害怕；他认为模型还做不了高层次的历史阐释，因为这类工作的读者仍是人。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "is_primary": false,
+      "published_at": "2026-12-01T04:09:28+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T04:09:28+08:00",
+  "updated_at": "2026-12-01T04:09:28+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI新模型20分钟解开加拿大素描本作者之谜",
+  "lead_zh": "历史学家用ChatGPT 6.2 Astra在20分钟内找到1808年加拿大素描本的作者是法国贵族德沙博子爵，并称这一能力既令人期待也令人不安。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch报道，加拿大滑铁卢劳里埃大学教授、历史学家Mark Humphries在提前使用ChatGPT 6.2 Astra时，向模型提出有关毛皮贸易时期原始文献的问题。对一本描绘**1808**年艺术家沿五大湖所见景象的素描本，模型在约**20**分钟内给出了可能的作者：鲜为人知的法国贵族德沙博子爵（Vicomte de Chabot）。",
+        "模型的关键进展是找到**2014**年一篇关于法国大革命流亡者的博士论文中的脚注，其中提到德沙博的文字日记。这些日记已在两家档案馆数字化，但历史学家大多并不知晓。Humphries核对后，在一则日记里看到对其中一幅画的详细描述，从而确认了作者身份。他曾参与把约**1000万**页第一次世界大战记录数字化的项目，并认为模型识读手写文字使小团队有可能处理此前难以承担的档案规模。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "学者怎么说",
+      "paras": [
+        "据Humphries称，找到这些日记并确认作者，对历史学家来说是一项重要、但大概算不上成就一生的发现；模型能在并不明显相关的数据库之间交叉定位，超出了他对人类同行的预期。他对记者说：“这看起来很像**11**个月前数学所处的位置。现在这一点最让我感兴趣，也坦率地说让我感到害怕。”他认为模型还做不了高层次的历史阐释，因为这类工作的读者仍是人：模型用**20**分钟找到线索，而他大概花了三个完整工作日才按自己的要求写出来。他仍计划五年后继续写书，研究中心雇用的研究生数量也没有减少。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/191fab6294feed4e4b260a60e61a6228a4844bf8.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

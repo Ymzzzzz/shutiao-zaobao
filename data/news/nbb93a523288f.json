@@ -1,0 +1,72 @@
+{
+  "id": "nbb93a523288f",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌与Molecule.one用自动实验室发现有商业价值的反应",
+  "original_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "summary": "TechCrunch报道，Molecule.one与谷歌用Gemini 4 Argon和自动实验室，在约一个月内探索骨架编辑反应。过程中一度因试剂不兼容失败，人工介入后在后续实验中多次得到目标产物。",
+  "facts": [
+    {
+      "text": "从10月2日起，Molecule.one与谷歌将Gemini 4 Argon与该公司的Maria平台配对，要求其提出有科学或商业意义的新想法，并设计一锅法方案。三天后，系统提出了从分子中移除单个氮原子的骨架编辑设想，并计划用一锅法把两类常见分子砌块以碳碳键连接。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "text": "10月12日，Maria用30分钟规划了384组实验，随后人类化学家调整方案，两天后由机器人实验室执行。首次结果未按计划删去氮原子，原因是几乎所有实验都使用的两种起始试剂互不兼容。不含问题试剂的一组实验取得成功，后续在人工指导下于96次尝试中成功37次，最后一轮7次一锅法实验中有6次得到目标变化。到11月1日，结果显示该反应适用于较广的起始化合物。团队已发布预印本论文。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Molecule.one联合创始人兼首席执行官Piotr Byrski称，这座实验室是为把人工智能模型当作指定用户而建造的。另一位联合创始人Stan Kamil Jastrzębski则表示，长期自主迭代可能导致“外星科学”，即不以复制人类发现过程为目标的新研究方式。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "is_primary": false,
+      "published_at": "2026-12-01T01:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T01:00:00+08:00",
+  "updated_at": "2026-12-01T01:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌与Molecule.one用自动实验室发现有商业价值的反应",
+  "lead_zh": "Molecule.one与谷歌把Gemini 4 Argon接入自动实验室，在约一个月内提出并完成一组一锅法实验，最终找到可将两类常见分子砌块以碳碳键连接的反应。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch报道，Molecule.one与谷歌把人工智能和自动实验室结合起来，在约一个月内完成从提出想法、设计实验到分析结果的流程。从**10月2日**起，双方将Gemini 4 Argon与Maria平台配对，并给出寻找新试剂、设计“一锅法”方案等引导。**三天**后，系统提出从分子中精确移除单个氮原子的骨架编辑设想，并计划用一锅法把两类常见分子砌块以碳碳键连接。论文作者写道，这一结构单元出现在许多小分子药物中，因而具有商业价值。",
+        "**10月12日**，Maria用**30**分钟规划了**384**组实验，随后人类化学家调整了方案，两天后由机器人实验室执行。首次实验未按计划删去氮原子，因为几乎所有实验都使用的两种起始试剂互不兼容。不含问题试剂的一组实验取得成功。在人工调整后，自动系统在**96**次尝试中成功**37**次，最后一轮**7**次一锅法实验中有**6**次得到目标变化。到**11月1日**，结果显示该反应适用于较广的起始化合物。团队已发布预印本论文，并提到模型对所引文献的解读出现过幻觉。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Molecule.one联合创始人兼首席执行官Piotr Byrski称，这座实验室是为把人工智能模型当作指定用户而建造的。另一位联合创始人Stan Kamil Jastrzębski则表示，长期来看，若能自主迭代成千上万个循环，可能会走向“外星科学”：不是复制人类的发现过程，而是建立一种不必与人竞争的非人类研究方式。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/ba93a3af8e62758afb58dc60d219e91add18613e.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

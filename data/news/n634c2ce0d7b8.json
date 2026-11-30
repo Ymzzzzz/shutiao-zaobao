@@ -1,0 +1,78 @@
+{
+  "id": "n634c2ce0d7b8",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "前沿实验室或取得因数分解进展，加密风险仍待证实",
+  "original_title": "Here’s what you need to know about AI’s potential threat to encryption",
+  "summary": "MIT Technology Review解释，计算机科学家Scott Aaronson称几乎可以确定Anthropic和OpenAI掌握与密码分析相关的重要结果，外界随后聚焦大数分解，但文章强调在缺乏证据时应保持谨慎。",
+  "facts": [
+    {
+      "text": "计算机科学家Scott Aaronson上周发文称，他“几乎可以确定”前沿实验室Anthropic和OpenAI掌握一项或多项可能与密码分析相关的“重磅”结果，并称这一判断基于多个可靠来源。该说法随后被放大，并汇聚成人工智能在大数分解上取得突破的传言。",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    },
+    {
+      "text": "文章回顾，RSA加密的关键在于把两个大素数相乘得到公钥容易，而在不知道原素数的情况下把大数分解回去极难。文中举例，以现有技术和最佳算法，分解用于标准RSA密钥的617位数所需时间会超过宇宙年龄。",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据该刊称，若传言属实，可能对加密、数据安全和地缘政治产生重大影响；但在没有任何证据的情况下，也有人呼吁保持谨慎，不应把未经证实的分解突破当成已经发生的事实。",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "作者Amit Katwala写道，这一报道在周末让计算机科学界陷入大量猜测，并引出对金融数据风险的警告，同时也提醒读者把事实与传言分开。",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "is_primary": false,
+      "published_at": "2026-12-01T00:40:30+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T00:40:30+08:00",
+  "updated_at": "2026-12-01T00:40:30+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "前沿实验室或取得因数分解进展，加密风险仍待证实",
+  "lead_zh": "MIT Technology Review梳理近期传言称，有前沿实验室可能掌握更易分解大数的数学进展，若属实或影响RSA加密，但目前尚无公开证据。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "MIT Technology Review发表解释性报道，梳理近期关于人工智能可能威胁加密的传言。上周，有影响力的计算机科学家、博主Scott Aaronson发文称，他“几乎可以确定”前沿实验室Anthropic和OpenAI掌握一项或多项可能与密码分析相关的“重磅”结果，并表示这一判断基于多个可靠来源。该说法随后迅速发酵，并被埃隆·马斯克等人放大，逐渐汇聚成一种传闻：人工智能在把大数分解为最小素因数方面取得了突破。",
+        "文章用浅白例子说明，**15**的素因数是**3**和**5**，小数很容易分解，但数字越大难度迅速上升。报道写到，以现有技术和目前最佳算法，分解用于标准RSA密钥的**617**位数所需时间会超过宇宙年龄。RSA的基本思路是：把两个很大的秘密素数相乘得到公钥，公钥可以锁上信息，但只有知道原来那两个素数的人才能解开或生成有效签名。"
+      ],
+      "sources": [
+        "MIT Technology Review"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "报道怎么看",
+      "paras": [
+        "据该刊称，如果这一突破属实，可能对加密、数据安全和地缘政治产生重大影响，因为分解大数的困难是许多在线系统所依赖的RSA加密的关键。作者Amit Katwala写道，相关消息在周末让计算机科学界陷入大量猜测，并引出金融数据可能面临风险的警告。与此同时，文章也强调，在没有任何证据的情况下，已有人呼吁保持谨慎，不应把未经证实的分解进展当成已经发生的事实。"
+      ],
+      "sources": [
+        "MIT Technology Review"
+      ]
+    }
+  ],
+  "image_url": "img/216735bdebf10bb2a72192b32b2ddce383e19f8d.jpg",
+  "image_source": "MIT Technology Review",
+  "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
