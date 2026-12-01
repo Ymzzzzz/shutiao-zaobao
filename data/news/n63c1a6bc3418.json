@@ -1,0 +1,229 @@
+{
+  "id": "n63c1a6bc3418",
+  "category": "政策与安全",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达发布 Model Risk Bench，联合微软评估模型风险",
+  "original_title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+  "summary": "英伟达发布 Model Risk Bench，建立在与微软共同制定的风险分类之上，覆盖网络安全、数据保护、内容、人机交互和偏见。Artificial Analysis 已据此推出安全指数，生态伙伴还贡献了多套评测与后训练方案。",
+  "facts": [
+    {
+      "text": "英伟达推出 Model Risk Bench，建立在与微软的联合风险管理及评估工作之上，并汇集更广泛生态的贡献，帮助开发者识别模型风险并衡量缓解效果。双方给出的共同风险分类覆盖网络安全、数据保护、内容、人机交互和偏见。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+    },
+    {
+      "text": "Artificial Analysis 已把该分类的部分方法用于独立的安全指数，先聚焦网络安全和内容伤害，向企业公布结果并向模型开发者提供非公开报告。生态伙伴还贡献了评测集和后训练方案，例如 ALICE 的 7 个开源评测集、Gray Swan 的十余个基准，以及 Straiker 的 50 个智能体环境。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据英伟达称，该套件为开发者提供从发现弱点到衡量缓解效果的实用路径，并与开放安全人工智能联盟及更广泛生态共同维护共享的风险定义和评测。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "is_primary": true,
+      "published_at": "2026-12-01T18:00:04+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T18:00:04+08:00",
+  "updated_at": "2026-12-01T18:00:04+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达发布 Model Risk Bench，联合微软评估模型风险",
+  "lead_zh": "英伟达推出 Model Risk Bench，与微软共同给出覆盖网络安全、数据保护、内容和偏见等领域的风险分类与评估指引，并汇集开源评测与缓解方法。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达推出 Model Risk Bench，建立在与微软的联合风险管理及评估工作之上，并汇集开放安全人工智能联盟及更广泛生态的贡献。双方制定了共同的风险分类和评估指引，覆盖网络安全、数据保护、内容、人机交互和偏见，帮助开发者识别模型风险并衡量缓解措施的效果。",
+        "评测机构 Artificial Analysis 已把该分类的部分方法用于独立的安全指数，用一致测试比较开源权重和闭源模型，初期聚焦网络安全和内容相关伤害，向企业公布结果并向模型开发者提供非公开报告。它同时测试有害请求和正当请求，以检查更强的防护是否仍能保留有用能力。",
+        "生态伙伴还贡献了评测和后训练方案：ALICE 提供 **7** 个来自真实对抗样本的开源评测集，Gray Swan 提供十余个带公开划分的基准和前沿危害追踪记录，Hugging Face 贡献用于评估陪伴行为的 INTIMA 基准，Straiker 分享了 **50** 个智能体环境及缓解前后的对比评估。相关企业风险分类和指引已发布在 GitHub 上。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据英伟达称，Model Risk Bench 把共享的风险定义、评测和有针对性的后训练放在一起，为开发者提供从发现弱点到衡量缓解效果的实用路径。公司还列举了多项后训练实践，例如 AfterQuery 对 Nemotron 3.5 Super VL 做后训练以减少迎合用户预期的回答，Inflection AI 则在对 Nemotron 3 Super 做后训练后报告公开基准上的安全分数有所提高。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/988c9892b6a5a695b4faedfdd37fab7970e37b07.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-visual-model-safety-pr-dc2026-5984655-v4.png",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Kari Briski",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "title_zh": "NVIDIA 发布 Model Risk Bench，帮助识别和缓解安全风险",
+    "dek_en": "Building on risk-management and evaluation work developed with Microsoft, and contributions from Open Secure AI Alliance partners and the broader ecosystem, Model Risk Bench brings together shared risk definitions, evaluations and targeted post-training.",
+    "dek_zh": "在与 Microsoft 共同开发的风险管理和评估工作，以及 Open Secure AI Alliance 合作伙伴和更广泛生态系统贡献的基础上，Model Risk Bench 汇集了共享的风险定义、评估和有针对性的后训练。",
+    "word_count_zh": 1293,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "NVIDIA 正在推出 Model Risk Bench，这套工具建立在与 Microsoft 的联合风险管理和评估工作以及更广泛生态系统的贡献之上，帮助开发者和企业评估模型风险并评估潜在的缓解措施。",
+        "en": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations."
+      },
+      {
+        "t": "p",
+        "zh": "通过与 Open Secure AI Alliance 及更广泛生态系统中的合作伙伴合作，Model Risk Bench 汇集了共享的风险定义、评估和有针对性的后训练，为开发者提供一条评估和缓解模型风险的切实路径，从识别弱点到衡量缓解措施的效果。NVIDIA 和 Microsoft 已共同制定了一套涵盖网络安全、数据保护、内容、人机（人类-人工智能）交互和偏见的通用风险分类法和评估指南。",
+        "en": "Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared risk definitions, evaluations and targeted post-training, giving developers a practical path to assessing and mitigating model risk, from identifying weaknesses to measuring the effects of mitigations. NVIDIA and Microsoft have developed a common risk taxonomy and evaluation guidance spanning cybersecurity, data protection, content, human-AI interaction and bias."
+      },
+      {
+        "t": "p",
+        "zh": "另外，Artificial Analysis 已独立将其分类法和评估方法的要素应用于 Artificial Analysis Safety Index，这是一个通过与该分类法对齐的一致测试来比较开放权重模型和专有模型的排行榜。其最初重点是网络安全和与内容相关的危害，为企业提供公开结果，并为模型构建者提供私下的成绩单以帮助他们改进工作。",
+        "en": "Separately, Artificial Analysis has independently applied elements of the taxonomy and evaluation approach in its Artificial Analysis Safety Index, a leaderboard comparing open weight and proprietary models through consistent tests aligned to the taxonomy. Its initial focus is cybersecurity and content-related harms, with public results for enterprises and private report cards to help model builders refine their work."
+      },
+      {
+        "t": "p",
+        "zh": "通过同时测试有害请求和正当请求，Artificial Analysis 提供该指数，帮助团队检查更强的安全措施是否仍能保留有用的模型行为。",
+        "en": "By testing both harmful and legitimate requests, Artificial Analysis offers the index to help teams check that stronger safeguards preserve useful model behavior."
+      },
+      {
+        "t": "p",
+        "zh": "该生态系统也在积极为三个不同领域作出贡献：",
+        "en": "The ecosystem is also actively contributing to three different areas:"
+      },
+      {
+        "t": "p",
+        "zh": "评估与基准测试：",
+        "en": "Evaluation and benchmarking:"
+      },
+      {
+        "t": "p",
+        "zh": "• ALICE 贡献了七个基于真实世界对抗样本构建的开放评估数据集。",
+        "en": "• ALICE contributes seven open evaluation datasets built from real-world adversarial examples."
+      },
+      {
+        "t": "p",
+        "zh": "• Applied Compute 正在与合作伙伴合作，在 Model Risk Management 分类法的范围内提供定制的后训练缓解措施。",
+        "en": "• Applied Compute is working with partners to offer bespoke post-training mitigations across the Model Risk Management taxonomy."
+      },
+      {
+        "t": "p",
+        "zh": "• Fleet AI 贡献针对不当行为的安全评估，例如恶意工具调用、超出授权范围的越权、过度生成 token 以及沙箱逃逸。",
+        "en": "• Fleet AI contributes safety evaluations for misaligned activity such as malicious tool calls, overreaches beyond delegated authority, excessive token generation and sandbox escapes."
+      },
+      {
+        "t": "p",
+        "zh": "• Gray Swan 贡献了十多项带有公开评估划分的基准、一次模型强化演示，以及 Frontier Hazard Tracker（一份记录前沿模型在安全测试中表现的公开记录）。",
+        "en": "• Gray Swan contributes a dozen benchmarks with public evaluation splits, a model-hardening demonstration and the Frontier Hazard Tracker, a public record of how frontier models perform on safety tests."
+      },
+      {
+        "t": "p",
+        "zh": "• Hirundo 贡献了一项地缘政治对齐基准。",
+        "en": "• Hirundo contributes a geopolitical-alignment benchmark."
+      },
+      {
+        "t": "p",
+        "zh": "• Hugging Face 贡献了 INTIMA 基准，用于评估人工智能陪伴行为，以及模型如何回应情感导向和关系导向的互动。",
+        "en": "• Hugging Face contributes the INTIMA benchmark to evaluate AI companionship behaviors and how models respond to emotional and relationship-oriented interactions."
+      },
+      {
+        "t": "p",
+        "zh": "• Mercor 推出新的 Mercor Safety Index，以支持模型评估。",
+        "en": "• Mercor introduces its new Mercor Safety Index to support model evaluation."
+      },
+      {
+        "t": "p",
+        "zh": "• Reflection 正在发布其 Iris Safety Evaluations，这是其用于衡量模型安全的综合基准，并开源两项防护措施 Iris Cyber Probe 和 Iris content Guard，以在推理期间和之后检测并应对危害。",
+        "en": "• Reflection is releasing its Iris Safety Evaluations, its comprehensive benchmarks to measure model safety and open sourcing two safeguards, Iris Cyber Probe and Iris content Guard to detect and address harm during and after inference."
+      },
+      {
+        "t": "p",
+        "zh": "• Scale AI 贡献了针对人类-人工智能交互风险的 DistressBench，以及针对国家安全和公共安全风险的 FORTRESS 基准，并提供四项模型强化后训练案例研究。",
+        "en": "• Scale AI contributes DistressBench for human-AI interaction risks, alongside its FORTRESS benchmark for national security and public safety risks, and provides four model-hardening post-training case studies."
+      },
+      {
+        "t": "p",
+        "zh": "后训练与验证：",
+        "en": "Post-training and validation:"
+      },
+      {
+        "t": "p",
+        "zh": "• AfterQuery 对 NVIDIA Nemotron 3.5 Super VL 模型进行后训练，以减少谄媚——即把回答调整成用户想听的内容，而不是客观或准确的内容——并评估其一般能力。",
+        "en": "• AfterQuery post-trains the NVIDIA Nemotron 3.5 Super VL model to reduce sycophancy — the tailoring of a response to what users would want to hear, rather than what’s objective or accurate — and evaluate its general capabilities."
+      },
+      {
+        "t": "p",
+        "zh": "• AI21 在合成数据上强化一个模型，以减少人类-人工智能交互中的过度依赖。",
+        "en": "• AI21 hardens a model on synthetic data to reduce overreliance in human-AI interaction."
+      },
+      {
+        "t": "p",
+        "zh": "• Inflection AI 发布了一个开放安全数据集，并报告在对 NVIDIA Nemotron 3 Super 模型进行后训练后，公开基准上的安全分数有所提高。",
+        "en": "• Inflection AI releases an open safety dataset and reports improved safety scores on public benchmarks following its post-training of the NVIDIA Nemotron 3 Super model."
+      },
+      {
+        "t": "p",
+        "zh": "• Hirundo 贡献地缘政治再对齐的后训练数据。",
+        "en": "• Hirundo contributes geopolitical-realignment post-training data."
+      },
+      {
+        "t": "p",
+        "zh": "• Nous Research 带来针对信息完整性和意识形态偏见的后训练工作。",
+        "en": "• Nous Research brings post-training work addressing information integrity and ideological bias."
+      },
+      {
+        "t": "p",
+        "zh": "• Prime Intellect 带来利用评估和强化学习改进模型行为，并测试这些改进是否持续有效的专业知识。",
+        "en": "• Prime Intellect brings expertise in using evaluations and reinforcement learning to improve model behavior and test whether those improvements hold."
+      },
+      {
+        "t": "p",
+        "zh": "• Straiker 分享了 50 个智能体环境，以及成对的前后评估，针对有害的智能体越权。",
+        "en": "• Straiker has shared 50 agent environments and paired before-and-after evaluations addressing harmful agent overreach."
+      },
+      {
+        "t": "p",
+        "zh": "检测与缓解：",
+        "en": "Detection and mitigation:"
+      },
+      {
+        "t": "p",
+        "zh": "• Cisco 的贡献包括用于代码安全、工具调用检测、个人信息保护、模型溯源和内容安全的模型和工具。",
+        "en": "• Cisco’s contribution includes a model and tools for code security, tool-call detection, personal-information protection, model provenance and content safety."
+      },
+      {
+        "t": "p",
+        "zh": "• Goodfire 正与 NVIDIA 合作开发安全监测器，通过检查模型内部激活来检测有害意图和行为，从而在模型拒绝之外实现精确干预。",
+        "en": "• Goodfire is collaborating with NVIDIA on safety monitors that inspect internal model activations to detect harmful intent and behavior, enabling precise interventions beyond model refusals."
+      },
+      {
+        "t": "p",
+        "zh": "这些贡献共同帮助企业选择模型、评估能力并衡量风险，以及应用缓解措施——包括后训练并重新评估由此产生的模型行为。经过后训练的模型可以作为 NVIDIA NIM 微服务在 Red Hat 和其他操作系统上运行。",
+        "en": "Together, these contributions help enterprises select models, assess capabilities and measure risk, and apply mitigations — including post-training and re-evaluating resulting model behavior. Post-trained models can run as NVIDIA NIM microservices on Red Hat and other operating systems."
+      },
+      {
+        "t": "p",
+        "zh": "在 GitHub 上查看已发布的企业风险分类法和指南。直播 NVIDIA GTC 华盛顿特区由 NVIDIA 领导人带来的焦点专场，并探索更多会议。",
+        "en": "Explore the published enterprise risk taxonomy and guidance on GitHub. Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions."
+      }
+    ]
+  }
+}

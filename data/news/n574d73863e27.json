@@ -1,0 +1,139 @@
+{
+  "id": "n574d73863e27",
+  "category": "行业动态",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI 与 AWS 扩大合作，在 Bedrock 开放网安模型",
+  "original_title": "OpenAI and AWS expand partnership at re:Invent",
+  "summary": "OpenAI 与亚马逊云科技扩大合作：符合条件的客户可通过 Daybreak 使用 GPT-6 Cyber、Sol 和 Luna 等模型做漏洞检测，每家最高获得 5 万美元积分，总计最高 2500 万美元，有效期至 2027 年 3 月 31 日。",
+  "facts": [
+    {
+      "text": "OpenAI 宣布扩大与亚马逊云科技的合作，在 Amazon Bedrock 上提供网安模型、面向符合条件客户的积分，以及联合工程支持。符合条件的客户现在可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna；GPT-6.2 Cyber 也将登陆 Bedrock。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "text": "OpenAI 为关键服务行业中符合条件的亚马逊云科技客户提供总计最高 2500 万美元、由其出资的云积分，每家最高 5 万美元，可用于 Daybreak 相关模型，有效期至 2027 年 3 月 31 日。上月还已支持通过 AWS Marketplace 购买 ChatGPT Enterprise；Amazon Bedrock Managed Agents for OpenAI 已开放公开预览。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "text": "摩根大通已在 Bedrock 上使用 OpenAI 网安模型做红队测试和渗透测试。双方还计划把 AWS Continuum 的代码漏洞分析与 Daybreak 打通，并推出在客户自有环境中联合派驻工程师的项目。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据 OpenAI 称，其模型在 Bedrock 上线不到 6 个月，增速已超过其他所有供应商；双方还称，这是首个由云厂商和人工智能实验室共同派人、在客户环境中交付前线工程支持的组合。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "is_primary": true,
+      "published_at": "2026-12-02T00:30:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T00:30:00+08:00",
+  "updated_at": "2026-12-02T00:30:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 与 AWS 扩大合作，在 Bedrock 开放网安模型",
+  "lead_zh": "OpenAI 在亚马逊云科技 re:Invent 宣布扩大合作，向符合条件的客户开放 GPT-6 Cyber 等网安模型，并提供总计最高 2500 万美元的云积分，用于加强企业安全防护。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 在亚马逊云科技 re:Invent 期间宣布扩大合作，帮助企业加强网络防护并把人工智能项目投入生产。符合条件的客户现在可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna，用于发现应用中可被利用的漏洞并测试防御；GPT-6.2 Cyber 也将登陆 Amazon Bedrock。",
+        "上月，企业已可通过 AWS Marketplace 购买 ChatGPT Enterprise；Amazon Bedrock Managed Agents for OpenAI 已开放公开预览，Codex 也可在 Bedrock 上使用。OpenAI 还向关键服务行业中符合条件的客户提供总计最高 **2500** 万美元、由其出资的云积分，每家最高 **5** 万美元，可用于合格的 Daybreak 模型，有效期至 **2027** 年 **3** 月 **31** 日。",
+        "摩根大通已在 Bedrock 上使用这些网安模型做红队测试和渗透测试。双方还计划把 AWS Continuum 的代码漏洞分析与 Daybreak 打通，并在客户自有环境中联合派驻前线工程师。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 OpenAI 称，其模型在 Bedrock 上运行不到 **6** 个月，增速已超过其他所有供应商。公司还表示，这是首个由云厂商和人工智能实验室共同派人、在客户环境中交付前线工程支持的组合，工程师将来自亚马逊云科技、OpenAI 以及 OpenAI Deployment Company。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/ca568ca77969cdae96675c4e4cbeb70290758052.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-11-30",
+    "title_en": "OpenAI and AWS expand partnership at re:Invent",
+    "title_zh": "OpenAI 与 AWS 在 re:Invent 扩大合作",
+    "dek_en": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "dek_zh": "OpenAI 与 AWS 正在扩大合作，帮助企业加强网络防御，并将人工智能投入生产。",
+    "word_count_zh": 988,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "今天，我们正在扩大与 AWS 的合作，通过在 Amazon Bedrock 上提供 Cyber 模型、向符合条件的客户提供额度，以及联合工程支持，帮助企业加强网络防御并将人工智能投入生产。在 Bedrock 上运行不到 6 个月，OpenAI 模型的增长已快于任何其他提供商。",
+        "en": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider."
+      },
+      {
+        "t": "p",
+        "zh": "上个月，我们让企业更容易通过 AWS Marketplace 购买 ChatGPT Enterprise。这是我们与 AWS 更广泛合作的一部分：帮助客户在他们已经信任的环境中使用 OpenAI。开发者可以使用 Astra 和我们的其他前沿模型进行构建，并在 Amazon Bedrock 上使用 Codex。Amazon Bedrock Managed Agents for OpenAI 已开放公开预览，帮助团队构建能在更长任务中保持上下文的智能体。AWS 工程团队正在使用 Codex 构建内部工具，并推动代码变更完成评审。",
+        "en": "Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace. This is part of our broader partnership with AWS: helping customers put OpenAI to work in the environments they already trust. Developers can build with Astra and our other frontier models, and use Codex on Amazon Bedrock. Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks. AWS engineering teams are using Codex to build internal tools and keep code changes moving through review."
+      },
+      {
+        "t": "p",
+        "zh": "符合条件的 AWS 客户现在可以通过 Daybreak Red 使用 GPT-6 Cyber，并通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna，以发现其应用中可被利用的缺陷并测试防御。GPT-6.2 Cyber 即将登陆 Bedrock，在网络任务上表现更强，token 使用也更高效。",
+        "en": "Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications and test their defenses. GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use."
+      },
+      {
+        "t": "p",
+        "zh": "例如，JPMorgan Chase 正在 Amazon Bedrock 上使用 OpenAI Cyber 模型进行红队演练和渗透测试。该银行的安全团队希望更快地从发现潜在弱点推进到评估应对方案。具体要做哪些改动，由该团队决定。",
+        "en": "For example, JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing. The bank’s security team aims to move faster from spotting a potential weakness to evaluating a response. The team decides what changes to make."
+      },
+      {
+        "t": "p",
+        "zh": "为帮助团队开始使用 Daybreak，我们向必需服务行业中符合条件的 AWS 客户提供最高 2500 万美元由 OpenAI 资助的 AWS 额度。每位符合条件的客户可获得 50,000 美元额度，用于 Amazon Bedrock 上符合条件的 Daybreak 模型。额度将于 2027 年 3 月 31 日到期。",
+        "en": "To help teams get started with Daybreak⁠, we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries. Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027."
+      },
+      {
+        "t": "p",
+        "zh": "我们还将把用于代码漏洞的 AWS Continuum 与 Daybreak 连接起来，帮助团队决定哪些漏洞需要优先处理，并在上线前测试修复。面向公众、可访问客户记录的服务出现漏洞，可能需要立即修复。同样的漏洞在隔离的测试环境中可能无法被触达。AWS Continuum 会利用客户 AWS 环境中的证据，包括网络路径和访问权限，在排定优先级之前验证哪些漏洞可被利用。这有助于安全团队判断一项风险何时足以打断既定的工程工作。",
+        "en": "We will also connect AWS Continuum for code vulnerabilities with Daybreak to help teams decide which vulnerabilities need attention first and test fixes before they ship. A flaw in a public-facing service with access to customer records may warrant an immediate fix. That same flaw may be unreachable in an isolated test environment. AWS Continuum uses evidence from the customer’s AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them. This helps security teams decide when a risk justifies interrupting planned engineering work."
+      },
+      {
+        "t": "p",
+        "zh": "拥有 AWS Continuum 访问权限的开发者可以通过 Daybreak，把发现的问题及其背后的证据带入 Codex。当 Continuum 提出补丁时，开发者可以将其适配到受影响的代码，并测试它是否在修复漏洞的同时保留客户所依赖的行为。在决定是否合并之前，开发者可以同时看到修复为何重要，以及测试显示了什么。",
+        "en": "Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. When Continuum proposes a patch, the developer can adapt it to the affected code and test whether it closes the vulnerability while preserving the behavior customers rely on. Before deciding whether to merge, the developer can see both why the fix matters and what the tests showed."
+      },
+      {
+        "t": "p",
+        "zh": "企业客户已要求我们与 AWS 合作，将他们的人工智能项目投入生产。我们正在推出一项联合工程计划来帮助他们做到这一点。AWS 和 OpenAI 是首家联合派人、在客户自身环境中交付前线部署工程（forward deployed engineering）的云服务提供商与人工智能实验室，帮助企业将人工智能投入生产并取得可衡量的业务成果。来自 AWS、OpenAI 和 OpenAI Deployment Company 的 FDE 将与客户并肩工作，在客户自己的 AWS 环境中、利用其数据、系统和管控措施，解决高价值业务问题。",
+        "en": "Enterprise customers have asked us to work with AWS to bring their AI projects into production. We’re introducing a joint engineering program to help them do that. AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering inside the customer’s own environment, helping enterprises put AI into production and drive measurable business results. FDEs from AWS, OpenAI, and OpenAI Deployment Company will work alongside customers to tackle high-value business problems in their own AWS environments, with their data, systems, and controls."
+      },
+      {
+        "t": "p",
+        "zh": "在此了解更多并开始使用。",
+        "en": "Learn more and get started here."
+      }
+    ]
+  }
+}

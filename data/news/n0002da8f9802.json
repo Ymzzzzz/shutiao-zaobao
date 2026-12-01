@@ -1,0 +1,72 @@
+{
+  "id": "n0002da8f9802",
+  "category": "政策与安全",
+  "importance": 1,
+  "verified": false,
+  "title": "Anthropic 发布密码学论文，称尚未威胁现有加密",
+  "original_title": "Anthropic seemed poised to end privacy — then its research dropped",
+  "summary": "在传闻称 Anthropic 内部模型已破解 2048 位 RSA 后，公司周一发布四篇论文，并强调结果对今天的安全系统没有实际影响。研究关注后量子密码所用结构化格的理论攻击路径，密歇根大学学者称这是有趣但极理论化的结果。",
+  "facts": [
+    {
+      "text": "Anthropic 周一发布四篇密码学论文，并强调这些结果对今天的安全系统没有实际的现实影响。外界此前传闻其内部模型已破解对互联网和金融基础设施至关重要的 2048 位 RSA。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "text": "论文关注的是后量子密码所用的结构化格，寻找未来量子计算机理论上可能运行的攻击步骤。密歇根大学计算机科学教授 Christopher Peikert 表示，若采用这些系统，获得的安全性会低于先前预期，但这一弱点非常有限，相关研究的量子计算规模难以想象。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据 Anthropic 称，现行支撑互联网的加密标准目前仍然安全。应用密码学家 Nadim Kobeissi 对 The Verge 表示，这是理论上重要的结果，但对今天几乎没有实际影响，尤其是对 RSA 和加密货币。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "is_primary": false,
+      "published_at": "2026-12-02T05:07:43+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T05:07:43+08:00",
+  "updated_at": "2026-12-02T05:07:43+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic 发布密码学论文，称尚未威胁现有加密",
+  "lead_zh": "Anthropic 周一发布四篇密码学论文，回应有关其模型破解 2048 位 RSA 的传闻。公司强调，结果对今天的安全系统没有实际影响，研究主要指向后量子密码中格问题的理论弱点。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "据 The Verge 报道，此前数日有传闻称 Anthropic 的内部模型已破解 **2048** 位 RSA。公司周一发布四篇密码学论文，并强调“这些结果对今天的安全系统没有实际的现实影响”。研究寻找的是针对结构化格的理论攻击路径，这类数学结构是后量子密码的核心原理之一。",
+        "密歇根大学计算机科学与工程教授 Christopher Peikert 表示，若密码学家采用这些系统，“他们获得的安全性会低于我们先前预期”，但这一弱点非常有限：既不清楚何时会出现具备密码学意义的量子计算机，即便出现，所需的量子比特、能耗和计算步骤也“远远超过一个星系甚至许多星系中的原子数”。Coinbase 首席安全官 Jeff Lunglhofer 在论文正式发布后仍认为，这不会对现有区块链部署或已投入使用的密码系统造成影响。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据 Anthropic 称，现行支撑互联网的加密标准目前仍然安全。应用密码学家、Symbolic Software 负责人 Nadim Kobeissi 对 The Verge 表示，这在理论上是重要且出色的结果，但对今天几乎没有实际影响，尤其是对 RSA 和加密货币。Peikert 也称，这是“极其理论化、非常有趣的数学结果”，不会对已部署的密码系统构成眼前或近期威胁，还需要更多研究。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/56948267d31e1024cdf9e00134f0121a59100c54.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

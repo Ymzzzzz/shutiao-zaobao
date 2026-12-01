@@ -1,0 +1,159 @@
+{
+  "id": "n9243b7c2dcaa",
+  "category": "芯片与算力",
+  "importance": 2,
+  "verified": false,
+  "title": "SpaceX 与英伟达公布星上计算系统，年耗芯片或达 190 亿美元",
+  "original_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+  "summary": "英伟达与 SpaceX 共同设计的 Kyber Galaxy 含 72 颗 Vera Rubin GPU 和 36 颗 Vera CPU，功耗约 220 千瓦。若在 2027 年底前按每年约 4500 颗卫星部署 1 吉瓦算力，芯片年支出约为 190 亿美元。",
+  "facts": [
+    {
+      "text": "英伟达公布与 SpaceX 共同设计的太空版计算系统 Kyber Galaxy，含 72 颗 Vera Rubin GPU 和 36 颗 Vera CPU，并增加辐射防护和容错设计，功耗约 220 千瓦，接近 SpaceX Starmind 航天器的设计供电能力。该系统取代了黄仁勋今年春天公布、但一直未推出的 Vera Rubin Space-1 芯片。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "text": "按市场研究估算，这套芯片总成本约 400 万美元，地面版 NVL72 约 780 万美元。若 SpaceX 真的建造 100 万颗数据中心卫星，仅芯片就约需 4 万亿美元。美国联邦通信委员会上周发放的许可要求公司在 2038 年前发射一半星座；若按马斯克所说在 2027 年底前以每年约 4500 颗卫星的节奏部署 1 吉瓦算力，仅芯片年支出就约 190 亿美元。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "text": "英伟达预计 Kyber Galaxy 将于 2027 年向客户提供；马斯克称预计明年第三季度开始发射首批数据中心。SpaceX 还表示将与特斯拉和英特尔合作自建晶圆厂，落地时间尚不明确，并计划在得州卡梅伦县建设地面数据中心。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据马斯克称，他预计 SpaceX 的首批数据中心将于明年第三季度开始发射。英伟达则表示，预计 Kyber Galaxy 将在 2027 年向客户提供。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "is_primary": false,
+      "published_at": "2026-12-02T05:31:12+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T05:31:12+08:00",
+  "updated_at": "2026-12-02T05:31:12+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "SpaceX 与英伟达公布星上计算系统，年耗芯片或达 190 亿美元",
+  "lead_zh": "英伟达与 SpaceX 共同公布面向太空的 Kyber Galaxy 计算系统，带辐射防护，含 72 颗 Vera Rubin GPU。若按马斯克设想的部署节奏，仅芯片年支出就可能约 190 亿美元。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "据 TechCrunch 报道，英伟达公布了与 SpaceX 共同设计的太空版计算系统 Kyber Galaxy，用来取代黄仁勋今年春天公布、但一直未推出的 Vera Rubin Space-1 芯片。新系统含 **72** 颗 Vera Rubin GPU 和 **36** 颗 Vera CPU，形态接近地面 NVL72 机柜，但更紧凑，并增加了辐射防护和容错设计；功耗约 **220** 千瓦，接近 Starmind 航天器的设计供电能力。",
+        "按市场研究估算，这套芯片总成本约 **400** 万美元，地面版 NVL72 约 **780** 万美元。若建造 **100** 万颗轨道数据中心卫星，仅芯片就约需 **4** 万亿美元。联邦通信委员会上周发放的许可要求公司在 **2038** 年前发射一半星座。若按马斯克设想，在 2027 年底前每年发射约 4500 颗卫星、部署 1 吉瓦算力，仅芯片年支出就约 **190** 亿美元。",
+        "英伟达预计该系统将于 **2027** 年向客户提供。SpaceX 还表示将与特斯拉和英特尔合作自建晶圆厂，但落地时间尚不明确，并计划在得州卡梅伦县建设地面数据中心，用于训练支持 Starmind 的模型。委员会拒绝了其提出的退役卫星免于再入烧毁的豁免，理由是公司没有充分说明将如何处理这些卫星。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据马斯克称，他预计 SpaceX 的首批数据中心将于明年第三季度开始发射。英伟达则表示，预计 Kyber Galaxy 将在 **2027** 年向客户提供。TechCrunch 写到，SpaceX 没有回应有关该计划的问询。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/5750d71862dfcc02c552b57cadcb89b571e6ad00.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Tim Fernholz",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "title_zh": "SpaceX 计划每年向太空发射价值 190 亿美元的芯片",
+    "dek_en": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "dek_zh": "SpaceX 与 Nvidia 公布了 Elon Musk 未来 Starmind 星座的芯片配置。",
+    "word_count_zh": 1332,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "随着公司建设将其变为现实所需的供应链和基础设施，SpaceX 发射多达百万颗轨道数据中心卫星的计划开始变得清晰起来。",
+        "en": "SpaceX’s plans to launch as many as a million orbital data center satellites are beginning to come into focus as the company builds the supply chains and infrastructure needed to make them a reality."
+      },
+      {
+        "t": "p",
+        "zh": "Nvidia 今天宣布了一套与 SpaceX 共同设计的、面向太空配置的新计算机系统，名为 Nvidia Kyber Galaxy。这套新系统取代了该公司此前大肆宣传但从未发布的 Vera Rubin Space-1 芯片，后者由首席执行官 Jensen Huang 在去年春天公布。",
+        "en": "Nvidia today announced a new space-configured computer system co-designed with SpaceX, dubbed the Nvidia Kyber Galaxy. The new system supplants the company’s much-ballyhooed but never released Vera Rubin Space-1 chips, which CEO Jensen Huang revealed last spring."
+      },
+      {
+        "t": "p",
+        "zh": "新系统包括 72 块 Vera Rubin GPU 和 36 块 Vera CPU，与该公司地面版 NVL72 机架相当，但采用紧凑形态，并增加了辐射屏蔽和容错能力。SpaceX 的影响显而易见：这些芯片的功耗约为 220kW，接近该公司 Starmind 数据中心航天器的设计发电能力。",
+        "en": "The new system includes 72 Vera Rubin GPUs and 36 Vera CPUs, comparable to the company’s terrestrial NVL72 racks, but in a compact form-factor with additional radiation shielding and fault tolerance. SpaceX’s influence shows: The power requirements for those chips, about 220kW, are close to what the company’s Starmind data-center spacecraft are designed to produce."
+      },
+      {
+        "t": "p",
+        "zh": "根据市场研究，那台计算机中的芯片总价约为 400 万美元；与之相当的地面服务器 NVL72 成本约为 7.8 百万美元，包括内存和其他组件。如果 SpaceX 真的建造 100 万颗数据中心卫星，仅芯片就合计 4 万亿美元，还不算计算机其余部分、航天器和运载火箭的成本。",
+        "en": "Based on market research, the chips in that computer would cost about $4 million in total; the terrestrial equivalent of this server, the NVL72, costs about $7.8 million, including memory and other components. If SpaceX actually builds one million data center satellites, that tots up to $4 trillion for chips alone, before accounting for the cost of the rest of the computer, the spacecraft, and the launch vehicles."
+      },
+      {
+        "t": "p",
+        "zh": "当然，SpaceX 不太可能很快达到那个最高数字。美国联邦通信委员会（FCC）上周授予的许可证要求该公司在 2038 年前发射星座的一半；那将意味着约 2 万亿美元的芯片承诺。更合理地看，如果该公司实现 Musk 的预期，在 2027 年底前达到每年部署 1 GW 算力的速度（大约相当于每年发射 4,500 颗卫星），仅芯片的年度成本就会在 190 亿美元左右。",
+        "en": "Of course, it’s unlikely that SpaceX will reach that top-line number anytime soon. Their license, granted by the FCC last week, requires the company to launch half of the constellation by 2038; that would entail about $2 trillion in chip commitments. More reasonably, if the company meets Musk’s expectation of deploying 1 GW of compute at an annual rate by the end of 2027 (which would be about 4,500 satellites launched each year), the annual cost of chips alone would be something like $19 billion."
+      },
+      {
+        "t": "p",
+        "zh": "SpaceX 表示将与 Tesla 和 Intel 合作建设自己的半导体制造厂，该工厂可为未来的卫星生产芯片。不过，鉴于建设如此复杂的工厂需要大量资金，目前尚不清楚该设施何时能够就绪。",
+        "en": "SpaceX has said it will build its own semiconductor fabrication plant in collaboration with Tesla and Intel, which could produce chips for future satellites. However, it’s not clear when that facility will be ready, given the large capital requirements for constructing such a complex factory."
+      },
+      {
+        "t": "p",
+        "zh": "Nvidia 表示，预计 Kyber Galaxy 计算机系统将于 2027 年向客户提供，SpaceX 首席执行官 Elon Musk 则表示，他预计首批 SpaceX 数据中心将于明年第三季度开始发射。",
+        "en": "Nvidia says it expects the Kyber Galaxy computer system to be available to customers in 2027, with SpaceX CEO Elon Musk saying that he expects the first SpaceX data centers to start launching in the third quarter of next year."
+      },
+      {
+        "t": "p",
+        "zh": "眼下，大部分行动将发生在地面。SpaceX 计划在得克萨斯州 Cameron County 建设一座地面数据中心，该公司计划在那里安装“专门的太空优化 GPU”，以训练一个“能够支持 Starmind 计算机（一个计划中的超级计算星座）的人工智能模型”，这是根据该公司上个月提交的环境许可申请得出的。",
+        "en": "For now, most of the action will be on the ground. SpaceX is planning a terrestrial data center in Cameron County, Texas, where the company plans to install “specialized space-optimized GPUs” to train an AI model “capable of supporting the Starmind computer, a planned super-computing constellation,” according to an environmental permit request filed by the company last month."
+      },
+      {
+        "t": "p",
+        "zh": "目前尚不清楚这些太空优化 GPU 将是 Kyber Galaxy 服务器还是其他设计，也不清楚一个人工智能模型支持 Starmind 计算机意味着什么。一位行业消息人士告诉 TechCrunch，SpaceX 可能希望在发射前对其太空级芯片进行几个月的“老化测试（burn in）”，以剔除任何有缺陷的芯片，并且可能认为在地面上解决其架构中的任何问题也更便宜。SpaceX 没有回应有关其 Starmind 计划的提问。",
+        "en": "It’s not clear whether those space-optimized GPUs will be Kyber Galaxy servers or other designs, or what it means for an AI model to support the Starmind computer. SpaceX may want to “burn in” its space-rated chips for a few months to weed out any flawed chips before launch, an industry source told TechCrunch, and may find it cheaper to work out any hiccups in their architecture on the ground, too. SpaceX did not respond to questions about its Starmind plans."
+      },
+      {
+        "t": "p",
+        "zh": "SpaceX 获得的 FCC 授权对该公司来说也有一个不便之处：该公司要求这家美国卫星监管机构豁免通常规定，即卫星在使用寿命结束时应在地球大气层中烧毁，以防止轨道拥挤。FCC 拒绝发放该豁免，因为 SpaceX 没有充分说明他们将改用何种做法，并表示该公司发射的任何卫星都需要通过离轨来处置。",
+        "en": "SpaceX’s authorization from the FCC also contains a hiccup for the company: The company asked the US satellite regulator to waive normal requirements that satellites be burned up in Earth’s atmosphere at the end of their useful life in order to prevent orbital congestion. The FCC declined to issue that waiver because SpaceX didn’t share enough information about what they would do instead, and said that any satellites the company launches will need to be disposed of by deorbiting them."
+      },
+      {
+        "t": "p",
+        "zh": "专注于空间可持续性的非营利组织 Secure World Foundation 已要求 FCC 规定，轨道数据中心公司须就其拟议系统的安全性和影响提供更多分析，这些系统的规模远远超过此前发射的任何卫星星座。关于在大气层中烧毁如此多卫星的环境影响，目前根本没有足够的信息；而且，如果有数十万——或更多——航天器在轨道上运行，要求碰撞或人员伤亡概率为 10,000 分之 1 的传统风险阈值将变得过时。",
+        "en": "The Secure World Foundation, a non-profit focused on space sustainability, has asked the FCC to require orbital data center companies to provide more analysis about the safety and impact of their proposed systems, which far outstrip the size of any previously launched satellite constellation. There simply isn’t enough information about the environmental effects of burning up so many satellites in the atmosphere, and traditional risk thresholds requiring a 1 in 10,000 chance of a collision or human casualty will become outmoded if hundreds of thousands of spacecraft—or more—are operating in orbit."
+      },
+      {
+        "t": "p",
+        "zh": "目前尚不清楚 SpaceX 为何有意让卫星留在轨道上而不是销毁它们。一位卫星制造商告诉 TechCrunch，工程师可能很难把这些大型、复杂的航天器设计成在轨道上完全烧毁。",
+        "en": "It’s not clear why SpaceX is interested in keeping its satellites in orbit rather than destroying them. It may be difficult for engineers to design the large, complex spacecraft so that they burn up completely in orbit, a satellite builder told TechCrunch."
+      },
+      {
+        "t": "p",
+        "zh": "或者这可能与芯片融资方面的担忧有关：在为购买 GPU 筹集 400 亿美元债务时，SpaceX 的贷款方对把无法收回的芯片用作抵押品表示担忧。保持卫星完整，可能让该公司更容易向出资方保证这些芯片将来有可能被取出。",
+        "en": "Or it may relate to concerns about chip financing: While raising $40 billion in debt to purchase GPUs, SpaceX’s lenders expressed concern about using chips they can’t repossess as collateral. Keeping satellites intact may make it easier for the company to reassure its backers that the chips could potentially be extracted."
+      }
+    ]
+  }
+}

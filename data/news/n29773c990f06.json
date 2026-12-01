@@ -1,0 +1,218 @@
+{
+  "id": "n29773c990f06",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达携医疗伙伴推进急救机器人与药物设计",
+  "original_title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+  "summary": "英伟达在华盛顿 GTC 公布多项医疗合作：与 ARPA-H 合作，用 Isaac for Healthcare 训练可把专科干预送得更近的机器人；并发布开源模型 CodonFM，早期测试显示改造后的免疫细胞能制造更多靶向蛋白。",
+  "facts": [
+    {
+      "text": "英伟达在华盛顿 GTC 展示与美国生命科学机构的合作。公司宣布与美国卫生高级研究计划局 ARPA-H 合作，支持其自主干预与机器人项目，并向对方团队开放 NVIDIA Isaac for Healthcare，用于在实体试验前训练和测试机器人。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+    },
+    {
+      "text": "官方写到，卒中治疗每延迟 10 分钟，医疗费用大约增加 1 万美元；但一半美国人距离能够实施取栓手术的医院超过一小时。英伟达还通过 BioNeMo 发布开源模型 CodonFM，早期测试显示改造后的免疫细胞能制造更多靶向蛋白并杀死预定攻击的细胞。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+    },
+    {
+      "text": "Therna Biosciences 正用 CodonFM 和 Nemotron 为缺乏治疗选择的患者设计个性化 RNA 药物。Ansa Biotechnologies 与英伟达合作合成了 CodonFM 设计的序列，并验证这些设计可产生相当于天然序列 2 至 4 倍的蛋白。Verily Health 则宣布用 NVIDIA Agent Toolkit 开发 AI Research Assistant。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "is_primary": true,
+      "published_at": "2026-12-01T18:00:26+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T18:00:26+08:00",
+  "updated_at": "2026-12-01T18:00:26+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达携医疗伙伴推进急救机器人与药物设计",
+  "lead_zh": "英伟达在华盛顿 GTC 展示与美国生命科学机构的合作，包括向 ARPA-H 提供医疗机器人仿真工具，并开源 CodonFM 模型以辅助设计疗法。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达在华盛顿举办的 GTC 上展示与美国生命科学机构的合作，把生物数据、科学推理和实验室实验连接起来，并把实体人工智能延伸到医疗机器人。公司宣布与美国卫生高级研究计划局 ARPA-H 合作，支持其自主干预与机器人项目，向对方团队开放 NVIDIA Isaac for Healthcare，以便在实体试验前训练和测试机器人，并可用 Newton 物理引擎和 Isaac Lab 做大规模强化学习仿真。",
+        "官方写到，卒中治疗每延迟 **10** 分钟，医疗费用大约增加 **1** 万美元，但一半美国人距离能够实施取栓手术的医院超过一小时。英伟达还通过 BioNeMo 发布开源模型 CodonFM，用于改进指示细胞制造靶向蛋白的遗传指令；早期测试显示，改造后的免疫细胞能制造更多靶向蛋白，并杀死它们被设计去攻击的细胞。",
+        "Therna Biosciences 正用 CodonFM 和 Nemotron 为缺乏治疗选择的患者设计个性化 RNA 药物，其智能体平台已为一种罕见神经疾病和一种罕见肺部疾病找到候选方案。Ansa Biotechnologies 与英伟达合作合成了 CodonFM 设计的序列，并验证这些设计可产生相当于天然序列 **2** 至 **4** 倍的蛋白。Verily Health 当天还宣布，将用 NVIDIA Agent Toolkit 开发 AI Research Assistant，帮助科学家探究病因，并在受治理平台 Verily Pre 中运行。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/e9899ec7155561db608fb0d459a5b8694c7ae664.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 5,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Rory Kelleher",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "title_zh": "随着 NVIDIA 与医疗行业领袖加快研究，患者离更好的治疗更近一步",
+    "dek_en": "From agents guiding laboratory experiments to medical robots bringing specialized care closer to patients, NVIDIA and its collaborators are advancing biomedical research and drug discovery.",
+    "dek_zh": "从指导实验室实验的智能体，到把专科护理带到患者身边的医疗机器人，NVIDIA 及其合作者正在推进生物医学研究和药物发现。",
+    "word_count_zh": 1822,
+    "read_minutes": 5,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "NVIDIA 和美国生命科学领袖正在使用人工智能推进生物医学研究、开发潜在治疗，并把专科护理带到患者身边。",
+        "en": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients."
+      },
+      {
+        "t": "p",
+        "zh": "这些项目正在华盛顿特区的 GTC 上展示，它们把生物数据、科学推理和实验室实验连接起来，并把物理人工智能延伸到医疗机器人领域。",
+        "en": "Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics."
+      },
+      {
+        "t": "h",
+        "zh": "把专科卒中护理带到患者身边",
+        "en": "Bringing Specialized Stroke Care Closer to Patients"
+      },
+      {
+        "t": "p",
+        "zh": "对于正在中风的人来说，迅速获得专科护理可以产生持久的影响。卒中救治是与时间的赛跑，治疗每延迟 10 分钟，就会增加大约 10,000 美元的医疗费用。然而，一半美国人距离能够实施取栓术（用于移除导致最严重卒中的血凝块的手术）的医院超过一小时路程。卒中只是专科护理并不总是伸手可及的时间敏感病症之一。",
+        "en": "For someone having a stroke, reaching specialized care quickly can make a lasting difference. Stroke care is a race against the clock, where every 10-minute delay in treatment adds roughly $10,000 in healthcare costs. Yet half of Americans live more than an hour from a hospital equipped to perform a thrombectomy, the procedure used to remove the blood clot causing the most severe strokes. A stroke is just one example of a time-sensitive condition where specialized care isn’t always within reach."
+      },
+      {
+        "t": "p",
+        "zh": "今天宣布，NVIDIA 正在与 Advanced Research Projects Agency for Health，（ARPA-H）合作，支持其 Autonomous Interventions and Robotics 计划，该计划开发把专科干预带到患者身边的机器人解决方案。",
+        "en": "Announced today, NVIDIA is collaborating with Advanced Research Projects Agency for Health, (ARPA-H), to support its Autonomous Interventions and Robotics program, which develops robotic solutions that bring specialized interventions closer to patients."
+      },
+      {
+        "t": "p",
+        "zh": "这项合作让 ARPA-H 的团队可以使用 NVIDIA Isaac for Healthcare，这是一套在实体试验之前训练和测试机器人的工具。Newton 物理引擎和 NVIDIA Isaac Lab 框架提供 GPU 加速、基于物理的仿真框架，让开发者能够大规模用强化学习训练和评估机器人策略。",
+        "en": "The collaboration gives ARPA-H’s teams access to NVIDIA Isaac for Healthcare, a set of tools to train and test robots before physical trials. The Newton physics engine and NVIDIA Isaac Lab framework provides GPU-accelerated, physics-based simulation frameworks that let developers train and evaluate robotic policies with reinforcement learning at scale."
+      },
+      {
+        "t": "h",
+        "zh": "设计更好的药物",
+        "en": "Designing Better Medicines"
+      },
+      {
+        "t": "p",
+        "zh": "开放模型正在帮助科学家为面临严重疾病的患者设计潜在的新疗法。",
+        "en": "Open models are helping scientists design potential new treatments for patients facing severe disease."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA CodonFM 是通过 NVIDIA BioNeMo 提供的一个新开放模型，帮助改进告诉细胞生产赋予其靶向能力的蛋白质的遗传指令。",
+        "en": "NVIDIA CodonFM, a new open model available through NVIDIA BioNeMo, helps improve the genetic instructions that tell cells to produce the protein that gives them their targeting ability."
+      },
+      {
+        "t": "p",
+        "zh": "在使用 CodonFM 的早期测试中，经过改造的免疫细胞制造了更多靶向蛋白，并杀死了它们被设计要攻击的细胞。",
+        "en": "In early tests using CodonFM, modified immune cells made more of the targeting protein and killed the cells they were designed to attack."
+      },
+      {
+        "t": "p",
+        "zh": "Therna Biosciences 正在使用 CodonFM——以及开放人工智能模型家族 NVIDIA Nemotron——为没有治疗选择的患者设计个性化 RNA 药物。其人工智能智能体平台已为患有一种罕见神经系统疾病和一种罕见肺部疾病的患者识别出有前景的候选疗法。",
+        "en": "Therna Biosciences is using CodonFM — along with NVIDIA Nemotron, a family of open AI models — to design individualized RNA medicines for patients without treatment options. Its AI agent platform has identified promising treatment candidates for patients with a rare neurological disorder and a rare lung condition."
+      },
+      {
+        "t": "p",
+        "zh": "Ansa Biotechnologies 为治疗设计、农业和疫苗提供先进的 DNA 合成技术。通过与 NVIDIA 的合作，Ansa 合成了由 CodonFM 设计的具有挑战性的序列，这使团队得以验证，由人工智能主导的设计可以产生比其天然对应物多 2-4 倍的蛋白质。",
+        "en": "Ansa Biotechnologies provides advanced technologies for DNA synthesis for therapeutic design, agriculture and vaccines. Through a collaboration with NVIDIA, Ansa synthesized challenging sequences designed by CodonFM which enabled the team to validate that AI-led designs can produce 2-4x as much protein as their natural counterparts."
+      },
+      {
+        "t": "h",
+        "zh": "人工智能智能体帮助研究人员追踪疾病成因",
+        "en": "AI Agents Help Researchers Trace the Causes of Disease"
+      },
+      {
+        "t": "p",
+        "zh": "研究人员正在开发人工智能智能体，以调查有关疾病的问题并指导实验室实验。",
+        "en": "Researchers are developing AI agents to investigate questions about disease and direct lab experiments."
+      },
+      {
+        "t": "p",
+        "zh": "Verily Health 今天宣布，它正在使用 NVIDIA Agent Toolkit 开发 AI Research Assistant，帮助科学家调查疾病成因，并发现可能推进个性化护理的洞察。该助手是 Verily 的受治理健康智能平台 Verily Pre 的一部分，为生物医学研究提供 Trusted Agentic Environment。",
+        "en": "Verily Health today announced it is developing the AI Research Assistant with NVIDIA Agent Toolkit to help scientists investigate the causes of disease and uncover insights that could advance personalized care. The assistant is part of Verily Pre, Verily’s Governed Health Intelligence Platform, providing a Trusted Agentic Environment for biomedical research."
+      },
+      {
+        "t": "p",
+        "zh": "借助该工具包，智能体可以帮助调查研究人员关于疾病风险的问题，识别值得研究的基因变化，并收集支持性科学证据。研究人员随后可以审阅这些发现并选择下一步研究。",
+        "en": "With the toolkit, agents can help investigate a researcher’s questions about disease risk, identify genetic changes worth studying and gather supporting scientific evidence. Researchers can then review the findings and choose the next study."
+      },
+      {
+        "t": "p",
+        "zh": "治理机制内置于 Verily Pre 并随数据一起传递，因此智能体只能做运行它的研究人员被授权它去做的事情，其全部工作都可审阅。OpenShell 安全运行时将增加一层保护，让智能体受控地访问开展研究任务所需的工具和数据。",
+        "en": "Governance is built into Verily Pre and travels with the data, so an agent can only do what the researcher running it is authorized it to do, with all of its work reviewable. The OpenShell secure runtime will add a layer of protection, giving agents controlled access to the tools and data they need to conduct research tasks."
+      },
+      {
+        "t": "h",
+        "zh": "把科学问题与实验室仪器连接起来",
+        "en": "Connecting Scientific Questions With Laboratory Instruments"
+      },
+      {
+        "t": "p",
+        "zh": "从科学问题走到实验，意味着把研究计划翻译成实验室仪器的指令。Danaher、Medra 和 Tecan 正在使用 Nemotron 和 OpenShell，把研究计划变成实验室仪器的指令。",
+        "en": "Moving from a scientific question to an experiment means translating research plans into instructions for laboratory instruments. Danaher, Medra and Tecan are using Nemotron and OpenShell to turn research plans into instructions for lab instruments."
+      },
+      {
+        "t": "p",
+        "zh": "Danaher 正在开发一项工作流，其中 Anthropic 的 Claude 智能体指挥一台 Leica Microsystems 显微镜，使用其成像能力，审阅所得图像并选择下一步检查的内容。Anthropic 的 Model Hardware Standard（MHS）目前处于研究预览阶段，是一套供人工智能智能体安全操作科学仪器和工业设备等物理装置的共享规范。科学家可以用自然语言描述实验，智能体可以在互联仪器之间编排步骤。",
+        "en": "Danaher is developing a workflow in which Anthropic’s Claude agent directs a Leica Microsystems microscope, uses its imaging capabilities, reviews the resulting images and selects what to examine next. Anthropic’s Model Hardware Standard (MHS), now in research preview, is a shared specification for AI agents to safely operate physical devices such as scientific instruments and industrial equipment. Scientists can describe an experiment in natural language, and agents can sequence the steps across connected instruments."
+      },
+      {
+        "t": "p",
+        "zh": "将 MHS 与 OpenShell 结合使用，实验室可以在隔离沙箱中部署智能体，设置并执行对研究数据和工具的访问权限，并保留智能体活动的可审计记录。",
+        "en": "Using MHS with OpenShell, laboratories can deploy agents in isolated sandboxes, set and enforce permissions for access to research data and tools, and keep an auditable record of agent activity."
+      },
+      {
+        "t": "p",
+        "zh": "Medra 的 AI Experimentalist 智能体会解读其自身的实验数据，思考实验失败的原因并选择下一步尝试，在美国最大的 24/7 自主实验室 MedraLab 001 中用物理人工智能执行每一次运行。在早期结果中，该智能体在一次失败的 PCR 运行后调整了条件——PCR 是一种复制 DNA 以便科学家研究基因的技术——并在一次迭代中把成功率从 34% 提高到 78%。该智能体还指挥了三次连续的、使用 CRISPR 的自动化细菌基因编辑实验，每一次都超过了预先设定的编辑性能指标。",
+        "en": "Medra’s AI Experimentalist agent interprets its own experimental data, considers why an experiment failed and chooses what to try next, executing each run with Physical AI in MedraLab 001, the largest 24/7 autonomous lab in the United States. In early results, the agent adjusted conditions after a failed PCR run — a technique that copies DNA so scientists can study genes — and raised the success rate from 34% to 78% in one iteration. The agent also directed three consecutive runs of an automated bacterial gene-editing experiment using CRISPR, each exceeding a predefined measure of editing performance."
+      },
+      {
+        "t": "p",
+        "zh": "Tecan 已展示人工智能智能体指挥其 Fluent 实验室自动化平台。该团队还使用 OpenShell 通过网络跟踪和控制智能体活动。",
+        "en": "Tecan has demonstrated AI agents directing its Fluent laboratory automation platform. The team also used OpenShell to track and control agentic activities over the network."
+      },
+      {
+        "t": "h",
+        "zh": "迈向全天候机器人研究",
+        "en": "Building Toward Round-the-Clock Robotic Research"
+      },
+      {
+        "t": "p",
+        "zh": "机器人实验室正在追求更高效的测试，这意味着更快的结果和更多的迭代。",
+        "en": "Robotics labs are pursuing more efficient testing, which means faster results and more iteration."
+      },
+      {
+        "t": "p",
+        "zh": "Xaira 正在开发在实验室仪器之间移动样本的机器人，以支持药物发现。利用摄像头图像，一个经过微调的 NVIDIA Cosmos 开放世界模型帮助机器人在继续操作之前检查样本板是否已被拿起，或仪器抽屉是否已打开。这些检查旨在发现操作错误，并支持可靠的全天候实验。",
+        "en": "Xaira is developing robots that move samples between lab instruments to support drug discovery. Using camera images, a fine-tuned NVIDIA Cosmos open world model helps the robots check whether a sample plate has been picked up or an instrument drawer has opened before proceeding. These checks are designed to catch handling errors and support reliable, round-the-clock experimentation."
+      },
+      {
+        "t": "p",
+        "zh": "Lila Sciences 正在通过其科学智能体 Iris，把科学人工智能与机器人实验室连接起来。Iris 将实验规划与自动化设备联系起来，并利用结果指导下一步研究。NVIDIA Cosmos 和 Isaac 技术支持机器人感知和操作，而仿真则帮助在实体部署之前开发和测试机器人系统。",
+        "en": "Lila Sciences is connecting scientific AI with robotic labs through Iris, its scientific agent, which links experimental planning with automated equipment and uses results to guide further research. NVIDIA Cosmos and Isaac technologies support robotic perception and handling, while simulation helps develop and test robotic systems before physical deployment."
+      },
+      {
+        "t": "p",
+        "zh": "直播 NVIDIA GTC 华盛顿特区由 NVIDIA 领导人带来的焦点专场，并探索更多会议。",
+        "en": "Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions."
+      }
+    ]
+  }
+}

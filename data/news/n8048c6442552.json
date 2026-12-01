@@ -1,0 +1,260 @@
+{
+  "id": "n8048c6442552",
+  "category": "芯片与算力",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达安全平台通过认证，机器人走进工厂与农田",
+  "original_title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+  "summary": "英伟达称 Halos 是面向实体人工智能的全栈安全平台，IGX Thor 芯片已获德国莱茵 TÜV 的 IEC 61508 认证。Agility 的 Digit 机器人已在工厂搬运，Carbon Robotics 称每分钟可用激光清除 1 万株杂草。",
+  "facts": [
+    {
+      "text": "英伟达介绍 Halos 平台，把工业级边缘计算平台 IGX Thor 与安全软件和面向第三方认证的系统检查结合在一起。IGX Thor 系统级芯片已获德国莱茵 TÜV 的 IEC 61508 符合性认证。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    },
+    {
+      "text": "Agility 用 Isaac Lab 和 Isaac Sim 训练 Digit 人形机器人，已在南卡罗来纳州舍弗勒工厂和佐治亚州 GXO 的 SPANX 设施用于物料搬运，GXO 称已搬运超过 10 万个料箱。LG 电子在田纳西洗衣机工厂部署了基于 Isaac GR00T 开源模型的人形机器人 CLOiD。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    },
+    {
+      "text": "Carbon Robotics 用英伟达 GPU 识别并用激光清除杂草，官方称每分钟可达 1 万株，除草成本最多可降 80%。Burro 则结合 Isaac Sim 和已在 17 个国家部署的 800 多台自主机器人数据，改进农场和工业场地的拖运与植被管理。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据英伟达称，Halos 是目前唯一面向实体人工智能的全栈安全平台，可帮助开发者构建、验证并安全部署机器人。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "is_primary": true,
+      "published_at": "2026-12-01T18:00:08+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T18:00:08+08:00",
+  "updated_at": "2026-12-01T18:00:08+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达安全平台通过认证，机器人走进工厂与农田",
+  "lead_zh": "英伟达介绍面向实体人工智能的全栈安全平台 Halos，其中 IGX Thor 芯片已获德国莱茵 TÜV 的 IEC 61508 符合性认证，并列举了工厂、仓储和农业中的落地案例。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达介绍面向实体人工智能的安全平台 Halos，把工业级边缘计算平台 IGX Thor 与安全软件和面向第三方认证的系统检查结合在一起。IGX Thor 系统级芯片已获德国莱茵 TÜV 的 IEC 61508 符合性认证。公司同时列举了在工业自动化、建筑、农业和医疗领域与合作伙伴的进展。",
+        "Agility 用 Isaac Lab 和 Isaac Sim 训练 Digit 人形机器人，已在南卡罗来纳州舍弗勒工厂和佐治亚州 GXO 的 SPANX 设施用于物料搬运，GXO 称已搬运超过 **10** 万个料箱，并计划把 Halos 和 IGX Thor 纳入 Digit 5 的人体检测安全系统。波士顿动力已把 Halos 集成到仓库机器人中；LG 电子在田纳西洗衣机工厂部署了基于 Isaac GR00T 开源模型的人形机器人 CLOiD，用于搬运和装配零件。",
+        "Carbon Robotics 用英伟达 GPU 识别并用激光清除杂草，官方称每分钟可达 **1** 万株，除草成本最多可降 **80%**。Burro 结合 Isaac Sim 和已在 **17** 个国家部署的 **800** 多台自主机器人数据，改进农场、苗圃和工业场地的拖运与植被管理。卡特彼勒则采用 Jetson Thor 做操作辅助和设备自主，并用 Omniverse 库在改建前模拟工厂布局。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据英伟达称，Halos 是目前唯一面向实体人工智能的全栈安全平台，可帮助开发者构建、验证并安全部署机器人。公司还表示，层层内置的安全设计正帮助这些机器承担繁重和危险的工作。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/11359f726975c311b660d910a0c38f6eece3ff8c.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Deepu Talla",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "title_zh": "从工厂车间到农田，机器人借助 NVIDIA 技术承担重活",
+    "dek_en": "NVIDIA’s open robotics platform helps partners expand capacity across agriculture, manufacturing, logistics, construction and healthcare.",
+    "dek_zh": "NVIDIA 的开放机器人平台帮助合作伙伴在农业、制造、物流、建筑和医疗领域扩大能力。",
+    "word_count_zh": 1596,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "机器人正在扩展美国工人能够完成的工作，物理人工智能的进步——以及设计到每一层中的安全重点——帮助这些机器承担高强度工作并卸下危险任务。",
+        "en": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks."
+      },
+      {
+        "t": "p",
+        "zh": "对于构建机器人的开发者而言，NVIDIA Halos 是唯一面向物理人工智能的全栈安全平台，它把 NVIDIA IGX Thor 工业级边缘人工智能平台与安全软件以及用于第三方认证的系统检查结合起来，帮助开发者构建、验证并安全部署机器人。",
+        "en": "For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor industrial-grade edge AI platform with safety software and system inspection for third-party certification to help developers build, validate and safely deploy robots."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA IGX Thor 片上系统已获得 TÜV Rheinland 的 IEC 61508 符合性认证，为机器人公司和开发者提供一个经过验证的平台，让他们能更有信心地构建和扩展机器人解决方案。",
+        "en": "The NVIDIA IGX Thor system-on-a-chip has been certified for IEC 61508 conformity by TÜV Rheinland, giving robotics companies and developers a verified platform to build and scale their robotics solutions with greater confidence."
+      },
+      {
+        "t": "p",
+        "zh": "在工业自动化、建筑、农业和医疗领域，NVIDIA 正在与行业领袖合作，通过其开放机器人平台进一步推动物理人工智能的安全与发展。",
+        "en": "Across industrial automation, construction, agriculture and healthcare, NVIDIA is working with industry leaders to further physical AI safety and development through its open robotics platform."
+      },
+      {
+        "t": "h",
+        "zh": "在工厂、仓库和教育中实现工业自动化",
+        "en": "Enabling Industrial Automation in Factories, Warehouses and Education"
+      },
+      {
+        "t": "p",
+        "zh": "Agility 使用 NVIDIA Isaac Lab 和 Isaac Sim 技术，在仿真中训练和验证 Digit 人形机器人的行为，以支持现实世界部署，包括在 Schaeffler 南卡罗来纳工厂和 GXO 位于佐治亚州的 SPANX 设施进行物料搬运，GXO 报告称已搬运超过 100,000 个料箱。Agility 还在把 Halos 和 IGX Thor 集成到 Digit 5 的人体检测安全系统中，以扩大在制造和物流中的部署。",
+        "en": "Agility uses NVIDIA Isaac Lab and Isaac Sim technologies to train and validate the Digit humanoid robot’s behaviors in simulation, supporting real-world deployment, including for material handling at Schaeffler’s South Carolina plant and GXO’s SPANX facility in Georgia, where GXO reports more than 100,000 totes moved. Agility is also integrating Halos and IGX Thor into Digit 5’s human-detection safety system to scale deployments in manufacturing and logistics."
+      },
+      {
+        "t": "p",
+        "zh": "Boston Dynamics 已将 Halos 集成到其机器人中，以在仓库作业中与工人和其他自主机器协同工作。",
+        "en": "Boston Dynamics has integrated Halos into its robots to support warehouse operations alongside workers and other autonomous machines."
+      },
+      {
+        "t": "p",
+        "zh": "Figure 使用 NVIDIA 加速计算，让通用人形机器人成为现实。Figure 已在美国的企业客户中进行实际部署，并正在推进面向家庭的机器人技术。",
+        "en": "Figure uses NVIDIA accelerated computing to bring general-purpose humanoids to life. Figure has active deployments across enterprise customers in the U.S. and is advancing robotics for the home."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/c7a64c5dab4c03ad5de07e145fec184d038106c4.jpg",
+        "origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-1-960x540.jpg",
+        "caption_zh": "图片由 Figure 提供。",
+        "source": "NVIDIA Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "p",
+        "zh": "GrayMatter Robotics 已将 Isaac Sim、Isaac Lab 和 Newton 集成到其 Factory SuperIntelligence 平台中，为美国制造业带来自适应自动化，从 Performance Composites 的表面精加工，到为 HII 的 High-Yield Production Robotics 计划加速美国造船的喷砂、打磨和涂层。",
+        "en": "GrayMatter Robotics has integrated Isaac Sim, Isaac Lab and Newton into its Factory SuperIntelligence platform to bring adaptive automation to U.S. manufacturing, from surface finishing at Performance Composites to sandblasting, grinding and coating that speed up American shipbuilding for HII’s High-Yield Production Robotics program."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/e256c35ef660908ed4f10897fe27a4ac8ff2a4e6.jpg",
+        "origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-graymatter-960x542.jpg",
+        "caption_zh": "图片由 GrayMatter Robotics 提供。",
+        "source": "NVIDIA Blog",
+        "w": 750,
+        "h": 423
+      },
+      {
+        "t": "p",
+        "zh": "LG Electronics 在其田纳西洗衣机工厂部署了基于 NVIDIA Isaac GR00T 开放模型构建的人形机器人 CLOiD，用于搬运和组装零件。",
+        "en": "LG Electronics deployed its humanoid CLOiD, built on the NVIDIA Isaac GR00T open model, for handling and assembling parts at its Tennessee washing-machine factory."
+      },
+      {
+        "t": "p",
+        "zh": "Skild AI 使用 Isaac Lab 和 Cosmos 开放世界模型，训练一个旨在为工业机械臂、四足机器人和人形机器人等提供动力的单一机器人大脑。该公司将 Isaac Lab 与 Newton 结合使用，训练机器人完成 GPU 机架组装等要求很高的精密任务。",
+        "en": "Skild AI uses Isaac Lab and Cosmos open world models to train a single robot brain designed to power everything from industrial arms to quadrupeds and humanoids. Using Isaac Lab with Newton, the company trains robots for demanding precision tasks such as GPU rack assembly."
+      },
+      {
+        "t": "p",
+        "zh": "Windmill AI 正在用 NVIDIA Alpamayo 2 Edge 开放模型推进非结构化现实环境中的机器人技术，帮助四足机器人在建筑工地、数据中心、公用设施等复杂场所中导航。",
+        "en": "Windmill AI is advancing robotics in unstructured, real-world environments with the NVIDIA Alpamayo 2 Edge open model, helping quadrupeds navigate complex sites across construction, data centers, utilities and more."
+      },
+      {
+        "t": "p",
+        "zh": "SafeWorld 正在使用 NVIDIA Isaac Sim 和 Isaac Lab 扩大机器人测试和公开基准评估，同时将其安全护具与 OpenShell 集成，以在仿真中评估风险并控制人工智能智能体的文件和网络访问。",
+        "en": "SafeWorld is using NVIDIA Isaac Sim and Isaac Lab to scale robotics testing and public benchmarking, while integrating its safety harness with OpenShell to evaluate risks in simulation and control AI agents’ file and network access."
+      },
+      {
+        "t": "h",
+        "zh": "让机器人在农场工作",
+        "en": "Bringing Robotics to Work on Farms"
+      },
+      {
+        "t": "p",
+        "zh": "Carbon Robotics 使用 NVIDIA GPU 每分钟识别并用激光瞄准 10,000 株杂草，且不使用除草剂，并报告杂草控制成本最多可降低 80%。",
+        "en": "Carbon Robotics uses NVIDIA GPUs to identify and laser-target 10,000 weeds per minute without herbicides, reporting weed-control cost reductions of up to 80%."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/f8bb9b597e510b3010653161a4a448ded7b0554c.jpg",
+        "origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-carbon-960x536.jpg",
+        "caption_zh": "图片由 Carbon Robotics 提供。",
+        "source": "NVIDIA Blog",
+        "w": 750,
+        "h": 419
+      },
+      {
+        "t": "p",
+        "zh": "Aigen 使用 NVIDIA Jetson Orin NX 模块为其完全太阳能供电的 Element 机器人提供动力，用于杂草控制和作物洞察，帮助种植者减少化学品使用；而其 Alchemy 世界模型将 Aigen 的工具和田间数据与 NVIDIA Cosmos 结合起来，为开放田间环境生成训练数据。",
+        "en": "Aigen uses the NVIDIA Jetson Orin NX module to power its entirely solar-powered Element robots for weed control and crop insights that help growers reduce chemical use, while its Alchemy world model combines Aigen’s tools and field data with NVIDIA Cosmos to generate training data for open-field environments."
+      },
+      {
+        "t": "p",
+        "zh": "Bonsai Robotics 在仿真应用 Bonsai World 中使用 NVIDIA Cosmos 和加速计算，让自主农业设备在田间部署前适应不熟悉的地形和作业条件，并用边缘案例数据改进作业。",
+        "en": "Bonsai Robotics uses NVIDIA Cosmos and accelerated computing in Bonsai World, a simulation application, to prepare autonomous agricultural equipment for unfamiliar terrain and operating conditions before field deployment, improving operations with edge case data."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/5a5120ce8b64b30269788b5b3b6ef8a48bb580d1.jpg",
+        "origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/gtc-dc-robotics-bonsai-960x536.jpg",
+        "caption_zh": "图片由 Bonsai Robotics 提供。",
+        "source": "NVIDIA Blog",
+        "w": 750,
+        "h": 419
+      },
+      {
+        "t": "p",
+        "zh": "Burro 将 NVIDIA Isaac Sim 与来自部署在 17 个国家的 800 多台自主机器人的真实世界数据结合使用，以测试和改进其在农场、苗圃和工业场地进行拖运、运输和植被管理的自主能力。",
+        "en": "Burro uses NVIDIA Isaac Sim in conjunction with real-world data from more than 800 autonomous robots deployed across 17 countries to test and refine its autonomy for towing, transport and vegetation management across farms, nurseries and industrial sites."
+      },
+      {
+        "t": "h",
+        "zh": "在工地上协助施工人员",
+        "en": "Assisting Construction Crews on Jobsites"
+      },
+      {
+        "t": "p",
+        "zh": "Caterpillar 正在采用 NVIDIA Jetson Thor 用于操作员辅助和建筑设备自主化，并利用 NVIDIA Alpamayo 2 Edge 及其对客户、机器和工地的深入了解，在其建筑设备车队中开发自主任务。该公司还使用 NVIDIA Omniverse 库，在对实体环境做出改变之前仿真并优化工厂布局和物料流。",
+        "en": "Caterpillar is adopting NVIDIA Jetson Thor for operator assistance and construction-equipment autonomy and leveraging NVIDIA Alpamayo 2 Edge with its deep knowledge of customers, machines and jobsites to develop autonomous tasks across its fleet of construction equipment. The company also uses NVIDIA Omniverse libraries to simulate and optimize factory layouts and material flow before making changes in the physical environment."
+      },
+      {
+        "t": "p",
+        "zh": "Bedrock Robotics 使用 NVIDIA Jetson 平台在边缘运行机器学习模型，并在恶劣的施工环境中实现重型设备自动化。该公司报告称，已在实际商业工地上实现行业首次完全自主挖掘机部署，包括在内华达州和得克萨斯州为 Sundt Construction 和 Zachry Construction Corporation 等客户进行的部署。",
+        "en": "Bedrock Robotics uses the NVIDIA Jetson platform to run machine-learning models at the edge and automate heavy equipment in harsh construction environments. The company reports industry-first fully autonomous excavator deployments on live commercial jobsites, including in Nevada and Texas for customers like Sundt Construction and Zachry Construction Corporation."
+      },
+      {
+        "t": "h",
+        "zh": "从实验室到手术室支持医疗团队",
+        "en": "Supporting Healthcare Teams From Labs to Operating Rooms"
+      },
+      {
+        "t": "p",
+        "zh": "Rovex 使用 NVIDIA Jetson AGX Orin 为附着在医院担架上的机器人提供动力，减轻患者转运团队的体力负担。它使用 NVIDIA Isaac Sim 生成合成数据并测试医院场景，帮助加快调试、适应不同的布局和工作流，并在部署前改进性能。",
+        "en": "Rovex uses NVIDIA Jetson AGX Orin to power robots that attach to hospital stretchers, reducing the physical demands on patient transport teams. It uses NVIDIA Isaac Sim to generate synthetic data and test hospital scenarios, helping accelerate commissioning, adapt to different layouts and workflows, and improve performance before deployment."
+      },
+      {
+        "t": "p",
+        "zh": "XRlabs 使用用于实时传感器处理的平台 NVIDIA Holoscan 以及 NVIDIA IGX Thor，在医院现有手术设备上结合内镜视频、导航和成像，并实现免提内镜控制。它在 Lenox Hill Hospital 的颅脑神经外科首次人体应用中，展示了器械跟踪、外视镜移动和患者解剖叠加。",
+        "en": "XRlabs uses NVIDIA Holoscan, a platform for real-time sensor processing, and NVIDIA IGX Thor to combine scope video, navigation and imaging on hospitals’ existing surgical equipment, with hands-free scope control. Its first-in-human use in cranial neurosurgery at Lenox Hill Hospital demonstrated instrument tracking, exoscope movement and patient-anatomy overlays."
+      },
+      {
+        "t": "p",
+        "zh": "开始在 NVIDIA 的开放机器人平台和 Halos 安全平台上构建。",
+        "en": "Get started building on NVIDIA’s open robotics platform and Halos safety platform."
+      },
+      {
+        "t": "p",
+        "zh": "直播 NVIDIA GTC 华盛顿特区由 NVIDIA 领导人带来的焦点专场，并探索更多会议。",
+        "en": "Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions."
+      }
+    ]
+  }
+}

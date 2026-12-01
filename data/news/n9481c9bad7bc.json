@@ -1,0 +1,72 @@
+{
+  "id": "n9481c9bad7bc",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "IBM 研究发现只改智能体外壳，多跳任务成功率明显提高",
+  "original_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "summary": "IBM 研究用 GPT-OSS-120B 测试开源智能体 CUGA，不改模型、只改进工具选择和多步任务配置。结果显示，它在 VAKRA 全部四项能力上超过同模型的 LangGraph ReAct，多跳任务成功率从 19% 升至 52.8%。",
+  "facts": [
+    {
+      "text": "IBM 研究在 VAKRA 基准上测试开源智能体 CUGA，使用模型 GPT-OSS-120B，但不改模型，而是改进智能体外壳：如何选择工具、执行多步任务以及给出最终答案。这些改进是可复用的配置选项，而非针对该基准的临时修补。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    },
+    {
+      "text": "改进后的 CUGA 在 VAKRA 的全部四项能力上超过使用同一模型的 LangGraph ReAct 智能体；在多跳任务上，成功率从 19% 提高到 52.8%。相关改进已开源，针对 VAKRA 的集成放在单独适配器中。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据 IBM 研究称，前沿模型对薄弱外壳更宽容，而约 1000 亿参数量级的开源权重模型往往做不到；企业常因成本、隐私或本地部署必须使用开源权重模型，因此他们想测量在模型不变时，外壳能弥补多大差距。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "is_primary": true,
+      "published_at": "2026-12-01T23:50:26+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T23:50:26+08:00",
+  "updated_at": "2026-12-01T23:50:26+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "IBM 研究发现只改智能体外壳，多跳任务成功率明显提高",
+  "lead_zh": "IBM 研究在不更换模型的前提下改进开源智能体 CUGA 的工具调用和多步执行配置，使其在 VAKRA 基准的全部四项能力上超过使用同一模型的 LangGraph ReAct 智能体。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IBM 研究在 Hugging Face 博客介绍，团队在 VAKRA 基准上测试开源智能体 CUGA，使用的模型是 GPT-OSS-120B。他们没有改模型，而是改进智能体外壳，也就是它如何选择工具、执行多步任务以及给出最终答案。文章强调，这些改进是可复用的配置选项，而不是只对该基准有效的临时修补，相关改动已开源，针对 VAKRA 的集成则放在单独适配器中。",
+        "VAKRA 从四项能力给企业智能体打分：商业智能接口、工具选择、多跳任务，以及在政策约束下跨多个来源的多跳任务。为公平比较，团队用同一模型上的 LangGraph ReAct 智能体作为参照。结果显示，改进后的 CUGA 在全部四项能力上超过这一参照；在多跳任务上，成功率从 **19%** 提高到 **52.8%**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么说",
+      "paras": [
+        "据 IBM 研究称，智能体等于模型加外壳：外壳决定模型看到什么、如何调用工具、以及怎样给出最终答案。他们写到，前沿模型对薄弱外壳更宽容，而约 **1000** 亿参数量级的开源权重模型往往做不到；许多企业又因成本、隐私或本地部署必须使用开源权重模型。因此他们想弄清：在模型保持不变时，外壳能弥补多大差距。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/cbd2a57ab73ac0ff228c811206974485957682b3.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

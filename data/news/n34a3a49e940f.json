@@ -1,0 +1,72 @@
+{
+  "id": "n34a3a49e940f",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌将允许关闭 AI 训练，同时保留搜索历史",
+  "original_title": "Google will allow you to opt out of AI training without losing your search history",
+  "summary": "谷歌将推出更细的数据控制：用户可保留“搜索服务历史”以使用自动补全和查看过往搜索，同时选择不让搜索、地图和购物等服务中的未来活动用于训练生成式人工智能模型，预计未来几个月在相应页面生效。",
+  "facts": [
+    {
+      "text": "谷歌正在推出一项新设置，允许用户阻止其人工智能模型用自己的活动做训练，而不必关闭搜索历史。这是对本年初一项政策的调整：当时要阻止在搜索、地图、购物、航班、新闻、酒店和翻译等服务上的训练，必须关掉“搜索服务历史”。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    },
+    {
+      "text": "谷歌解释，新设置提供更细的数据控制，用户可以保留搜索服务历史，同时选择不让搜索、地图和购物等服务中的未来活动用于训练生成式人工智能模型。该设置将在未来几个月于搜索服务历史页面上开放调整。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，新设置让用户在保留搜索服务历史的同时，选择退出把搜索服务中的未来活动用于训练生成式人工智能模型。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "is_primary": false,
+      "published_at": "2026-12-02T06:15:33+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T06:15:33+08:00",
+  "updated_at": "2026-12-02T06:16:34+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌将允许关闭 AI 训练，同时保留搜索历史",
+  "lead_zh": "谷歌即将上线新设置，用户可以阻止其生成式人工智能模型用搜索服务中的未来活动做训练，而不必关闭搜索服务历史，从而仍可使用自动补全并查看过往搜索。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "据 The Verge 报道，并援引 TechCrunch 稍早的消息，谷歌正在推出一项新设置，允许用户阻止其人工智能模型用自己的活动做训练，而不必关闭搜索历史。这是对本年初一项政策的调整：当时要阻止在搜索、地图、购物、航班、新闻、酒店和翻译等服务上用于训练，必须关掉“搜索服务历史”选项。",
+        "除了训练用途外，“搜索服务历史”还决定谷歌能否用这些活动为应用做个性化。新设置生效后，用户可以保留自动补全，并查看过往搜索，而不让这些活动用于训练模型。该设置将在未来几个月于谷歌的搜索服务历史页面上开放调整。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌解释，新设置将提供更细的数据控制。公司称，用户可以保留搜索服务历史，同时选择不让搜索、地图和购物等搜索服务中的未来活动用于训练生成式人工智能模型。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/a94b7d4feb88b3ed2607652f0d5058b447901579.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

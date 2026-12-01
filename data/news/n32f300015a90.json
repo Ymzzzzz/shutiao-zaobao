@@ -1,0 +1,252 @@
+{
+  "id": "n32f300015a90",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "DeepMind 发布开源模型 CellGemma，预测细胞对药物的反应",
+  "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "summary": "谷歌 DeepMind 发布基于 Gemma 4 E4B 的开源模型 CellGemma，在超过 5.64 亿个细胞状态上训练，可虚拟筛查药物和基因靶点，并与学术伙伴在实验室验证了提高肿瘤对 CAR T 敏感性的候选药物。",
+  "facts": [
+    {
+      "text": "CellGemma 是谷歌 DeepMind 新一代开源基础模型，基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行大规模虚拟筛查，训练数据超过 5.64 亿个细胞状态。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "text": "该模型覆盖四类干预：小分子药物、免疫信号蛋白（细胞因子）、CRISPR 基因扰动，以及来自患者肿瘤数据的真实治疗。官方称其体积约为去年 270 亿参数模型的六分之一，比简单统计平均值多捕获近 50% 的真实生物信号。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "text": "与学术伙伴合作后，研究团队用它寻找能提高抗原偏低肿瘤细胞对 CAR T 敏感性的药物，并在甲状腺癌细胞系中验证：多种优先药物提高了 GPNMB 蛋白表达，用药后再与靶向 GPNMB 的人类 CAR T 细胞共培养，肿瘤细胞被清除。模型以 Apache 2.0 许可发布。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌 DeepMind 称，CellGemma 的小体积使全球生物学研究者可以快速、私密且低成本地在本地做大规模虚拟筛查，而不必依赖昂贵的云端计算集群。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "is_primary": true,
+      "published_at": "2026-12-02T01:01:46+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T01:01:46+08:00",
+  "updated_at": "2026-12-02T01:01:46+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "DeepMind 发布开源模型 CellGemma，预测细胞对药物的反应",
+  "lead_zh": "谷歌 DeepMind 发布开源模型 CellGemma，可在单张工作站 GPU 上预测人体细胞对候选疗法的反应，并已在实验室验证其对 CAR T 疗法的辅助作用。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌 DeepMind 发布开源基础模型 CellGemma，用于预测人体细胞对候选疗法的反应，帮助研究者虚拟筛查数千种药物和基因靶点。该模型基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行；训练数据超过 **5.64** 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动和患者肿瘤数据中的真实治疗四类干预。",
+        "官方称，它的体积约为去年 **270** 亿参数模型的六分之一，比简单统计平均值多捕获近 **50%** 的真实生物信号。模型为近 **2** 万个人类基因设置了独立词元，把细胞写成由活跃基因组成的“细胞句子”，并只输出相对平均反应上调或下调的基因。",
+        "与学术伙伴合作后，团队把它用于提高抗原偏低肿瘤细胞对 CAR T 的敏感性。CAR T 需识别癌细胞表面的特定抗原，抗原不足时效果会受影响。研究聚焦抗原 GPNMB：在甲状腺癌细胞系中，多种模型优先的药物提高了 GPNMB 蛋白表达；先用药再与靶向 GPNMB 的人类 CAR T 细胞共培养，肿瘤细胞被清除。该模型以 Apache 2.0 许可发布。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌 DeepMind 称，CellGemma 体积较小，使全球生物学研究者可以快速、私密且低成本地在本地完成大规模虚拟筛查，而不必依赖昂贵的云端计算集群。公司还表示，希望把工具直接交到科研和制药计算生物学团队手中，用于发现应对耐药的候选组合，并优先选择最值得拿到实验台验证的靶点。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    }
+  ],
+  "image_url": "img/207a871dde3b0b52110344572cad39eae4fe7feb.jpg",
+  "image_source": "Google DeepMind Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+  "fulltext_status": "ok",
+  "read_minutes": 5,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Shekoofeh Azizi",
+    "author_title_zh": "高级研究科学家兼研究负责人，Google DeepMind",
+    "published_at": "2026-12-01",
+    "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "title_zh": "CellGemma：预测细胞反应以帮助加速癌症研究",
+    "dek_en": "Our new open model predicts how human cells respond to candidate treatments. In collaboration with our academic partners, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy — a finding verified in the lab.",
+    "dek_zh": "我们新的开放模型可预测人类细胞对候选治疗的反应。在与学术合作伙伴的协作中，它帮助研究人员找出了使此前耐药的肿瘤细胞对 CAR T 免疫疗法变得敏感的药物——这一发现已在实验室得到验证。",
+    "word_count_zh": 1878,
+    "read_minutes": 5,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "今天，我们推出 CellGemma，这是 Google DeepMind 用于预测细胞对候选治疗反应的下一代开放基础模型。通过模拟人类细胞对药物的反应，CellGemma 帮助研究人员虚拟筛选数千种药物和基因靶点，并优先选择最有前景的治疗策略。",
+        "en": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies."
+      },
+      {
+        "t": "p",
+        "zh": "在与学术合作伙伴的协作中，我们已在实验室对 CellGemma 的预测进行了验证。这项工作找出了使此前耐药的肿瘤细胞对人类 CAR T 免疫疗法变得敏感的候选药物。",
+        "en": "In collaboration with our academic partners, we’ve already put CellGemma's predictions to the test in the lab. This work identified candidate drugs that sensitize previously resistant tumor cells to human CAR T immunotherapy."
+      },
+      {
+        "t": "h",
+        "zh": "挑战：预测细胞如何适应",
+        "en": "The challenge: Predicting how cells adapt"
+      },
+      {
+        "t": "p",
+        "zh": "一种药物在细胞内很少只做一件事。击中单一靶点可能在许多相互关联的通路中引发连锁反应，而且反应还取决于情境，例如具体的细胞类型。",
+        "en": "A drug rarely does just one thing inside a cell. Hitting a single target can set off a chain reaction across many connected pathways, and the response also depends on context, such as the specific cell type."
+      },
+      {
+        "t": "p",
+        "zh": "由于这种复杂性，往往没有可靠的方法来选择该尝试哪些药物，或该优先考虑哪些基因靶点。研究人员常常只能依靠直觉，在实验台上直接测试作用于他们已经很熟悉的基因的药物。这种实体试错过程缓慢且昂贵，意味着只有极小一部分可能的治疗策略会真正得到测试。",
+        "en": "Because of this complexity, there is often no reliable way to choose which drugs to try or which gene targets to prioritize. Researchers frequently have to rely on intuition, testing directly at the lab bench drugs that act on a gene they already know well. This physical trial-and-error process is slow and expensive, meaning only a tiny fraction of possible treatment strategies ever gets tested."
+      },
+      {
+        "t": "h",
+        "zh": "我们的方法：适用于所有实验室环境的单一轻量模型",
+        "en": "Our approach: A single, lightweight model for all lab environments"
+      },
+      {
+        "t": "p",
+        "zh": "CellGemma 的设计旨在改变这种胜算。它基于 Gemma 4 E4B 架构构建，不需要昂贵的云计算集群来承担繁重工作负载。相反，CellGemma 的小体积意味着世界各地的生物科学家可以在单块现代工作站 GPU 上，快速、私密且经济地运行大规模虚拟筛选。",
+        "en": "CellGemma was designed to change the odds. Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads. Instead, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly, privately and affordably, directly on a single modern workstation GPU."
+      },
+      {
+        "t": "p",
+        "zh": "CellGemma 在超过 564 百万个细胞状态上训练，可预测细胞在四类主要生物干预下的反应：",
+        "en": "Trained on more than 564 million cell states, CellGemma predicts how cells react across four major types of biological interventions:"
+      },
+      {
+        "t": "p",
+        "zh": "• 化学药物（小分子药物）",
+        "en": "• Chemical medicines (small-molecule drugs)"
+      },
+      {
+        "t": "p",
+        "zh": "• 免疫信号蛋白（细胞因子）",
+        "en": "• Immune signaling proteins (cytokines)"
+      },
+      {
+        "t": "p",
+        "zh": "• CRISPR 基因扰动",
+        "en": "• CRISPR genetic perturbations"
+      },
+      {
+        "t": "p",
+        "zh": "• 真实世界治疗（来自患者肿瘤数据集）",
+        "en": "• Real-world treatments (from patient tumor datasets)"
+      },
+      {
+        "t": "p",
+        "zh": "它甚至可以同时模拟基因变化的组合以预测它们如何相互作用，帮助研究人员探索多个基因如何协同工作，以及癌症如何找到备用通路以在治疗中存活。",
+        "en": "It can even model combinations of genetic changes simultaneously to predict how they interact, helping researchers explore how multiple genes work together and how cancer finds backup pathways to survive treatment."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/59272bb3206beb1f56329981e6e8406b84c0f0df.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_dark_1080p_blog.mp4",
+        "caption_zh": "CellGemma 如何预测不同情境和治疗下的细胞反应。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "内部机制：CellGemma 如何捕捉生物学信号",
+        "en": "Under the hood: How CellGemma captures biological signal"
+      },
+      {
+        "t": "p",
+        "zh": "CellGemma 的规模仅为我们去年 27B 模型的六分之一，却比简单的统计平均值多捕捉了近 50% 的真实生物学信号——这是现有模型难以超越的标准。为了实现这一点，我们在模型处理细胞和治疗的方式上做出了三项关键设计选择：",
+        "en": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average — a bar existing models have struggled to beat. To achieve this, we made three key design choices in how the model processes cells and treatments:"
+      },
+      {
+        "t": "p",
+        "zh": "• 内置的完整基因词表：标准语言模型会把不熟悉的基因名称拆成叫做 token 的更小片段。相反，我们为 CellGemma 提供了近 20,000 个专用 token，使每个人类基因都被视为一个完整单元。这保留了每个基因的身份并压缩了数据，让 CellGemma 能在记忆中保存更丰富的生物学序列，并把任何细胞表示为一个“细胞句子”——即其活性基因的有序序列。",
+        "en": "• A built-in vocabulary of whole genes: Standard language models split unfamiliar gene names into smaller pieces called tokens. Instead, we gave CellGemma nearly 20,000 dedicated tokens so each human gene is treated as a single whole unit. This preserves each gene's identity and compresses data, allowing CellGemma to hold much richer biological sequences in its memory and represent any cell as a \"cell sentence\" — an ordered sequence of its active genes."
+      },
+      {
+        "t": "p",
+        "zh": "• 内置生物学情境：为预测对全新药物的反应，CellGemma 将每个“细胞句子”与深层生物学情境配对，读取化学药物的分子结构，以及基因和细胞因子靶点的局部蛋白质网络。",
+        "en": "• Built-in biological context: To predict reactions to brand-new drugs, CellGemma pairs each \"cell sentence\" with deep biological context, reading the molecular structure for chemical drugs and local protein networks for gene and cytokine targets."
+      },
+      {
+        "t": "p",
+        "zh": "• 聚焦真正的治疗特异性变化：标准模型把能力浪费在预测数千个未发生变化的背景基因，或在不同药物间看起来一样的一般细胞应激反应上。相反，CellGemma 只生成一份相对于预期平均反应向上或向下变化的基因的精简清单，捕捉特定细胞如何抵抗治疗或激活备用存活通路。这使 CellGemma 成为我们研究中唯一在全部 32 项衡量模型预测基因活动变化准确性的基准评估中超越群体平均值的模型。",
+        "en": "• Focusing on true treatment-specific changes: Standard models waste capacity predicting thousands of unchanged background genes or generic cellular stress responses that look the same across drugs. Instead, CellGemma generates a compact list of only the genes that shift upward or downward relative to the expected average response, capturing how specific cells resist treatment or activate backup survival pathways. This makes CellGemma the only model in our study to beat the population average across all 32 benchmark evaluations measuring how accurately a model predicts changes in gene activity."
+      },
+      {
+        "t": "h",
+        "zh": "从预测到实验室：CellGemma 取得了什么成果",
+        "en": "From prediction to the lab: What CellGemma achieved"
+      },
+      {
+        "t": "p",
+        "zh": "只有在真实细胞中奏效，预测才有价值。我们与学术合作伙伴一起，向 CellGemma 提出了一项肿瘤学挑战，并在实验室测试了它的预测：我们能否让抗原低表达或阴性的肿瘤细胞，对靶向同一抗原的 CAR T 细胞变得敏感？",
+        "en": "A prediction is only valuable if it works in real cells. Together with our academic partners, we gave CellGemma an oncology challenge and tested its predictions in the lab: could we sensitize antigen-low or negative tumor cells to CAR T cells targeting the same antigen?"
+      },
+      {
+        "t": "p",
+        "zh": "CAR T 细胞疗法——一种对免疫细胞进行工程改造，使其识别并攻击展示特定表面靶点（抗原）的癌细胞的免疫疗法——已经改变了血癌治疗，但在其他恶性肿瘤中面临重大挑战。一个挑战是，如果癌细胞表面没有表达足够的抗原，它们可能不会产生反应。最近，通过引导 CAR T 细胞针对一种名为 GPNMB 的抗原来靶向多种癌症，引起了越来越多的兴趣。我们使用 CellGemma 在近 20,000 个人类基因的全基因组筛选和 15,000 种药物的化学筛选中，运行了超过百万次虚拟模拟，以寻找提高肿瘤细胞上 GPNMB 表达的方法。",
+        "en": "CAR T cell therapy — an immunotherapy that engineers immune cells to recognize and attack cancer cells displaying a specific surface target (antigen) — has transformed blood cancer treatment, but has faced significant challenges in other malignancies. One challenge is that cancer cells may not be responsive if they don’t express enough antigen on their surfaces. Recently, there has been growing interest in targeting multiple cancers by directing CAR T cells against an antigen called GPNMB. We used CellGemma to run over a million virtual simulations across a genome-wide screen of nearly 20,000 human genes and a chemical screen of 15,000 drugs to find a way to increase expression of GPNMB on tumor cells."
+      },
+      {
+        "t": "p",
+        "zh": "通过结合基因筛选和化学筛选，CellGemma 优先列出了预测可提高 GPNMB 表达的候选药物。在这些预测的指导下，研究人员在 GPNMB 低表达或检测不到的甲状腺癌细胞系中测试了这些药物。若干优先药物成功地提高了肿瘤细胞上的 GPNMB 蛋白表达。值得注意的是，在与人类 GPNMB CAR T 细胞共培养之前用这些药物预处理肿瘤细胞，消除了肿瘤细胞，而单独使用 CAR T 细胞则做不到。这一实验室概念验证表明，CellGemma 可以帮助支持疾病建模研究并识别新的治疗路径。",
+        "en": "By combining the genetic and chemical screens, CellGemma prioritized candidate drugs predicted to boost GPNMB expression. Guided by these predictions, researchers tested the drugs in thyroid cancer cell lines with low or undetectable GPNMB. Several of the prioritized drugs successfully increased GPNMB protein expression on the tumor cells. Notably, pretreating the tumor cells with these drugs before co-culturing them with human GPNMB CAR T cells eliminated the tumor cells, while CAR T cells alone could not. This laboratory proof-of-concept shows how CellGemma could help support disease modeling research and identify new treatment pathways."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/ad22a9b1449907faf617fe4347471d13e6306e3a.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_car_t_tracked_both_1080p_blog_1.mp4",
+        "caption_zh": "使耐药癌细胞对 CAR T 疗法变得敏感。48 小时活细胞荧光显微成像显示甲状腺癌细胞（绿色）与人类 GPNMB CAR T 细胞共培养。（左）未经药物预处理时，单独的 CAR T 细胞无法清除肿瘤细胞。（右）用 CellGemma 优先选出的小分子药物预处理肿瘤细胞，可提高表面 GPNMB 水平，使 CAR T 细胞能够消灭癌细胞。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "开始使用 CellGemma",
+        "en": "Getting started with CellGemma"
+      },
+      {
+        "t": "p",
+        "zh": "通过以开放的 Apache 2.0 许可发布 CellGemma，我们希望把这些工具直接交到科学界手中。无论你是学术研究人员，还是制药公司的计算生物学家，都可以在本地运行虚拟筛选，帮助发现应对治疗耐药的候选组合，在新的细胞情境中探索已知化合物，并优先选择最有前景的实验室台面靶点，适用范围包括肿瘤学及其他领域：",
+        "en": "By releasing CellGemma under an open Apache 2.0 license, we want to put these tools directly into the hands of the scientific community. Whether you are an academic researcher or a computational biologist at a pharmaceutical company, you can run virtual screens locally to help uncover candidate combinations to tackle treatment resistance, explore known compounds in new cell contexts, and prioritize the most promising targets for the lab bench, in oncology and beyond:"
+      },
+      {
+        "t": "p",
+        "zh": "• 阅读完整科学预印本：“用 CellGemma 预测对多种扰动的转录反应”",
+        "en": "• Read the full scientific preprint: \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma\""
+      },
+      {
+        "t": "p",
+        "zh": "• 试用 CellGemma：可在 Hugging Face、Google Colab 和 Google AI Studio 上使用。",
+        "en": "• Try CellGemma: Available on Hugging Face, Google Colab, and Google AI Studio."
+      },
+      {
+        "t": "p",
+        "zh": "• 下载模型：在 Hugging Face 获取 CellGemma 模型权重。",
+        "en": "• Download the model: Get the CellGemma model weights on Hugging Face."
+      },
+      {
+        "t": "p",
+        "zh": "• 表达合作意向：我们希望与少数研究团队合作——你可以通过此表单分享你提议的用例。",
+        "en": "• Express interest in collaboration: We are looking to partner with a select number of research teams — you can share your proposed use case via this form."
+      }
+    ]
+  }
+}

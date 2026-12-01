@@ -1,0 +1,269 @@
+{
+  "id": "n8b5c671d2ff0",
+  "category": "芯片与算力",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达 Vera Rubin 登上 AWS，EC2 P7 实例正式商用",
+  "original_title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "summary": "英伟达与亚马逊云科技宣布，搭载 Vera Rubin 的 EC2 P7 UltraServer 和实例已正式商用。官方称 P7-VeraRubin 超级服务器 GPU 算力约为上代 P6e-GB300 的 2.3 倍，双方还计划在 2027 至 2028 年再部署 200 万块 GPU。",
+  "facts": [
+    {
+      "text": "亚马逊云科技在 re:Invent 宣布，搭载英伟达 Vera Rubin 平台的 EC2 P7 UltraServer 和实例已正式商用，其中包括 Vera Rubin NVL72 系统，面向模型训练、推理和智能体应用。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    },
+    {
+      "text": "官方称，EC2 P7-VeraRubin UltraServer 的 GPU 算力约为上代 P6e-GB300 UltraServer 的 2.3 倍；P7-Rubin 实例的 GPU 算力约为上代 P6-B300 的 2.6 倍，可支持约 1 万亿参数规模模型的推理和训练。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    },
+    {
+      "text": "此次发布建立在双方今年早些时候扩大的战略合作之上，该合作曾规划在 2027 年至 2028 年再向亚马逊云科技基础设施部署 200 万块英伟达 GPU。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据 Datadog 认知系统高级总监 Julien Launay 称，Vera Rubin 在性能和效率上的提升，将帮助公司更大规模地训练和部署自有模型，从而为客户提供更快、更便宜的生产问题排查。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "is_primary": true,
+      "published_at": "2026-12-02T02:00:22+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T02:00:22+08:00",
+  "updated_at": "2026-12-02T02:00:22+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达 Vera Rubin 登上 AWS，EC2 P7 实例正式商用",
+  "lead_zh": "搭载英伟达 Vera Rubin 平台的亚马逊云科技 EC2 P7 UltraServer 和实例已正式商用，官方称新一代超级服务器的 GPU 算力约为上代的 2.3 倍。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达在博客中写到，亚马逊云科技已让搭载 Vera Rubin 平台的 EC2 P7 UltraServer 和实例正式商用，其中包括 Vera Rubin NVL72 系统，供客户用于模型训练、推理和智能体应用，并沿用其已有的云服务和运维工具。",
+        "官方称，EC2 P7-VeraRubin UltraServer 的 GPU 算力约为上代 P6e-GB300 UltraServer 的 **2.3** 倍，适合服务数万亿参数的混合专家模型和长上下文推理，以及在 UltraCluster 规模上训练和部署前沿模型；P7-Rubin 实例的 GPU 算力约为上代 P6-B300 的 **2.6** 倍，可支持约 **1** 万亿参数规模模型的推理、多模态任务和基于强化学习的后训练。",
+        "这些发布出现在亚马逊云科技 re:Invent 大会上，并建立在双方今年早些时候扩大的战略合作之上。该合作曾规划在 **2027** 年至 **2028** 年再向亚马逊云科技基础设施部署 **200** 万块英伟达 GPU。双方还在推进 Vera CPU 基础设施及推理、数据加工、企业智能体和机器人方面的软件整合。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据云可观测性公司 Datadog 认知系统高级总监 Julien Launay 称，公司自研模型 Toto 用于发现异常和预判问题，Scout 则为智能体 Bits AI 提供运维排查能力。他表示，Vera Rubin 在性能和效率上的提升，将帮助他们更大规模地训练和部署这些模型，从而为客户提供更快、更便宜的生产问题排查。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/56f563fcf1f45f83320f2da6bdb71cf59170f368.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 7,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Ian Buck",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "title_zh": "NVIDIA 与 AWS 在 Amazon EC2 上让 Vera Rubin 正式商用，推动智能体与物理人工智能",
+    "dek_en": "Amazon EC2 P7 UltraServers and instances powered by NVIDIA Vera Rubin become generally available, while software integrations advance inference, data processing, agents and robotics.",
+    "dek_zh": "由 NVIDIA Vera Rubin 驱动的 Amazon EC2 P7 UltraServers 和实例正式商用，同时软件集成推进推理、数据处理、智能体和机器人技术。",
+    "word_count_zh": 2487,
+    "read_minutes": 7,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "由 NVIDIA Vera Rubin 平台驱动的 Amazon EC2 P7 UltraServers 和实例（包括 Vera Rubin NVL72 系统）现已正式商用，扩大了 AWS 客户在模型训练、推理和智能体人工智能方面对加速计算的使用。",
+        "en": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI."
+      },
+      {
+        "t": "p",
+        "zh": "新的 EC2 P7 UltraServers 和实例让客户能够通过他们已经在使用的 AWS 服务和运维工具，使用 NVIDIA 的最新基础设施。此外，两家公司正在推进面向推理、加速数据处理、企业智能体和机器人技术的软件集成。",
+        "en": "The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics."
+      },
+      {
+        "t": "p",
+        "zh": "对于将人工智能投入生产的客户，这些能力可满足相互关联的需求，包括训练和运行模型的算力、智能体对数据的及时访问，以及覆盖仿真、训练和部署的机器人开发工作流。",
+        "en": "For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment."
+      },
+      {
+        "t": "p",
+        "zh": "这些在 AWS re:Invent 上发布的消息，建立在两家公司今年早些时候宣布扩大战略合作的基础之上。该合作规划了在 2027-2028 年在 AWS 基础设施中额外部署 200 万块 NVIDIA GPU，并加深在 CPU、网络、开放模型、数据处理和机器人技术方面的协作。AWS 提供的基于 GPU 的实例种类是所有云服务提供商中最广的，可支撑多样化的人工智能和机器学习工作负载。",
+        "en": "These announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, networking, open models, data processing and robotics. AWS offers the widest range of GPU-based instances of any cloud provider to power a diverse set of AI and machine learning workloads."
+      },
+      {
+        "t": "h",
+        "zh": "把 NVIDIA Vera Rubin 带给 AWS 客户",
+        "en": "Bringing NVIDIA Vera Rubin to AWS Customers"
+      },
+      {
+        "t": "p",
+        "zh": "现已正式商用的 Amazon EC2 P7-VeraRubin UltraServers，GPU 算力是上一代 P6e-GB300 UltraServers 的 2.3 倍，适合为数万亿参数的混合专家模型和长上下文推理模型提供服务、微调大模型，并在 EC2 UltraCluster 规模上训练和提供最大的前沿模型。",
+        "en": "Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning large models and, at EC2 UltraCluster scale, training and serving the largest frontier models."
+      },
+      {
+        "t": "p",
+        "zh": "此外，Amazon EC2 P7-Rubin 实例的 GPU 算力是上一代 P6-B300 实例的 2.6 倍。",
+        "en": "In addition, Amazon EC2 P7-Rubin instances deliver 2.6x the GPU compute of previous-generation P6-B300 instances."
+      },
+      {
+        "t": "p",
+        "zh": "在 NVIDIA Rubin GPU 的加速下，它们支持中到大规模的训练和推理，包括对约 1 万亿参数模型的推理和多模态推理，以及基于强化学习的后训练。这些实例帮助客户缩短训练时间，并为更大、更复杂的人工智能模型提供高吞吐、低延迟推理。",
+        "en": "Accelerated by NVIDIA Rubin GPUs, they support medium- to large-scale training and inference, including reasoning and multimodal inference for models of up to approximately 1 trillion parameters, as well as reinforcement learning-based post-training. The instances help customers reduce training time and deliver high-throughput, low-latency inference for larger, more complex AI models."
+      },
+      {
+        "t": "p",
+        "zh": "云可观测性与安全平台 Datadog 利用 Vera Rubin 帮助扩展其人工智能模型的训练和推理，从而能够更快、更经济地调查生产问题。",
+        "en": "Datadog, a cloud observability and security platform, taps into Vera Rubin to help scale training and inference for its AI models, enabling faster, more affordable investigations into production issues."
+      },
+      {
+        "t": "p",
+        "zh": "“Datadog 正在构建帮助团队维持生产运行的人工智能。我们的自有模型让这一切成为可能：我们的时间序列基础模型 Toto 可以发现异常并预测问题，而 Bits AI 背后的专业 SRE 模型 Scout，能以远低于同等水平的成本、以前沿级性能调查事故，”Datadog 认知系统高级总监 Julien Launay 说。“Vera Rubin 在性能和效率上的跃升将帮助我们以更大的规模训练和提供这些模型。这意味着我们的客户能够获得更快、更经济的人工智能驱动调查。”",
+        "en": "“Datadog is building AI that helps teams keep production running. Our first-party models make that happen: Toto, our time-series foundation model, spots anomalies and forecasts problems, and Scout, the specialized SRE model behind Bits AI, investigates incidents with frontier-level performance at a fraction of the cost,” said Julien Launay, senior director of cognitive systems at Datadog. “Vera Rubin’s leap in performance and efficiency will help us train and serve these models at greater scale. That means faster, more affordable AI-powered investigations for our customers.”"
+      },
+      {
+        "t": "p",
+        "zh": "AWS 和 NVIDIA 也在努力把基于 NVIDIA Vera CPU 的基础设施带到 AWS。智能体系统依赖 CPU 来托管沙箱、运行智能体、工具和代码，检索并处理上下文，并支持测试和训练。Vera 加速这些 CPU 密集型阶段，以改善智能体响应速度、任务完成时间以及整个系统的有效产出。",
+        "en": "AWS and NVIDIA are also working to bring NVIDIA Vera CPU-based infrastructure to AWS. Agentic systems rely on CPUs to host sandboxes, run agents, tools and code, retrieve and process context, and support testing and training. Vera accelerates these CPU-intensive stages to improve agent responsiveness, task-completion time and the useful output of the overall system."
+      },
+      {
+        "t": "h",
+        "zh": "让人工智能基础设施更高效",
+        "en": "Making AI Infrastructure More Productive"
+      },
+      {
+        "t": "p",
+        "zh": "这项合作还将 NVIDIA 软件延伸到 AWS 服务中，帮助开发者以更少的基础设施管理工作部署模型并运行 GPU 加速应用。",
+        "en": "The collaboration also extends NVIDIA software into AWS services, helping developers deploy models and run GPU-accelerated applications with less infrastructure management."
+      },
+      {
+        "t": "p",
+        "zh": "上个月，Amazon SageMaker HyperPod Inference 增加了对 NVIDIA Dynamo 的支持——将 Dynamo 的分布式推理能力与 HyperPod 的基础设施管理相结合，简化在托管环境中部署和提供大模型。",
+        "en": "Last month, Amazon SageMaker HyperPod Inference added support for NVIDIA Dynamo — combining Dynamo’s distributed inference capabilities with HyperPod’s infrastructure management to simplify deploying and serving large models in a managed environment."
+      },
+      {
+        "t": "p",
+        "zh": "借助 Amazon SageMaker HyperPod Inference，客户可以跨多台服务器提供模型，分别扩展读取提示和写回答这两个步骤，并路由请求以复用已经完成的工作。这些能力帮助团队应对大模型和长上下文应用的内存与服务需求。",
+        "en": "With Amazon SageMaker HyperPod Inference, customers can serve models across multiple servers, scale the prompt-reading and answer-writing steps separately, and route requests to reuse work already done. These capabilities help teams address the memory and serving demands of large models and long-context applications."
+      },
+      {
+        "t": "p",
+        "zh": "“我们预计，NVIDIA Dynamo 优化的 KV-cache 管理和分离式服务将帮助我们实现更好的多 GPU 利用率，而内置的负载均衡即使在流量突然激增时，也能让延迟更加可预测，”Salesforce 软件架构师 Richard Chang 说。“凭借开箱即用的多种推理后端支持，Salesforce 将能够为今天的模型和未来出现的模型统一采用单一服务层，而无需重新架构。",
+        "en": "“We expect NVIDIA Dynamo’s optimized KV-cache management and disaggregated serving to help us achieve better multi-GPU utilization, while built-in load balancing will keep latency more predictable, even during sudden traffic spikes,” said Richard Chang, software architect at Salesforce. “With support for multiple inference backends out of the box, Salesforce will be able to standardize on a single serving layer for today’s models and whatever comes next, without having to re-architect."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA 开放模型提供了另一块基础构件。Nemotron 3.5 Super VL 已可通过 Amazon SageMaker JumpStart 使用，为计算机使用智能体和企业文档工作流等应用带来图像、视频和文档理解能力。",
+        "en": "NVIDIA open models provide another building block. Nemotron 3.5 Super VL is available through Amazon SageMaker JumpStart, bringing image, video and document understanding to applications such as computer-use agents and enterprise document workflows."
+      },
+      {
+        "t": "p",
+        "zh": "开放模型合作也随着 AWS 自有模型而扩展。在 re:Invent 上，AWS 发布了 Amazon Ergo，这是一款新的前沿开放权重模型，面向软件工程和智能体工作所需的速度、低成本和适应性而构建。发布时，Ergo 已在 vLLM 和 SGLang 等开源推理引擎中获得支持，并可在 NVIDIA GPU 驱动的实例上运行。NVIDIA 的初步基准测试显示，与 GB300 相比，Ergo 在 Vera Rubin 上以实现高交互性的方式获得 10 倍性能提升。这扩展了 AWS 与 NVIDIA 把开放模型带到 AWS 上的联合工作。",
+        "en": "The open model collaboration is also expanding with AWS’s own models. At re:Invent, AWS announced Amazon Ergo, a new frontier open weight model built for the speed, low cost and adaptability that software engineering and agentic work demand. At launch, Ergo is supported in open source inference engines like vLLM and SGLang, and can run on NVIDIA GPU-powered instances. Initial benchmarks by NVIDIA show Ergo with a 10x performance increase with high interactivity on Vera Rubin compared with GB300. This expands on AWS and NVIDIA’s joint work bringing open models onto AWS."
+      },
+      {
+        "t": "p",
+        "zh": "AWS 上个月为 Lambda Managed Instances 上的 Event Functions 引入了 GPU 支持，让开发者可以在受支持的 EC2 G 系列实例上运行推理、媒体处理、3D 渲染、科学计算和金融模拟，同时由 Lambda 管理 GPU 驱动、框架和扩展。",
+        "en": "AWS introduced GPU support for Event Functions on Lambda Managed Instances last month, letting developers run inference, media processing, 3D rendering, scientific computing and financial simulations on supported EC2 G-series instances while Lambda manages GPU drivers, frameworks and scaling."
+      },
+      {
+        "t": "p",
+        "zh": "为帮助客户治理这些智能体应用，NVIDIA 和 AWS 正在将 Cedar（一种最初由 AWS 开发、现已加入 Cloud Native Computing Foundation 的开源策略语言）集成到 OpenShell（NVIDIA 为自主人工智能智能体构建的安全、私密运行时）中，以帮助开发者定义并执行人工智能智能体被允许访问和执行的操作。",
+        "en": "To help customers govern these agentic applications, NVIDIA and AWS are working to integrate Cedar, an open source policy language originally developed by AWS and now part of the Cloud Native Computing Foundation, into OpenShell, a safe, private runtime built by NVIDIA for autonomous AI agents, to help developers define and enforce what AI agents are allowed to access and do."
+      },
+      {
+        "t": "p",
+        "zh": "Cedar 使这些规则具有人类可读性，并支持形式化分析，从而让开发者能够从数学上验证其授权策略的性质，而不仅仅依赖测试。",
+        "en": "Cedar makes these rules human-readable and supports formal analysis, enabling developers to mathematically verify properties of their authorization policies rather than relying solely on testing."
+      },
+      {
+        "t": "h",
+        "zh": "加速人工智能背后的数据",
+        "en": "Accelerating the Data Behind AI"
+      },
+      {
+        "t": "p",
+        "zh": "人工智能应用还取决于组织能够多快地准备、处理和检索数据。",
+        "en": "AI applications also depend on how quickly organizations can prepare, process and retrieve data."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA CUDA-X 库为这些工作负载带来 GPU 加速。NVIDIA cuDF 支持在 Amazon EMR 上进行加速数据处理，而 NVIDIA cuVS 为 Amazon OpenSearch Service（一种面向人工智能的托管检索引擎）中的 Blackwell GPU 加速向量索引构建提供动力。",
+        "en": "NVIDIA CUDA-X libraries bring GPU acceleration to those workloads. NVIDIA cuDF supports accelerated data processing on Amazon EMR, while NVIDIA cuVS powers Blackwell GPU-accelerated vector index building in Amazon OpenSearch Service, a managed retrieval engine for AI."
+      },
+      {
+        "t": "p",
+        "zh": "基于 OpenSearch 构建的搜索和分析，与不使用 GPU 相比，构建向量索引的速度最高可快 10 倍，索引成本仅为四分之一。",
+        "en": "Search and analytics built on OpenSearch builds vector indexes up to 10x faster at one-fourth the indexing cost compared to building without GPUs."
+      },
+      {
+        "t": "p",
+        "zh": "此外，Amazon Catalog 在 AWS Batch 上使用 NVIDIA cuVS，将索引构建速度提高 6 倍，并将近似邻居检索成本降低 75%。",
+        "en": "In addition, Amazon Catalog uses NVIDIA cuVS on AWS Batch to speed up index builds by 6x and reduce approximate neighbor retrieval costs by 75%."
+      },
+      {
+        "t": "h",
+        "zh": "让智能体与物理人工智能投入工作",
+        "en": "Putting Agentic and Physical AI to Work"
+      },
+      {
+        "t": "p",
+        "zh": "客户应用展示了基础设施和软件如何结合在一起。",
+        "en": "Customer applications demonstrate how the infrastructure and software come together."
+      },
+      {
+        "t": "p",
+        "zh": "上个月，H Company 将其智能体平台带到了 AWS European Sovereign Cloud，在 NVIDIA 驱动的基础设施上运行推理，以将客户数据留在欧盟。今年 10 月推出的 AWS Physical AI Toolchain 将 AWS 服务与 NVIDIA Cosmos 和 Isaac 模型以及 Jetson 平台连接起来。团队可以用它更快地从仿真走向部署。",
+        "en": "Last month, H Company brought its agentic platform to the AWS European Sovereign Cloud, running inference on NVIDIA-powered infrastructure to keep customer data in the EU. The AWS Physical AI Toolchain, introduced in October, connects AWS services with NVIDIA Cosmos and Isaac models and Jetson platforms. Teams can use it to move faster from simulation to deployment."
+      },
+      {
+        "t": "p",
+        "zh": "Fauna Robotics 将其 Sprout 平台用于这一工作流。Sprout 运行在 NVIDIA Jetson AGX Orin 上，其 Whole-Body Controller 是在 NVIDIA Isaac Lab 中训练的。已购买 Sprout 机器人的开发者可以通过 Fauna 软件开发工具包开箱即用地获得同一工作流。",
+        "en": "Fauna Robotics uses this workflow for its Sprout platform. Sprout runs on an NVIDIA Jetson AGX Orin, and its Whole-Body Controller was trained in NVIDIA Isaac Lab. Developers who have purchased a Sprout robot receive the same workflow out of the box with the Fauna software development kit."
+      },
+      {
+        "t": "p",
+        "zh": "“我们的 Sprout 机器人在开箱后几分钟就能行走和跳舞，并在数天内运行自定义动作跟踪策略，”普林斯顿机器人规划与学习实验室主任 Tom Silver 说。“在其他平台上，即使是有经验的工程师也需要数月时间。”",
+        "en": "“Our Sprout robot was walking and dancing minutes after unboxing, and running custom motion tracking policies in days,” said Tom Silver, director of the Princeton Robot Planning and Learning Lab. “On other platforms, that takes months, even for experienced engineers.”"
+      },
+      {
+        "t": "p",
+        "zh": "为帮助更多机器人公司开发和部署机器人系统，AWS 和 NVIDIA 与 MassRobotics 一道，开放了 Physical AI Fellowship 第三期的申请。该奖学金支持正在构建人工智能驱动机器人系统的创始人和技术领导者，帮助他们更快地将下一代物理人工智能应用推向市场。",
+        "en": "To help more robotics companies develop and deploy robotic systems, AWS and NVIDIA, together with MassRobotics, have opened applications for the third cohort of the Physical AI Fellowship. This fellowship supports founders and technology leaders building AI-powered robotic systems, helping them bring the next generation of physical AI applications to market faster."
+      },
+      {
+        "t": "p",
+        "zh": "在 re:Invent 上，AWS 将 NVIDIA 评为 Auto and Manufacturing 年度行业合作伙伴，以表彰两家公司的合作，为汽车客户提供开发自主、软件定义车辆以及实现工程和制造现代化的切实路径。",
+        "en": "At re:Invent, AWS named NVIDIA its Industry Partner of the Year for Auto and Manufacturing, recognizing the companies’ collaboration to give automotive customers a practical path to developing autonomous, software-defined vehicles and modernizing engineering and manufacturing."
+      },
+      {
+        "t": "p",
+        "zh": "在华盛顿特区的 GTC 上，NVIDIA 发布了 GeoNeMo，这是一个用于构建和部署自主地理空间智能体的开放工具包，这些智能体可在卫星上分析传感器数据。AWS 正在探索在其云技术中部署 GeoNeMo 的方案。",
+        "en": "At GTC Washington, D.C., NVIDIA announced GeoNeMo, an open toolkit for building and deploying autonomous geospatial agents that analyze sensor data aboard satellites. AWS is exploring GeoNeMo deployment options across its cloud technologies."
+      },
+      {
+        "t": "p",
+        "zh": "了解更多关于 AWS 上 Vera Rubin 的信息。",
+        "en": "Learn more about Vera Rubin on AWS."
+      }
+    ]
+  }
+}

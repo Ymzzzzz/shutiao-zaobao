@@ -1,0 +1,168 @@
+{
+  "id": "nd1e5c84e59e9",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达开源 GeoNeMo，加快卫星数据智能分析",
+  "original_title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "summary": "英伟达发布开源工具包 GeoNeMo，提供智能体技能、cuGeo 和 cuRF 加速库以及模型微调工具，帮助把卫星观测更快变成可行动的信息。亚马逊云科技、Esri、Cesium 等机构正在探索相关部署。",
+  "facts": [
+    {
+      "text": "英伟达发布开源工具包 GeoNeMo，帮助开发者构建可在地面和轨道环境运行的地理空间基础模型与智能体，以加快卫星数据分析。工具包包含智能体技能、用于地理空间和雷达处理的加速库 cuGeo 与 cuRF，以及参考设计和模型微调工具。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+    },
+    {
+      "text": "亚马逊云科技正在探索在其云技术中部署 GeoNeMo；Esri 与英伟达共同工程化加速地理空间系统；Cesium、Leidos、MITRE、NCSA 和 Planet Labs PBC 也在探索基于 GPU 加速的卫星数据工作流。威斯康星大学麦迪逊分校、圣何塞州立大学和佛罗里达大学的研究者则在关注野火模拟与灾害评估。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据亚马逊云科技的 Roland Barcia 称，把受治理的空间数据与 GeoNeMo 结合，才能把可信数据变成地理空间情报。Esri 技术负责人 Jim McKinney 则表示，这有机会让人工智能模型具备更强的地理空间推理能力。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "is_primary": true,
+      "published_at": "2026-12-01T18:00:47+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T18:00:47+08:00",
+  "updated_at": "2026-12-01T18:00:47+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达开源 GeoNeMo，加快卫星数据智能分析",
+  "lead_zh": "英伟达发布开源工具包 GeoNeMo，帮助开发者构建可在地面和轨道运行的地理空间基础模型与智能体，用于野火监测和灾害响应等时效性任务。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达发布开源工具包 GeoNeMo，帮助开发者构建可在地面和轨道环境运行的地理空间基础模型与智能体。官方写到，卫星数据有助于探测野火、监测作物和响应灾害，但把观测变成可行动的信息常常需要数小时甚至数天。该工具包提供智能体技能、用于地理空间和雷达处理的加速库 cuGeo 与 cuRF，以及参考设计和模型微调工具。",
+        "亚马逊云科技正在探索在其云技术中部署 GeoNeMo。Esri 与英伟达共同推进加速地理空间和 GeoAI 系统；Cesium、Leidos、MITRE、NCSA 和 Planet Labs PBC 也在探索基于 GPU 加速、并由 GeoNeMo 构建智能体的卫星数据工作流。威斯康星大学麦迪逊分校、圣何塞州立大学和佛罗里达大学的研究者，还在关注其在野火预测与灾害评估中的应用。Loft Orbital 和 Aethero 等公司则使用英伟达 Jetson 边缘平台支持轨道计算。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "合作方怎么说",
+      "paras": [
+        "据亚马逊云科技全球专家解决方案架构总监 Roland Barcia 称，实体人工智能的可信度取决于背后的数据，把亚马逊云科技上带血缘、出处和访问控制的空间数据管理与 GeoNeMo 结合，才能把这些数据变成地理空间情报。Esri 首席技术官 Jim McKinney 表示，这有机会把地理信息系统所依赖的空间数据分析带入人工智能模型。Cesium 创始人 Patrick Cozzi 则称，GeoNeMo 将加速从采集到分发的智能体和 GPU 加速三维地理空间数据流水线。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/6a5ca7d27b105cd0c34c42dce7234e13c072f284.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "May Casterline",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "title_zh": "NVIDIA GeoNeMo 帮助开发者构建智能体，加速从地球到轨道的地理空间智能",
+    "dek_en": "New open toolkit enables developing geospatial agents that run on satellites for time-critical missions like wildfire detection and disaster response.",
+    "dek_zh": "新的开放工具包使开发者能够构建在卫星上运行的地理空间智能体，用于野火探测和灾害响应等时间紧迫的任务。",
+    "word_count_zh": 1102,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "卫星数据帮助社区探测野火、监测作物并应对灾害，但把观测转化为可行动的洞察可能需要数小时或数天，从而推迟响应，并可能危及生命。",
+        "en": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA GeoNeMo 是一个新的开放工具包，帮助开发者构建地理空间基础模型和智能体，以加快地面和轨道环境中的卫星数据分析。",
+        "en": "NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments."
+      },
+      {
+        "t": "p",
+        "zh": "它包括智能体技能和工具、用于地理空间和雷达处理的加速库（如 NVIDIA cuGeo 和 cuRF）、参考设计，以及将基础模型适配到专门地理空间人工智能任务的模型调优工具。",
+        "en": "It includes agent skills and tools, accelerated libraries like NVIDIA cuGeo and cuRF for geospatial and radar processing, a reference design and model-tuning tools to adapt foundation models to specialized geospatial AI tasks."
+      },
+      {
+        "t": "p",
+        "zh": "AWS 正在探索在其云技术中部署 GeoNeMo 的方案。Esri 正与 NVIDIA 共同工程化加速地理空间和 GeoAI 系统，而 Cesium、Leidos、MITRE、NCSA 和 Planet Labs PBC 正在探索使用 GeoNeMo 构建的智能体、由 NVIDIA GPU 加速的卫星数据工作流。",
+        "en": "AWS is exploring deployment options for GeoNeMo across its cloud technologies. Esri is co-engineering accelerated geospatial and GeoAI systems with NVIDIA, while Cesium, Leidos, MITRE, NCSA and Planet Labs PBC are exploring NVIDIA GPU-accelerated satellite data workflows with agents built using GeoNeMo."
+      },
+      {
+        "t": "p",
+        "zh": "这些努力共同可以帮助开发者构建用于环境监测、基础设施规划和灾害响应的服务。",
+        "en": "Together, these efforts could help developers build services for environmental monitoring, infrastructure planning and disaster response."
+      },
+      {
+        "t": "p",
+        "zh": "“物理人工智能的可信度，取决于其背后的数据，”AWS 全球专业解决方案架构总监 Roland Barcia 说。“AWS 上的 Spatial Data Management 为组织的空间和地理空间数据提供一个受治理的基础，内置血缘、来源和访问控制——将其与 NVIDIA GeoNeMo 搭配，可让客户借助 AWS 上 NVIDIA 加速计算的规模，把这些受信任的数据转化为地理空间智能。”",
+        "en": "“Physical AI is only as trustworthy as the data behind it,” said Roland Barcia, director of worldwide specialist solution architects at AWS. “Spatial Data Management on AWS gives organizations one governed foundation for their spatial and geospatial data, with lineage, provenance and access controls built in — and pairing it with NVIDIA GeoNeMo lets customers turn that trusted data into geospatial intelligence, using the scale of NVIDIA accelerated computing on AWS.”"
+      },
+      {
+        "t": "p",
+        "zh": "“人工智能正在改变各行各业并重塑我们的世界，”Esri 首席技术官 Jim McKinney 说。“借助 NVIDIA GeoNeMo，我们看到一个机会，把地理空间数据和分析——地理信息系统的基础——带给人工智能模型，赋予它们强大的地理空间推理能力，以帮助应对世界上一些最紧迫的挑战。”",
+        "en": "“AI is transforming industries and reshaping our world,” said Jim McKinney, chief technology officer of Esri. “With NVIDIA GeoNeMo, we see an opportunity to bring geospatial data and analysis — the foundation of geographic information systems — to AI models, giving them powerful geospatial reasoning capabilities to help address some of the world’s most pressing challenges.”"
+      },
+      {
+        "t": "p",
+        "zh": "“GeoNeMo 将加速从采集到分发的智能体化和 GPU 加速 3D 地理空间数据管道的使用，”Bentley Systems 首席平台官、Cesium 创始人 Patrick Cozzi 说。“GeoNeMo 扩展了 3D 地理空间生态系统，补充了 Cesium for NVIDIA Omniverse 库中 OpenUSD 和 3D Tiles 内容的可视化与仿真，以及 Cesium ion 的 Composable 3D 切片管道中的确定性优化阶段。”",
+        "en": "“GeoNeMo will accelerate the use of agentic and GPU-accelerated 3D geospatial data pipelines, from collection to dissemination,” said Patrick Cozzi, chief platform officer at Bentley Systems and founder of Cesium. “GeoNeMo extends the 3D geospatial ecosystem, complementing visualization and simulation of OpenUSD and 3D Tiles content in Cesium for NVIDIA Omniverse libraries and deterministic optimized stages in Cesium ion’s Composable 3D tiling pipelines.”"
+      },
+      {
+        "t": "p",
+        "zh": "“MITRE 对于在 GeoNeMo 上扩展与 NVIDIA 的合作感到非常兴奋，”MITRE 行业参与总监 Alex Philp 说。“MITRE 多年来一直与 NVIDIA 紧密合作，开展涉及建模、仿真和可视化的地理空间智能工作。推进加速、使用 NVIDIA 空间库并获得边缘计算，使我们能够为赞助方提供先进能力。”",
+        "en": "“MITRE is incredibly excited to extend our collaboration with NVIDIA on GeoNeMo,” said Alex Philp, director of industry engagement at MITRE. “MITRE has been working closely with NVIDIA for many years on geospatial intelligence involving modeling, simulation and visualization. Advancing acceleration, using NVIDIA spatial libraries and accessing edge computing allows us to provide our sponsors with advanced capabilities.”"
+      },
+      {
+        "t": "p",
+        "zh": "威斯康星大学麦迪逊分校地理空间数据科学实验室、圣何塞州立大学野火跨学科研究中心以及佛罗里达大学的研究人员，也在探索 GeoNeMo 如何支持野火预测与仿真、灾害风险评估与响应以及地理空间研究。",
+        "en": "Researchers from the Geospatial Data Science Lab at the University of Wisconsin–Madison, the Wildfire Interdisciplinary Research Center at San José State University and University of Florida are also exploring how GeoNeMo can support wildfire prediction and simulation, disaster risk assessment and response as well as geospatial research."
+      },
+      {
+        "t": "h",
+        "zh": "太空计算生态系统扩大",
+        "en": "Space Computing Ecosystem Expands"
+      },
+      {
+        "t": "p",
+        "zh": "一个不断扩大的太空公司、研究人员和初创企业生态系统，正在用 NVIDIA 技术构建下一代轨道服务和遥感能力。",
+        "en": "An expanding ecosystem of space companies, researchers and startups are building the next generation of orbital services and remote-sensing capabilities with NVIDIA technologies."
+      },
+      {
+        "t": "p",
+        "zh": "Loft Orbital 和 Aethero 等公司正在使用 NVIDIA Jetson 边缘平台，为涵盖高光谱监测、影像分析和野火观测的工作提供太空计算支持。",
+        "en": "Loft Orbital and Aethero are among others using the NVIDIA Jetson edge platform to support space computing for work spanning hyperspectral monitoring, imagery analysis and wildfire observation."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA 正与非营利组织 Clay、Overture Maps Foundation 和 Taylor Geospatial 合作，扩展开放地理空间科学，从训练地球观测开放模型，到提供全球地图数据并加速测绘研究。",
+        "en": "NVIDIA is working alongside nonprofits Clay, Overture Maps Foundation and Taylor Geospatial to expand open geospatial science, from training Earth observation open models to providing global map data and accelerating mapping research."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA Inception 初创企业计划的成员，包括 Array Labs、Atomic Maps、FireScore.Ai、Globeholder AI、Legend AI、SAND 和 Wherobots，也在探索将 GeoNeMo 用于地理空间智能体、地球观测和基于位置的服务。",
+        "en": "Members of the NVIDIA Inception program for startups, including Array Labs, Atomic Maps, FireScore.Ai, Globeholder AI, Legend AI, SAND and Wherobots, are also exploring GeoNeMo for geospatial agents, Earth observation and location-based services."
+      },
+      {
+        "t": "p",
+        "zh": "直播 NVIDIA GTC 华盛顿特区由 NVIDIA 领导人带来的焦点专场，并探索更多会议。",
+        "en": "Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions."
+      }
+    ]
+  }
+}

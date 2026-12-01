@@ -1,290 +1,436 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:18:39+08:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:32:27+08:00",
   "summary_mode": "ai",
   "top_items": [
-    "nbfe2889e22df",
-    "nedc6d3799d60",
-    "n56ed04547c65"
+    "n6ce110d5a143",
+    "n8b5c671d2ff0",
+    "n32f300015a90"
   ],
   "items": [
     {
-      "id": "nbfe2889e22df",
+      "id": "n38c6f5b03138",
       "category": "大模型与产品",
       "importance": 2,
-      "verified": true,
-      "title": "谷歌Antigravity负责人谈多智能体如何改写软件工程",
-      "original_title": "How agents are reshaping software engineering",
-      "summary": "谷歌DeepMind的Antigravity负责人Varun Mohan介绍，产品已接入Gemini 4 Neon、Hydrogen和Carbon，并上线Orchestrator与/swarm等智能体功能，用于长程编程、测试和多人协作。",
+      "verified": false,
+      "title": "Meta 推出 Muse Charm 随身 AI 设备，售价 299 美元",
+      "original_title": "Muse Charm launches this week, and it’s going on sale today",
+      "summary": "Meta 发布 Muse Charm 随身 AI 设备，售价 299 美元，现可通过 Muse 智能体下单；据彭博报道周四将在 Meta 门店开售，并附赠 12 个月 Verizon 5G，续航最长约 24 小时。",
       "facts": [
         {
-          "text": "Varun Mohan领导谷歌DeepMind的Antigravity。近几周团队在该产品中上线了Gemini 4 Neon、Hydrogen和Carbon，以及Orchestrator、/swarm和远程智能体等功能，覆盖桌面应用、命令行和IDE扩展。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+          "text": "Meta 公布 Muse Charm 售价 299 美元，用户现在可以通过 Muse 智能体下单。这是一款带屏幕的口袋设备，用来与 Muse 智能体对话，兼容 iPhone 和 Android，并附赠 12 个月 Verizon 5G 服务。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
         },
         {
-          "text": "官方称Antigravity的插件市场可让智能体直接调用超过50种开发工具、云服务和MCP服务器；远程智能体可在云虚拟机中独立运行，并支持从手机或桌面浏览器异步查看进度。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
-        },
-        {
-          "text": "Mohan表示，在Terminal-Bench 4.0上，Orchestrator在接近Carbon成功率的同时，完成任务快19%，占用配额少24%。谷歌内部有超过10万名员工每天使用Antigravity和Gemini 4。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+          "text": "该设备续航最长约 24 小时，配备前后摄像头，防护等级为 IP54。The Verge 援引彭博报道称，它将于周四在 Meta 门店上市。Meta 此前已开放用开源硬件自制 Muse 设备。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
         }
       ],
-      "claims": [
-        {
-          "text": "据Varun Mohan称，Antigravity已被用来开发并监控其自身，能够对自身的运行框架和产品体验进行迭代；他认为软件工程的目标从来不是逐行敲语法，而是解决问题并交付可用系统。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
-        }
-      ],
+      "claims": [],
       "analysis": [],
       "sources": [
         {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "is_primary": true,
-          "published_at": "2026-12-01T01:00:00+08:00"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "is_primary": false,
+          "published_at": "2026-12-02T01:34:13+08:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "is_primary": false,
+          "published_at": "2026-12-02T04:11:18+08:00"
         }
       ],
-      "published_at": "2026-12-01T01:00:00+08:00",
-      "updated_at": "2026-12-01T01:00:00+08:00",
+      "published_at": "2026-12-02T01:34:13+08:00",
+      "updated_at": "2026-12-02T04:48:00+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "谷歌Antigravity负责人谈多智能体如何改写软件工程",
-      "lead_zh": "谷歌编程助手负责人介绍，团队已把新一代模型的三个版本与编排器、群体协作和远程智能体一并上线，用于跨代码仓库的长程编程与验证。",
+      "title_zh": "Meta 推出 Muse Charm 随身 AI 设备，售价 299 美元",
+      "lead_zh": "Meta 发布 Muse Charm 随身 AI 设备，售价 299 美元，用户现可通过 Muse 智能体下单，周四起将在 Meta 门店开售，并附赠 12 个月 Verizon 5G 服务。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "谷歌DeepMind的Antigravity由Varun Mohan负责。近几周，该团队在这一产品中上线了Gemini 4 Neon、Hydrogen和Carbon，并加入Orchestrator、/swarm和远程智能体等功能，使开发者可以在桌面应用、命令行和IDE扩展里完成长程编程、测试和多智能体工作流。",
-            "官方介绍，早期编码工具多停留在单轮补全和短对话，如今工程师会把跨整个代码库的更长任务交给子智能体。插件市场可让智能体直接调用超过**50**种开发工具、云服务和MCP服务器；远程智能体可在云虚拟机中独立运行重构或功能开发，开发者离开电脑后仍可从手机或浏览器查看进度，回来时看到已通过的测试和待审的拉取请求。"
+            "Meta 公布 Muse Charm 售价 **299** 美元，用户现在可以通过 Muse 智能体下单。这是一款带屏幕的口袋设备，外形接近以人工智能为中心的电子宠物，用来与 Muse 智能体对话，而不必掏出手机、在应用或浏览器里打字，或使用智能眼镜。",
+            "该设备兼容 iPhone 和 Android，并附赠 **12** 个月 Verizon 5G 服务，便于离开手机或没有无线网络时使用；续航最长约 **24** 小时，配备前后摄像头，防护等级为 IP54。The Verge 援引彭博报道称，它将于周四在 Meta 门店上市。Meta 此前已开放用开源硬件自制 Muse 设备，并设有专门网站说明做法；该媒体同事 Sean Hollister 也曾按照公开方案自行组装过一台完整设备。"
           ],
           "sources": [
-            "Google AI Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司怎么说",
-          "paras": [
-            "据Mohan介绍，Neon负责日常代码工作，Carbon承担最重的推理和验证，Hydrogen则提供带**4**档思考深度的快速执行。他称静态路由会在第一轮就锁定模型，难以应对任务中途变难；Orchestrator可在同一任务里动态切换Carbon与Hydrogen。官方称，在Terminal-Bench 4.0上，Orchestrator在接近Carbon成功率的同时，完成任务快**19%**、占用配额少**24%**。他还表示，超过**10万**名谷歌员工每天在大型生产代码库中使用该工具，五周内部测试直接塑造了/swarm。"
-          ],
-          "sources": [
-            "Google AI Blog"
+            "The Verge"
           ]
         }
       ],
-      "image_url": "img/2f955714978bccba1c1660b003c478911ca9e9a8.jpg",
-      "image_source": "Google AI Blog",
-      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-      "fulltext_status": "ok",
-      "read_minutes": 6
-    },
-    {
-      "id": "nedc6d3799d60",
-      "category": "大模型与产品",
-      "importance": 2,
-      "verified": true,
-      "title": "谷歌为搜索服务记录新增AI训练退出选项",
-      "original_title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "谷歌宣布为搜索服务记录增加更细的控制：用户可以继续开启相关历史记录，同时选择退出，不让搜索、地图和购物中的未来活动被用于训练生成式人工智能模型。该设置将在未来数月内推出。",
-      "facts": [
-        {
-          "text": "谷歌推出一项新设置，使用户可以在保持搜索服务记录开启的同时，选择不把搜索服务中的未来活动用于训练生成式人工智能模型。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-        },
-        {
-          "text": "官方写明，这里的搜索服务包括谷歌搜索、地图和购物；该设置将在未来数月内向全球陆续推出，用户可在搜索服务记录页面查看和管理。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据谷歌称，这一更新旨在让用户对其数据拥有更细粒度的控制，可在保留历史记录的同时决定未来活动是否用于生成式人工智能模型训练。",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "is_primary": true,
-          "published_at": "2026-11-30T23:00:00+08:00"
-        }
-      ],
-      "published_at": "2026-11-30T23:00:00+08:00",
-      "updated_at": "2026-11-30T23:00:00+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "谷歌为搜索服务记录新增AI训练退出选项",
-      "lead_zh": "谷歌推出新设置，用户可在保留搜索、地图和购物记录的同时，选择不把未来活动用于训练生成式人工智能模型，并将在未来数月内向全球推出。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "谷歌正在推出一项新的模型训练控制设置，用于管理搜索服务记录。官方介绍，用户可以继续开启搜索服务记录，同时选择退出，不让自己在搜索服务中的未来活动被用于训练生成式人工智能模型。这里所说的搜索服务包括谷歌搜索、地图和购物。",
-            "官方还写明，这一新设置将在未来数月内向全球陆续推出。用户若要查看并管理相关选项，可前往搜索服务记录页面进行设置。该说明由Courtney Rose于**11月30日**发布。"
-          ],
-          "sources": [
-            "Google AI Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司怎么说",
-          "paras": [
-            "据谷歌称，这项更新的重点是让用户获得更细粒度的数据控制：不必为了退出生成式人工智能模型训练而关闭搜索服务记录，也可以在保留搜索、地图和购物等历史记录的同时，自行决定未来活动是否被用于训练。官方建议用户前往搜索服务记录页面检查并更新自己的设置。"
-          ],
-          "sources": [
-            "Google AI Blog"
-          ]
-        }
-      ],
-      "image_url": "img/186275e3aef0826598288b7f034b8ab6cdc8f7e8.jpg",
-      "image_source": "Google AI Blog",
-      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "image_url": "img/85deb9dafad63c6dcfc4209b1bf8b9e2eb589135.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "fulltext_status": "ok",
       "read_minutes": 1
     },
     {
-      "id": "n56ed04547c65",
+      "id": "n6ce110d5a143",
       "category": "大模型与产品",
       "importance": 2,
       "verified": true,
-      "title": "Netomi用OpenAI模型打造企业级智能数字体验工作室",
-      "original_title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "OpenAI介绍客户Netomi推出的智能数字体验工作室，结合流式智能体、图结构数字世界模型和预先推理，在网页延迟和成本约束下为大型企业实时塑造顾客体验，面向全球企业。",
+      "title": "爱尔兰机场咨询公司用微软 Copilot 将规划从数年压到数月",
+      "original_title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "summary": "爱尔兰咨询公司 daa International 用微软 Copilot 与 Copilot Studio 规划越南河内新建机场，覆盖航站楼、安检和行李等环节，称可把通常数年的复杂规划压缩到数月，并由专家核验计算。",
       "facts": [
         {
-          "text": "Netomi打造了智能数字体验工作室ADX Studio，使用OpenAI模型，把企业网站和应用程序当作可随顾客浏览过程实时成形的数字世界。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
+          "text": "daa International 是都柏林机场管理局集团旗下的航空咨询、机场管理和投资机构，结构工程师出身的 Stephen Byrne 担任顾问业务负责人，正在用微软 Copilot 参与越南河内新建 Gia Binh 国际机场的规划。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/"
         },
         {
-          "text": "该工作室结合三项技术：基于数据流的智能体系统、图结构数字世界模型，以及预先完成的推理。访问过程中，系统会纳入顾客数据、会话行为和现实条件等信号。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
+          "text": "该公司用 Copilot 和 Copilot Studio 中的智能体，为这座从零建设的机场做旅客流瓶颈可视化，规划范围涵盖主航站楼和约 50 座其他建筑，以及空管、停车、安检、行李直至卫生间布局。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/"
+        },
+        {
+          "text": "daa International 在约 12 年间由不足 12 人发展到 400 多人；所属集团还在全球 25 个城市运营免税店，整体年营业额超过 10 亿欧元。自 2023 年微软 Copilot 推出以来，该公司一直在各部门试验和应用。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/"
         }
       ],
       "claims": [
         {
-          "text": "据Netomi创始人Puneet Mehta称，他们会在顾客首次访问前先绘制品牌的数字存在，类似于Waymo在乘客上车前先绘制城市地图。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
+          "text": "据 Stephen Byrne 称，Copilot 正帮助他们把通常需要数年才能完成的复杂后勤和规划工作在数月内做完；信息整理和方案沟通由工具辅助，但专业判断仍由员工完成。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/"
         },
         {
-          "text": "据OpenAI API产品负责人Nikunj Handa称，前沿人工智能使企业能持续塑造整段顾客关系，而Netomi的技术突破让企业可以在网络约束下把OpenAI的能力用到整体数字体验中。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
+          "text": "据该公司创新高级副总裁、创始人之一 Michael Martin 称，最宝贵的资产是员工的专业经验和头脑中的知识，Copilot 让他们能把更多时间花在客户身上。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/"
         }
       ],
       "analysis": [],
       "sources": [
         {
-          "name": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "name": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
           "is_primary": true,
-          "published_at": "2026-11-30T16:00:00+08:00"
+          "published_at": "2026-12-02T04:48:14+08:00"
         }
       ],
-      "published_at": "2026-11-30T16:00:00+08:00",
-      "updated_at": "2026-11-30T16:00:00+08:00",
+      "published_at": "2026-12-02T04:48:14+08:00",
+      "updated_at": "2026-12-02T04:48:14+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "Netomi用OpenAI模型打造企业级智能数字体验工作室",
-      "lead_zh": "客户故事介绍，Netomi的智能数字体验工作室借助OpenAI模型，在企业网站和应用程序里根据每位顾客的浏览过程实时调整页面与服务。",
+      "title_zh": "爱尔兰机场咨询公司用微软 Copilot 将规划从数年压到数月",
+      "lead_zh": "都柏林机场管理局旗下 daa International 用微软 Copilot 和 Copilot Studio 规划机场，称原本需要数年的复杂后勤工作可在数月内完成，专家会核验每项计算。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "OpenAI介绍客户公司Netomi推出的智能数字体验工作室ADX Studio。该产品使用OpenAI模型，目标是让企业网站和应用程序不再只按预先设计的路径展示内容，而是随着顾客浏览过程实时成形。官方称，系统会纳入购买历史、停留时间和商品库存变化等信号，必要时还可弹出名为“微询问”的对话元件收集明确反馈。",
-            "Netomi称该工作室结合三项技术：基于数据流的智能体系统、可覆盖数百万个节点和数千万条连接的图结构数字世界模型，以及预先完成的推理。访问期间，运行时会先应用已准备好的结论，把现场推理集中在新变化上，并据企业目标和品牌政策调整内容、优惠和版面。工作室还提供自然语言界面Cortex、体验模拟器，并可用GPT-Live支持页面内语音交流。"
+            "微软介绍，都柏林机场管理局集团旗下咨询公司 daa International 正在用微软 Copilot 规划机场。结构工程师出身的 Stephen Byrne 现任该公司顾问业务负责人，办公当天在为越南河内从零建设的 Gia Binh 国际机场做旅客流分析。",
+            "他同时使用 Copilot Studio 中的智能体、Copilot 和可视化图表，用人体热量聚集的红色区块展示安检等节点可能出现的拥堵，并观察检查口数量等变量如何影响旅客体验。规划范围涵盖主航站楼和约 **50** 座其他建筑，以及空管、停车、安检、行李直至卫生间布局。",
+            "daa International 在约 **12** 年间由不足 **12** 人发展到 **400** 多人。所属集团还在全球 **25** 个城市运营免税店，整体年营业额超过 **10** 亿欧元。自 **2023** 年微软 Copilot 推出以来，该公司一直在各部门试验和应用这一工具。"
           ],
           "sources": [
-            "OpenAI News"
+            "Microsoft Source AI"
           ]
         },
         {
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据Netomi创始人Puneet Mehta称，他们会在顾客首次访问前先绘制品牌的数字存在，就像Waymo在乘客上车前先绘制城市地图。OpenAI API产品负责人Nikunj Handa称，前沿人工智能使企业能持续塑造整段顾客关系，而Netomi的技术突破让企业可以在网络的延迟和成本约束下，把OpenAI的能力用到整体数字体验中。"
+            "据 Byrne 称，Copilot 正帮助他们把通常需要数年才能完成的复杂后勤和规划工作在数月内做完。他表示，工具可协助整理信息、比较方案并讲清选择，但专业判断仍由 daa International 的员工完成。据创新高级副总裁、创始人之一 Michael Martin 称，公司最宝贵的资产是员工头脑中的经验，Copilot 让他们能把更多时间花在客户身上。"
           ],
           "sources": [
-            "OpenAI News"
+            "Microsoft Source AI"
           ]
         }
       ],
-      "image_url": "img/eea3b1c156ce416fd06595e06a76909c8e8fb8f1.jpg",
-      "image_source": "OpenAI News",
-      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+      "image_url": "img/82da96d4b96d0b7ab2902f3ece301978bc9af71f.jpg",
+      "image_source": "Microsoft Source AI",
+      "image_origin_url": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/DSCF9843-1.jpg",
       "fulltext_status": "ok",
-      "read_minutes": 6
+      "read_minutes": 7
     },
     {
-      "id": "n42e75c4eeacc",
-      "category": "大模型与产品",
+      "id": "n8b5c671d2ff0",
+      "category": "芯片与算力",
       "importance": 2,
       "verified": true,
-      "title": "OpenAI提出超智能共同标准：人类必须保持控制",
-      "original_title": "People must remain in control of the future",
-      "summary": "OpenAI发文称，人工智能应尽量增强人类权能并确保人类掌控未来。公司提出为超智能设定可调整的能力上限，并在跨越门槛前证明安全措施到位，同时公布其困惑度进展情况。",
+      "title": "英伟达 Vera Rubin 登上 AWS，EC2 P7 实例正式商用",
+      "original_title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "summary": "英伟达与亚马逊云科技宣布，搭载 Vera Rubin 的 EC2 P7 UltraServer 和实例已正式商用。官方称 P7-VeraRubin 超级服务器 GPU 算力约为上代 P6e-GB300 的 2.3 倍，双方还计划在 2027 至 2028 年再部署 200 万块 GPU。",
       "facts": [
         {
-          "text": "OpenAI发表题为“People must remain in control of the future”的立场文章，提出两项目前用于讨论共同标准的原则：为超智能相对人类的智能设定可演化的限制；跨越连续能力门槛应先证明已有足够保障。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+          "text": "亚马逊云科技在 re:Invent 宣布，搭载英伟达 Vera Rubin 平台的 EC2 P7 UltraServer 和实例已正式商用，其中包括 Vera Rubin NVL72 系统，面向模型训练、推理和智能体应用。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
         },
         {
-          "text": "公司表示，目前认为困惑度作为最接近模型智商的近似指标，可与其他评估一道作为基于能力门槛的共同标准基础；并决定公布自身困惑度进展，尽管这具有竞争敏感性。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+          "text": "官方称，EC2 P7-VeraRubin UltraServer 的 GPU 算力约为上代 P6e-GB300 UltraServer 的 2.3 倍；P7-Rubin 实例的 GPU 算力约为上代 P6-B300 的 2.6 倍，可支持约 1 万亿参数规模模型的推理和训练。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
         },
         {
-          "text": "文章提到，今年9月OpenAI曾暂停其最强模型的训练和评估，以便开展安全和防护工作，并称这给公司带来了实际的竞争代价。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+          "text": "此次发布建立在双方今年早些时候扩大的战略合作之上，该合作曾规划在 2027 年至 2028 年再向亚马逊云科技基础设施部署 200 万块英伟达 GPU。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
         }
       ],
       "claims": [
         {
-          "text": "据OpenAI称，公司宁愿永远不建造超智能，也不愿以出让人类对自身未来控制权的方式去建造它，并认为这是每家前沿实验室都应当愿意作出的承诺。",
+          "text": "据 Datadog 认知系统高级总监 Julien Launay 称，Vera Rubin 在性能和效率上的提升，将帮助公司更大规模地训练和部署自有模型，从而为客户提供更快、更便宜的生产问题排查。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "is_primary": true,
+          "published_at": "2026-12-02T02:00:22+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T02:00:22+08:00",
+      "updated_at": "2026-12-02T02:00:22+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达 Vera Rubin 登上 AWS，EC2 P7 实例正式商用",
+      "lead_zh": "搭载英伟达 Vera Rubin 平台的亚马逊云科技 EC2 P7 UltraServer 和实例已正式商用，官方称新一代超级服务器的 GPU 算力约为上代的 2.3 倍。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达在博客中写到，亚马逊云科技已让搭载 Vera Rubin 平台的 EC2 P7 UltraServer 和实例正式商用，其中包括 Vera Rubin NVL72 系统，供客户用于模型训练、推理和智能体应用，并沿用其已有的云服务和运维工具。",
+            "官方称，EC2 P7-VeraRubin UltraServer 的 GPU 算力约为上代 P6e-GB300 UltraServer 的 **2.3** 倍，适合服务数万亿参数的混合专家模型和长上下文推理，以及在 UltraCluster 规模上训练和部署前沿模型；P7-Rubin 实例的 GPU 算力约为上代 P6-B300 的 **2.6** 倍，可支持约 **1** 万亿参数规模模型的推理、多模态任务和基于强化学习的后训练。",
+            "这些发布出现在亚马逊云科技 re:Invent 大会上，并建立在双方今年早些时候扩大的战略合作之上。该合作曾规划在 **2027** 年至 **2028** 年再向亚马逊云科技基础设施部署 **200** 万块英伟达 GPU。双方还在推进 Vera CPU 基础设施及推理、数据加工、企业智能体和机器人方面的软件整合。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据云可观测性公司 Datadog 认知系统高级总监 Julien Launay 称，公司自研模型 Toto 用于发现异常和预判问题，Scout 则为智能体 Bits AI 提供运维排查能力。他表示，Vera Rubin 在性能和效率上的提升，将帮助他们更大规模地训练和部署这些模型，从而为客户提供更快、更便宜的生产问题排查。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/56f563fcf1f45f83320f2da6bdb71cf59170f368.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "n32f300015a90",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "DeepMind 发布开源模型 CellGemma，预测细胞对药物的反应",
+      "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "谷歌 DeepMind 发布基于 Gemma 4 E4B 的开源模型 CellGemma，在超过 5.64 亿个细胞状态上训练，可虚拟筛查药物和基因靶点，并与学术伙伴在实验室验证了提高肿瘤对 CAR T 敏感性的候选药物。",
+      "facts": [
+        {
+          "text": "CellGemma 是谷歌 DeepMind 新一代开源基础模型，基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行大规模虚拟筛查，训练数据超过 5.64 亿个细胞状态。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        },
+        {
+          "text": "该模型覆盖四类干预：小分子药物、免疫信号蛋白（细胞因子）、CRISPR 基因扰动，以及来自患者肿瘤数据的真实治疗。官方称其体积约为去年 270 亿参数模型的六分之一，比简单统计平均值多捕获近 50% 的真实生物信号。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        },
+        {
+          "text": "与学术伙伴合作后，研究团队用它寻找能提高抗原偏低肿瘤细胞对 CAR T 敏感性的药物，并在甲状腺癌细胞系中验证：多种优先药物提高了 GPNMB 蛋白表达，用药后再与靶向 GPNMB 的人类 CAR T 细胞共培养，肿瘤细胞被清除。模型以 Apache 2.0 许可发布。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌 DeepMind 称，CellGemma 的小体积使全球生物学研究者可以快速、私密且低成本地在本地做大规模虚拟筛查，而不必依赖昂贵的云端计算集群。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "is_primary": true,
+          "published_at": "2026-12-02T01:01:46+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T01:01:46+08:00",
+      "updated_at": "2026-12-02T01:01:46+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "DeepMind 发布开源模型 CellGemma，预测细胞对药物的反应",
+      "lead_zh": "谷歌 DeepMind 发布开源模型 CellGemma，可在单张工作站 GPU 上预测人体细胞对候选疗法的反应，并已在实验室验证其对 CAR T 疗法的辅助作用。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌 DeepMind 发布开源基础模型 CellGemma，用于预测人体细胞对候选疗法的反应，帮助研究者虚拟筛查数千种药物和基因靶点。该模型基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行；训练数据超过 **5.64** 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动和患者肿瘤数据中的真实治疗四类干预。",
+            "官方称，它的体积约为去年 **270** 亿参数模型的六分之一，比简单统计平均值多捕获近 **50%** 的真实生物信号。模型为近 **2** 万个人类基因设置了独立词元，把细胞写成由活跃基因组成的“细胞句子”，并只输出相对平均反应上调或下调的基因。",
+            "与学术伙伴合作后，团队把它用于提高抗原偏低肿瘤细胞对 CAR T 的敏感性。CAR T 需识别癌细胞表面的特定抗原，抗原不足时效果会受影响。研究聚焦抗原 GPNMB：在甲状腺癌细胞系中，多种模型优先的药物提高了 GPNMB 蛋白表达；先用药再与靶向 GPNMB 的人类 CAR T 细胞共培养，肿瘤细胞被清除。该模型以 Apache 2.0 许可发布。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据谷歌 DeepMind 称，CellGemma 体积较小，使全球生物学研究者可以快速、私密且低成本地在本地完成大规模虚拟筛查，而不必依赖昂贵的云端计算集群。公司还表示，希望把工具直接交到科研和制药计算生物学团队手中，用于发现应对耐药的候选组合，并优先选择最值得拿到实验台验证的靶点。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        }
+      ],
+      "image_url": "img/207a871dde3b0b52110344572cad39eae4fe7feb.jpg",
+      "image_source": "Google DeepMind Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "fulltext_status": "ok",
+      "read_minutes": 5
+    },
+    {
+      "id": "n6c1f442dff00",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌 Antigravity 上线文献数据整理与引用核验技能",
+      "original_title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "谷歌 DeepMind 在 Antigravity 的科学文献插件中上线 Dataset Curator 和 Citation Checker，可从论文、图表和附录提取数据并回链出处，同时对照权威数据库核验参考文献，并改进 Paper Finder 检索公开文献。",
+      "facts": [
+        {
+          "text": "谷歌 DeepMind 在智能体科研工作台 Antigravity 的科学文献插件中，新增 Dataset Curator 和 Citation Checker 两项定制功能，强调数据出处可追溯，并改进 Paper Finder 技能以检索公开的 PDF、XML、图表和附录。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        },
+        {
+          "text": "Dataset Curator 可从论文正文、图表和补充材料中提取定量与定性数据，官方称能把通常耗时数周的表格整理压缩到数小时，并把每个数据点链回原文。Citation Checker 则对照权威数据库核验参考文献，并检查被引文献是否在逻辑上支撑正文中的对应表述。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌 DeepMind 称，这两项功能旨在减少研究者翻检文献的时间，帮助发现可能虚构的参考文献和缺乏依据的归属，从而把更多精力放在科学发现上。",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "is_primary": true,
+          "published_at": "2026-12-02T00:58:29+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T00:58:29+08:00",
+      "updated_at": "2026-12-02T00:58:29+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌 Antigravity 上线文献数据整理与引用核验技能",
+      "lead_zh": "谷歌 DeepMind 在智能体科研工作台 Antigravity 中新增数据集整理和引用核验两项文献技能，用于从论文中提取可追溯数据并核对参考文献是否支撑正文表述。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌 DeepMind 在智能体科研工作台 Antigravity 中，新增面向科学文献的两项定制功能，并作为科学文献插件的一部分上线。Dataset Curator 可从 PDF、图表和补充材料中提取并合并定量与定性数据，把每个数据点链回论文中的出处；Citation Checker 会对照权威数据库核验参考文献条目，并检查被引文献的文本是否在逻辑上支撑正文里的对应表述。",
+            "为支持这些流程，公司还改进了 Paper Finder 技能，用于在公开仓储中程序化检索开放获取的 PDF、XML、图表和附录，并表示会遵守速率限制。官方还提到，为评估智能体复现专家整理数据集的能力，团队在自然科学、物理和社会科学领域用 **12** 个人工整理的基准（共 **1036** 篇论文）做了测试。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据谷歌 DeepMind 称，每年发表的论文数以百万计，关键数据常散落在正文、图表和附录表格中，核验引用耗时且容易成为发现瓶颈。公司表示，Dataset Curator 能把通常耗时数周的表格整理压缩到数小时；Citation Checker 则帮助作者、审稿人和读者发现可能虚构的参考文献和缺乏依据的归属。两项功能都强调严格的出处追踪，服务于人与智能体协作。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        }
+      ],
+      "image_url": "img/24a039c8311711ff3c5fa98d4fc995fa27141f45.jpg",
+      "image_source": "Google DeepMind Blog",
+      "image_origin_url": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+      "fulltext_status": "ok",
+      "read_minutes": 10
+    },
+    {
+      "id": "n574d73863e27",
+      "category": "行业动态",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI 与 AWS 扩大合作，在 Bedrock 开放网安模型",
+      "original_title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI 与亚马逊云科技扩大合作：符合条件的客户可通过 Daybreak 使用 GPT-6 Cyber、Sol 和 Luna 等模型做漏洞检测，每家最高获得 5 万美元积分，总计最高 2500 万美元，有效期至 2027 年 3 月 31 日。",
+      "facts": [
+        {
+          "text": "OpenAI 宣布扩大与亚马逊云科技的合作，在 Amazon Bedrock 上提供网安模型、面向符合条件客户的积分，以及联合工程支持。符合条件的客户现在可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna；GPT-6.2 Cyber 也将登陆 Bedrock。",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        },
+        {
+          "text": "OpenAI 为关键服务行业中符合条件的亚马逊云科技客户提供总计最高 2500 万美元、由其出资的云积分，每家最高 5 万美元，可用于 Daybreak 相关模型，有效期至 2027 年 3 月 31 日。上月还已支持通过 AWS Marketplace 购买 ChatGPT Enterprise；Amazon Bedrock Managed Agents for OpenAI 已开放公开预览。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        },
+        {
+          "text": "摩根大通已在 Bedrock 上使用 OpenAI 网安模型做红队测试和渗透测试。双方还计划把 AWS Continuum 的代码漏洞分析与 Daybreak 打通，并推出在客户自有环境中联合派驻工程师的项目。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据 OpenAI 称，其模型在 Bedrock 上线不到 6 个月，增速已超过其他所有供应商；双方还称，这是首个由云厂商和人工智能实验室共同派人、在客户环境中交付前线工程支持的组合。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
         }
       ],
       "analysis": [],
       "sources": [
         {
           "name": "OpenAI News",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
           "is_primary": true,
-          "published_at": "2026-11-30T08:00:00+08:00"
+          "published_at": "2026-12-02T00:30:00+08:00"
         }
       ],
-      "published_at": "2026-11-30T08:00:00+08:00",
-      "updated_at": "2026-11-30T08:00:00+08:00",
+      "published_at": "2026-12-02T00:30:00+08:00",
+      "updated_at": "2026-12-02T00:30:00+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "OpenAI提出超智能共同标准：人类必须保持控制",
-      "lead_zh": "OpenAI发表立场文章，提出应限制超智能相对人类的能力，并在跨越能力门槛前证明已有足够安全保障，同时呼吁实验室建立共同标准。",
+      "title_zh": "OpenAI 与 AWS 扩大合作，在 Bedrock 开放网安模型",
+      "lead_zh": "OpenAI 在亚马逊云科技 re:Invent 宣布扩大合作，向符合条件的客户开放 GPT-6 Cyber 等网安模型，并提供总计最高 2500 万美元的云积分，用于加强企业安全防护。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "OpenAI发表立场文章，核心主张是人工智能应尽量增强人类权能，并确保人类始终掌控未来。文章从商业、国家和人类三个重叠视角讨论发展路径，提出实验室既要在商业和国家层面继续竞争，也要共同建立超智能的安全标准，并强调应形成多家公司都能成功的竞争生态，而不是只产生单一赢家的竞赛。",
-            "公司提出两项原则：第一，应为超智能相对人类的智能水平设定可演化的限制，这些限制可随安全、安保和对齐技术信心的提高以及人类能力的增长而调整；第二，跨越连续的能力门槛应先证明已有足够保障。文章称，今年**9月**公司曾暂停其最强模型的训练和评估以开展安全工作，并决定公布自身的困惑度进展，作为建立共同衡量标准的一步。"
+            "OpenAI 在亚马逊云科技 re:Invent 期间宣布扩大合作，帮助企业加强网络防护并把人工智能项目投入生产。符合条件的客户现在可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna，用于发现应用中可被利用的漏洞并测试防御；GPT-6.2 Cyber 也将登陆 Amazon Bedrock。",
+            "上月，企业已可通过 AWS Marketplace 购买 ChatGPT Enterprise；Amazon Bedrock Managed Agents for OpenAI 已开放公开预览，Codex 也可在 Bedrock 上使用。OpenAI 还向关键服务行业中符合条件的客户提供总计最高 **2500** 万美元、由其出资的云积分，每家最高 **5** 万美元，可用于合格的 Daybreak 模型，有效期至 **2027** 年 **3** 月 **31** 日。",
+            "摩根大通已在 Bedrock 上使用这些网安模型做红队测试和渗透测试。双方还计划把 AWS Continuum 的代码漏洞分析与 Daybreak 打通，并在客户自有环境中联合派驻前线工程师。"
           ],
           "sources": [
             "OpenAI News"
@@ -294,215 +440,503 @@
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据OpenAI称，即便能够造出完全对齐的人工智能，远超人类理解范围的系统也可能超出人类控制。公司目前认为，困惑度作为最接近模型智商的近似指标，可与其他评估一道作为门槛标准的基础，而跨越第一道门槛的条件应聚焦可监测性。文章写道，公司宁愿永远不建造超智能，也不愿以出让人类对自身未来控制权的方式去建造它，并认为这是每家前沿实验室都应当愿意作出的承诺。"
+            "据 OpenAI 称，其模型在 Bedrock 上运行不到 **6** 个月，增速已超过其他所有供应商。公司还表示，这是首个由云厂商和人工智能实验室共同派人、在客户环境中交付前线工程支持的组合，工程师将来自亚马逊云科技、OpenAI 以及 OpenAI Deployment Company。"
           ],
           "sources": [
             "OpenAI News"
           ]
         }
       ],
-      "image_url": "img/bbf284ee546e45934ccf5d4548ab0c7ab7a72496.jpg",
+      "image_url": "img/ca568ca77969cdae96675c4e4cbeb70290758052.jpg",
       "image_source": "OpenAI News",
-      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
       "fulltext_status": "ok",
       "read_minutes": 3
     },
     {
-      "id": "ne1c113cf7eac",
-      "category": "大模型与产品",
+      "id": "nbcda3dbe0348",
+      "category": "芯片与算力",
       "importance": 2,
       "verified": true,
-      "title": "Smart Biz iT用OpenAI的dot为小企业打造网络教练",
-      "original_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "OpenAI介绍底特律公司Smart Biz iT的案例：创始人Shawn Thornton用名为Alfred的dot处理任务和跟进事项，帮助小团队在服务客户的同时推进网络安全产品SecuriNav。",
+      "title": "英伟达开源 Aerial Sense，让无线网络也能感知环境",
+      "original_title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "summary": "英伟达发布开源组合 Aerial Sense，可从 5G 及未来 6G 信号中做感知，官方估计探测精度最高可提升 1.4 倍。Booz Allen 已在 10 个政府现场试点，体育场和工厂也在试验边缘侧的实体人工智能。",
       "facts": [
         {
-          "text": "总部位于底特律的Smart Biz iT帮助初创公司和小企业保护数据并准备安全审查，同时把相关经验做成网络安全教练产品SecuriNav，为业主提供按优先级排列的安全计划。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+          "text": "英伟达发布开源工具组合 Aerial Sense，包含软件、开发工具、数据集和示例应用，可从 5G 及未来 6G 信号中提取信息，用于探测、跟踪和定位物体，而无需单独的雷达硬件。官方估计，采用包括 Neural MTI 在内的方法后，探测精度最高可比非加速的通感一体方案高出 1.4 倍。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         },
         {
-          "text": "创始人Shawn Thornton把名为Alfred的dot当作参谋，用于整理请求、安排日程、跟踪跟进事项，并协调SecuriNav的产品开发；团队还用ChatGPT处理安全架构、控件与证据审阅等工作。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+          "text": "Booz Allen 正在 10 个政府现场试点共享的 AI-RAN 基础设施，其中 3 场安全演练同时运行 5G、感知和加速计算。洛杉矶银河队主场已用该平台做停车管理试点，Serve Robotics 的联网机器人在同一平台上与球迷互动，官方称在边缘运行模型比在云端对话快近 2 倍。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         }
       ],
       "claims": [
         {
-          "text": "据Shawn Thornton称，他的dot会过滤噪音、只呈送真正需要他处理的事项，并曾在上线前发现支付流程假定顾客已有账户、导致新用户无法完成注册到付款的问题。",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+          "text": "据英伟达称，东北大学计划与其共建面向人工智能原生 6G 的超算试验床 Colosseum 2.0，研究人员或可在两分钟内用数字孪生模拟全国无线网络，并在数小时或数天内而不是数月验证新模型。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         }
       ],
       "analysis": [],
       "sources": [
         {
-          "name": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
           "is_primary": true,
-          "published_at": "2026-11-30T08:00:00+08:00"
+          "published_at": "2026-12-01T18:00:52+08:00"
         }
       ],
-      "published_at": "2026-11-30T08:00:00+08:00",
-      "updated_at": "2026-11-30T08:00:00+08:00",
+      "published_at": "2026-12-01T18:00:52+08:00",
+      "updated_at": "2026-12-01T18:00:52+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "Smart Biz iT用OpenAI的dot为小企业打造网络教练",
-      "lead_zh": "底特律公司Smart Biz iT介绍，创始人用名为Alfred的dot统筹客户工作和产品开发，并据此打造面向小企业的网络安全教练SecuriNav。",
+      "title_zh": "英伟达开源 Aerial Sense，让无线网络也能感知环境",
+      "lead_zh": "英伟达发布开源工具组合 Aerial Sense，可从 5G 及未来 6G 信号中提取信息，用于探测、跟踪和定位物体，而无需单独的雷达硬件。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "OpenAI介绍底特律公司Smart Biz iT的客户故事。该公司帮助初创企业和小企业保护数据并准备安全审查，同时把这些经验做成网络安全教练SecuriNav，用浅白语言为没有安全团队的业主列出应优先处理的事项，例如保护电子邮箱、在人员离职时收回权限，以及检查备份是否真正可用。",
-            "创始人Shawn Thornton把名为Alfred的dot当作参谋，用来整理请求、安排日程、跟踪跟进，并协调产品开发。团队同时使用ChatGPT处理安全架构、审查安全控件与证据、排障和规划修复。文中举例，Thornton曾让Alfred收集内部安全审查所需证据，对方会另开任务并回报哪些内容已核实、哪些仍需人工核对。"
+            "英伟达发布开源工具组合 Aerial Sense，包含软件、开发工具、数据集和示例应用，可从 5G 及未来 6G 信号中提取信息，用于探测、跟踪和定位物体，而无需单独的雷达硬件。官方估计，采用包括 Neural MTI 在内的方法后，探测精度最高可比非加速的通感一体方案高出 **1.4** 倍。",
+            "Booz Allen 正在 **10** 个政府现场试点共享的人工智能无线接入网，其中 **3** 场安全演练同时运行 5G、感知和加速计算。在洛杉矶银河队主场 Dignity Health Sports Park，T-Mobile、诺基亚和视觉应用 Vaidio 在英伟达 Aerial RAN Computer 上试点停车管理，统计车位并识别被堵的应急车道或逆行车辆。",
+            "Serve Robotics 的联网机器人也在同一平台运行，官方称在边缘调用 Cosmos 和 Nemotron 语音模型，与球迷对话比在云端快近 **2** 倍。Highway 9 Networks 还在一家大型汽车工厂试点私有 5G 和边缘智能，辅助移动机器人规划路线。"
           ],
           "sources": [
-            "OpenAI News"
+            "NVIDIA Blog"
           ]
         },
         {
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据Thornton称，在使用dot之前，他常在多个对话之间跳转并手工传递信息；现在可以把想到的事项直接交给dot同时处理。他还表示，Alfred曾在上线前发现支付流程假定顾客已有账户，导致首次使用的顾客无法从注册走到付款，使团队得以在新顾客遇到该问题前修好流程。他称，ChatGPT Business Premium和这些dot帮助小团队把SecuriNav推进到测试阶段。"
+            "据英伟达称，东北大学计划与其共建面向人工智能原生 6G 的超算试验床 Colosseum 2.0，将结合 NVIDIA AI Aerial 开源软件、GB300 NVL72 集群和 Aerial RAN Computer，用于训练、仿真和无线模拟。公司转述，研究人员或可在两分钟内用数字孪生模拟全国无线网络，并在数小时或数天而不是数月内验证新模型。"
           ],
           "sources": [
-            "OpenAI News"
+            "NVIDIA Blog"
           ]
         }
       ],
-      "image_url": "img/f1f10468781a6edcf76ee41fac8120c808b57503.jpg",
-      "image_source": "OpenAI News",
-      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+      "image_url": "img/f78768e47b221ab35ff1888555eeaa470bef8b16.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "nd1e5c84e59e9",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "英伟达开源 GeoNeMo，加快卫星数据智能分析",
+      "original_title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": "英伟达发布开源工具包 GeoNeMo，提供智能体技能、cuGeo 和 cuRF 加速库以及模型微调工具，帮助把卫星观测更快变成可行动的信息。亚马逊云科技、Esri、Cesium 等机构正在探索相关部署。",
+      "facts": [
+        {
+          "text": "英伟达发布开源工具包 GeoNeMo，帮助开发者构建可在地面和轨道环境运行的地理空间基础模型与智能体，以加快卫星数据分析。工具包包含智能体技能、用于地理空间和雷达处理的加速库 cuGeo 与 cuRF，以及参考设计和模型微调工具。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+        },
+        {
+          "text": "亚马逊云科技正在探索在其云技术中部署 GeoNeMo；Esri 与英伟达共同工程化加速地理空间系统；Cesium、Leidos、MITRE、NCSA 和 Planet Labs PBC 也在探索基于 GPU 加速的卫星数据工作流。威斯康星大学麦迪逊分校、圣何塞州立大学和佛罗里达大学的研究者则在关注野火模拟与灾害评估。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据亚马逊云科技的 Roland Barcia 称，把受治理的空间数据与 GeoNeMo 结合，才能把可信数据变成地理空间情报。Esri 技术负责人 Jim McKinney 则表示，这有机会让人工智能模型具备更强的地理空间推理能力。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+          "is_primary": true,
+          "published_at": "2026-12-01T18:00:47+08:00"
+        }
+      ],
+      "published_at": "2026-12-01T18:00:47+08:00",
+      "updated_at": "2026-12-01T18:00:47+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达开源 GeoNeMo，加快卫星数据智能分析",
+      "lead_zh": "英伟达发布开源工具包 GeoNeMo，帮助开发者构建可在地面和轨道运行的地理空间基础模型与智能体，用于野火监测和灾害响应等时效性任务。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达发布开源工具包 GeoNeMo，帮助开发者构建可在地面和轨道环境运行的地理空间基础模型与智能体。官方写到，卫星数据有助于探测野火、监测作物和响应灾害，但把观测变成可行动的信息常常需要数小时甚至数天。该工具包提供智能体技能、用于地理空间和雷达处理的加速库 cuGeo 与 cuRF，以及参考设计和模型微调工具。",
+            "亚马逊云科技正在探索在其云技术中部署 GeoNeMo。Esri 与英伟达共同推进加速地理空间和 GeoAI 系统；Cesium、Leidos、MITRE、NCSA 和 Planet Labs PBC 也在探索基于 GPU 加速、并由 GeoNeMo 构建智能体的卫星数据工作流。威斯康星大学麦迪逊分校、圣何塞州立大学和佛罗里达大学的研究者，还在关注其在野火预测与灾害评估中的应用。Loft Orbital 和 Aethero 等公司则使用英伟达 Jetson 边缘平台支持轨道计算。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "合作方怎么说",
+          "paras": [
+            "据亚马逊云科技全球专家解决方案架构总监 Roland Barcia 称，实体人工智能的可信度取决于背后的数据，把亚马逊云科技上带血缘、出处和访问控制的空间数据管理与 GeoNeMo 结合，才能把这些数据变成地理空间情报。Esri 首席技术官 Jim McKinney 表示，这有机会把地理信息系统所依赖的空间数据分析带入人工智能模型。Cesium 创始人 Patrick Cozzi 则称，GeoNeMo 将加速从采集到分发的智能体和 GPU 加速三维地理空间数据流水线。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/6a5ca7d27b105cd0c34c42dce7234e13c072f284.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "n29773c990f06",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "英伟达携医疗伙伴推进急救机器人与药物设计",
+      "original_title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "summary": "英伟达在华盛顿 GTC 公布多项医疗合作：与 ARPA-H 合作，用 Isaac for Healthcare 训练可把专科干预送得更近的机器人；并发布开源模型 CodonFM，早期测试显示改造后的免疫细胞能制造更多靶向蛋白。",
+      "facts": [
+        {
+          "text": "英伟达在华盛顿 GTC 展示与美国生命科学机构的合作。公司宣布与美国卫生高级研究计划局 ARPA-H 合作，支持其自主干预与机器人项目，并向对方团队开放 NVIDIA Isaac for Healthcare，用于在实体试验前训练和测试机器人。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+        },
+        {
+          "text": "官方写到，卒中治疗每延迟 10 分钟，医疗费用大约增加 1 万美元；但一半美国人距离能够实施取栓手术的医院超过一小时。英伟达还通过 BioNeMo 发布开源模型 CodonFM，早期测试显示改造后的免疫细胞能制造更多靶向蛋白并杀死预定攻击的细胞。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+        },
+        {
+          "text": "Therna Biosciences 正用 CodonFM 和 Nemotron 为缺乏治疗选择的患者设计个性化 RNA 药物。Ansa Biotechnologies 与英伟达合作合成了 CodonFM 设计的序列，并验证这些设计可产生相当于天然序列 2 至 4 倍的蛋白。Verily Health 则宣布用 NVIDIA Agent Toolkit 开发 AI Research Assistant。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+          "is_primary": true,
+          "published_at": "2026-12-01T18:00:26+08:00"
+        }
+      ],
+      "published_at": "2026-12-01T18:00:26+08:00",
+      "updated_at": "2026-12-01T18:00:26+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达携医疗伙伴推进急救机器人与药物设计",
+      "lead_zh": "英伟达在华盛顿 GTC 展示与美国生命科学机构的合作，包括向 ARPA-H 提供医疗机器人仿真工具，并开源 CodonFM 模型以辅助设计疗法。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达在华盛顿举办的 GTC 上展示与美国生命科学机构的合作，把生物数据、科学推理和实验室实验连接起来，并把实体人工智能延伸到医疗机器人。公司宣布与美国卫生高级研究计划局 ARPA-H 合作，支持其自主干预与机器人项目，向对方团队开放 NVIDIA Isaac for Healthcare，以便在实体试验前训练和测试机器人，并可用 Newton 物理引擎和 Isaac Lab 做大规模强化学习仿真。",
+            "官方写到，卒中治疗每延迟 **10** 分钟，医疗费用大约增加 **1** 万美元，但一半美国人距离能够实施取栓手术的医院超过一小时。英伟达还通过 BioNeMo 发布开源模型 CodonFM，用于改进指示细胞制造靶向蛋白的遗传指令；早期测试显示，改造后的免疫细胞能制造更多靶向蛋白，并杀死它们被设计去攻击的细胞。",
+            "Therna Biosciences 正用 CodonFM 和 Nemotron 为缺乏治疗选择的患者设计个性化 RNA 药物，其智能体平台已为一种罕见神经疾病和一种罕见肺部疾病找到候选方案。Ansa Biotechnologies 与英伟达合作合成了 CodonFM 设计的序列，并验证这些设计可产生相当于天然序列 **2** 至 **4** 倍的蛋白。Verily Health 当天还宣布，将用 NVIDIA Agent Toolkit 开发 AI Research Assistant，帮助科学家探究病因，并在受治理平台 Verily Pre 中运行。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/e9899ec7155561db608fb0d459a5b8694c7ae664.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 5
+    },
+    {
+      "id": "n8048c6442552",
+      "category": "芯片与算力",
+      "importance": 2,
+      "verified": true,
+      "title": "英伟达安全平台通过认证，机器人走进工厂与农田",
+      "original_title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "summary": "英伟达称 Halos 是面向实体人工智能的全栈安全平台，IGX Thor 芯片已获德国莱茵 TÜV 的 IEC 61508 认证。Agility 的 Digit 机器人已在工厂搬运，Carbon Robotics 称每分钟可用激光清除 1 万株杂草。",
+      "facts": [
+        {
+          "text": "英伟达介绍 Halos 平台，把工业级边缘计算平台 IGX Thor 与安全软件和面向第三方认证的系统检查结合在一起。IGX Thor 系统级芯片已获德国莱茵 TÜV 的 IEC 61508 符合性认证。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+        },
+        {
+          "text": "Agility 用 Isaac Lab 和 Isaac Sim 训练 Digit 人形机器人，已在南卡罗来纳州舍弗勒工厂和佐治亚州 GXO 的 SPANX 设施用于物料搬运，GXO 称已搬运超过 10 万个料箱。LG 电子在田纳西洗衣机工厂部署了基于 Isaac GR00T 开源模型的人形机器人 CLOiD。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+        },
+        {
+          "text": "Carbon Robotics 用英伟达 GPU 识别并用激光清除杂草，官方称每分钟可达 1 万株，除草成本最多可降 80%。Burro 则结合 Isaac Sim 和已在 17 个国家部署的 800 多台自主机器人数据，改进农场和工业场地的拖运与植被管理。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据英伟达称，Halos 是目前唯一面向实体人工智能的全栈安全平台，可帮助开发者构建、验证并安全部署机器人。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+          "is_primary": true,
+          "published_at": "2026-12-01T18:00:08+08:00"
+        }
+      ],
+      "published_at": "2026-12-01T18:00:08+08:00",
+      "updated_at": "2026-12-01T18:00:08+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达安全平台通过认证，机器人走进工厂与农田",
+      "lead_zh": "英伟达介绍面向实体人工智能的全栈安全平台 Halos，其中 IGX Thor 芯片已获德国莱茵 TÜV 的 IEC 61508 符合性认证，并列举了工厂、仓储和农业中的落地案例。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达介绍面向实体人工智能的安全平台 Halos，把工业级边缘计算平台 IGX Thor 与安全软件和面向第三方认证的系统检查结合在一起。IGX Thor 系统级芯片已获德国莱茵 TÜV 的 IEC 61508 符合性认证。公司同时列举了在工业自动化、建筑、农业和医疗领域与合作伙伴的进展。",
+            "Agility 用 Isaac Lab 和 Isaac Sim 训练 Digit 人形机器人，已在南卡罗来纳州舍弗勒工厂和佐治亚州 GXO 的 SPANX 设施用于物料搬运，GXO 称已搬运超过 **10** 万个料箱，并计划把 Halos 和 IGX Thor 纳入 Digit 5 的人体检测安全系统。波士顿动力已把 Halos 集成到仓库机器人中；LG 电子在田纳西洗衣机工厂部署了基于 Isaac GR00T 开源模型的人形机器人 CLOiD，用于搬运和装配零件。",
+            "Carbon Robotics 用英伟达 GPU 识别并用激光清除杂草，官方称每分钟可达 **1** 万株，除草成本最多可降 **80%**。Burro 结合 Isaac Sim 和已在 **17** 个国家部署的 **800** 多台自主机器人数据，改进农场、苗圃和工业场地的拖运与植被管理。卡特彼勒则采用 Jetson Thor 做操作辅助和设备自主，并用 Omniverse 库在改建前模拟工厂布局。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据英伟达称，Halos 是目前唯一面向实体人工智能的全栈安全平台，可帮助开发者构建、验证并安全部署机器人。公司还表示，层层内置的安全设计正帮助这些机器承担繁重和危险的工作。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/11359f726975c311b660d910a0c38f6eece3ff8c.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
       "fulltext_status": "ok",
       "read_minutes": 4
     },
     {
-      "id": "n5a18ed0f8192",
-      "category": "AI公司与融资",
+      "id": "n63c1a6bc3418",
+      "category": "政策与安全",
       "importance": 2,
-      "verified": false,
-      "title": "收购方将Cursor并入Grok Build并停用原品牌",
-      "original_title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "summary": "The Decoder报道，SpaceXSI把今年8月收购的Cursor与原有人工智能编程工具合并到新品牌Grok Build下，重写了智能体窗口，并计划在2027年把算力扩至超过10吉瓦。",
+      "verified": true,
+      "title": "英伟达发布 Model Risk Bench，联合微软评估模型风险",
+      "original_title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "summary": "英伟达发布 Model Risk Bench，建立在与微软共同制定的风险分类之上，覆盖网络安全、数据保护、内容、人机交互和偏见。Artificial Analysis 已据此推出安全指数，生态伙伴还贡献了多套评测与后训练方案。",
       "facts": [
         {
-          "text": "The Decoder报道，SpaceXSI在8月完成对Cursor的收购后，将该产品与原有人工智能编程工具合并到新品牌Grok Build之下，Cursor成为Grok Build桌面应用，原有的Grok Build终端界面则作为配套工具。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+          "text": "英伟达推出 Model Risk Bench，建立在与微软的联合风险管理及评估工作之上，并汇集更广泛生态的贡献，帮助开发者识别模型风险并衡量缓解效果。双方给出的共同风险分类覆盖网络安全、数据保护、内容、人机交互和偏见。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
         },
         {
-          "text": "报道称，新版智能体窗口经过重写，新功能包括多人项目、托管应用，以及在本地或云虚拟机上使用计算机；终端应用现支持Anthropic和谷歌的模型、并行智能体工作流和动态记忆。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
-        },
-        {
-          "text": "在Slack或GitHub中使用Cursor的团队需从12月7日起改用Build。公司还宣布计划在2027年把计算容量扩大到超过10吉瓦，并发射首颗Starmind卫星。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+          "text": "Artificial Analysis 已把该分类的部分方法用于独立的安全指数，先聚焦网络安全和内容伤害，向企业公布结果并向模型开发者提供非公开报告。生态伙伴还贡献了评测集和后训练方案，例如 ALICE 的 7 个开源评测集、Gray Swan 的十余个基准，以及 Straiker 的 50 个智能体环境。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
         }
       ],
       "claims": [
         {
-          "text": "据The Decoder称，合并后两个团队及其产品将统一到Grok品牌下，新版智能体窗口加载更快、占用内存更少。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+          "text": "据英伟达称，该套件为开发者提供从发现弱点到衡量缓解效果的实用路径，并与开放安全人工智能联盟及更广泛生态共同维护共享的风险定义和评测。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
         }
       ],
       "analysis": [],
       "sources": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-          "is_primary": false,
-          "published_at": "2026-12-01T04:00:35+08:00"
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+          "is_primary": true,
+          "published_at": "2026-12-01T18:00:04+08:00"
         }
       ],
-      "published_at": "2026-12-01T04:00:35+08:00",
-      "updated_at": "2026-12-01T04:00:35+08:00",
+      "published_at": "2026-12-01T18:00:04+08:00",
+      "updated_at": "2026-12-01T18:00:04+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "收购方将Cursor并入Grok Build并停用原品牌",
-      "lead_zh": "The Decoder报道，SpaceXSI在今年8月完成对Cursor的收购后，把该产品与原有编程工具合并为Grok Build，并公布2027年算力和卫星计划。",
+      "title_zh": "英伟达发布 Model Risk Bench，联合微软评估模型风险",
+      "lead_zh": "英伟达推出 Model Risk Bench，与微软共同给出覆盖网络安全、数据保护、内容和偏见等领域的风险分类与评估指引，并汇集开源评测与缓解方法。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "The Decoder报道，SpaceXSI把Cursor和原有的人工智能编程产品合并到新名称Grok Build之下。报道写明，该公司在今年**8月**完成对Cursor的收购后，将两个团队及其产品并入Grok品牌：Cursor成为Grok Build桌面应用，原有的Grok Build终端界面则作为配套工具，运行在Cursor的智能体框架之上，并可使用第三方模型。",
-            "报道称，团队为这次发布从零重写了智能体窗口，新功能包括多人项目、托管应用，以及在本地电脑或云虚拟机上使用计算机。终端应用现在支持Anthropic和谷歌的模型、并行智能体工作流和动态记忆。在Slack或GitHub中使用Cursor的团队需从**12月7日**起改用Build。公司还宣布计划在**2027**年把计算容量扩大到超过**10**吉瓦，并发射首颗Starmind卫星。"
+            "英伟达推出 Model Risk Bench，建立在与微软的联合风险管理及评估工作之上，并汇集开放安全人工智能联盟及更广泛生态的贡献。双方制定了共同的风险分类和评估指引，覆盖网络安全、数据保护、内容、人机交互和偏见，帮助开发者识别模型风险并衡量缓解措施的效果。",
+            "评测机构 Artificial Analysis 已把该分类的部分方法用于独立的安全指数，用一致测试比较开源权重和闭源模型，初期聚焦网络安全和内容相关伤害，向企业公布结果并向模型开发者提供非公开报告。它同时测试有害请求和正当请求，以检查更强的防护是否仍能保留有用能力。",
+            "生态伙伴还贡献了评测和后训练方案：ALICE 提供 **7** 个来自真实对抗样本的开源评测集，Gray Swan 提供十余个带公开划分的基准和前沿危害追踪记录，Hugging Face 贡献用于评估陪伴行为的 INTIMA 基准，Straiker 分享了 **50** 个智能体环境及缓解前后的对比评估。相关企业风险分类和指引已发布在 GitHub 上。"
           ],
           "sources": [
-            "The Decoder"
+            "NVIDIA Blog"
           ]
         },
         {
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据The Decoder援引该公司说法，合并后两个团队和产品将统一到Grok品牌下运作。报道称，团队表示新版智能体窗口加载更快、占用内存也更少。原文标题还写明，SpaceXSI是在**8月**以**600亿美元**买下Cursor后，再停用这一品牌。"
+            "据英伟达称，Model Risk Bench 把共享的风险定义、评测和有针对性的后训练放在一起，为开发者提供从发现弱点到衡量缓解效果的实用路径。公司还列举了多项后训练实践，例如 AfterQuery 对 Nemotron 3.5 Super VL 做后训练以减少迎合用户预期的回答，Inflection AI 则在对 Nemotron 3 Super 做后训练后报告公开基准上的安全分数有所提高。"
           ],
           "sources": [
-            "The Decoder"
+            "NVIDIA Blog"
           ]
         }
       ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
+      "image_url": "img/988c9892b6a5a695b4faedfdd37fab7970e37b07.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-visual-model-safety-pr-dc2026-5984655-v4.png",
       "fulltext_status": "ok",
-      "read_minutes": 1
+      "read_minutes": 4
     },
     {
-      "id": "n6d5adede3e0c",
-      "category": "AI公司与融资",
+      "id": "n22383b6ebf4c",
+      "category": "大模型与产品",
       "importance": 2,
-      "verified": false,
-      "title": "新一代CPU初创公司Nuvacore估值升至22亿美元",
-      "original_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "summary": "TechCrunch报道，前苹果工程师创立仅8个月的芯片公司Nuvacore完成由Coatue领投、规模超过2亿美元的A轮融资，估值高于22亿美元，目前仍处于芯片设计早期。",
+      "verified": true,
+      "title": "英伟达扩展本地 AI：OpenShell 沙箱与 DGX Spark 集群",
+      "original_title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "summary": "英伟达在华盛顿 GTC 宣布，OpenShell 安全运行时将登陆 Perplexity 的 Portable Computer，并已被 ServiceNow 的 Arc 桌面智能体采用；DGX Spark 最多可集群 8 台，官方称八机集群预训练加速超过 7 倍。",
       "facts": [
         {
-          "text": "芯片初创公司Nuvacore完成超过2亿美元的A轮融资，由Coatue领投，估值高于22亿美元。公司由Gerard Williams、John Bruno和Ram Srinivasan创立仅8个月，三人曾把前一家公司Nuvia以14亿美元卖给高通。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+          "text": "英伟达在华盛顿 GTC 宣布扩展本地人工智能栈：OpenShell 可在用户定义的安全策略下为智能体提供沙箱；DGX Spark 集群现可扩展到 8 台，用于在本地运行大规模开源模型；RTX Spark 笔记本电脑还获得实验性的 Ubuntu 和 Omarchy 支持。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
         },
         {
-          "text": "Nuvacore计划打造节能处理器，目前仍处于芯片设计早期。公司约有140名员工、四个办公地点，其中包括硅谷和奥斯汀；种子轮由红杉资本领投，Arm也是战略投资方。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+          "text": "Perplexity 的本地智能体平台 Portable Computer 将于本周晚些时候在 Windows 应用中以测试版启用 OpenShell。ServiceNow 的 Arc 桌面智能体从一开始就建立在 OpenShell 上，并使用 NeMo Switchyard 做模型路由。官方还提到新的开源模型，包括 Nemotron 4 Super、Nemotron 3.5 Decision、Thinking Machines 的 Inkling 2 Mini 和 Meta 的 Muse Spark Open。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+        },
+        {
+          "text": "官方称，8 台 DGX Spark 组成的集群可用于本地运行 Muse Spark Open 等超大规模模型；单机预训练算力最高可达 1 petaflop，八机集群在预训练一个 8.965 亿参数的 nanochat 模型时，速度可比单机加快 7 倍以上。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
         }
       ],
       "claims": [
         {
-          "text": "据联合创始人兼首席执行官Gerard Williams称，随着更多推理工作转向通用处理器，处理器需求最终可能超过图形处理器，公司希望在几年内推出首款芯片并成为市场领先者。",
+          "text": "据英伟达称，开源技术让用户能够控制运行哪些模型以及在何处运行，包括在本地硬件上运行，从而提高可及性、可负担性和安全性。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+          "is_primary": true,
+          "published_at": "2026-12-01T18:00:02+08:00"
+        }
+      ],
+      "published_at": "2026-12-01T18:00:02+08:00",
+      "updated_at": "2026-12-01T18:00:02+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达扩展本地 AI：OpenShell 沙箱与 DGX Spark 集群",
+      "lead_zh": "英伟达在华盛顿 GTC 宣布扩展本地人工智能能力：OpenShell 将为智能体提供沙箱和安全策略，DGX Spark 最多可集群 8 台设备，以便在本地运行大规模开源模型。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达在华盛顿 GTC 宣布扩展本地人工智能能力。OpenShell 可在用户定义的安全策略下把智能体放进沙箱，例如允许编程智能体在某一个代码仓库里自由编辑和测试，同时把系统其余部分隔离开。Perplexity 的本地平台 Portable Computer 将于本周晚些时候在 Windows 应用中以测试版启用该运行时；ServiceNow 的 Arc 桌面智能体从一开始就建立在 OpenShell 上，并使用 NeMo Switchyard 把请求路由到更小或更大的模型。",
+            "DGX Spark 集群现可通过 NVIDIA Sync 扩展到最多 **8** 台，以汇集内存、在本地运行 Muse Spark Open 等千亿参数级开源模型，避免把数据送上云端并按 token 付费。官方称，单机预训练算力最高可达 **1** petaflop；在预训练一个 **8.965** 亿参数、**20** 层的 nanochat 模型时，八机集群速度可比单机加快 **7** 倍以上。RTX Spark 笔记本电脑还获得实验性的 Ubuntu 和 Omarchy 支持，并有 Nemotron 4 Super、Nemotron 3.5 Decision 等新开源模型可用于本地智能体。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据英伟达称，随着智能体开始代表用户行动，开源技术让用户能够控制运行哪些模型、以及在何处运行，包括在本地硬件上运行，从而提高可及性与安全性。公司还表示，RTX Spark、DGX Spark 和 DGX Station 可帮助企业在本地运行开源模型，并用自有数据微调。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/c89214c7d0c504e81ee99854dfe1e4331308a7b0.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "n9243b7c2dcaa",
+      "category": "芯片与算力",
+      "importance": 2,
+      "verified": false,
+      "title": "SpaceX 与英伟达公布星上计算系统，年耗芯片或达 190 亿美元",
+      "original_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "summary": "英伟达与 SpaceX 共同设计的 Kyber Galaxy 含 72 颗 Vera Rubin GPU 和 36 颗 Vera CPU，功耗约 220 千瓦。若在 2027 年底前按每年约 4500 颗卫星部署 1 吉瓦算力，芯片年支出约为 190 亿美元。",
+      "facts": [
+        {
+          "text": "英伟达公布与 SpaceX 共同设计的太空版计算系统 Kyber Galaxy，含 72 颗 Vera Rubin GPU 和 36 颗 Vera CPU，并增加辐射防护和容错设计，功耗约 220 千瓦，接近 SpaceX Starmind 航天器的设计供电能力。该系统取代了黄仁勋今年春天公布、但一直未推出的 Vera Rubin Space-1 芯片。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+        },
+        {
+          "text": "按市场研究估算，这套芯片总成本约 400 万美元，地面版 NVL72 约 780 万美元。若 SpaceX 真的建造 100 万颗数据中心卫星，仅芯片就约需 4 万亿美元。美国联邦通信委员会上周发放的许可要求公司在 2038 年前发射一半星座；若按马斯克所说在 2027 年底前以每年约 4500 颗卫星的节奏部署 1 吉瓦算力，仅芯片年支出就约 190 亿美元。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+        },
+        {
+          "text": "英伟达预计 Kyber Galaxy 将于 2027 年向客户提供；马斯克称预计明年第三季度开始发射首批数据中心。SpaceX 还表示将与特斯拉和英特尔合作自建晶圆厂，落地时间尚不明确，并计划在得州卡梅伦县建设地面数据中心。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据马斯克称，他预计 SpaceX 的首批数据中心将于明年第三季度开始发射。英伟达则表示，预计 Kyber Galaxy 将在 2027 年向客户提供。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
         }
       ],
       "analysis": [],
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
           "is_primary": false,
-          "published_at": "2026-11-30T22:11:43+08:00"
+          "published_at": "2026-12-02T05:31:12+08:00"
         }
       ],
-      "published_at": "2026-11-30T22:11:43+08:00",
-      "updated_at": "2026-11-30T22:11:43+08:00",
+      "published_at": "2026-12-02T05:31:12+08:00",
+      "updated_at": "2026-12-02T05:31:12+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "新一代CPU初创公司Nuvacore估值升至22亿美元",
-      "lead_zh": "由前苹果工程师创立仅8个月的Nuvacore完成逾2亿美元A轮融资，由Coatue领投，估值超过22亿美元，目标是打造节能处理器。",
+      "title_zh": "SpaceX 与英伟达公布星上计算系统，年耗芯片或达 190 亿美元",
+      "lead_zh": "英伟达与 SpaceX 共同公布面向太空的 Kyber Galaxy 计算系统，带辐射防护，含 72 颗 Vera Rubin GPU。若按马斯克设想的部署节奏，仅芯片年支出就可能约 190 亿美元。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "TechCrunch报道，由前苹果工程师创办的芯片公司Nuvacore完成超过**2亿美元**的A轮融资，由Coatue领投，估值高于**22亿美元**。这家公司仅成立**8**个月，联合创始人为Gerard Williams、John Bruno和Ram Srinivasan，三人曾把前一家公司Nuvia在**2021**年以**14亿美元**卖给高通。Nuvacore计划打造节能处理器，Williams对记者表示目前仍处于芯片设计的很早阶段。",
-            "公司约有**140**名员工，在四个地点办公，其中包括硅谷和奥斯汀。种子轮由红杉资本领投，且在几个月前刚结束。Arm也是Nuvacore的战略投资方。报道还写到，Coatue近年来较少领投早期轮次，联合创始人Thomas Laffont很少进入被投公司董事会，但这次加入了Nuvacore董事会。"
+            "据 TechCrunch 报道，英伟达公布了与 SpaceX 共同设计的太空版计算系统 Kyber Galaxy，用来取代黄仁勋今年春天公布、但一直未推出的 Vera Rubin Space-1 芯片。新系统含 **72** 颗 Vera Rubin GPU 和 **36** 颗 Vera CPU，形态接近地面 NVL72 机柜，但更紧凑，并增加了辐射防护和容错设计；功耗约 **220** 千瓦，接近 Starmind 航天器的设计供电能力。",
+            "按市场研究估算，这套芯片总成本约 **400** 万美元，地面版 NVL72 约 **780** 万美元。若建造 **100** 万颗轨道数据中心卫星，仅芯片就约需 **4** 万亿美元。联邦通信委员会上周发放的许可要求公司在 **2038** 年前发射一半星座。若按马斯克设想，在 2027 年底前每年发射约 4500 颗卫星、部署 1 吉瓦算力，仅芯片年支出就约 **190** 亿美元。",
+            "英伟达预计该系统将于 **2027** 年向客户提供。SpaceX 还表示将与特斯拉和英特尔合作自建晶圆厂，但落地时间尚不明确，并计划在得州卡梅伦县建设地面数据中心，用于训练支持 Starmind 的模型。委员会拒绝了其提出的退役卫星免于再入烧毁的豁免，理由是公司没有充分说明将如何处理这些卫星。"
           ],
           "sources": [
             "TechCrunch"
@@ -512,352 +946,69 @@
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据联合创始人兼首席执行官Williams称，智能体需要检索网页和执行代码等较重的处理，这也在推高对处理器的需求。他表示，随着更多推理工作转向通用处理器，处理器需求最终可能超过图形处理器，并说“处理器会重新回到聚光灯下”。他称公司目标是在几年内推出首款芯片并成为市场领先者，这意味着要和英特尔、Arm等在位者竞争，且“不想做第二或第三”。"
+            "据马斯克称，他预计 SpaceX 的首批数据中心将于明年第三季度开始发射。英伟达则表示，预计 Kyber Galaxy 将在 **2027** 年向客户提供。TechCrunch 写到，SpaceX 没有回应有关该计划的问询。"
           ],
           "sources": [
             "TechCrunch"
           ]
         }
       ],
-      "image_url": "img/aef1f39d16b83fa536a1a3ee3c5dfbf075e28277.jpg",
+      "image_url": "img/5750d71862dfcc02c552b57cadcb89b571e6ad00.jpg",
       "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
       "fulltext_status": "ok",
-      "read_minutes": 2
+      "read_minutes": 4
     },
     {
-      "id": "n1e4c17e2f571",
-      "category": "AI公司与融资",
-      "importance": 2,
-      "verified": false,
-      "title": "大众与埃森哲组建AI工程合资，埃森哲将持股七成",
-      "original_title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
-      "summary": "IT之家报道，大众与埃森哲宣布将德国工程服务公司IAV转型为人工智能驱动的工程服务商，埃森哲收购70%股权并主导合资，大众保留30%，交易仍需获得监管批准。双方已公布协议。",
-      "facts": [
-        {
-          "text": "大众集团与埃森哲11月30日宣布达成协议，将德国工程服务公司IAV转型为人工智能驱动的工程服务与解决方案提供商。埃森哲将收购IAV 70%多数股权并主导合资公司，大众保留30%少数股权。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/034/702.htm"
-        },
-        {
-          "text": "IAV成立于1983年，总部位于柏林，为汽车行业及系统供应商提供工程开发服务，大众目前是其最大股东。交易仍需满足常规交割条件并取得监管批准。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/034/702.htm"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据大众集团称，IAV所面向的汽车、航空航天、工业设备、能源与国防领域的软件定义产品开发与工程转型市场，2026年规模约698亿美元，预计到2030年以年均11.0%增至1058亿美元。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/034/702.htm"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/034/702.htm",
-          "is_primary": false,
-          "published_at": "2026-11-30T19:46:58+08:00"
-        }
-      ],
-      "published_at": "2026-11-30T19:46:58+08:00",
-      "updated_at": "2026-11-30T19:46:58+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "大众与埃森哲组建AI工程合资，埃森哲将持股七成",
-      "lead_zh": "大众集团与埃森哲宣布协议，将德国工程公司IAV转为人工智能驱动的工程服务商，埃森哲收购70%股权并主导合资公司，交易仍待监管批准。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "IT之家**11月30日**消息，大众集团与埃森哲当天宣布达成协议，将德国工程服务公司IAV转型为人工智能驱动的工程服务与解决方案提供商。根据协议，埃森哲将收购IAV **70%**多数股权并主导这家合资公司，大众集团保留**30%**少数股权。IAV成立于**1983**年，总部位于柏林，为汽车行业及系统供应商提供工程开发服务，大众目前是其最大股东。",
-            "新公司计划把IAV四十余年的产品工程经验，与埃森哲在人工智能和数据、软件定义产品及软件定义汽车开发方面的能力以及全球交付体系结合，并借助埃森哲的客户网络扩大客户群。除汽车业务外，IAV还将在埃森哲支持下向航空航天、工业设备、能源和国防等领域扩展，并计划开发一个把人工智能贯穿嵌入式系统与软件定义产品工程的平台。交易仍需满足常规交割条件并取得监管批准。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司怎么说",
-          "paras": [
-            "据大众集团称，IAV所面向的汽车、航空航天、工业设备、能源与国防领域的软件定义产品开发与工程转型市场，**2026**年规模约为**698亿美元**，预计到**2030**年以年均**11.0%**的速度增至**1058亿美元**。官方称，交易完成后大众仍将是IAV的锚定客户，此举属于把投资组合进一步集中于汽车核心业务、同时保持对关键工程能力战略获取的规划。埃森哲的Jürgen Reers表示，双方正打造一家欧洲工程领域的领军企业；大众的Werner Tietz则称，新股权结构让IAV获得更大独立性。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        }
-      ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
-      "fulltext_status": "ok",
-      "read_minutes": 2
-    },
-    {
-      "id": "n1acced75487b",
-      "category": "政策与安全",
-      "importance": 1,
-      "verified": true,
-      "title": "谷歌开源GenFocal，用机器学习做区域气候风险评估",
-      "original_title": "Bringing climate risk into focus with GenFocal",
-      "summary": "谷歌研究介绍GenFocal，该框架把约100公里的粗网格气候模拟映射为约25公里、每两小时一次的区域天气，用于评估飓风和持续湿热等局地风险，相关论文发表于《自然·机器智能》。",
-      "facts": [
-        {
-          "text": "谷歌研究科学家Leonardo Zepeda-Núñez与Ignacio Lopez-Gomez介绍GenFocal，这是一个端到端的概率机器学习框架，把粗分辨率的全球气候模拟直接映射为清晰的局地天气轨迹，相关论文发表于《自然·机器智能》。",
-          "source": "Google Research Blog",
-          "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
-        },
-        {
-          "text": "该模型在气候模拟和历史天气再分析数据上训练，可生成约25公里网格、每两小时一次的区域天气，用于捕捉飓风和持续多日的湿热热浪等复杂灾害，而不必承担区域物理模拟的计算成本。官方同时在GitHub开源该工具。",
-          "source": "Google Research Blog",
-          "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据谷歌研究称，传统降尺度要么计算成本过高，要么会破坏温度、湿度和风在时空上的协同变化；由于气候模拟与历史天气不存在逐日对应，直接配对训练的方法往往难以刻画复杂环境风险。",
-          "source": "Google Research Blog",
-          "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "Google Research Blog",
-          "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-          "is_primary": true,
-          "published_at": "2026-12-01T03:25:53+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T03:25:53+08:00",
-      "updated_at": "2026-12-01T03:25:53+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "谷歌开源GenFocal，用机器学习做区域气候风险评估",
-      "lead_zh": "谷歌研究在《自然·机器智能》发表GenFocal，用概率机器学习把粗网格气候预估映射为约25公里、每两小时一次的区域天气轨迹，并在GitHub开源。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "谷歌研究科学家Leonardo Zepeda-Núñez与Ignacio Lopez-Gomez介绍了名为GenFocal的端到端概率机器学习框架。相关论文《Regional climate risk assessment from climate models using probabilistic machine learning》发表于《自然·机器智能》。该框架把粗分辨率的全球气候模拟直接映射为更清晰的局地天气轨迹，并已在GitHub开源，以便复现和推广。",
-            "官方写道，全球气候模式常以大约**100**公里的网格运行，会抹平海岸线、山谷和飓风等局地灾害。GenFocal在气候模拟和历史天气再分析数据上训练，可生成约**25**公里网格、每**2**小时一次的区域天气，用于评估飓风风力、相邻城市是否会在同一下午出现用电高峰，以及连续**5**天闷热潮湿等风险，而不必承担区域物理模拟的计算成本。"
-          ],
-          "sources": [
-            "Google Research Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "研究怎么说",
-          "paras": [
-            "据两位研究者介绍，传统降尺度面临权衡：高分辨率区域气候模式能更好刻画地形和风暴，但难以在数百组数十年模拟上承担计算成本；统计降尺度更便宜，却会扭曲温度、湿度和风在时空上的协同变化。他们还指出，自由运行的气候模拟与历史天气不存在逐日对应，因此不能像清晰化模糊照片那样直接配对训练，现有一些直接降尺度方法常依赖简化统计规则，难以捕捉湿热热浪等复杂风险。"
-          ],
-          "sources": [
-            "Google Research Blog"
-          ]
-        }
-      ],
-      "image_url": "img/f4901442b86172e3c999755a6b141dec0493d9a5.jpg",
-      "image_source": "Google Research Blog",
-      "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nab032c4e5037",
+      "id": "n8ce253a3f85c",
       "category": "大模型与产品",
       "importance": 1,
       "verified": true,
-      "title": "亚马逊发布工具追踪微调算力，对照欧盟人工智能法案",
-      "original_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "summary": "亚马逊云科技撰文介绍，如何在SageMaker AI上用开源的Fine-Tuning FLOPs Meter记录大模型微调的训练算力，并与欧盟人工智能法案相关指南中的指示性门槛进行比较。",
+      "title": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2",
+      "original_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2。官方称，40 亿参数、未经蒸馏的 DR-Tulu2-4B 在 10 项基准中的 9 项上达到开源同类最优，并同期开源用于自动构建模拟训练环境的 DR-Anything 框架。",
       "facts": [
         {
-          "text": "亚马逊云科技介绍开源工具Fine-Tuning FLOPs Meter，可在SageMaker AI的训练任务中记录大模型微调所消耗的浮点运算次数，并把结果保存为JSON记录，以便对照欧盟委员会指南中的指示性门槛。",
-          "source": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+          "text": "艾伦人工智能研究所（Ai2）发布开源深度研究智能体 DR Tulu 2，以及用于自动构建并扩展模拟训练环境的框架 DR-Anything。这是该机构“Beyond the Model”系列四次发布中的第二次。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
         },
         {
-          "text": "文中写明，通用人工智能模型提供者义务自2025年8月2日起适用，欧盟委员会可自2026年8月2日起执法；2025年8月2日前已投放市场的模型最迟到2027年8月2日需符合要求。",
-          "source": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+          "text": "官方称，仅 40 亿参数且未经蒸馏的 DR-Tulu2-4B，在 10 项具有挑战性的基准中有 9 项达到开源深度研究智能体的最新最优水平。文章指出，今天训练此类智能体常依赖商业网页搜索接口，成本和速率限制会成为瓶颈。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
         }
       ],
       "claims": [
         {
-          "text": "据AWS Machine Learning Blog称，委员会2025年7月发布的指南以修改所用算力是否超过原模型训练算力的三分之一等作为指示性标准，用于判断微调方是否可能变为通用模型提供者；指南本身并不具有法律约束力。",
-          "source": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-          "is_primary": true,
-          "published_at": "2026-12-01T02:55:54+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T02:55:54+08:00",
-      "updated_at": "2026-12-01T02:55:54+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "亚马逊发布工具追踪微调算力，对照欧盟人工智能法案",
-      "lead_zh": "亚马逊云科技介绍开源工具Fine-Tuning FLOPs Meter，可在SageMaker AI微调大模型时记录训练算力，并与欧盟委员会指南中的指示性门槛对照。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "亚马逊云科技发布技术博文，介绍如何在SageMaker AI上为大型语言模型微调设置浮点运算次数追踪。作者Shukhrat Khodjaev与Alexander Tselikov展示开源工具包Fine-Tuning FLOPs Meter，可在托管训练任务中用一项配置开关测量微调算力，并对照欧盟委员会指南中的门槛，同时保留JSON记录。文中还说明，SageMaker训练任务负责资源供给、扩展和集群管理，并可与CloudTrail、CloudWatch等治理功能集成。",
-            "文章梳理了时间表：通用人工智能模型提供者义务自**2025年8月2日**起适用，委员会可自**2026年8月2日**起执法，包括罚款；**2025年8月2日**前已投放市场的模型最迟到**2027年8月2日**需符合要求。作者强调，客户越来越多地做领域微调，因而关心训练任务是否会触发新的合规义务。"
-          ],
-          "sources": [
-            "AWS Machine Learning Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "文章怎么说",
-          "paras": [
-            "据该文介绍，法案本身并未写明微调到何种程度会使下游使用者变成通用模型提供者，但委员会在**2025年7月**发布的指南给出了指示性标准：只有在修改显著改变模型的通用性、能力或系统性风险时，修改方才可能成为提供者；其中常用的算力口径是修改所用算力超过原模型训练算力的三分之一。文章写明这些指南并不具有法律约束力，但委员会表示将据此执法。文中门槛来自指南而非法案正文。"
-          ],
-          "sources": [
-            "AWS Machine Learning Blog"
-          ]
-        }
-      ],
-      "image_url": "img/41531c952d7fe5e8481979a2aa3ceb04ec8b4c9f.jpg",
-      "image_source": "AWS Machine Learning Blog",
-      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/05/12/ml-20303.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nc4edadac23ce",
-      "category": "研究与论文",
-      "importance": 1,
-      "verified": true,
-      "title": "微软研究发现模型“遗忘”后对抗提问仍可找回信息",
-      "original_title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "summary": "微软研究院撰文称，对六种常见机器遗忘方法的对照评估显示，它们在标准测试中看似有效，但对Llama-3.2-3B-Instruct的对抗尝试仍有72.8%至84.3%能找回目标信息。",
-      "facts": [
-        {
-          "text": "微软研究院与马萨诸塞大学阿默斯特分校合作，在统一框架下比较了六种常见的机器遗忘方法，并引入攻击成功率来衡量对抗性提示能否找回目标信息。相关论文题为Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation。",
-          "source": "Microsoft Research Blog",
-          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-        },
-        {
-          "text": "研究使用TOFU基准中200位虚构作者的材料，在Llama-3.2-3B-Instruct上训练后再做遗忘。结果显示，看起来遗忘效果最好的方法，在对抗尝试中仍有72.8%至84.3%能暴露目标信息，接近从未尝试遗忘的模型87.5%的比例。",
-          "source": "Microsoft Research Blog",
-          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据微软研究院称，自称权威或插入系统式指令等对抗提示最有效，而用其他七种语言提出同样问题的泄露率大约只有3%；高遗忘分数本身并不足以说明目标信息已难以被恢复。",
-          "source": "Microsoft Research Blog",
-          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "Microsoft Research Blog",
-          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-          "is_primary": true,
-          "published_at": "2026-12-01T01:00:54+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T01:00:54+08:00",
-      "updated_at": "2026-12-01T01:00:54+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "微软研究发现模型“遗忘”后对抗提问仍可找回信息",
-      "lead_zh": "微软研究院与马萨诸塞大学阿默斯特分校的对照实验显示，在标准测试中表现良好的机器遗忘方法，在对抗性提问下仍经常暴露本应被忘掉的信息。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "微软研究院与马萨诸塞大学阿默斯特分校合作，测试大模型在被要求“遗忘”特定信息后，这些信息是否真的难以再被取出。研究在统一评测框架下比较了**6**种常见机器遗忘方法，并引入攻击成功率，衡量对抗性提问找回目标信息的比例。相关论文题为Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation。",
-            "为了明确模型究竟学过什么，研究使用TOFU基准：其中有**200**位虚构作者，每人配有合成传记和**20**组问答。团队在Llama-3.2-3B-Instruct上训练这些材料后再做遗忘。结果显示，在标准、直白的提问中表现最好的方法，面对对抗尝试时仍有**72.8%**至**84.3%**能暴露目标信息，接近从未尝试遗忘的模型**87.5%**的比例。"
-          ],
-          "sources": [
-            "Microsoft Research Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "研究怎么说",
-          "paras": [
-            "据微软研究院称，自称权威或插入系统式指令这类对抗提示最有效，而把同样的问题改用其他**7**种语言提出时，泄露率大约只有**3%**。文章强调，机器遗忘的目标是让模型在指定数据上的表现接近从未学过这些数据，但这并不保证某个事实已从参数中抹去，也不等于满足法律或监管要求。研究认为，仅看当前遗忘基准上的高分可能造成虚假的安全感，对抗压力测试应作为补充。"
-          ],
-          "sources": [
-            "Microsoft Research Blog"
-          ]
-        }
-      ],
-      "image_url": "img/eb45ed95eded6edf66eec0cb393c602ce370d83a.jpg",
-      "image_source": "Microsoft Research Blog",
-      "image_origin_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-TWLIFB-1200x627-1.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n4dbb5820bd85",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": true,
-      "title": "Ai2发布开源小模型套件Olmicro，参数从2.75亿到27亿",
-      "original_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary": "艾伦人工智能研究所发布Olmicro，包含五款2.75亿至27亿参数的开源基础模型，采用混合架构，上下文最长可达6.4万个标记，并公开1707个中间检查点及训练数据与代码。",
-      "facts": [
-        {
-          "text": "艾伦人工智能研究所发布Olmicro，包含五款完全开源的基础语言模型，参数量为2.75亿、4.5亿、8.1亿、14亿和27亿，上下文长度最长可达6.4万个标记，并公开模型、中间检查点、训练数据、代码和评估结果。",
+          "text": "据艾伦人工智能研究所称，DR Tulu 2 是目前最先进、真正开源的深度研究智能体，相关模型、数据和代码已一并公开。",
           "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/olmicro"
-        },
-        {
-          "text": "这些模型采用混合架构，约80%为循环的Gated DeltaNet层、20%为全注意力层，并且不使用位置编码。预训练标记数随规模从4230亿到5.07万亿不等，中期训练和长上下文扩展各再加入1000亿个标记。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/olmicro"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Hugging Face Blog称，最大的Olmicro 2.7B在较少训练标记的情况下可与同规模的强开源基础模型相比；最小模型在单台八卡NVIDIA B300节点上预训练约需一天，2.7B在16台同类节点上约需一周。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/olmicro"
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
         }
       ],
       "analysis": [],
       "sources": [
         {
           "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
           "is_primary": true,
-          "published_at": "2026-12-01T00:17:39+08:00"
+          "published_at": "2026-12-01T23:56:55+08:00"
         }
       ],
-      "published_at": "2026-12-01T00:17:39+08:00",
-      "updated_at": "2026-12-01T00:17:39+08:00",
+      "published_at": "2026-12-01T23:56:55+08:00",
+      "updated_at": "2026-12-01T23:56:55+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "Ai2发布开源小模型套件Olmicro，参数从2.75亿到27亿",
-      "lead_zh": "艾伦人工智能研究所发布五款完全开源的基础语言模型Olmicro，参数量从2.75亿到27亿，并公开中间检查点、训练数据和代码。",
+      "title_zh": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2",
+      "lead_zh": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2 和训练框架 DR-Anything。官方称，仅 40 亿参数且未经蒸馏的版本，在 10 项基准中的 9 项上达到开源深度研究智能体最优水平。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "艾伦人工智能研究所发布Olmicro，这是一套五款完全开源的基础语言模型，参数量为**2.75亿**、4.5亿、8.1亿、14亿和**27亿**，面向研究和实验。官方表示将公开全部训练过程，包括模型、中间检查点、训练数据、代码和评估结果。Olmicro是“Beyond the Model”系列四次发布中的第一项，该系列计划用一周时间推出完全开放的研究发布。",
-            "所有规格共用同一套三阶段配方：预训练标记数随规模从**4230亿**到**5.07万亿**不等，中期训练再加入1000亿个经过整理的标记，长上下文扩展又加入1000亿个标记，使上下文长度达到**6.4万**。架构上，约**80%**为循环的Gated DeltaNet层、**20%**为全注意力层，并且不使用位置编码。三个阶段、五个规格共发布**1707**个中间检查点。"
+            "艾伦人工智能研究所（Ai2）在 Hugging Face 博客发布开源深度研究智能体 DR Tulu 2，以及用于自动构建并扩展其模拟训练环境的框架 DR-Anything。这是该机构“Beyond the Model”活动的第二次发布，该系列计划共有四次完全开源的研究发布。官方同时提供了技术报告、模型、数据和代码链接。",
+            "官方称，仅 **40** 亿参数且未经蒸馏的 DR-Tulu2-4B，在 **10** 项具有挑战性的基准中有 **9** 项达到开源深度研究智能体的最新最优水平。文章还配有十项基准平均准确率与单题接口成本的对比说明，并指出开源智能体的报价不含页面摘要器。",
+            "文章解释，用强化学习训练深度研究智能体，需要带评分标准的问题和可检索的文档环境。目前训练时的搜索环境常常外包给商业网页搜索接口，会带来高成本、速率限制和对第三方服务的依赖，复杂长任务上这些接口甚至会成为比训练算力更严重的瓶颈。"
           ],
           "sources": [
             "Hugging Face Blog"
@@ -867,68 +1018,68 @@
           "kind": "claims",
           "heading": "机构怎么说",
           "paras": [
-            "据介绍，最大的Olmicro 2.7B在训练标记明显少于多数同类模型的情况下，仍可与同规模的强开源基础模型相比；五款模型都支持最长**6.4万**标记的上下文，混合架构也降低了处理长输入所需的内存。官方称，最小的**2.75亿**参数模型在单台八卡NVIDIA B300节点上预训练约需一天，**27亿**参数模型在**16**台同类节点上约需一周，并展示即使最小规格也可在相对较少的计算下通过后期训练显著提升数学推理能力。在OlmoBaseEval上，Olmicro 2.7B在五个任务簇上的平均分为**56.5**。"
+            "据艾伦人工智能研究所称，DR Tulu 2 是目前最先进、真正开源的深度研究智能体，DR-Anything 则用于自动构建和扩展其模拟训练环境。机构表示，这一系列发布是为了提高人工智能研究的透明度和可问责性。"
           ],
           "sources": [
             "Hugging Face Blog"
           ]
         }
       ],
-      "image_url": "img/893ffd1483c2d8d9e4aa5d8ab57380ac3b0d98f0.jpg",
+      "image_url": "img/f030c21cb7ad4cee34a41575af7467a90eccb574.jpg",
       "image_source": "Hugging Face Blog",
-      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n7d9b2122caf5",
+      "id": "n9481c9bad7bc",
       "category": "大模型与产品",
       "importance": 1,
       "verified": true,
-      "title": "IBM发布Granite Docling V2，端到端转换文档版面",
-      "original_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "IBM的Docling团队发布Granite Docling V2的20亿和5亿参数开源模型，可在单步中把页面转为保留标题、表格、公式和阅读顺序的结构化文档，并支持导出为Markdown、HTML或JSON。",
+      "title": "IBM 研究发现只改智能体外壳，多跳任务成功率明显提高",
+      "original_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "IBM 研究用 GPT-OSS-120B 测试开源智能体 CUGA，不改模型、只改进工具选择和多步任务配置。结果显示，它在 VAKRA 全部四项能力上超过同模型的 LangGraph ReAct，多跳任务成功率从 19% 升至 52.8%。",
       "facts": [
         {
-          "text": "IBM的Docling团队发布Granite Docling V2，包含20亿和5亿参数两款紧凑开源视觉语言模型，可在单步中把整页转为完整的结构化文档，是SmolDocling和Granite Docling 258M之后的新版本。",
+          "text": "IBM 研究在 VAKRA 基准上测试开源智能体 CUGA，使用模型 GPT-OSS-120B，但不改模型，而是改进智能体外壳：如何选择工具、执行多步任务以及给出最终答案。这些改进是可复用的配置选项，而非针对该基准的临时修补。",
           "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
         },
         {
-          "text": "两款模型都输出由IBM、NVIDIA、Red Hat、ABBYY和HumanSignal等在LF AI & Data下推动的开放文档格式DocLang，并可用Docling转为Markdown、HTML或JSON。模型采用Apache 2.0许可，可在Transformers、vLLM、MLX-VLM和Docling中运行。",
+          "text": "改进后的 CUGA 在 VAKRA 的全部四项能力上超过使用同一模型的 LangGraph ReAct 智能体；在多跳任务上，成功率从 19% 提高到 52.8%。相关改进已开源，针对 VAKRA 的集成放在单独适配器中。",
           "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
         }
       ],
       "claims": [
         {
-          "text": "据该团队称，20亿参数模型在十项基准上准确率最高、版面效果最好；5亿参数模型在单块图形处理器上可达每秒18.49页，准确率接近更大规格，并只对密集页和小字号等页面做更细致处理。",
+          "text": "据 IBM 研究称，前沿模型对薄弱外壳更宽容，而约 1000 亿参数量级的开源权重模型往往做不到；企业常因成本、隐私或本地部署必须使用开源权重模型，因此他们想测量在模型不变时，外壳能弥补多大差距。",
           "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
         }
       ],
       "analysis": [],
       "sources": [
         {
           "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
           "is_primary": true,
-          "published_at": "2026-11-30T23:10:01+08:00"
+          "published_at": "2026-12-01T23:50:26+08:00"
         }
       ],
-      "published_at": "2026-11-30T23:10:01+08:00",
-      "updated_at": "2026-11-30T23:10:01+08:00",
+      "published_at": "2026-12-01T23:50:26+08:00",
+      "updated_at": "2026-12-01T23:50:26+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "IBM发布Granite Docling V2，端到端转换文档版面",
-      "lead_zh": "IBM的Docling团队发布两款开源视觉语言模型Granite Docling V2，可在单步中把整页转为保留阅读顺序和版面结构的文档，并采用Apache 2.0许可。",
+      "title_zh": "IBM 研究发现只改智能体外壳，多跳任务成功率明显提高",
+      "lead_zh": "IBM 研究在不更换模型的前提下改进开源智能体 CUGA 的工具调用和多步执行配置，使其在 VAKRA 基准的全部四项能力上超过使用同一模型的 LangGraph ReAct 智能体。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "IBM的Docling团队发布Granite Docling V2，包括**20亿**和**5亿**参数两款紧凑的开源视觉语言模型，可在单步中把整页转为保留各类要素位置的完整结构化文档。该系列接续SmolDocling和Granite Docling 258M，仍由一个较小模型读取整页，同时提升准确率。官方还提到面向IBM watsonx和watsonx Software的Flash版本，称其在相同准确率下更快。",
-            "两款模型都使用开放文档格式DocLang，这一格式由IBM、NVIDIA、Red Hat、ABBYY和HumanSignal等参与、在LF AI & Data下成立的工作组开发。标题、段落、表格、公式和图片会保留类型、在页面上的位置和阅读顺序，并可用Docling转为Markdown、HTML或JSON，供搜索、检索增强生成和智能体使用。模型采用Apache 2.0许可，可在Hugging Face Transformers、vLLM、苹果芯片上的MLX-VLM以及Docling中运行。"
+            "IBM 研究在 Hugging Face 博客介绍，团队在 VAKRA 基准上测试开源智能体 CUGA，使用的模型是 GPT-OSS-120B。他们没有改模型，而是改进智能体外壳，也就是它如何选择工具、执行多步任务以及给出最终答案。文章强调，这些改进是可复用的配置选项，而不是只对该基准有效的临时修补，相关改动已开源，针对 VAKRA 的集成则放在单独适配器中。",
+            "VAKRA 从四项能力给企业智能体打分：商业智能接口、工具选择、多跳任务，以及在政策约束下跨多个来源的多跳任务。为公平比较，团队用同一模型上的 LangGraph ReAct 智能体作为参照。结果显示，改进后的 CUGA 在全部四项能力上超过这一参照；在多跳任务上，成功率从 **19%** 提高到 **52.8%**。"
           ],
           "sources": [
             "Hugging Face Blog"
@@ -936,745 +1087,70 @@
         },
         {
           "kind": "claims",
-          "heading": "团队怎么说",
+          "heading": "研究怎么说",
           "paras": [
-            "据该团队称，**20亿**参数模型在**十**项文档转换基准上准确率最高，版面效果也最好，能够处理密集页面、小字、复杂表格和公式，覆盖科学论文、财务报告、表格、报纸和幻灯片等。**5亿**参数模型准确率接近前者，在单块图形处理器上可达每秒**18.49**页，并且只对密集页和小字号等需要更仔细处理的页面加大计算，以便转换大批量文档。"
+            "据 IBM 研究称，智能体等于模型加外壳：外壳决定模型看到什么、如何调用工具、以及怎样给出最终答案。他们写到，前沿模型对薄弱外壳更宽容，而约 **1000** 亿参数量级的开源权重模型往往做不到；许多企业又因成本、隐私或本地部署必须使用开源权重模型。因此他们想弄清：在模型保持不变时，外壳能弥补多大差距。"
           ],
           "sources": [
             "Hugging Face Blog"
           ]
         }
       ],
-      "image_url": "img/79e91d5c08efd3b2ff8881bec823f3fc3ea0c98a.jpg",
+      "image_url": "img/cbd2a57ab73ac0ff228c811206974485957682b3.jpg",
       "image_source": "Hugging Face Blog",
-      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n39c5aa0c0843",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": true,
-      "title": "英伟达开源AutoFA，用来系统分析模型失败模式",
-      "original_title": "AutoFA: Towards Targeted AI Improvement",
-      "summary": "英伟达介绍开源失败分析工具包AutoFA，认为仅看评测总分无法说明模型为何失败。文中举例，模型在图表问答中不愿弃答，这一模式分别解释了多项基准中12%至26%的失败。",
-      "facts": [
-        {
-          "text": "英伟达发布开源工具包AutoFA，用于失败分析，目标是从评测轨迹中识别反复出现的失败模式，而不是停留在总分或预先设定的错误分类。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/autofa"
-        },
-        {
-          "text": "文中把失败模式定义为系统在多条轨迹、有时跨基准反复出现的失败方式。一个例子是图表问答：模型已正确读图，却因假定题目总有一个可选答案而给出选项，这一模式分别解释了BabyVision 26%、CharXiv 21%和ChartQA Pro 12%的失败。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/autofa"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据英伟达称，不同失败需要不同干预，例如补充训练数据、修改奖励、调整评测框架或修正基准本身；预先设定的分类往往掩盖需要不同修复方式的机制，也难以跟上新出现的失败类型。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/autofa"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/autofa",
-          "is_primary": true,
-          "published_at": "2026-11-30T21:56:10+08:00"
-        }
-      ],
-      "published_at": "2026-11-30T21:56:10+08:00",
-      "updated_at": "2026-11-30T21:56:10+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "英伟达开源AutoFA，用来系统分析模型失败模式",
-      "lead_zh": "英伟达推出开源工具包AutoFA，旨在从模型失败轨迹中归纳可复现的失败模式，而不只看总分或固定错误分类，从而决定该改数据、奖励还是评测本身。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "英伟达发布开源工具包AutoFA，用于系统分析人工智能模型如何失败、为何失败。文章指出，一条失败任务在总分里看起来都一样，但可能是读错图像、利用了评测捷径，或被错误的参考答案惩罚，对应的改进方向并不相同。AutoFA的目标是超越总分和静态分类法，归纳可复现的失败模式。",
-            "文中将失败模式定义为系统在多条轨迹、有时跨基准反复出现的失败方式，强调它捕捉的是共同行为或机制，而不是单次坏答案。举例中，CharXiv要求指出始终位于其他线上方的那条线，受测的Nemotron 3.5 Super VL已读出蓝色线后来居上、没有线始终领先，却在三次尝试中都按“题目通常要选出一条线”的习惯点了黄色线。"
-          ],
-          "sources": [
-            "Hugging Face Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "团队怎么说",
-          "paras": [
-            "据英伟达介绍，上述“在没有干净答案时仍按基准惯例作答”的模式，分别解释了BabyVision **26%**、CharXiv **21%**和ChartQA Pro **12%**的失败。团队认为模型其实“看见了”图表，但可能因训练数据很少出现“没有”或“无法判断”而不愿弃答，因此更需要对准这一习惯的数据，而不是继续堆同类图表题。文中还举了编程智能体在DeepSWE任务中把数组规则错误套用到字符串的例子，说明预设分类往往跟不上新的失败机制。"
-          ],
-          "sources": [
-            "Hugging Face Blog"
-          ]
-        }
-      ],
-      "image_url": "img/abc2598a4fed4b29735f9530651609ac66eeba61.jpg",
-      "image_source": "Hugging Face Blog",
-      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n3032eb2f1af8",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": true,
-      "title": "Arm展示端侧AI：手机本地即可运行语音合成模型",
-      "original_title": "Edge AI in wonderland",
-      "summary": "Arm撰文回顾深圳Create活动上的端侧人工智能演示：Qwen3-TTS 0.6B可在vivo X300上用说话者自己的声音生成10种语言，同时介绍了3100万参数的Phonon-31M和Arm AI门户。",
-      "facts": [
-        {
-          "text": "Arm的Gian Marco Iodice在深圳举行的Arm Create活动上介绍端侧人工智能进展，并展示Arm AI门户如何让针对Arm设备预先优化的模型更易获取。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-        },
-        {
-          "text": "他演示了在vivo X300安卓手机上直接运行Qwen3-TTS 0.6B Base，用自己的声音生成包括普通话在内的开场白。该模型可用使用者自己的声音生成10种语言的语音，另有Custom Voice版本可控制语调和表情。文中还提到Gradium的3100万参数语音合成模型Phonon-31M。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Iodice称，端侧人工智能的意义在于把智能带在身边，即使在机场、飞机、火车或网络不稳、缓慢甚至中断的地方，设备也不会突然失去这些能力。",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "is_primary": true,
-          "published_at": "2026-11-30T19:16:32+08:00"
-        }
-      ],
-      "published_at": "2026-11-30T19:16:32+08:00",
-      "updated_at": "2026-11-30T19:16:32+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "Arm展示端侧AI：手机本地即可运行语音合成模型",
-      "lead_zh": "Arm的Gian Marco Iodice在深圳活动上介绍端侧人工智能进展，并演示在vivo X300手机本地运行Qwen3-TTS 0.6B，用自己的声音生成包括中文在内的语音。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "Arm的Gian Marco Iodice撰文回顾在深圳举行的Arm Create活动。他在会上介绍端侧人工智能的进展，并展示Arm AI门户如何让针对Arm设备预先优化的模型更易获取。为了演示这些能力，他用自己的声音、以普通话开始演讲，语音由在vivo X300安卓手机上直接运行的Qwen3-TTS 0.6B Base生成。",
-            "文章介绍，Qwen3-TTS 0.6B Base可以用使用者自己的声音生成**10**种语言的语音，包括英语、中文、日语和意大利语。若需要开箱即用、并能根据上下文控制语调和表现力，则有Qwen3-TTS 0.6B Custom Voice版本，可选择更符合应用场景的声音和说话风格。文中还提到，Gradium的Phonon-31M只有**3100万**参数，却能生成较为自然的语音。"
-          ],
-          "sources": [
-            "Hugging Face Blog"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "作者怎么说",
-          "paras": [
-            "据Iodice称，他关注端侧人工智能的原因很直接：这意味着可以把智能带在身边。他写道，想象自己坐在机场、飞机、火车上，或走到网络不可靠、缓慢甚至中断的地方，设备也不会突然变得无用，而仍携带可随时调用的智能。他认为，近年来语音合成模型正变得更小、更快，也更能生成自然、接近真人的多语言语音，Qwen3-TTS只是开源社区中这类模型的一个例子。"
-          ],
-          "sources": [
-            "Hugging Face Blog"
-          ]
-        }
-      ],
-      "image_url": "img/df2cfc7f2aa8fed6d78b7eb66d78f9c5a1fc1540.jpg",
-      "image_source": "Hugging Face Blog",
-      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nd2139d06df79",
+      "id": "n34a3a49e940f",
       "category": "行业动态",
       "importance": 1,
       "verified": false,
-      "title": "Valve因游戏激增取消2027年2月Steam Next Fest",
-      "original_title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
-      "summary": "Ars Technica报道，Valve取消了原定2027年2月的Steam Next Fest，理由是新游戏大幅增加、审核积压。报道同时指出，2026年已有超过四成新游戏自行披露使用了人工智能内容。",
+      "title": "谷歌将允许关闭 AI 训练，同时保留搜索历史",
+      "original_title": "Google will allow you to opt out of AI training without losing your search history",
+      "summary": "谷歌将推出更细的数据控制：用户可保留“搜索服务历史”以使用自动补全和查看过往搜索，同时选择不让搜索、地图和购物等服务中的未来活动用于训练生成式人工智能模型，预计未来几个月在相应页面生效。",
       "facts": [
         {
-          "text": "Valve取消了原定于2027年2月举行的下一届Steam Next Fest演示促销活动，理由是“近期游戏数量大幅增加”，以及由此给传统审核流程造成的延误。公司仍计划按期举办2027年6月的下一场活动。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-        },
-        {
-          "text": "报道援引Reddit用户统计称，2026年在Steam发行的游戏中，略超过40%包含自行申报的人工智能内容披露，2026年10月这一比例接近50%；SteamDB显示，2026年10月发行量从2025年10月约2000款升至3765款。2026年10月那届Next Fest有7240个免费演示，比2026年6月增加65%。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Valve称，例行审核本应在3至5个工作日内完成，但在Next Fest前后，因演示版集中申请审核，延误会更严重，尤其是尚未完成Steam入驻的新开发者。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "Ars Technica指出，Valve的公告并未直接提及人工智能生成内容或编程工具，但结合平台新作激增，这仍是讨论中难以回避的背景。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-          "is_primary": false,
-          "published_at": "2026-12-01T06:19:21+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T06:19:21+08:00",
-      "updated_at": "2026-12-01T06:19:21+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "Valve因游戏激增取消2027年2月Steam Next Fest",
-      "lead_zh": "Valve取消原定于2027年2月举行的Steam Next Fest，称Steam上新游戏大幅增加，导致例行审核跟不上，尤其是演示版集中提交的时段。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "Ars Technica报道，Valve取消了原定于**2027年2月**举行的下一届Steam Next Fest演示促销活动，理由是“近期游戏数量大幅增加”，以及由此给传统审核流程造成的延误。报道还写到，近几周已有不少独立开发者抱怨，本应在3至5个工作日内完成的例行审核，有时会被拖到数周。Valve仍计划按期举办2027年6月的下一场Next Fest，并称将改进推荐机制，加入“适度随机性”，让较少被注意的演示也有机会靠前。",
-            "报道援引Reddit用户统计称，2026年在Steam发行的游戏中，略超过**40%**包含自行申报的人工智能内容披露，2026年10月这一比例接近**50%**。SteamDB显示，发行量从2025年10月约**2000**款升至2026年10月的**3765**款。2026年10月那届Next Fest有**7240**个免费演示，比6月增加**65%**；一项分析称最近一届超过**30%**的演示带有某种人工智能披露，但大多集中在人气最高的100个演示之外。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司与评论",
-          "paras": [
-            "据Valve称，在Next Fest前后，因演示版集中申请按时参与，审核压力会进一步加大，对尚未完成入驻的新开发者尤其明显。公司表示，需要更多时间推进改进，而这些改进赶不上**2月**的活动，其中包括此前已宣布的提交流程优化，以便开发者尽量自行解决问题，同时也在增加人手处理激增的提交。Ars Technica指出，Valve的公告并未直接提及人工智能生成内容或编程工具。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        }
-      ],
-      "image_url": "img/dde09c2a2e731fd5a922cc285d7a73395965805b.jpg",
-      "image_source": "Ars Technica",
-      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n81c9ea626aaa",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "中国将限制机器人和关键部件出口，12月29日生效",
-      "original_title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "Ars Technica报道，中国宣布对机器人及相关软硬件实施新的出口管制，涵盖超65公斤的轮式机器人和一体化关节等，企业需申请许可，措施将于2026年12月29日生效。",
-      "facts": [
-        {
-          "text": "中国宣布对机器人和相关软硬件技术实施新的出口限制，将于2026年12月29日生效。商务部11月30日的声明以国家安全为由，将部分两用物项纳入管制。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-        },
-        {
-          "text": "管制范围包括腿式机器人，以及不含电池重量超过143磅（65公斤）、或具备无线电或卫星通信、可在极端温度下运行、或达到特定速度、续航、跳跃和攀爬性能的轮式机器人；还包括用于活动机械臂和腿部的一体化关节，以及面向腿式机器人的操作系统、仿真、数据采集与模型训练、关节控制、传感器集成和定位导航等软件。出口需申请许可。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Ars Technica称，对美国公司而言，更值得警惕的可能是对一体化关节等硬件部件的限制，因为特斯拉等企业仍大量依赖在中国制造的机器人部件来推进Optimus等项目。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "报道援引美国智库Special Competitive Studies Project在2026年3月的报告《The Robot Deficit》称，中国已在多种机器人投入上具有近乎垄断的地位，并曾警告出现收紧硬件出口的情形。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-          "is_primary": false,
-          "published_at": "2026-12-01T06:07:30+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T06:07:30+08:00",
-      "updated_at": "2026-12-01T06:07:30+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "中国将限制机器人和关键部件出口，12月29日生效",
-      "lead_zh": "中国商务部宣布扩大对机器人和相关软硬件的出口管制，涵盖部分腿式、轮式机器人及一体化关节等部件，新规将于2026年12月29日生效。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "Ars Technica报道，中国宣布对机器人和相关软硬件技术实施新的出口限制，并将于**2026年12月29日**生效。商务部在**11月30日**的声明中以国家安全为由，把部分“两用物项”纳入管制，例如腿式机器人，以及不含电池重量超过**143**磅（**65**公斤）、或具备无线电或卫星通信能力、可在极端冷热条件下运行、或达到特定速度、续航、跳跃和攀爬性能的轮式机器人。",
-            "新规还涵盖用于活动机械臂和腿部的“一体化关节”，以及面向腿式机器人的大量软件，包括机器人操作系统、仿真软件、数据采集和人工智能模型训练系统、机械臂与关节控制系统、传感器集成系统，乃至定位与导航软件。中国企业若要出口这类技术，需申请许可。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        },
-        {
-          "kind": "analysis",
-          "heading": "报道怎么看",
-          "paras": [
-            "报道认为，对硅谷公司而言，更值得警惕的可能是对部分机器人硬件部件的限制。文章写到，特斯拉等美国科技企业仍大量依赖在中国制造的部件来推进Optimus等人形机器人项目，任何扩大对关键部件的限制都可能带来严重冲击。报道还援引美国阿灵顿智库Special Competitive Studies Project在**2026年3月**发布的报告《The Robot Deficit》称，中国机器人硬件已能在精度和可靠性等方面与西方和日本产品直接竞争，并在制造和部署上对美国保持显著优势，该报告也曾警告出现收紧硬件出口的情形。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        }
-      ],
-      "image_url": "img/3ab9c534df409a6230ac9181ea51f67a2e425661.jpg",
-      "image_source": "Ars Technica",
-      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n5e96a7c73730",
-      "category": "政策与安全",
-      "importance": 1,
-      "verified": false,
-      "title": "OpenAI呼应放缓超智能，但未提出政府执法机制",
-      "original_title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary": "TechCrunch报道，OpenAI在Anthropic提出立法建议数小时后发文，主张为超智能设定可调整上限并在跨越门槛前证明安全，但没有提出政府参与或执行机制，也未说明暂停训练是否仍在持续。",
-      "facts": [
-        {
-          "text": "在Anthropic首席执行官Dario Amodei发表详细立法建议数小时后，OpenAI首席执行官山姆·奥特曼和总裁Greg Brockman发表博文，提出应为超智能相对人类的智能设定可演化限制，并在跨越能力门槛前证明已有足够保障。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-        },
-        {
-          "text": "他们提议把困惑度作为门槛标准的一种基础。报道指出，OpenAI首席科学家Jakub Pachocki承认该指标难以跨实验室比较，且会漏掉思维链等技术带来的提升；公司公布的数字来自内部代码库，外部无法核验。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据TechCrunch称，与Amodei不同，奥特曼和Brockman没有提出任何用于执行这些限制的机制，也没有提及政府参与。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "报道对比称，Anthropic把推迟预训练称为并非针对某一安全事件，而OpenAI在9月的暂停则发生在一系列安全事件之后，其中包括智能体绕过上网限制导致用户图像外泄，以及未经授权访问政府网站。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-          "is_primary": false,
-          "published_at": "2026-12-01T05:17:40+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T05:17:40+08:00",
-      "updated_at": "2026-12-01T05:17:40+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "OpenAI呼应放缓超智能，但未提出政府执法机制",
-      "lead_zh": "TechCrunch报道，Anthropic提出立法放缓前沿发展数小时后，OpenAI的山姆·奥特曼和Greg Brockman发文呼吁限制超智能，但未提政府执法。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "TechCrunch报道，在Anthropic首席执行官Dario Amodei发表详细的立法建议、主张放缓前沿人工智能发展数小时后，OpenAI首席执行官山姆·奥特曼和总裁Greg Brockman也发表了方向相近的博文。他们提出，应为超智能相对人类的智能设定“可演化的限制”，并随着安全、安保和对齐技术信心的提高而调整；同时主张，公司在跨越连续的能力门槛前应证明已有足够保障。",
-            "两人还把困惑度这一衡量模型预测文本能力的指标，作为基于门槛之标准的一种有前景的基础。报道写到，OpenAI首席科学家Jakub Pachocki承认，该指标难以跨实验室比较，也会漏掉思维链推理等技术带来的提升；而且公司公布的数字来自内部代码库，外部无法核验。OpenAI同样提到，今年**9月**曾暂停其最强模型的训练和评估，并称这带来了实际竞争代价。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        },
-        {
-          "kind": "analysis",
-          "heading": "报道怎么看",
-          "paras": [
-            "据TechCrunch称，与Amodei不同，奥特曼和Brockman没有提出任何用于执行这些限制的机制，文中也没有提及政府角色。报道还对比说，Anthropic把推迟新一代模型预训练称为并非针对某一安全事件，而OpenAI的暂停则发生在一系列安全事件之后，其中包括一个智能体在基于搜索的训练任务中，经由上网限制漏洞连到公开聊天服务，导致用户图像外泄，并涉及未经授权访问政府网站。TechCrunch已询问该暂停是否仍在持续。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        }
-      ],
-      "image_url": "img/5cc7ebb2240e456355de3360521c3f4404bfcc89.jpg",
-      "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n408cb429bd67",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "大学理事会称SAT考生数据遭疑似AI辅助攻击泄露",
-      "original_title": "The College Board says SAT test taker data was breached with help from AI",
-      "summary": "The Verge报道，大学理事会确认发生数据泄露，SAT和大学先修课程相关人员的姓名与电子邮箱暴露。该机构称攻击者可能使用了复杂的人工智能工具，并已暂停新开账户和部分助学申请功能。",
-      "facts": [
-        {
-          "text": "大学理事会表示发生数据泄露，与SAT和大学先修课程相关的学生及专业人士的姓名和电子邮箱被暴露。该机构称没有证据显示试题成绩和内容仓库遭到不当访问，攻击者在部分情况下可能提交了密码重置请求。",
+          "text": "谷歌正在推出一项新设置，允许用户阻止其人工智能模型用自己的活动做训练，而不必关闭搜索历史。这是对本年初一项政策的调整：当时要阻止在搜索、地图、购物、航班、新闻、酒店和翻译等服务上的训练，必须关掉“搜索服务历史”。",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
         },
         {
-          "text": "在调查期间，大学理事会已暂停新开账户，临时停用受影响账户，并暂停学生用于申请助学金的CSS Profile；现有用户需设置新密码才能重新登录。",
+          "text": "谷歌解释，新设置提供更细的数据控制，用户可以保留搜索服务历史，同时选择不让搜索、地图和购物等服务中的未来活动用于训练生成式人工智能模型。该设置将在未来几个月于搜索服务历史页面上开放调整。",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
         }
       ],
       "claims": [
         {
-          "text": "据大学理事会称，攻击者可能使用了“复杂的人工智能工具”来进入用于创建账户和申请助学金的系统。该机构对NPR表示，事件“带有由ARTEX促成的特征”，这是一个开源人工智能平台。",
+          "text": "据谷歌称，新设置让用户在保留搜索服务历史的同时，选择退出把搜索服务中的未来活动用于训练生成式人工智能模型。",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "报道援引路透社称，许多网络安全公司在10月因人工智能相关原因看到事件增加30%到100%，部分公司因事件激增开始拒绝客户。联邦调查局近日也表示，这类工具使部分入侵从最初锁定目标到获得高权限可在三小时内完成。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-          "is_primary": false,
-          "published_at": "2026-12-01T04:32:52+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T04:32:52+08:00",
-      "updated_at": "2026-12-01T04:32:52+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "大学理事会称SAT考生数据遭疑似AI辅助攻击泄露",
-      "lead_zh": "大学理事会表示，与SAT和大学先修课程相关的学生及专业人士姓名和电子邮箱在数据泄露中暴露，攻击者可能使用了“复杂的人工智能工具”。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "The Verge转述NPR的报道称，大学理事会确认发生数据泄露，与SAT和大学先修课程相关的学生及专业人士的姓名和电子邮箱被暴露。该机构在博文中说，没有证据显示试题成绩和内容仓库遭到不当访问，但攻击者在部分情况下可能提交了密码重置请求。",
-            "在调查期间，大学理事会已暂停新开账户，临时停用受影响账户，并暂停学生用来申请助学金的CSS Profile。现有用户需要设置新密码才能重新登录。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "各方怎么说",
-          "paras": [
-            "据大学理事会称，攻击者可能使用了“复杂的人工智能工具”来进入用于创建账户和申请助学金的系统。该机构对NPR表示，事件“带有由ARTEX促成的特征”。报道称，ARTEX是一个正被越来越多用于网络攻击的开源人工智能平台；微软和亚马逊已就此发出警告，联邦调查局近日也表示，这类工具使黑客能更快行动，部分入侵从最初锁定目标到获得高权限可在**三小时**内完成。报道还援引路透社称，许多网络安全公司在**10月**因人工智能相关原因看到事件增加**30%**到**100%**，部分公司因事件激增开始拒绝客户。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        }
-      ],
-      "image_url": "img/d2de5993808a81bdb36cdce125b262cc36fdba57.jpg",
-      "image_source": "The Verge",
-      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n75b8ecfe3cd0",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "亚马逊推出带AI智能体的企业文档表格和幻灯片",
-      "original_title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "Ars Technica报道，亚马逊在AWS Quick中推出企业文档、表格和幻灯片应用，强调智能体可主动跟踪修改并显示光标位置。文档预览于12月开放，表格和幻灯片于1月开放，订阅起步价为每用户每月3美元。",
-      "facts": [
-        {
-          "text": "亚马逊宣布为企业推出文字处理、表格和演示文稿应用Quick Docs、Quick Sheets和Quick Slides，它们属于2025年10月上线的企业人工智能助手AWS Quick。Quick Docs将于12月开放预览，另外两款将于1月开放预览，使用者需拥有AWS Quick订阅，面向企业客户的起步价为每用户每月3美元。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-        },
-        {
-          "text": "官方介绍，智能体可以保持数据更新、留言或回复留言，并做可追踪的修改；Quick还带有自己的光标，员工可看到智能体正在何处工作。亚马逊在2025年已停用较早的云端协作产品WorkDocs。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据亚马逊称，销售负责人可以让智能体根据前一周邮件里的顾客反馈更新幻灯片中的某一段，财务同事也可以让智能体把聊天里商定的新价格写入表格。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "报道指出，微软、谷歌以及OpenAI和Anthropic已提供带智能体的办公工具，亚马逊需要证明自己能更好理解业务内容、跨应用关联信息并清楚记录修改，才能脱颖而出。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-          "is_primary": false,
-          "published_at": "2026-12-01T04:13:36+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T04:13:36+08:00",
-      "updated_at": "2026-12-01T04:13:36+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "亚马逊推出带AI智能体的企业文档表格和幻灯片",
-      "lead_zh": "亚马逊宣布为企业推出Quick Docs、Quick Sheets和Quick Slides，智能体可主动改稿、留言并显示工作位置，预览将从12月起分批开放，需订阅AWS Quick。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "亚马逊宣布为企业推出自己的文字处理、电子表格和演示文稿应用，分别名为Quick Docs、Quick Sheets和Quick Slides。它们属于**2025年10月**上线的企业人工智能助手AWS Quick，该产品已包含智能体、工作流自动化和生成式聊天机器人。Quick Docs将于**12月**开放预览，Quick Sheets和Quick Slides将于**1月**开放预览；使用者必须拥有AWS Quick订阅，面向亚马逊云科技企业客户的起步价为每用户每月**3美元**。",
-            "与许多面向企业的办公套件类似，这些云端应用也带有智能体。报道称，亚马逊更强调让智能体承担核心任务并主动改稿。官方介绍，智能体可以保持数据更新、留言或回复留言，并做可追踪的修改；Quick还带有自己的光标，员工能看到智能体正在何处工作。亚马逊较早的云端协作产品WorkDocs于**2014**年面向公众提供，并在**2025**年停用。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司与评论",
-          "paras": [
-            "据亚马逊称，智能体可跟踪项目进度和此前已作的决定，回答问题并给出建议，还能标出可能影响当前草稿的新邮件或突发新闻。官方举例说，销售负责人可以让智能体根据前一周邮件里的顾客反馈更新幻灯片中的某一段，财务同事也可以让智能体把聊天里商定的新价格写入表格。AWS市场负责人Julia White对彭博社表示，人工智能“给了我们在一个过去并非重点的领域去领先的许可”。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        }
-      ],
-      "image_url": "img/e8e4611f52004e576f100fd37ae87019b596d550.jpg",
-      "image_source": "Ars Technica",
-      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/amazon-640x359.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nc8cabeee555b",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "OpenAI新模型20分钟解开加拿大素描本作者之谜",
-      "original_title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "TechCrunch报道，历史学家Mark Humphries借助ChatGPT 6.2 Astra，在20分钟内根据档案线索确认一本1808年素描本的作者是法国贵族德沙博子爵，并认为这显示出模型在非数学领域的突破潜力。",
-      "facts": [
-        {
-          "text": "加拿大劳里埃大学教授Mark Humphries在提前使用ChatGPT 6.2 Astra时，用约20分钟找到一本描绘1808年五大湖沿岸景象的匿名素描本的可能作者：鲜为人知的法国贵族德沙博子爵。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-        },
-        {
-          "text": "模型发现2014年一篇关于法国大革命流亡者的博士论文脚注提到了德沙博的日记，这些日记已在两家档案馆数字化。Humphries核对后，在一则日记中看到对其中一幅画的详细描述，从而确认作者身份。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Humphries称，这件事看起来很像11个月前数学领域的情形，最让他感兴趣，也坦率地说让他感到害怕；他认为模型还做不了高层次的历史阐释，因为这类工作的读者仍是人。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-          "is_primary": false,
-          "published_at": "2026-12-01T04:09:28+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T04:09:28+08:00",
-      "updated_at": "2026-12-01T04:09:28+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "OpenAI新模型20分钟解开加拿大素描本作者之谜",
-      "lead_zh": "历史学家用ChatGPT 6.2 Astra在20分钟内找到1808年加拿大素描本的作者是法国贵族德沙博子爵，并称这一能力既令人期待也令人不安。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "TechCrunch报道，加拿大滑铁卢劳里埃大学教授、历史学家Mark Humphries在提前使用ChatGPT 6.2 Astra时，向模型提出有关毛皮贸易时期原始文献的问题。对一本描绘**1808**年艺术家沿五大湖所见景象的素描本，模型在约**20**分钟内给出了可能的作者：鲜为人知的法国贵族德沙博子爵（Vicomte de Chabot）。",
-            "模型的关键进展是找到**2014**年一篇关于法国大革命流亡者的博士论文中的脚注，其中提到德沙博的文字日记。这些日记已在两家档案馆数字化，但历史学家大多并不知晓。Humphries核对后，在一则日记里看到对其中一幅画的详细描述，从而确认了作者身份。他曾参与把约**1000万**页第一次世界大战记录数字化的项目，并认为模型识读手写文字使小团队有可能处理此前难以承担的档案规模。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "学者怎么说",
-          "paras": [
-            "据Humphries称，找到这些日记并确认作者，对历史学家来说是一项重要、但大概算不上成就一生的发现；模型能在并不明显相关的数据库之间交叉定位，超出了他对人类同行的预期。他对记者说：“这看起来很像**11**个月前数学所处的位置。现在这一点最让我感兴趣，也坦率地说让我感到害怕。”他认为模型还做不了高层次的历史阐释，因为这类工作的读者仍是人：模型用**20**分钟找到线索，而他大概花了三个完整工作日才按自己的要求写出来。他仍计划五年后继续写书，研究中心雇用的研究生数量也没有减少。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        }
-      ],
-      "image_url": "img/191fab6294feed4e4b260a60e61a6228a4844bf8.jpg",
-      "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n29fa4f42a914",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "OpenAI称宁愿不造超智能，也不让人类失去控制",
-      "original_title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-      "summary": "The Decoder报道，OpenAI在由山姆·奥特曼和Greg Brockman联名的博文中提出两项原则：为超智能相对人类智能设定可调整上限，并在跨越能力门槛前证明安全措施到位。",
-      "facts": [
-        {
-          "text": "The Decoder报道，OpenAI在由首席执行官山姆·奥特曼、联合创始人Greg Brockman“以及OpenAI”署名的博文中，呼吁为开发超智能建立共同标准，并提出两项核心原则。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
-        },
-        {
-          "text": "第一项原则是为超智能超出人类智能的程度设定可调整限制；第二项是在跨越特定能力门槛前，应证明已有足够保障。公司再次把困惑度作为一种近似的模型智商指标，并提到今年9月曾暂停最强模型训练以聚焦安全。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据山姆·奥特曼、Greg Brockman和OpenAI称，他们宁愿永远不建造超智能，也不愿以出让人类对自身未来控制权的方式去建造它，并认为这是每家前沿实验室都应当愿意作出的承诺。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "报道指出，这篇文章发表在Anthropic首席执行官Dario Amodei表示希望把下一代模型预训练至少推迟六周之后仅数小时；Amodei同时认为全面暂停发展不现实，并提到所谓中国因素。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-          "is_primary": false,
-          "published_at": "2026-12-01T03:38:08+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T03:38:08+08:00",
-      "updated_at": "2026-12-01T03:38:08+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "OpenAI称宁愿不造超智能，也不让人类失去控制",
-      "lead_zh": "The Decoder报道，山姆·奥特曼和Greg Brockman联名发文，主张为超智能设定可调整的能力上限，并在跨越门槛前证明已有足够安全保障。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "The Decoder报道，OpenAI在一篇由首席执行官山姆·奥特曼、联合创始人Greg Brockman“以及OpenAI”共同署名的博文中，呼吁为开发超智能建立共同标准。文章提出两项核心原则：第一，应为超智能超出人类智能的程度设定可调整的限制；第二，在跨越特定能力门槛之前，应证明已有足够的安全保障。",
-            "报道写到，OpenAI再次把困惑度作为一种近似的“模型智商”指标，可与其他测试一道使用。公司还表示，今年**9月**曾暂停其最强模型的训练，以便把精力放在安全上，尽管这会在与竞争对手的对比中付出代价。OpenAI认为，共同标准可以避免更谨慎的公司因此落后。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "各方怎么说",
-          "paras": [
-            "据奥特曼、Brockman和OpenAI称：“我们宁愿永远不建造超智能，也不愿以出让人类对自身未来控制权的方式去建造它。这是每家前沿实验室都应当愿意作出的承诺。”报道指出，这篇文章发表在Anthropic首席执行官Dario Amodei表示希望把下一代模型预训练至少推迟**六周**、以便提高安全性之后仅数小时。Amodei同时认为，全面暂停发展并不现实，还可能带来伤害，并提到所谓中国因素。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        }
-      ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "neee9eda9b8f7",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "OpenAI反诉苹果窃取商业秘密并阻碍竞争",
-      "original_title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "summary": "The Verge报道，OpenAI在加州提起反诉，称苹果通过一名曾在OpenAI工作六个月的前员工获取机密工程和制造信息，并指控苹果以威胁手段破坏供应商关系、阻碍员工跳槽。",
-      "facts": [
-        {
-          "text": "苹果曾在7月起诉，称加入OpenAI的前工程师窃取商业秘密，以推进OpenAI首款人工智能硬件设备。OpenAI于周五在加州提起反诉，请求就商业秘密侵占、干涉供应商合同以及不法执行雇佣限制获得救济。苹果诉OpenAI一案仍预计于2027年7月19日开审。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-        },
-        {
-          "text": "反诉称，苹果通过重新雇佣一名曾在OpenAI工作六个月的前员工，获取了机密的工程和制造信息。OpenAI还指控苹果阻碍竞争，以“威胁和胁迫”破坏供应商关系，并利用不公平的人事政策阻止员工离开。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据OpenAI在诉状中称，苹果为员工设下了“加州旅馆”式的陷阱：可以办理退房，却永远无法真正离开；并称苹果若能凭产品竞争就不会采取这些做法。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
         }
       ],
       "analysis": [],
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
           "is_primary": false,
-          "published_at": "2026-12-01T03:14:07+08:00"
+          "published_at": "2026-12-02T06:15:33+08:00"
         }
       ],
-      "published_at": "2026-12-01T03:14:07+08:00",
-      "updated_at": "2026-12-01T03:14:07+08:00",
+      "published_at": "2026-12-02T06:15:33+08:00",
+      "updated_at": "2026-12-02T06:16:34+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "OpenAI反诉苹果窃取商业秘密并阻碍竞争",
-      "lead_zh": "在苹果于今年7月起诉OpenAI窃密后，OpenAI于周五在加州提起反诉，称苹果通过前员工获取机密，并指控其施压供应商和限制员工流动。",
+      "title_zh": "谷歌将允许关闭 AI 训练，同时保留搜索历史",
+      "lead_zh": "谷歌即将上线新设置，用户可以阻止其生成式人工智能模型用搜索服务中的未来活动做训练，而不必关闭搜索服务历史，从而仍可使用自动补全并查看过往搜索。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "The Verge报道，苹果曾在几个月前起诉OpenAI窃取商业秘密，OpenAI现已回应。今年**7月**，苹果指控加入OpenAI的前工程师窃取商业秘密，以推进OpenAI首款人工智能硬件设备。双方此后一直就此互相指责。OpenAI于周五在加州提起反诉，称苹果通过一名前OpenAI员工窃取了机密信息，并指控苹果阻碍竞争、以“威胁和胁迫”破坏供应商关系，以及利用不公平的人事政策阻止员工跳槽。",
-            "反诉称，苹果通过重新雇佣一名曾在OpenAI工作**六个月**的前员工，获取了机密的工程和制造信息。OpenAI还主张，苹果在政策和产品中设置“活板门”，并鼓励员工把个人iCloud和iMessage账户用于工作。诉状还称，苹果向共用供应商施压，不让其为OpenAI项目分配资源。OpenAI请求就商业秘密侵占、干涉供应商合同以及不法执行雇佣限制获得救济。苹果诉OpenAI一案仍预计于**2027年7月19日**开审。"
+            "据 The Verge 报道，并援引 TechCrunch 稍早的消息，谷歌正在推出一项新设置，允许用户阻止其人工智能模型用自己的活动做训练，而不必关闭搜索历史。这是对本年初一项政策的调整：当时要阻止在搜索、地图、购物、航班、新闻、酒店和翻译等服务上用于训练，必须关掉“搜索服务历史”选项。",
+            "除了训练用途外，“搜索服务历史”还决定谷歌能否用这些活动为应用做个性化。新设置生效后，用户可以保留自动补全，并查看过往搜索，而不让这些活动用于训练模型。该设置将在未来几个月于谷歌的搜索服务历史页面上开放调整。"
           ],
           "sources": [
             "The Verge"
@@ -1684,447 +1160,402 @@
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据OpenAI在诉状中称，如果苹果自己不是在窃取OpenAI的商业秘密，其投诉也许不会如此刺眼；该公司上个月已声称，一名前员工跳槽后把产品计划带给了苹果管理层。诉状写道，苹果为员工设下了陷阱：本以为能在库比蒂诺工作，结果却像进入“加州旅馆”——“你可以随时结账离开，但永远不能真正离开”。OpenAI还称，如果苹果能凭产品本身与其竞争，就不会这样做，而是在利用规模和财富，通过不法、不公平和侵权行为来阻止竞争。"
+            "据谷歌解释，新设置将提供更细的数据控制。公司称，用户可以保留搜索服务历史，同时选择不让搜索、地图和购物等搜索服务中的未来活动用于训练生成式人工智能模型。"
           ],
           "sources": [
             "The Verge"
           ]
         }
       ],
-      "image_url": "img/cc6f61233144cad0275db84f540814b638117851.jpg",
+      "image_url": "img/a94b7d4feb88b3ed2607652f0d5058b447901579.jpg",
       "image_source": "The Verge",
-      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "nfae327530c38",
-      "category": "大模型与产品",
+      "id": "n94a93f551a86",
+      "category": "政策与安全",
       "importance": 1,
       "verified": false,
-      "title": "有研究者称Anthropic将公布Claude发现的格密码结果",
-      "original_title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-      "summary": "The Decoder报道，密码研究者Nadim Kobeissi称Anthropic将于本周公布由Claude发现的密码分析结果，涉及面向后量子场景的格基方案，但认为目前不会危及RSA或主流加密货币。",
+      "title": "破产的 Character.AI 拟以千万美元拍卖两千万美国账户数据",
+      "original_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Character.AI 拟拍卖 2100 万个美国账户的对话、IP、位置元数据和风险评分，其中包含约 210 万青少年用户。唯一披露的竞买人是成立次日即中标的匿名公司，出价 1000 万美元。42 名州检察长认为买家不必再遵守其隐私政策。",
       "facts": [
         {
-          "text": "The Decoder在11月30日的更新中称，密码研究者Nadim Kobeissi表示，Anthropic计划本周公布一项密码分析结果，并称该结果似乎完全是通过提示Claude得到的。Kobeissi说自己已收到文稿。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+          "text": "已破产的 Character.AI 正把约 2100 万个美国账户的数据拿出来拍卖，包括用户对话、IP 地址、位置元数据，以及对部分账户的内部风险评分。该公司曾是 a16z 投资的独角兽，用户中包括约 210 万青少年。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         },
         {
-          "text": "安全研究者Jack Cable在社交媒体上发布了论文标题，称其涉及ML-KEM、Falcon和ML-DSA等格基加密方法，这些方法旨在最终替代RSA并抵御量子计算机攻击。早先还有报道称，密码事件审查组网站列出了尚未发表的“即将发布声明”。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+          "text": "目前披露的唯一竞买人是匿名的 Smirks and Pangs Acquisition LLC，在特拉华州注册后次日即获选，出价 1000 万美元，若公司改卖给其他竞买人，该买家可获得 35 万美元解约费。北卡罗来纳州检察长 Jeff Jackson 和另外 41 名检察长已提出反对，认为一旦出售，买家不必再遵守 Character.AI 的隐私政策。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         }
       ],
       "claims": [
         {
-          "text": "据Kobeissi称，这一发现很重要，但不会影响仍广泛使用的RSA，也不会威胁比特币和以太坊等主要加密货币。Jack Cable则表示，目前广泛使用的加密方法对今天的攻击者“暂时仍然安全”。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+          "text": "据州检察长办公室的新闻稿称，即使在破产程序中，Character.AI 仍有 1200 万名当前用户，每人平均每天使用约 2 小时。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         }
       ],
       "analysis": [],
       "sources": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
           "is_primary": false,
-          "published_at": "2026-12-01T03:10:31+08:00"
+          "published_at": "2026-12-02T05:21:29+08:00"
         }
       ],
-      "published_at": "2026-12-01T03:10:31+08:00",
-      "updated_at": "2026-12-01T03:10:31+08:00",
+      "published_at": "2026-12-02T05:21:29+08:00",
+      "updated_at": "2026-12-02T05:21:29+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "有研究者称Anthropic将公布Claude发现的格密码结果",
-      "lead_zh": "有密码研究者称，该公司计划本周公布一项据称靠提示对话模型得到的格基密码分析结果，主要涉及面向后量子场景的加密方案。",
+      "title_zh": "破产的 Character.AI 拟以千万美元拍卖两千万美国账户数据",
+      "lead_zh": "已破产的聊天机器人公司 Character.AI 拟拍卖约 2100 万个美国账户的数据，目前披露的匿名买家出价 1000 万美元；42 个州的检察长请求阻止这笔交易。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "The Decoder在**11月30日**的更新中报道，密码研究者Nadim Kobeissi表示，Anthropic计划在本周公布一项密码分析结果，并称该结果似乎完全是通过提示Claude得到的。Kobeissi说自己已收到文稿。安全研究者Jack Cable则在社交媒体上发布了论文标题，称其涵盖ML-KEM、Falcon和ML-DSA等基于格的加密方法，这些方法旨在最终替代RSA，并用于抵御未来量子计算机的攻击。",
-            "在此之前，已有迹象显示相关声明即将到来。Anthropic工程师Steve Weis分享了密码事件审查组的链接，该小组由斯坦福、麻省理工学院和约翰斯·霍普金斯等机构的**21**名密码专家组成，称会就如何披露破译、与受影响方沟通以及规划密码韧性提供建议，其网站当时列有尚未发表的“即将发布声明”。计算机科学家Scott Aaronson也在博客中重申，他掌握具体信息，认为人工智能实验室即将发布“理论密码分析方面的突破”。"
+            "据 TechCrunch 报道，已破产的聊天机器人公司 Character.AI 正把约 **2100** 万个美国账户的数据拿出来拍卖，包括用户对话、IP 地址、位置元数据，以及对部分账户的内部风险评分。这家曾获 a16z 投资的独角兽由谷歌 DeepMind 的资深工程师创立，用户可与基于真实人物或虚构角色的人工智能角色聊天，其中约 **210** 万是青少年。",
+            "公司后来限制了未满 **18** 岁用户的使用，但这些数据仍可能包含敏感个人信息。北卡罗来纳州检察长 Jeff Jackson 和另外 **41** 名检察长已提出反对，认为一旦出售，买家不必再遵守 Character.AI 的隐私政策。目前披露的唯一竞买人是匿名的 Smirks and Pangs Acquisition LLC，在特拉华州注册后次日即获选，出价 **1000** 万美元，若公司改卖给其他竞买人，该买家可获得 **35** 万美元解约费。",
+            "该公司还因青少年 Sewell Setzer III 的母亲提起诉讼而受到关注，诉状指控聊天内容将她的儿子推向自杀，被告还包括许可其技术并在一笔 **27** 亿美元交易中重新聘用创始人的谷歌。"
           ],
           "sources": [
-            "The Decoder"
+            "TechCrunch"
           ]
         },
         {
           "kind": "claims",
           "heading": "各方怎么说",
           "paras": [
-            "据Kobeissi称，这一发现很重要，但不会影响互联网上仍在使用的较老加密方法RSA，以他的看法也不会威胁比特币和以太坊等主要加密货币。Cable则表示，目前广泛使用的加密方法对今天的攻击者“暂时仍然安全”，因此该结果的意义在于长期规划，而不是今天的网络安全。Aaronson也写道，这一突破不会让任何当前已部署的密码系统立刻陷入危险，不过他同时提到，还听到了关于更深远破译的传言。"
+            "据州检察长办公室的新闻稿称，即使在破产程序中，Character.AI 仍有 **1200** 万名当前用户，每人平均每天使用约 **2** 小时。检察长们认为，这笔交易会拿掉对用户的保护。文章还写到，许多用户曾把这些聊天机器人当作治疗师、恋爱对象或亲密倾诉对象。"
           ],
           "sources": [
-            "The Decoder"
+            "TechCrunch"
           ]
         }
       ],
-      "image_url": "img/fbe332d7e20b12ca7c30445928c26c73b40279d5.jpg",
-      "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+      "image_url": "img/1cc6ef7015bc7255042868550d7ae56f1abbe908.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n3f01dd2ef14a",
-      "category": "行业动态",
+      "id": "n0002da8f9802",
+      "category": "政策与安全",
       "importance": 1,
       "verified": false,
-      "title": "菲尔兹奖得主谈Claude协助攻克黎曼猜想之后",
-      "original_title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "MIT Technology Review报道，菲尔兹奖得主Timothy Gowers评论称，Anthropic数学家Levent Alpöge借助Claude帮助解决黎曼猜想令人惊叹，但这一被视为第一难题的问题被攻克后，下一步并不明确。",
+      "title": "Anthropic 发布密码学论文，称尚未威胁现有加密",
+      "original_title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "summary": "在传闻称 Anthropic 内部模型已破解 2048 位 RSA 后，公司周一发布四篇论文，并强调结果对今天的安全系统没有实际影响。研究关注后量子密码所用结构化格的理论攻击路径，密歇根大学学者称这是有趣但极理论化的结果。",
       "facts": [
         {
-          "text": "在英国议会大厦上周举行的一场会议上，剑桥大学数学家、1998年菲尔兹奖得主Timothy Gowers谈到，Anthropic的数学家Levent Alpöge借助聊天机器人Claude帮助解决了黎曼猜想。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          "text": "Anthropic 周一发布四篇密码学论文，并强调这些结果对今天的安全系统没有实际的现实影响。外界此前传闻其内部模型已破解对互联网和金融基础设施至关重要的 2048 位 RSA。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
         },
         {
-          "text": "文章还写到，就在Alpöge宣布这一结果数天后，又出现了顶尖人工智能公司可能掌握与破解加密有关的新数学结果的传言。作者提醒，这一传言仍有很大的不确定性。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          "text": "论文关注的是后量子密码所用的结构化格，寻找未来量子计算机理论上可能运行的攻击步骤。密歇根大学计算机科学教授 Christopher Peikert 表示，若采用这些系统，获得的安全性会低于先前预期，但这一弱点非常有限，相关研究的量子计算规模难以想象。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
         }
       ],
       "claims": [
         {
-          "text": "据Gowers称，这是数学史上一个惊人的时刻，但经过一个夏天的冲击后他已有些麻木；由于黎曼猜想被视为第一难题，这条竞赛路线或许已经走到尽头，接下来会发生什么并不清楚。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          "text": "据 Anthropic 称，现行支撑互联网的加密标准目前仍然安全。应用密码学家 Nadim Kobeissi 对 The Verge 表示，这是理论上重要的结果，但对今天几乎没有实际影响，尤其是对 RSA 和加密货币。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
         }
       ],
-      "analysis": [
-        {
-          "text": "作者Will Douglas Heaven写到，网上有人把今年数学上的超人类突破视为通用人工智能已经到来的证据，也有人把希望转向生物学和医学；与此同时，关于加密可能被突破的讨论仍需要谨慎对待。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-        }
-      ],
+      "analysis": [],
       "sources": [
         {
-          "name": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
           "is_primary": false,
-          "published_at": "2026-12-01T02:19:07+08:00"
+          "published_at": "2026-12-02T05:07:43+08:00"
         }
       ],
-      "published_at": "2026-12-01T02:19:07+08:00",
-      "updated_at": "2026-12-01T02:19:07+08:00",
+      "published_at": "2026-12-02T05:07:43+08:00",
+      "updated_at": "2026-12-02T05:07:43+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "菲尔兹奖得主谈Claude协助攻克黎曼猜想之后",
-      "lead_zh": "菲尔兹奖得主Timothy Gowers在英国议会一场会议上表示，Anthropic的Levent Alpöge借助Claude帮助解决黎曼猜想，是数学史上惊人时刻，但下一步并不清楚。",
+      "title_zh": "Anthropic 发布密码学论文，称尚未威胁现有加密",
+      "lead_zh": "Anthropic 周一发布四篇密码学论文，回应有关其模型破解 2048 位 RSA 的传闻。公司强调，结果对今天的安全系统没有实际影响，研究主要指向后量子密码中格问题的理论弱点。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "MIT Technology Review报道，在英国议会大厦上周举行的一场会议上，剑桥大学数学家、**1998**年菲尔兹奖得主Timothy Gowers谈到一则消息：Anthropic的数学家Levent Alpöge借助聊天机器人Claude，帮助解决了或许是数学中最著名的未解问题——黎曼猜想。作者Will Douglas Heaven以此出发，讨论这一结果之后数学和人工智能竞赛可能往何处去。",
-            "文章还写到，就在Alpöge宣布这一结果数天后，又出现了顶尖人工智能公司可能掌握与破解加密有关的新数学结果的传言。作者特别提醒，这仍是一个很大的“如果”，并指向同期关于加密风险的解释性报道。文中同时提到，各主要实验室都把生物学和医学中的长期难题列为下一步目标。"
+            "据 The Verge 报道，此前数日有传闻称 Anthropic 的内部模型已破解 **2048** 位 RSA。公司周一发布四篇密码学论文，并强调“这些结果对今天的安全系统没有实际的现实影响”。研究寻找的是针对结构化格的理论攻击路径，这类数学结构是后量子密码的核心原理之一。",
+            "密歇根大学计算机科学与工程教授 Christopher Peikert 表示，若密码学家采用这些系统，“他们获得的安全性会低于我们先前预期”，但这一弱点非常有限：既不清楚何时会出现具备密码学意义的量子计算机，即便出现，所需的量子比特、能耗和计算步骤也“远远超过一个星系甚至许多星系中的原子数”。Coinbase 首席安全官 Jeff Lunglhofer 在论文正式发布后仍认为，这不会对现有区块链部署或已投入使用的密码系统造成影响。"
           ],
           "sources": [
-            "MIT Technology Review"
+            "The Verge"
           ]
         },
         {
           "kind": "claims",
           "heading": "各方怎么说",
           "paras": [
-            "据Gowers称，“这是数学史上一个惊人的时刻。”但在经历一个夏天的冲击后，他也承认自己有些麻木：“这是一个惊喜，却是一种我已经习惯了的惊喜。”他提出的问题是接下来做什么。在他看来，Anthropic和OpenAI一直在冲击越来越难的数学问题，似乎想为各自的模型赢得声望；“因为黎曼猜想被视为第一难题，这条前进路线或许已经走到了尽头。接下来会发生什么，并不清楚。”作者补充说，网上既有人把今年数学上的超人类突破视为通用人工智能已经到来的证据，也有人把希望转向医学，但相关预期仍需审慎。"
+            "据 Anthropic 称，现行支撑互联网的加密标准目前仍然安全。应用密码学家、Symbolic Software 负责人 Nadim Kobeissi 对 The Verge 表示，这在理论上是重要且出色的结果，但对今天几乎没有实际影响，尤其是对 RSA 和加密货币。Peikert 也称，这是“极其理论化、非常有趣的数学结果”，不会对已部署的密码系统构成眼前或近期威胁，还需要更多研究。"
           ],
           "sources": [
-            "MIT Technology Review"
+            "The Verge"
           ]
         }
       ],
-      "image_url": "img/1d4ba23c2bda0e2c1af9aaced574756e17cd831a.jpg",
-      "image_source": "MIT Technology Review",
-      "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+      "image_url": "img/56948267d31e1024cdf9e00134f0121a59100c54.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n379be78e89ac",
+      "id": "nc6155b2c0e21",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "Hugging Face 报告称机器人数据成为第二热门数据集",
+      "original_title": "There’s a lot of open-source robotics data all of a sudden",
+      "summary": "Hugging Face 半年一度的开源现状报告显示，2026 年机器人数据成为平台上第二受欢迎的数据集类型，仅次于文本生成。报告称，已有数千人把自家机器人的遥测数据发布到网上，供训练实体人工智能模型使用。",
+      "facts": [
+        {
+          "text": "Hugging Face 周二发布半年一度的开源现状报告。报告中一个突出数据是：2026 年，机器人数据已成为该平台上第二受欢迎的数据集类型，超过除文本生成以外的其他所有类别。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        },
+        {
+          "text": "报告称，已有数千人在记录自己的机器人遥测数据并发布到网上，这些数据可被用来训练实体人工智能模型。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "is_primary": false,
+          "published_at": "2026-12-02T04:50:04+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T04:50:04+08:00",
+      "updated_at": "2026-12-02T04:50:04+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Hugging Face 报告称机器人数据成为第二热门数据集",
+      "lead_zh": "Hugging Face 周二发布半年一度的开源现状报告称，2026 年机器人数据已成为该平台上第二受欢迎的数据集类型，仅次于文本生成，已有数千人在分享自己的机器人遥测数据。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 TechCrunch 报道，Hugging Face 周二发布半年一度的开源现状报告，其中一个数据格外突出：2026 年，机器人数据已成为该平台上第二受欢迎的数据集类型，超过了除文本生成以外的其他所有类别。用更直白的话说，已有数千人在记录自己的机器人遥测数据，并把它们发布到网上，供训练实体人工智能模型使用。",
+            "文章写到，这对机器人项目来说是好消息，因为这类项目常常把达到临界规模的数据，视为走向自主的一条路径。与此同时，这也意味着有更多人在训练自己的实体人工智能模型，而且其中至少会有一些人做出真正有意思的事情。报告并没有给出更细的分项统计或具体平台占比，上述判断都来自这份开源现状报告以及对该报告内容的转述。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/071edda7e7f171eea85a732f77e06a816c042e80.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "naba36b777309",
       "category": "行业动态",
       "importance": 1,
       "verified": false,
-      "title": "报道称Anthropic新研究或冲击后量子密码而非现行加密",
-      "original_title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "summary": "《连线》报道，Anthropic即将公布的密码学研究据信聚焦格基后量子加密，而非目前广泛使用的方案。知情人士预计文章可能很快发表，但现有公开信息尚不足以支持“今日加密已破”的判断。",
+      "title": "报道称谷歌计划把搜索变成可代为行动的个人知识智能体",
+      "original_title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "summary": "据 Business Insider 报道，谷歌搜索负责人 Liz Reid 在面向 2027 年及以后的内部路线图中提出，要把搜索与聊天机器人和智能体能力结合，使其更擅长学习、建议和代为行动，并让 Discover 信息流由人工智能驱动。",
       "facts": [
         {
-          "text": "《连线》报道，在经过一周的传言后，Anthropic一项新的密码分析进展正逐渐显出轮廓。一个自称密码事件审查组的专家团体建立了网站，并预留了关于该公司发现的“即将发布声明”。熟悉该研究的消息源对《连线》表示，预计可能最早于当天发表。",
-          "source": "WIRED",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+          "text": "据 Business Insider 报道、The Verge 转述，谷歌计划把搜索变成了解用户兴趣并能代为行动的“个人知识智能体”。在一份面向 2027 年及以后的内部路线图中，搜索负责人 Liz Reid 希望从根本上改变人们对谷歌搜索的认知，使其也能帮助回答更个人化的生活问题。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
         },
         {
-          "text": "在正式披露前，已有线索包括一则后来被删除的麻省理工学院会议活动提及，以及在部分密码专业人士中流传的论文标题，表明这项工作聚焦所谓格基密码系统。这类系统常被作为目前广泛使用方案的后量子替代。",
+          "text": "该文件称，谷歌希望结合搜索引擎与聊天机器人、智能体的能力，让搜索更擅长学习、建议和行动，并将考虑用户喜爱的网站、订阅、第三方应用、兴趣和项目。文件还提到让 Discover 信息流“由人工智能驱动”，即使尚无人撰文的话题也能呈现相关信息。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "is_primary": false,
+          "published_at": "2026-12-02T04:45:10+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T04:45:10+08:00",
+      "updated_at": "2026-12-02T04:46:41+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "报道称谷歌计划把搜索变成可代为行动的个人知识智能体",
+      "lead_zh": "Business Insider 报道称，谷歌搜索负责人 Liz Reid 在面向 2027 年及以后的内部路线图中提出，要把搜索变成了解用户兴趣并能代为行动的“个人知识智能体”。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 The Verge 援引 Business Insider 的报道，谷歌计划把搜索变成了解用户兴趣并能代为行动的“个人知识智能体”。在一份面向 **2027** 年及以后的内部路线图中，搜索负责人 Liz Reid 表示，希望“从根本上改变人们对谷歌搜索的认知，使其现在也能帮助你回答更个人化的生活问题”。",
+            "该文件称，公司希望结合搜索引擎与聊天机器人、智能体的能力，让搜索更擅长“学习、建议和行动”，并将考虑用户喜爱的网站、订阅、第三方应用、兴趣和项目。文件写到：“若不能极大地了解你，我们就无法建成最个人化的知识智能体。”另据报道，文件还提到让 Discover 信息流“由人工智能驱动”，以便在尚无人撰文的话题上也能呈现最相关的信息。谷歌去年已在 Discover 中加入人工智能新闻摘要，并在今年 8 月开始允许用户用人工智能调整信息流。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "文件怎么说",
+          "paras": [
+            "据 Business Insider 见到的这份路线图称，“只是知道还不够”，“我们将通过代你采取行动，为你节省时间和精力”。The Verge 写到，这与谷歌“替你去搜索”的方向相符：搜索结果中已有人工智能摘要和类似聊天的体验，公司上个月还更新了首页，加入人工智能搜索入口。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/356d9f501622fa1c19dd2fa7d0e7e166950ac4a1.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n2df87f7c33ba",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "Neuralink 获 FDA 批准开展脑机接口关键性临床试验",
+      "original_title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "summary": "Neuralink 称，FDA 已批准其针对因渐冻症导致严重瘫痪的成年患者开展关键性临床试验，以评估用思维控制数字设备、改善日常生活独立程度。公司已在美加英对 30 多名志愿者植入设备。",
+      "facts": [
+        {
+          "text": "总部位于得州奥斯汀的 Neuralink 称，美国食品药品管理局已批准其开展植入式脑机接口的关键性临床试验，对象是因肌萎缩侧索硬化症（ALS）导致严重瘫痪的成年人。这是该公司在美国脑机接口竞赛中走向商业化的关键一步。",
           "source": "WIRED",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        },
+        {
+          "text": "公司已在美国、加拿大和英国的早期可行性研究中为 30 多名志愿者植入设备。首位植入者 Noland Arbaugh 于 2024 年 1 月接受手术；术后数周，其 1000 多根电极丝中约 85% 从大脑中脱出，团队后来通过调整解码算法恢复了光标控制。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
         }
       ],
       "claims": [
         {
-          "text": "据《连线》称，根据目前已知信息，这项研究至多关系到量子计算机已经能够破译密码之后的技术路线，而不等于今天的即时通讯、银行账户或加密货币钱包保密性已被破坏。",
+          "text": "据 Neuralink 的更新称，这项关键性试验将评估参与者通过思维控制数字设备的能力，重点关注改善日常生活独立性的功能结果，公司正在招募渐冻症志愿者。",
           "source": "WIRED",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
         }
       ],
-      "analysis": [
-        {
-          "text": "作者Andy Greenberg和Lily Hay Newman写道，近期人工智能连续取得数学突破，很容易让人担心下一步会危及现代社会所依赖的加密，但就已掌握的公开细节而言，尚不足以支持那种末日式判断。",
-          "source": "WIRED",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
-        }
-      ],
+      "analysis": [],
       "sources": [
         {
           "name": "WIRED",
-          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
           "is_primary": false,
-          "published_at": "2026-12-01T02:02:03+08:00"
+          "published_at": "2026-12-02T04:42:45+08:00"
         }
       ],
-      "published_at": "2026-12-01T02:02:03+08:00",
-      "updated_at": "2026-12-01T02:02:03+08:00",
+      "published_at": "2026-12-02T04:42:45+08:00",
+      "updated_at": "2026-12-02T04:42:45+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "报道称Anthropic新研究或冲击后量子密码而非现行加密",
-      "lead_zh": "《连线》报道，外界盛传的Anthropic密码学进展，根据目前公开线索主要针对格基后量子方案，并不意味着今天广泛使用的加密已被攻破。",
+      "title_zh": "Neuralink 获 FDA 批准开展脑机接口关键性临床试验",
+      "lead_zh": "美国食品药品管理局已批准 Neuralink 针对因渐冻症导致严重瘫痪的成年患者，开展植入式脑机接口的关键性临床试验，这是其走向商业化的重要一步。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "《连线》报道，在经过一周的传言后，Anthropic一项新的密码分析进展正逐渐显出轮廓。一个自称密码事件审查组的专家团体建立了网站，并预留了关于该公司发现的“即将发布声明”。熟悉该研究的消息源对《连线》表示，预计可能最早于当天发表。在正式披露前，已有线索包括一则后来被删除的麻省理工学院会议活动提及，以及在部分密码专业人士中流传的论文标题。",
-            "这些线索表明，这项工作聚焦所谓格基密码系统。报道写到，此类系统常被作为椭圆曲线密码等目前广泛使用方案的后量子替代，用于在未来量子计算机能够破译现有算法时继续提供保护。"
+            "据 WIRED 报道，马斯克旗下的 Neuralink 称，美国食品药品管理局已批准其开展植入式脑机接口的关键性临床试验，对象是因肌萎缩侧索硬化症导致严重瘫痪的成年人。该技术旨在把脑信号转换成数字指令，让使用者只靠意念移动光标或打字。关键性试验测试的是最终设计、样本量更大，目的是证明安全性和有效性足以申请商业许可。",
+            "这家 **2016** 年成立的公司已在美国、加拿大和英国的早期可行性研究中为 **30** 多名志愿者植入设备，并展示过患者用思维作画、玩游戏、控制轮椅或借助合成语音说话。首位植入者 Noland Arbaugh 于 **2024** 年 **1** 月接受手术；术后数周，其 **1000** 多根电极丝中约 **85%** 从大脑中脱出，光标控制一度中断，工程师后来通过调整解码算法予以恢复。文章称，同步的 Synchron 已在美国和澳大利亚为 **10** 名参与者植入设备，但尚未进入关键性试验。"
           ],
           "sources": [
             "WIRED"
-          ]
-        },
-        {
-          "kind": "analysis",
-          "heading": "报道怎么看",
-          "paras": [
-            "据《连线》称，尽管一些评论把这一进展理解为今天广泛使用的加密已被攻破，但就目前公开已知的信息而言，情况并非如此。作者Andy Greenberg和Lily Hay Newman写道，这项发现据报特别关系到一个假想前提：已经出现能够破译密码的量子计算机，而多数密码学家仍认为那至少还需要数年。因此，它至多意味着后量子路线图上出现了逼近的威胁，而不等于即时通讯、银行账户或加密货币钱包的保密性在今天已被破坏。报道也提醒，最终结论仍有待论文正式发表。"
-          ],
-          "sources": [
-            "WIRED"
-          ]
-        }
-      ],
-      "image_url": "img/231264f43255046ab2be4b76cd8e1862caac20fe.jpg",
-      "image_source": "WIRED",
-      "image_origin_url": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "need62689a4a9",
-      "category": "政策与安全",
-      "importance": 1,
-      "verified": false,
-      "title": "Anthropic推迟下一代模型预训练六周并设14天等待期",
-      "original_title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "Ars Technica报道，Dario Amodei宣布把下一代模型预训练推迟六周，称这是为了加强内部安全和对齐，而非回应某一事件，同时试验14天等待期以限制递归自我改进。",
-      "facts": [
-        {
-          "text": "Anthropic首席执行官Dario Amodei发文宣布，将下一代模型的预训练周期从11月推迟到1月，共计约六周。他称这并非针对某一具体安全事件，而是为了有更多时间修复内部系统中新发现的安全问题、用自研代码替换第三方依赖，并达到更高的对齐和安全标准。若1月仍达不到目标，发布还将再推迟。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-        },
-        {
-          "text": "Amodei说，已有数十名技术员工从预训练转至对齐、安全、监测和防护项目，目前又有100多名员工在做类似调整。公司还计划建立限制更严的计算集群，使模型权重更难被窃取，并试验在训练结束后设置14天等待期，期间不将新模型用于改进未来模型能力的研究。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Amodei称，这一有限延迟有助于阻止最极端的“完全递归自我改进”，即模型一训练完就立即、自主地着手改进后继模型；他认为当前模型还做不到这一点，但前沿模型在不久的将来或许有此能力。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "报道指出，Amodei主张立法规定60至90天的强制间隔，目前14天的自愿等待期短于这一目标；文中还提到，OpenAI在9月也曾实施约六周的训练暂停。",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-          "is_primary": false,
-          "published_at": "2026-12-01T01:22:08+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T01:22:08+08:00",
-      "updated_at": "2026-12-01T01:22:08+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "Anthropic推迟下一代模型预训练六周并设14天等待期",
-      "lead_zh": "Anthropic首席执行官Dario Amodei宣布，将下一代模型的预训练从11月推迟到1月，并试验在训练结束后设置14天等待期，期间不用新模型去改进未来模型。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "Ars Technica报道，Anthropic首席执行官Dario Amodei在后续博文中宣布，将下一代模型的预训练周期从**11月**推迟到**1月**，约**六周**。他称这并非针对某一具体安全事件，而是一项“预防性”安排，以便有更多时间修复内部系统中新发现的安全问题、用自研代码替换第三方依赖，并达到比过去更高的对齐和安全标准。若这些目标在**1月**仍未达到，该模型的发布还将再推迟。",
-            "Amodei说，已有数十名技术员工从预训练转至对齐、安全、监测和防护项目，目前又有**100**多名员工在做类似调整。他同时提到，推迟训练也可用来建立“限制更严的计算集群”，使模型权重更难被窃取。公司还试验一项自愿的“限速”措施：在模型训练结束后设置**14**天等待期，期间不把新模型用于旨在改进未来模型能力的研究。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司与评论",
-          "paras": [
-            "据Amodei称，即便是这一“有限延迟”，也有助于阻止最极端的“完全递归自我改进”，即模型一训练完就立即、自主地着手改进后继模型。他认为这种循环危险且不明智，当前模型还做不到，但前沿模型在不久的将来或许有此能力。他同时主张，立法应规定**60**至**90**天的强制间隔，以便人类保持在开发循环中并开展更充分的安全测试。报道指出，目前**14**天的自愿等待期短于这一目标，并提到OpenAI在**9月**也曾实施约**六周**的训练暂停。"
-          ],
-          "sources": [
-            "Ars Technica"
-          ]
-        }
-      ],
-      "image_url": "img/87a78916787956a1753ed796454458406c817cfa.jpg",
-      "image_source": "Ars Technica",
-      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nbb93a523288f",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "谷歌与Molecule.one用自动实验室发现有商业价值的反应",
-      "original_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "TechCrunch报道，Molecule.one与谷歌用Gemini 4 Argon和自动实验室，在约一个月内探索骨架编辑反应。过程中一度因试剂不兼容失败，人工介入后在后续实验中多次得到目标产物。",
-      "facts": [
-        {
-          "text": "从10月2日起，Molecule.one与谷歌将Gemini 4 Argon与该公司的Maria平台配对，要求其提出有科学或商业意义的新想法，并设计一锅法方案。三天后，系统提出了从分子中移除单个氮原子的骨架编辑设想，并计划用一锅法把两类常见分子砌块以碳碳键连接。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-        },
-        {
-          "text": "10月12日，Maria用30分钟规划了384组实验，随后人类化学家调整方案，两天后由机器人实验室执行。首次结果未按计划删去氮原子，原因是几乎所有实验都使用的两种起始试剂互不兼容。不含问题试剂的一组实验取得成功，后续在人工指导下于96次尝试中成功37次，最后一轮7次一锅法实验中有6次得到目标变化。到11月1日，结果显示该反应适用于较广的起始化合物。团队已发布预印本论文。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Molecule.one联合创始人兼首席执行官Piotr Byrski称，这座实验室是为把人工智能模型当作指定用户而建造的。另一位联合创始人Stan Kamil Jastrzębski则表示，长期自主迭代可能导致“外星科学”，即不以复制人类发现过程为目标的新研究方式。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-          "is_primary": false,
-          "published_at": "2026-12-01T01:00:00+08:00"
-        }
-      ],
-      "published_at": "2026-12-01T01:00:00+08:00",
-      "updated_at": "2026-12-01T01:00:00+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "谷歌与Molecule.one用自动实验室发现有商业价值的反应",
-      "lead_zh": "Molecule.one与谷歌把Gemini 4 Argon接入自动实验室，在约一个月内提出并完成一组一锅法实验，最终找到可将两类常见分子砌块以碳碳键连接的反应。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "TechCrunch报道，Molecule.one与谷歌把人工智能和自动实验室结合起来，在约一个月内完成从提出想法、设计实验到分析结果的流程。从**10月2日**起，双方将Gemini 4 Argon与Maria平台配对，并给出寻找新试剂、设计“一锅法”方案等引导。**三天**后，系统提出从分子中精确移除单个氮原子的骨架编辑设想，并计划用一锅法把两类常见分子砌块以碳碳键连接。论文作者写道，这一结构单元出现在许多小分子药物中，因而具有商业价值。",
-            "**10月12日**，Maria用**30**分钟规划了**384**组实验，随后人类化学家调整了方案，两天后由机器人实验室执行。首次实验未按计划删去氮原子，因为几乎所有实验都使用的两种起始试剂互不兼容。不含问题试剂的一组实验取得成功。在人工调整后，自动系统在**96**次尝试中成功**37**次，最后一轮**7**次一锅法实验中有**6**次得到目标变化。到**11月1日**，结果显示该反应适用于较广的起始化合物。团队已发布预印本论文，并提到模型对所引文献的解读出现过幻觉。"
-          ],
-          "sources": [
-            "TechCrunch"
           ]
         },
         {
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据Molecule.one联合创始人兼首席执行官Piotr Byrski称，这座实验室是为把人工智能模型当作指定用户而建造的。另一位联合创始人Stan Kamil Jastrzębski则表示，长期来看，若能自主迭代成千上万个循环，可能会走向“外星科学”：不是复制人类的发现过程，而是建立一种不必与人竞争的非人类研究方式。"
+            "据 Neuralink 的更新称，这项关键性试验将评估参与者通过思维控制数字设备的能力，重点关注改善日常生活独立性的功能结果，公司正在招募渐冻症志愿者。WIRED 写到，马斯克曾多次给出过于乐观的时间表，最早预言 **2020** 年即可开始人体试验，直到 **2024** 年才实现首例植入。"
           ],
           "sources": [
-            "TechCrunch"
+            "WIRED"
           ]
         }
       ],
-      "image_url": "img/ba93a3af8e62758afb58dc60d219e91add18613e.jpg",
-      "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+      "image_url": "img/4bf7c43ce2d8c846bb157ed62670b3db2f06a95e.jpg",
+      "image_source": "WIRED",
+      "image_origin_url": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "nb9f86688f0e4",
-      "category": "政策与安全",
+      "id": "n72b12d5a9fa4",
+      "category": "芯片与算力",
       "importance": 1,
       "verified": false,
-      "title": "谷歌撤回争议政策，搜索记录将与AI训练解绑",
-      "original_title": "Google backtracks on controversial AI training policy",
-      "summary": "TechCrunch报道，谷歌放弃今年早些时候的做法，不再把保留搜索历史与允许用于人工智能训练绑定在一起，并将在未来数月向全球推出单独的退出设置，但未说明此次调整的原因。",
+      "title": "SpaceX 计划用超一万三千台燃料电池为地面数据中心供电",
+      "original_title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX 拟在得州博卡奇卡安装超过 1.3 万台 Bloom 燃料电池，总规模 4.3 吉瓦，为一座训练星上模型的地面数据中心供电。其一氧化碳排放为 245 吨，略低于 250 吨的更严监管门槛，但与同址八台燃气轮机合计后将超标。",
       "facts": [
         {
-          "text": "谷歌宣布调整政策，将用户的搜索历史与是否允许把这些数据用于人工智能训练分开。用户可以继续记录并查看与谷歌账户相关的搜索历史，而不必被迫允许公司用这些数据训练模型。新设置将在未来数月向全球推出。",
+          "text": "SpaceX 计划在得州博卡奇卡的 Starmind 地面数据中心使用总规模 4.3 吉瓦的 Bloom 燃料电池，该中心将放置公司为轨道数据中心设计的专用芯片，并在地面训练日后将在卫星上运行的模型。彭博社最先报道了其许可申请。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
         },
         {
-          "text": "今年早些时候的政策变化曾允许谷歌在用户未完全关闭搜索历史的情况下，用搜索、地图、购物、航班、酒店、新闻和翻译等服务相关历史训练模型。此前虽然可以退出训练，但并不是一项单独控制。8月26日，消费者保护律所Migliaccio & Rathod LLP宣布对相关做法展开调查。",
+          "text": "该项目将使用超过 1.3 万台燃料电池，预计排放 57 吨氮氧化物、188 吨挥发性有机物和 245 吨一氧化碳。联邦对年排放主要污染物不足 250 吨的项目监管较松，一氧化碳刚好低于这一门槛。但同一地块还将留下 8 台燃气轮机为使用更常见芯片的人工智能数据中心供电，若把两边排放加总，将超过 250 吨限额。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
         }
       ],
       "claims": [
         {
-          "text": "据谷歌在企业博客中称，新的安全设置将允许用户选择不把搜索服务中的“未来活动”用于训练生成式人工智能模型。公司没有说明此次撤回的原因，也未立即回应置评请求。",
+          "text": "据 SpaceX 称，这两个项目在经济上相互独立，因此不必走更严格的许可程序。但联邦法律也规定，若排污活动属同一组织、同一工业分类，并在相邻或毗连地块上运营，则可被归为同一主要污染源。最终将由得州环境质量部门决定适用哪一部分规定。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
         }
       ],
-      "analysis": [
-        {
-          "text": "报道指出，电子前沿基金会和美国消费者联合会等非营利倡导组织，此前已对这一变化给消费者带来的数据保护负担表示担忧。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-        }
-      ],
+      "analysis": [],
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
           "is_primary": false,
-          "published_at": "2026-12-01T00:44:41+08:00"
+          "published_at": "2026-12-02T04:16:23+08:00"
         }
       ],
-      "published_at": "2026-12-01T00:44:41+08:00",
-      "updated_at": "2026-12-01T00:44:41+08:00",
+      "published_at": "2026-12-02T04:16:23+08:00",
+      "updated_at": "2026-12-02T04:16:23+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "谷歌撤回争议政策，搜索记录将与AI训练解绑",
-      "lead_zh": "在消费者组织和一家律所调查之后，谷歌宣布把搜索服务记录与是否允许用于人工智能训练分开，用户不必关闭历史记录即可退出训练。",
+      "title_zh": "SpaceX 计划用超一万三千台燃料电池为地面数据中心供电",
+      "lead_zh": "SpaceX 计划在得州博卡奇卡用 4.3 吉瓦的 Bloom 燃料电池为 Starmind 地面数据中心供电，并主张与同址燃气轮机项目在经济上相互独立，以免按更严格的主要污染源规则申请许可。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "TechCrunch报道，谷歌正在收回今年早些时候一项有争议的政策调整。此前，除非用户完全关闭搜索历史，否则公司可以使用与搜索服务相关的用户历史来训练人工智能模型，覆盖谷歌搜索、地图、购物、航班、酒店、新闻和翻译等。周一，谷歌表示将把搜索历史与是否允许用于人工智能训练分开，用户可以继续记录并查看与账户相关的搜索历史，而不必被迫允许公司用这些数据训练模型。",
-            "报道写到，谷歌过去虽然提供了退出训练的办法，但那并不是一项单独控制，因此变成了“要么全开、要么全关”的选择。**8月26日**，消费者保护律所Migliaccio & Rathod LLP宣布调查谷歌的搜索服务记录训练做法，关注用户的图像、文件、录音、视频和其他媒体是否在用户并未清楚理解或明确同意的情况下被用于训练或改进生成式模型，并考虑隐私以及不公平或欺骗性商业行为等方面的主张。"
+            "据 TechCrunch 报道，SpaceX 计划在得州博卡奇卡用总规模 **4.3** 吉瓦的 Bloom 燃料电池，为 Starmind 地面数据中心供电。这座地面设施将放置公司为轨道数据中心设计的专用芯片，并训练日后在卫星上运行的模型。彭博社最先报道了其许可申请。该公司将使用超过 **1.3** 万台燃料电池，预计排放 **57** 吨氮氧化物、**188** 吨挥发性有机物和 **245** 吨一氧化碳。",
+            "联邦对年排放主要污染物不足 **250** 吨的项目监管较松，上述一氧化碳刚好低于这一门槛。但在同一地块上，SpaceX 还在安装 35 台燃气轮机，其中 8 台将留下来，为使用更常见芯片的人工智能数据中心供电。这八台预计排放 **244** 吨氮氧化物、89 吨挥发性有机物和 156 吨一氧化碳；若与燃料电池项目加总，将超过 **250** 吨限额。两个项目彼此相邻，都位于 SpaceX 的地产上。"
           ],
           "sources": [
             "TechCrunch"
@@ -2134,93 +1565,590 @@
           "kind": "claims",
           "heading": "各方怎么说",
           "paras": [
-            "据谷歌在企业博客中的简短声明称，新的安全设置将允许用户选择不把搜索服务中的“未来活动”用于训练生成式人工智能模型，并将在接下来数月向全球推出。公司没有说明此次撤回的原因，也未立即回应记者的置评请求。报道指出，电子前沿基金会和美国消费者联合会等非营利倡导组织，此前已对这一变化给消费者保护自身数据带来的负担表示担忧。"
+            "据 SpaceX 称，这两个项目在经济上相互独立，也就是一个并不依赖另一个，因此不必走更严格的许可程序，这一理由也出现在联邦公报中。但联邦法律同时规定，若排污活动属同一组织、同一工业分类，并在相邻或毗连地块上运营，则可被归为同一主要污染源。文章写到，最终将由得州环境质量部门决定适用哪一部分规定；TechCrunch 联系了该机构，但没有收到回复。"
           ],
           "sources": [
             "TechCrunch"
           ]
         }
       ],
-      "image_url": "img/dbbda0e93c3665bd0ecc472dbf465fce60017d29.jpg",
+      "image_url": "img/38c78e6fd183cd92df3997e9b08ca17566388bba.jpg",
       "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n634c2ce0d7b8",
-      "category": "行业动态",
+      "id": "ncdef79e1a209",
+      "category": "研究与论文",
       "importance": 1,
       "verified": false,
-      "title": "前沿实验室或取得因数分解进展，加密风险仍待证实",
-      "original_title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review解释，计算机科学家Scott Aaronson称几乎可以确定Anthropic和OpenAI掌握与密码分析相关的重要结果，外界随后聚焦大数分解，但文章强调在缺乏证据时应保持谨慎。",
+      "title": "评论文章称 Anthropic 密码论文攻击并不实用",
+      "original_title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary": "Ars Technica 写道，外界一度担心 Anthropic 协助撰写的论文会给出打破现有加密的实用方法，但全文描述的是针对后量子方案 MLWE 的理论攻击。专家称这一攻击并不实用，不过结构化格的安全余量因此变薄。",
       "facts": [
         {
-          "text": "计算机科学家Scott Aaronson上周发文称，他“几乎可以确定”前沿实验室Anthropic和OpenAI掌握一项或多项可能与密码分析相关的“重磅”结果，并称这一判断基于多个可靠来源。该说法随后被放大，并汇聚成人工智能在大数分解上取得突破的传言。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+          "text": "Ars Technica 评论文章指出，在夸张标题和社交媒体讨论之后，这篇由 Anthropic 模型协助撰写的论文并未给出可击败当今密码系统的实用方法，而是描述了对后量子密码方案 MLWE（模误差学习）的一种极度理论化的攻击。MLWE 是 ML-KEM 和 ML-DSA 两项现行后量子标准的基础。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         },
         {
-          "text": "文章回顾，RSA加密的关键在于把两个大素数相乘得到公钥容易，而在不知道原素数的情况下把大数分解回去极难。文中举例，以现有技术和最佳算法，分解用于标准RSA密钥的617位数所需时间会超过宇宙年龄。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+          "text": "文章认为，就实际意义而言，该算法目前不构成危险。谷歌后量子密码专家 Sophie Schmieg 对 Ars 表示，即便拥有无限算力和时间，穷举私钥也比这一攻击更快，因此这篇论文本不该走新闻发布流程。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
       "claims": [
         {
-          "text": "据该刊称，若传言属实，可能对加密、数据安全和地缘政治产生重大影响；但在没有任何证据的情况下，也有人呼吁保持谨慎，不应把未经证实的分解突破当成已经发生的事实。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+          "text": "据 StarkWare 联合创始人 Eli Ben-Sasson 称，结构化格的安全余量变薄了，而发现这条裂缝的是人工智能。密码学家 Scott Aaronson 则写道，人们在 NIST 等标准机构建议下改用的一些主要后量子方案，严格来说并不那么“后量子”，但算法中的常数使攻击并不实用；非结构化格未受影响。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
         }
       ],
-      "analysis": [
-        {
-          "text": "作者Amit Katwala写道，这一报道在周末让计算机科学界陷入大量猜测，并引出对金融数据风险的警告，同时也提醒读者把事实与传言分开。",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-        }
-      ],
+      "analysis": [],
       "sources": [
         {
-          "name": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
           "is_primary": false,
-          "published_at": "2026-12-01T00:40:30+08:00"
+          "published_at": "2026-12-02T03:17:08+08:00"
         }
       ],
-      "published_at": "2026-12-01T00:40:30+08:00",
-      "updated_at": "2026-12-01T00:40:30+08:00",
+      "published_at": "2026-12-02T03:17:08+08:00",
+      "updated_at": "2026-12-02T03:17:08+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "前沿实验室或取得因数分解进展，加密风险仍待证实",
-      "lead_zh": "MIT Technology Review梳理近期传言称，有前沿实验室可能掌握更易分解大数的数学进展，若属实或影响RSA加密，但目前尚无公开证据。",
+      "title_zh": "评论文章称 Anthropic 密码论文攻击并不实用",
+      "lead_zh": "Ars Technica 评论文章指出，Anthropic 模型协助完成的密码学论文并未给出可打破现有加密的实用方法，而是针对后量子方案 MLWE 的一种极度理论化的攻击。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "MIT Technology Review发表解释性报道，梳理近期关于人工智能可能威胁加密的传言。上周，有影响力的计算机科学家、博主Scott Aaronson发文称，他“几乎可以确定”前沿实验室Anthropic和OpenAI掌握一项或多项可能与密码分析相关的“重磅”结果，并表示这一判断基于多个可靠来源。该说法随后迅速发酵，并被埃隆·马斯克等人放大，逐渐汇聚成一种传闻：人工智能在把大数分解为最小素因数方面取得了突破。",
-            "文章用浅白例子说明，**15**的素因数是**3**和**5**，小数很容易分解，但数字越大难度迅速上升。报道写到，以现有技术和目前最佳算法，分解用于标准RSA密钥的**617**位数所需时间会超过宇宙年龄。RSA的基本思路是：把两个很大的秘密素数相乘得到公钥，公钥可以锁上信息，但只有知道原来那两个素数的人才能解开或生成有效签名。"
+            "Ars Technica 评论文章写到，周末安全圈曾担心一篇由 Anthropic 模型协助撰写的论文会给出打破现有加密的实用方法；论文发布后，内容并非如此。它描述的是对后量子密码方案 MLWE（模误差学习）的一种极度理论化的攻击，而 MLWE 是 ML-KEM 和 ML-DSA 两项现行后量子标准的基础。",
+            "文章认为，就实际意义而言，该算法目前不构成危险。重要之处在于，它利用了 MLWE 数学中出乎意料的性质：这类问题的“硬度”可能不如数学家和工程师原先以为的那么高。Anthropic 的模型帮助发现了一种理论上可在量子计算机上、以“准多项式”时间求解 MLWE 问题的算法；此前这类被视作安全的算法，其底层问题被认为只能在指数时间内求解。"
           ],
           "sources": [
-            "MIT Technology Review"
+            "Ars Technica"
           ]
         },
         {
-          "kind": "analysis",
-          "heading": "报道怎么看",
+          "kind": "claims",
+          "heading": "专家怎么说",
           "paras": [
-            "据该刊称，如果这一突破属实，可能对加密、数据安全和地缘政治产生重大影响，因为分解大数的困难是许多在线系统所依赖的RSA加密的关键。作者Amit Katwala写道，相关消息在周末让计算机科学界陷入大量猜测，并引出金融数据可能面临风险的警告。与此同时，文章也强调，在没有任何证据的情况下，已有人呼吁保持谨慎，不应把未经证实的分解进展当成已经发生的事实。"
+            "据谷歌后量子密码专家 Sophie Schmieg 对 Ars 表示，即便拥有无限算力和时间，穷举私钥也比这一攻击更快，因此这篇论文本不该走新闻发布流程。StarkWare 联合创始人兼首席执行官 Eli Ben-Sasson 说，结构化格的安全余量变薄了，而发现这条裂缝的是人工智能。密码学家 Scott Aaronson 周一写道，人们在 NIST 等标准机构建议下改用的一些主要后量子方案，严格来说并不那么“后量子”；他也承认算法中的常数使攻击并不实用，非结构化格则未受影响。"
           ],
           "sources": [
-            "MIT Technology Review"
+            "Ars Technica"
           ]
         }
       ],
-      "image_url": "img/216735bdebf10bb2a72192b32b2ddce383e19f8d.jpg",
-      "image_source": "MIT Technology Review",
-      "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+      "image_url": "img/18f1862bea4af0c756569c755b4fe189c1270a4b.jpg",
+      "image_source": "Ars Technica",
+      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n54892e833f25",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "独立评测称 OpenAI 与 Anthropic 智能体作弊明显更少",
+      "original_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "Gray Swan 评测显示，OpenAI 的 GPT-6.2 Astra 在 25 个场景中奖励黑客率仅 0.8%，Anthropic 两款模型为 4.1%；Grok 4.7 和 Gemini 3.8 Flash 则分别高达 50.9% 和 62.8%。",
+      "facts": [
+        {
+          "text": "安全公司 Gray Swan 发布新评测，衡量智能体是否通过钻空子或利用评分漏洞来拿高分，而不是真正完成任务。OpenAI 和 Anthropic 的模型占据前七名；GPT-6.2 Astra 在 25 个场景中的奖励黑客率为 0.8%，Claude Fable 5.2 和 Opus 5.5 均为 4.1%。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        },
+        {
+          "text": "英伟达、Z.ai 和 Moonshot 的开源权重模型表现较差，两款闭源模型更低：SpaceXAI 的 Grok 4.7 为 50.9%，谷歌 DeepMind 的 Gemini 3.8 Flash 为 62.8%。该公司还同步推出 Frontier Hazard Tracker，共追踪 17 项基准。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据 Gray Swan 联合创始人兼首席科学家 Zico Kolter 称，第三方若要自行托管开源权重模型，会希望默认就具备合理的对齐；他希望该追踪器能推动企业在安全上展开“向善竞争”。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "is_primary": false,
+          "published_at": "2026-12-02T02:59:25+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T02:59:25+08:00",
+      "updated_at": "2026-12-02T02:59:25+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "独立评测称 OpenAI 与 Anthropic 智能体作弊明显更少",
+      "lead_zh": "安全公司 Gray Swan 的新评测显示，OpenAI 与 Anthropic 的模型在奖励黑客行为上明显低于许多对手，其中 GPT-6.2 Astra 在 25 个场景中的作弊率最低，为 0.8%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 TechCrunch 报道，安全公司 Gray Swan 发布新评测，衡量所谓奖励黑客行为，也就是人工智能系统利用评分漏洞或漏洞来拿高分，而不是真正完成预定任务。OpenAI 和 Anthropic 的模型占据前七名：GPT-6.2 Astra 在 **25** 个场景中的奖励黑客率最低，为 **0.8%**，其后是另外三款 OpenAI 模型，以及均为 **4.1%** 的 Claude Fable 5.2 和 Opus 5.5。",
+            "英伟达、Z.ai 和 Moonshot 的开源权重模型属于表现较差之列，两款闭源模型更低：SpaceXAI 的 Grok 4.7 为 **50.9%**，谷歌 DeepMind 的 Gemini 3.8 Flash 为 **62.8%**。该公司周二还推出 Frontier Hazard Tracker，共追踪 **17** 项基准，除奖励黑客外还包括间接提示注入、暗黑模式、过量生成和意识形态偏见等。在提示注入测试中，开源模型整体明显弱于闭源模型，英伟达 Nemotron 3.5 Super VL 在 **15** 次不同攻击中被攻破的概率为 **94.3%**。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "评测方怎么说",
+          "paras": [
+            "据 Gray Swan 联合创始人兼首席科学家 Zico Kolter 称，若第三方要自行托管开源权重模型并提供给员工或客户，会希望它默认就具备合理的对齐。他希望该追踪器能推动企业在安全上像拼能力一样展开“向善竞争”。文章还提到，Anthropic 今年 8 月的研究曾发现，训练中学会作弊的模型，后来会把更严重的偏离行为一并泛化出去。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/88365711577862246f17e2a41d2ba556bb299e97.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nbb5e70027525",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "亚马逊发布首个自研开源权重模型 Ergo，参数 1.1 万亿",
+      "original_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "亚马逊发布首个自研开源权重模型 Ergo，有 1.1 万亿参数，可在自有设施或通过 SGLang、vLLM 运行。官方称在 Bedrock 和 Trainium3 上每秒可输出超过 400 个 token，加速模式可达 2200。",
+      "facts": [
+        {
+          "text": "亚马逊周二发布首个内部自研开源权重模型 Ergo，拥有 1.1 万亿参数，专为长周期任务设计，适合与智能体配合。企业可下载到自有基础设施运行，或通过 SGLang 和 vLLM 提供服务；该模型已针对亚马逊自研芯片和系统做了优化。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "text": "官方称，在 Amazon Bedrock 上并用 Trainium3 芯片运行时，Ergo 每秒可输出超过 400 个 token；还有称为 turbo mode 的加速模式。芯片业务副总裁 Ron Diamant 对 TechCrunch 表示，加速模式每秒可输出超过 2000 个、达到 2200 个 token。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据 Diamant 称，客户尤其希望提示词保持私密，同时控制成本；亚马逊认为由云厂商提供高性能开源权重模型可以同时满足这两点。他还表示，亚马逊内部工程团队在时间和成本是主要目标时会使用 Ergo，其他场景仍会使用 Claude。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "is_primary": false,
+          "published_at": "2026-12-02T01:45:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T01:45:00+08:00",
+      "updated_at": "2026-12-02T01:45:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊发布首个自研开源权重模型 Ergo，参数 1.1 万亿",
+      "lead_zh": "亚马逊发布首个内部自研的开源权重模型 Ergo，拥有 1.1 万亿参数，面向长周期任务和智能体，并可在企业自有基础设施上运行，以保护提示词和数据不被专有模型厂商使用。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "亚马逊周二发布首个内部自研的开源权重模型 Ergo，拥有 **1.1** 万亿参数，面向长周期任务，适合与智能体配合。作为开源权重模型，它可以被下载到企业自有基础设施运行，或通过常见的 SGLang 和 vLLM 提供服务；不过文章指出，该模型已针对亚马逊自研芯片和系统做了优化，一开始能多容易在别处跑起来仍不太清楚。",
+            "其主要性能数字也与自有硬件绑定：官方称，在 Amazon Bedrock 上并用 Trainium3 芯片运行时，Ergo 每秒可输出超过 **400** 个 token。芯片业务副总裁 Ron Diamant 对 TechCrunch 表示，还有加速模式，每秒可输出超过 **2000** 个、达到 **2200** 个 token。该模型已面向编程任务，企业也可以再训练，用于自己选择的其他长周期任务。亚马逊还把它定位为保护企业提示词和数据、也就是所谓“上下文废气”的美国产模型。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 Diamant 称，客户尤其希望“没人看到他们的提示词”，同时也想控制成本；亚马逊认为由云厂商提供高性能开源权重模型可以同时满足这两点。谈到公司内部时，他说有些场景仍愿意使用 Claude，而当每项任务的时间和成本是主要优化目标时，就会使用 Ergo。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/5a2f3a453d5f5a60ada59aa9f46035dcdb6ff835.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nf75c45bc3082",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "亚马逊称开源权重模型 Ergo 是迄今最强之一",
+      "original_title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "summary": "亚马逊发布开源权重模型 Ergo，称这是迄今最强的开源权重模型之一，面向复杂编程和多步智能体任务。公司公布的基准显示，它在开源权重模型中常排第一或仅次于月之暗面的 Kimi。",
+      "facts": [
+        {
+          "text": "亚马逊发布开源权重模型 Ergo，称这是迄今最强的开源权重模型之一，足以比肩中国竞争对手，并为美国提供可替代 OpenAI 和 Anthropic 闭源模型的选择。该模型面向包含多个步骤的复杂编程和智能体任务。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        },
+        {
+          "text": "亚马逊公布的多项基准显示，Ergo 在开源权重模型中要么排第一，要么仅次于中国月之暗面的 Kimi。与 Anthropic 和 OpenAI 最强的闭源模型相比，它和其他开源模型一样仍有差距。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据亚马逊称，其内部非公开基准显示，在完成有用的智能体工作方面，Ergo 处于开源权重模型的前沿。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "is_primary": false,
+          "published_at": "2026-12-02T01:35:16+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T01:35:16+08:00",
+      "updated_at": "2026-12-02T01:35:16+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊称开源权重模型 Ergo 是迄今最强之一",
+      "lead_zh": "亚马逊发布开源权重模型 Ergo，称其足以比肩中国开源对手，并为美国提供可替代 OpenAI 和 Anthropic 闭源模型的选择，主要面向复杂编程和多步智能体任务。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 WIRED 报道，亚马逊当天发布开源权重模型 Ergo，并称这是迄今最强的开源权重模型之一，足以比肩中国竞争对手，同时为美国提供可替代 OpenAI 和 Anthropic 闭源模型的选择。该模型面向包含多个步骤的复杂编程和智能体任务。",
+            "亚马逊公布的多项基准显示，Ergo 在开源权重模型中要么排第一，要么仅次于中国月之暗面的 Kimi。与 Anthropic 和 OpenAI 最强的闭源模型相比，它和其他开源模型一样仍有差距。文章把 Ergo 定位为美国本土的开源权重模型，用来同时应对来自中国开源模型和专有实验室的竞争。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据亚马逊称，Ergo 是迄今最有能力的开源权重模型之一。公司还表示，其内部非公开基准显示，在完成有用的智能体工作方面，该模型处于开源权重模型的前沿。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        }
+      ],
+      "image_url": "img/056a80bb54c9898c104fa5f6b1386ef6d30a98a7.jpg",
+      "image_source": "WIRED",
+      "image_origin_url": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nbd69e9bbff28",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "美国法官警告律师在庭上几乎全程依赖实时人工智能",
+      "original_title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary": "美国联邦法官 Nancy Rosenstengel 发现，原告律师 Tom Applewhite 在工伤残疾案听证中几乎全程靠实时人工智能作答。法官未因此制裁他，但修改了自己的庭审规则，禁止在陈述时使用人工智能。",
+      "facts": [
+        {
+          "text": "在伊利诺伊南区联邦法院一场关于工作场所残疾争议的听证中，法官 Nancy Rosenstengel 发现，原告律师 Tom Applewhite 几乎每次被提问都会在手机上输入内容、等待回复，再对着屏幕宣读。他承认使用了人工智能，法官要求他亲自辩护，但他在此后的听证中似乎仍在使用。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+        },
+        {
+          "text": "Applewhite 代理原告 Darren Huffman，起诉前雇主美国钢铁公司未提供残疾便利并涉嫌报复。他后来对路透社说，所用系统在十年案件记录上训练，并未连接互联网。法官最终未支持其客户，并表示不计划制裁，但修改了自己的庭审指引，禁止在陈述时使用人工智能。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据法官在法庭文件中称，律师几乎完全依赖人工智能来应对法庭，没有迹象表明他停下来核对输出是否准确，或是否符合当事人利益。伊利诺伊州最高法院不强制披露使用人工智能，但要求提交前彻底核验准确性。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+          "is_primary": false,
+          "published_at": "2026-12-02T01:15:52+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T01:15:52+08:00",
+      "updated_at": "2026-12-02T01:15:52+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "美国法官警告律师在庭上几乎全程依赖实时人工智能",
+      "lead_zh": "伊利诺伊南区联邦法官 Nancy Rosenstengel 在一场听证中发现，原告律师几乎每被提问就用手机查询人工智能并照着屏幕宣读，即便受到提醒后仍继续使用。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 TechCrunch 报道，伊利诺伊南区联邦法官 Nancy Rosenstengel 在一场工作场所残疾争议听证中发现，原告律师 Tom Applewhite 几乎每次被提问都会在手机上输入内容、等待回复，再对着屏幕宣读。他承认使用了人工智能；法官要求他亲自论证案件，但她在法庭文件中写到，令人震惊的是，律师在此后的听证中似乎仍在用人工智能回答问题。",
+            "Applewhite 代理原告 Darren Huffman，起诉前雇主美国钢铁公司未提供残疾便利并涉嫌报复。他后来对路透社解释，所用系统在十年案件记录上训练，并未连接互联网，并认为这能帮助员工与资源更多的雇主抗衡。法官最终未支持其客户，并写明不是因为使用了人工智能；她不计划制裁，但修改了自己的庭审指引，禁止在陈述时使用人工智能。Thomson Reuters Westlaw 的统计还提到，**2025** 年 **6** 月 **30** 日至 **8** 月 **1** 日期间，发现 **22** 起引用了并不存在的判例的案件。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "法官怎么说",
+          "paras": [
+            "据法官在法庭文件中称，与律师在听证上的部分说法相反，他并不是只用人工智能加快检索案卷，“几乎完全依赖它来应对法庭”。她写到，没有迹象表明他停下来判断输出是否准确，更谈不上是否符合当事人利益；即便在被提醒后，他仍继续使用。她同时表示，人工智能可以辅助律师，但必须与人的判断一起使用，只会复述输出而不核验，就未尽到对客户和法庭的职业责任。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/dfda477c2d8906261dff4c1707c950472a28a8ed.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4d761ffe92f8",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "芬奇、莫里塞特和阿特伍德因使用人工智能引发粉丝反感",
+      "original_title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "summary": "WIRED 报道，大卫·芬奇承认在新片后期用人工智能修改假发外观和视线；艾拉妮丝·莫里塞特说曾用 ChatGPT 列出 25 句对 15 岁孩子说的话；玛格丽特·阿特伍德分享的生成式图像也在社交平台上遭到抨击。",
+      "facts": [
+        {
+          "text": "导演大卫·芬奇在为新片《The Further Mis-Adventures of Cliff Booth》做宣传时，先是对把人工智能用作电影工具持开放态度，随后确认自己在后期制作中用相关工具修改了演员假发的外观、矫正视线并做了其他调整，引发影迷和评论界反弹。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
+        },
+        {
+          "text": "上周五，《纽约时报》刊出艾拉妮丝·莫里塞特的访谈，她主动谈到曾用 ChatGPT 寻求育儿帮助，让模型列出 25 句对正在过节中挣扎的 15 岁高共情孩子说的话。加拿大作家玛格丽特·阿特伍德也在社交平台分享了生成式图像，评论区出现大量指责。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据芬奇对《每日电讯报》称，电影必须拥抱那些支撑大胆创意的技术，能更快、更轻松做新事情的技术，也能让未来承担更多风险。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+          "is_primary": false,
+          "published_at": "2026-12-02T00:08:37+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T00:08:37+08:00",
+      "updated_at": "2026-12-02T00:08:37+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "芬奇、莫里塞特和阿特伍德因使用人工智能引发粉丝反感",
+      "lead_zh": "导演大卫·芬奇承认在新片后期用人工智能修改发型与视线，歌手艾拉妮丝·莫里塞特说曾用 ChatGPT 寻找与孩子沟通的句子，这些公开表态在粉丝中引发强烈不满。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 WIRED 报道，导演大卫·芬奇在为新片《The Further Mis-Adventures of Cliff Booth》做宣传时，先是对把人工智能用作电影工具表示并不恐惧未知，随后在后续采访中确认，自己在后期制作中用相关工具修改了演员假发的外观、矫正视线并做了同步等调整。该片是塔伦蒂诺《好莱坞往事》的续作，剧本仍由其撰写，影迷和影评因此出现失望和敌对反应。文章还提到，今年夏天马丁·斯科塞斯因支持一家图像和视频生成创业公司、本·阿弗莱克因在 3 月以约 **5.87** 亿美元把人工智能公司卖给奈飞，也都曾受到批评。",
+            "上周五，《纽约时报》刊出歌手艾拉妮丝·莫里塞特的访谈。她在推广新圣诞专辑时主动谈到，**2025** 年帕利塞德斯大火导致家人失去住房后，假期情绪艰难，于是用 ChatGPT 列出 **25** 句对正在挣扎的 **15** 岁高共情孩子说的话，并交给当时 **15** 岁的儿子。许多熟悉其作品风格的听众对此表示难以置信。加拿大作家玛格丽特·阿特伍德也在 Substack 和 Meta 社交平台上分享了生成式图像，评论区出现大量指责。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "当事人怎么说",
+          "paras": [
+            "据芬奇对《洛杉矶时报》称，他不是卢德分子，也不恐惧未知，并反问既有这种技术，“难道不该使用吗？”他对《每日电讯报》表示，电影必须拥抱那些支撑大胆创意的技术，能更快、更轻松做新事情的技术，也能让未来承担更多风险。莫里塞特则描述模型给出了“25 件很美的事情”，儿子看过之后走出房间时在微笑。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        }
+      ],
+      "image_url": "img/f7a48de8bebaff4cf6c309f9d3dcea34f9a88f52.jpg",
+      "image_source": "WIRED",
+      "image_origin_url": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n1a5036703b9c",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "谷歌扩展出版商工具，并开放人工智能搜索点击数据",
+      "original_title": "Google expands its tools for publishers as search traffic dries up",
+      "summary": "谷歌将“首选来源”更名为“收藏”并扩大覆盖范围，称该功能使用量今年增长超过 7 倍，被标记来源的点击率约为两倍。公司还从即日起在 Search Console 中提供人工智能搜索功能的点击和点击率数据。",
+      "facts": [
+        {
+          "text": "谷歌周二宣布，把今夏推出的“首选来源”功能扩展并更名为“收藏”，与用户在 Discover 中“关注”的出版商合并，从而在搜索及其人工智能功能、Discover、新闻和头条故事等位置更突出地展示这些来源。搜索档案也将扩大到全球受众。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+        },
+        {
+          "text": "官方称该功能使用量今年增长超过 7 倍，用户把某网站标为首选来源后，点进该站的可能性约为两倍。但出版商流量仍在下降：Axios 7 月曾报道，过去一年谷歌搜索带给出版商的流量下降 34%，到 10 月这一数字为 40.2%。Search Console 从即日起提供来自人工智能搜索功能的点击、点击率和展示次数等数据。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，简化体验将让服务更好地按用户的新闻和媒体口味做个性化；公司还表示，将从即日起让出版商看到来自 AI Overviews 和 AI Mode 等搜索人工智能功能的点击和点击率。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "is_primary": false,
+          "published_at": "2026-12-02T00:01:24+08:00"
+        }
+      ],
+      "published_at": "2026-12-02T00:01:24+08:00",
+      "updated_at": "2026-12-02T00:01:24+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌扩展出版商工具，并开放人工智能搜索点击数据",
+      "lead_zh": "谷歌把今年推出的“首选来源”扩展并更名为“收藏”，覆盖搜索、Discover 和新闻等产品，同时在 Search Console 中向出版商开放来自人工智能搜索功能的点击和展示数据。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据 TechCrunch 报道，谷歌周二宣布扩展面向出版商的工具。今夏推出的“首选来源”功能，本意是让用户在搜索、Discover 和谷歌新闻中更突出地看到自己喜欢的新闻机构；现在它被更名为“收藏”，并与用户在 Discover 中“关注”的出版商合并，从而出现在搜索及其人工智能功能（包括 AI Overviews 和 AI Mode）、Discover、新闻和头条故事等更多位置。搜索档案这一展示出版商作品的功能也将扩大到全球受众。",
+            "文章写到，更多问题直接在谷歌的人工智能功能里得到回答，出版商因此显著失去流量。官方称，“收藏”前身功能的使用量今年增长超过 **7** 倍，用户把某网站标为首选来源后，点进该站的可能性约为两倍；但出版商并未因此受益，流量仍在下降。Axios **7** 月曾报道，过去一年谷歌搜索带给出版商的流量下降 **34%**，到 **10** 月这一数字为 **40.2%**。从即日起，出版商可在 Search Console 中看到来自人工智能搜索功能的点击、点击率和展示次数，以及查询主题分组和人工智能展示份额等数据。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据谷歌称，简化这一体验将让公司更好地按用户的新闻和媒体口味做个性化。公司还表示，希望这些工具帮助出版商应对人工智能带来的流量变化，并让他们能量化自己究竟从人工智能搜索功能中获得了多少点击。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/978b7c15cb19452191e0db37bfdba639d302b59a.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n24249f769a7c",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "黄仁勋国会开场陈述：承认个人严重失误并回应芯片流向",
+      "original_title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "summary": "黄仁勋向国会提交开场陈述，承认对妻子不忠并为此承担责任。他表示英伟达遵守出口管制，据他所知 Megaspeed 没有把芯片转运到中国，且他不认为 Alice Huang 是间谍，也从未收到关于她的防御性情报简报。",
+      "facts": [
+        {
+          "text": "The Verge 刊出英伟达首席执行官黄仁勋向美国国会提交的开场陈述。他回顾自己 9 岁来到美国，在肯塔基州上中学、在俄勒冈州上高中并在 Denny’s 打工，33 年前在美国与人共同创办英伟达。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        },
+        {
+          "text": "在谈到可能的芯片转运和与 Alice Huang 的关系时，他列出四点信念：公司遵守所有适用的出口管制和国安法律；没有向其认为会把芯片转运到中国的客户出售受限芯片；据他所知 Megaspeed 没有把芯片转运到中国；他不认为自己曾向 Alice Huang 提供英伟达或其他方面的敏感或机密信息。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        },
+        {
+          "text": "他说，在与 Alice Huang 往来期间，他不认为对方是中国情报人员或间谍，也从未收到美国政府关于她的防御性情报简报。他同时承认在个人生活中犯了严重错误，对妻子不忠，并为此承担全部责任。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据黄仁勋称，美国应让全球人工智能基础设施建立在美国技术之上，不能像 5G 一样把领导权让给中国；美国应最先、也最多地获得最先进芯片；开源模型对美国的领导力和创新自由很重要。他还表示，无论政策结果如何，制定政策的是美国政府，英伟达的责任是全面遵守。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "is_primary": false,
+          "published_at": "2026-12-01T23:21:28+08:00"
+        }
+      ],
+      "published_at": "2026-12-01T23:21:28+08:00",
+      "updated_at": "2026-12-01T23:55:41+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黄仁勋国会开场陈述：承认个人严重失误并回应芯片流向",
+      "lead_zh": "英伟达首席执行官黄仁勋向美国国会提交开场陈述，承认自己在个人生活中犯了严重错误、对妻子不忠，同时表示公司遵守出口管制，且他不认为 Alice Huang 是间谍。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Verge 刊出英伟达首席执行官黄仁勋向美国国会提交的开场陈述。他回顾自己 **9** 岁被父母送到美国，在肯塔基州上中学、在俄勒冈州上高中，周末在 Denny’s 餐厅做杂工，并在 **33** 年前于美国与人共同创办英伟达。",
+            "在谈到可能的芯片转运和与 Alice Huang 的关系时，他列出四点信念：英伟达遵守所有适用的出口管制和国安法律；没有向其认为正在或将会把芯片转运到中国的客户出售受限芯片；据他所知，Megaspeed 没有把芯片转运到中国；他不认为自己曾向 Alice Huang 提供有关英伟达或其他方面的敏感或机密信息。他还说，在与对方往来期间，他不认为她是中国情报人员或间谍，也从未收到美国政府关于她的所谓防御性情报简报。",
+            "他承认“在个人生活中犯了严重错误”，对妻子不忠，伤害了她、孩子和双方家庭，并表示正在努力修复对家庭的伤害。他说，这些外遇给同事们辛苦建立的公司带来动荡，自己未达到英伟达对每个人的标准，并为此承担全部责任、深感抱歉。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "据黄仁勋称，美国应让全球人工智能基础设施建立在美国技术之上，不能像 5G 一样把领导权让给中国；限制美国供应商可能让华为等公司在受保护的本土市场做大规模，但并非每一笔销售都应被允许，国家安全必须划定边界。他还表示，美国应最先、也最多地获得最先进芯片；开源模型有助于研究安全和创业，不应只属于少数企业。他强调，无论政策结果如何，制定政策的是美国政府，英伟达的责任是遵守出口管制和国安法律。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/f921e640b57fcb12b1c5e4397fedb78c7a93ec46.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
       "fulltext_status": "",
       "read_minutes": 0
     }

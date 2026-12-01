@@ -1,0 +1,323 @@
+{
+  "id": "n22383b6ebf4c",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达扩展本地 AI：OpenShell 沙箱与 DGX Spark 集群",
+  "original_title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+  "summary": "英伟达在华盛顿 GTC 宣布，OpenShell 安全运行时将登陆 Perplexity 的 Portable Computer，并已被 ServiceNow 的 Arc 桌面智能体采用；DGX Spark 最多可集群 8 台，官方称八机集群预训练加速超过 7 倍。",
+  "facts": [
+    {
+      "text": "英伟达在华盛顿 GTC 宣布扩展本地人工智能栈：OpenShell 可在用户定义的安全策略下为智能体提供沙箱；DGX Spark 集群现可扩展到 8 台，用于在本地运行大规模开源模型；RTX Spark 笔记本电脑还获得实验性的 Ubuntu 和 Omarchy 支持。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    },
+    {
+      "text": "Perplexity 的本地智能体平台 Portable Computer 将于本周晚些时候在 Windows 应用中以测试版启用 OpenShell。ServiceNow 的 Arc 桌面智能体从一开始就建立在 OpenShell 上，并使用 NeMo Switchyard 做模型路由。官方还提到新的开源模型，包括 Nemotron 4 Super、Nemotron 3.5 Decision、Thinking Machines 的 Inkling 2 Mini 和 Meta 的 Muse Spark Open。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    },
+    {
+      "text": "官方称，8 台 DGX Spark 组成的集群可用于本地运行 Muse Spark Open 等超大规模模型；单机预训练算力最高可达 1 petaflop，八机集群在预训练一个 8.965 亿参数的 nanochat 模型时，速度可比单机加快 7 倍以上。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据英伟达称，开源技术让用户能够控制运行哪些模型以及在何处运行，包括在本地硬件上运行，从而提高可及性、可负担性和安全性。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "is_primary": true,
+      "published_at": "2026-12-01T18:00:02+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T18:00:02+08:00",
+  "updated_at": "2026-12-01T18:00:02+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达扩展本地 AI：OpenShell 沙箱与 DGX Spark 集群",
+  "lead_zh": "英伟达在华盛顿 GTC 宣布扩展本地人工智能能力：OpenShell 将为智能体提供沙箱和安全策略，DGX Spark 最多可集群 8 台设备，以便在本地运行大规模开源模型。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达在华盛顿 GTC 宣布扩展本地人工智能能力。OpenShell 可在用户定义的安全策略下把智能体放进沙箱，例如允许编程智能体在某一个代码仓库里自由编辑和测试，同时把系统其余部分隔离开。Perplexity 的本地平台 Portable Computer 将于本周晚些时候在 Windows 应用中以测试版启用该运行时；ServiceNow 的 Arc 桌面智能体从一开始就建立在 OpenShell 上，并使用 NeMo Switchyard 把请求路由到更小或更大的模型。",
+        "DGX Spark 集群现可通过 NVIDIA Sync 扩展到最多 **8** 台，以汇集内存、在本地运行 Muse Spark Open 等千亿参数级开源模型，避免把数据送上云端并按 token 付费。官方称，单机预训练算力最高可达 **1** petaflop；在预训练一个 **8.965** 亿参数、**20** 层的 nanochat 模型时，八机集群速度可比单机加快 **7** 倍以上。RTX Spark 笔记本电脑还获得实验性的 Ubuntu 和 Omarchy 支持，并有 Nemotron 4 Super、Nemotron 3.5 Decision 等新开源模型可用于本地智能体。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据英伟达称，随着智能体开始代表用户行动，开源技术让用户能够控制运行哪些模型、以及在何处运行，包括在本地硬件上运行，从而提高可及性与安全性。公司还表示，RTX Spark、DGX Spark 和 DGX Station 可帮助企业在本地运行开源模型，并用自有数据微调。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/c89214c7d0c504e81ee99854dfe1e4331308a7b0.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 7,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Gerardo Delgado",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+    "title_zh": "NVIDIA 本地人工智能系统为美国提供对在设备上运行的开源模型、智能体和操作系统的私密、安全访问",
+    "dek_en": "OpenShell support comes to Perplexity, new open models arrive for agents running locally on users’ devices, and experimental Ubuntu and Omarchy support comes to NVIDIA RTX Spark laptops.",
+    "dek_zh": "OpenShell 支持来到 Perplexity，面向在用户设备上本地运行的智能体的新开放模型推出，实验性 Ubuntu 和 Omarchy 支持来到 NVIDIA RTX Spark 笔记本电脑。",
+    "word_count_zh": 2522,
+    "read_minutes": 7,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "随着智能体开始代表用户行事，开源技术让用户能够控制他们运行哪些模型，以及在何处、以何种方式运行它们——包括在本地硬件上——从而帮助让技术进步更易获得、更经济、更安全。",
+        "en": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure."
+      },
+      {
+        "t": "p",
+        "zh": "最新的本地人工智能硬件——包括 NVIDIA RTX Spark、DGX Spark 和 DGX Station——让公司能够安全且经济地运行开放模型，根据自身需求进行微调，并用自己的数据重新训练。而 OpenShell 等工具则让用户能够安全地部署和运行智能体。",
+        "en": "The latest local AI hardware — including NVIDIA RTX Spark, DGX Spark and DGX Station — lets companies run open models safely and economically, fine-tune them for their needs and retrain using their data. And tools like OpenShell allow users to deploy and run agents safely."
+      },
+      {
+        "t": "p",
+        "zh": "在华盛顿特区的 GTC 上，NVIDIA 正在为该技术栈的每一层带来新能力：",
+        "en": "At GTC D.C., NVIDIA is bringing new capabilities to every layer of that stack:"
+      },
+      {
+        "t": "p",
+        "zh": "• OpenShell 使智能体能够在严格的安全控制下运行沙箱。这一开放、安全的智能体运行时即将登陆 Perplexity 的 Portable Computer，以及 ServiceNow 的 Arc 桌面智能体。",
+        "en": "• OpenShell enables agents to run sandboxing under strict security controls. The open, secure agent runtime is coming to Perplexity’s Portable Computer, and ServiceNow’s Arc desktop agent."
+      },
+      {
+        "t": "p",
+        "zh": "• 借助 NVIDIA Sync Cluster Assistant，DGX Spark 集群现在可扩展到八台系统，在本地运行 Muse Spark Open 等大型前沿级模型。",
+        "en": "• DGX Spark clusters now scale to eight systems with NVIDIA Sync Cluster Assistant, running large, frontier-class models like Muse Spark Open locally."
+      },
+      {
+        "t": "p",
+        "zh": "• 实验性 Ubuntu 和 Omarchy 支持登陆 NVIDIA RTX Spark 笔记本电脑。",
+        "en": "• Experimental Ubuntu and Omarchy support arrives on NVIDIA RTX Spark laptops."
+      },
+      {
+        "t": "p",
+        "zh": "• 强大的新开放模型为智能体赋能，从 NVIDIA Nemotron 4 Super 到 NVIDIA Nemotron 3.5 Decision、Thinking Machines 的 Inkling 2 Mini 以及 Meta 的 Muse Spark Open。",
+        "en": "• New powerful open models empower agents, from NVIDIA Nemotron 4 Super to NVIDIA Nemotron 3.5 Decision, Thinking Machines’ Inkling 2 Mini and Meta’s Muse Spark Open."
+      },
+      {
+        "t": "h",
+        "zh": "OpenShell 为本地人工智能智能体提供高级安全",
+        "en": "OpenShell Enables Advanced Security in Local AI Agents"
+      },
+      {
+        "t": "p",
+        "zh": "智能体可以通过读取文件、运行工具和编写代码大幅提升用户生产力。鉴于这些能力，明确设定智能体可以做什么的边界很重要。OpenShell 通过在带有用户定义安全策略的沙箱中运行智能体来执行这些边界。",
+        "en": "Agents can supercharge user productivity by reading files, running tools and writing code. Given those capabilities, it’s important to set clear boundaries on what an agent can do. OpenShell enforces those boundaries by running the agent in a sandbox with user-defined security policies."
+      },
+      {
+        "t": "p",
+        "zh": "例如，开发者可以让编码智能体在一个代码仓库中自由编辑和测试，而无需每一步都请求许可，同时把系统的其余部分设为禁区。",
+        "en": "For example, a developer can let a coding agent freely edit and test in one repository without asking for permission at every step, while keeping the rest of the system off limits."
+      },
+      {
+        "t": "p",
+        "zh": "Perplexity 的本地智能体平台 Portable Computer 正在其 Windows 应用中以测试版启用 OpenShell，将于本周晚些时候推出。可在 X 上关注 @NVIDIARTXSpark 获取上市更新。",
+        "en": "Perplexity’s local agent platform, Portable Computer, is enabling OpenShell in beta on their Windows app, coming later this week. Follow @NVIDIARTXSpark on X for availability updates."
+      },
+      {
+        "t": "p",
+        "zh": "ServiceNow 从其基础开始就在 OpenShell 上构建了 Arc 桌面智能体，依靠其安全运行时在本地系统上执行智能体策略。Arc 还利用 NVIDIA NeMo Switchyard 模型路由，使用户能够把查询导向更小、更便宜的模型，并在需要时升级到更大的模型。",
+        "en": "ServiceNow built its Arc desktop agent from the ground up on OpenShell, relying on its secure runtime to enforce agent policy on local systems. Arc also taps into NVIDIA NeMo Switchyard model routing, enabling users to direct queries to smaller, cheaper models and escalate to larger models when needed."
+      },
+      {
+        "t": "p",
+        "zh": "了解更多 NVIDIA 推进智能体安全的工作。",
+        "en": "Learn more about NVIDIA’s work advancing agent safety."
+      },
+      {
+        "t": "h",
+        "zh": "DGX Spark 集群让前沿智能来到桌边",
+        "en": "DGX Spark Clusters Enable Frontier Intelligence Deskside"
+      },
+      {
+        "t": "p",
+        "zh": "最强的开放模型拥有数千亿参数，超出单台系统本地内存所能容纳的范围，需要云或数据中心资源来运行它们。将 DGX Spark 系统集群在一起，使系统能够汇集内存以运行这些大模型，把数据留在本地，并消除按 token 计费。",
+        "en": "The most capable open models span hundreds of billions of parameters, which is more than a single system can hold in local memory, requiring cloud or data center resources to run them. Clustering DGX Spark systems together enables systems to pool memory to run these large models, keeping data local and eliminating per-token fees."
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA Sync 应用简化了创建 DGX Spark 集群的过程。该应用已更新，支持最多八台 DGX Spark 系统组成集群。",
+        "en": "The NVIDIA Sync app simplifies creating DGX Spark clusters. The app has been updated to support clustering of up to eight DGX Spark systems."
+      },
+      {
+        "t": "p",
+        "zh": "借助八台 DGX Spark 系统组成的集群，用户可以运行 Muse Spark Open 等超大模型，获得完全本地的前沿级体验。",
+        "en": "With a cluster of eight DGX Spark systems, users can run ultralarge models such as Muse Spark Open for a completely local, frontier-class experience."
+      },
+      {
+        "t": "p",
+        "zh": "DGX Spark 集群带来的好处不只限于推理服务，每套系统可为预训练工作负载提供最高 1 petaflop 的人工智能计算性能。一个由八个 DGX Spark 节点组成的集群，在预训练一个拥有 896.5 百万参数、20 个 transformer 层，以及 1,280 和 2,048 token 序列的 nanochat 模型时，可比单台 DGX Spark 带来超过 7 倍的加速——使 DGX Spark 集群成为从零训练小模型的理想本地平台。",
+        "en": "DGX Spark clusters provide benefits beyond serving, delivering AI compute performance of up to 1 petaflop per system for pretraining workloads. An eight DGX Spark node cluster delivers an over 7x speedup over a single DGX Spark for pretraining a nanochat model with 896.5 million parameters, 20 transformer layers, and 1,280 and 2,048 token sequences — making DGX Spark clusters an ideal local platform for training small models from scratch."
+      },
+      {
+        "t": "p",
+        "zh": "DGX Spark 上的集群由超高速 NVIDIA ConnectX-7 互连加速。用户可以使用被称为 QSFP 线缆的 ConnectX-7 线缆，将最多四台 DGX Spark 系统直接互相连接。将八台 DGX Spark 系统组成集群则需要使用网络交换机连接这些系统。",
+        "en": "Clustering on DGX Spark is accelerated by the ultrafast NVIDIA ConnectX-7 interconnect. Users can connect up to four DGX Spark systems directly to each other using the ConnectX-7 cables, known as QSFP cables. Clustering eight DGX Spark systems requires connecting the systems using a network switch."
+      },
+      {
+        "t": "p",
+        "zh": "多系统集群设置的实践指南可在 build.nvidia.com/spark 上获取。",
+        "en": "Playbooks for multi-system cluster setups are available on build.nvidia.com/spark."
+      },
+      {
+        "t": "h",
+        "zh": "Linux 实验性发行版现已可在 NVIDIA RTX Spark 系统上使用",
+        "en": "Linux Experimental Distributions Now Available on NVIDIA RTX Spark Systems"
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA 已与开源社区合作，在 RTX Spark 上启用 Linux 支持。首批实验性发行版已可供反馈：Canonical 的 Ubuntu，以及 Omarchy 以智能体为先的操作系统。",
+        "en": "NVIDIA has collaborated with the open source community to enable Linux support in RTX Spark. The first experimental distributions are available for feedback: Canonical’s Ubuntu, and Omarchy’s agentic-first OS."
+      },
+      {
+        "t": "p",
+        "zh": "目前的体验是实验性的，兼容性可能因设备和负载而异。开始使用的步骤如下：",
+        "en": "The experience today is experimental, and compatibility may vary by device and workload. To get started:"
+      },
+      {
+        "t": "p",
+        "zh": "• 检查硬件兼容性。对于 Ubuntu，请查看设置指南中的兼容设备列表。Omarchy 目前适用于 ASUS 和 Dell 系统，更多制造商支持即将推出。",
+        "en": "• Check hardware compatibility. For Ubuntu, check the setup guide for the list of compatible devices. Omarchy currently works with ASUS and Dell systems, with additional manufacturer support coming shortly."
+      },
+      {
+        "t": "p",
+        "zh": "• 更新固件。前往“设置 → Windows Update”，安装所有可用更新并重启。ASUS 笔记本电脑用户请完成额外的固件更新，并参阅固件说明。",
+        "en": "• Update Firmware. Go to Settings → Windows Update, install all available updates and restart. For users with ASUS laptops, complete the extra firmware update, and see the firmware instructions."
+      },
+      {
+        "t": "p",
+        "zh": "• 安装 Linux。创建可启动 USB 驱动器并按照发行版设置指南操作。若要保留 Windows，请按照 Ubuntu 安装指南、Omarchy 双系统启动设置指南或 Omarchy 安装指南中的设置步骤操作。",
+        "en": "• Install Linux. Create a bootable USB drive and follow the distro setup guide. To keep Windows, follow the setup steps for Ubuntu install guide, Omarchy dual-boot setup guide or Omarchy install guide."
+      },
+      {
+        "t": "p",
+        "zh": "安装 Linux 后，推荐的实践指南可用于启发下一个项目：",
+        "en": "Once Linux is installed, the recommended playbooks are available to inspire the next project:"
+      },
+      {
+        "t": "p",
+        "zh": "• 运行模型并创建内容：在 DGX Spark 上尝试 ComfyUI、搭配 Ollama 的 Open WebUI 或 llama.cpp。",
+        "en": "• Run models and create content: Try ComfyUI, Open WebUI with Ollama or llama.cpp on DGX Spark."
+      },
+      {
+        "t": "p",
+        "zh": "• 构建智能体并设置算力：从命令行编码智能体开始，尝试示例 NVIDIA NemoClaw 智能体，或通过 Brev 注册人工智能算力。",
+        "en": "• Build agents and set up compute: Get started with a command-line coding agent, try example NVIDIA NemoClaw agents or register AI compute with Brev."
+      },
+      {
+        "t": "p",
+        "zh": "• 微调和优化模型：探索 LLaMA Factory、NVIDIA NeMo、Unsloth、视觉语言模型微调，或使用 NVIDIA Model Optimizer 进行 NVFP4 量化。",
+        "en": "• Fine-tune and optimize models: Explore LLaMA Factory, NVIDIA NeMo, Unsloth, vision language model fine-tuning or NVFP4 quantization with NVIDIA Model Optimizer."
+      },
+      {
+        "t": "p",
+        "zh": "鼓励开发者与 Canonical Ubuntu 和 Omarchy 团队，以及使用 RTX-Spark-Linux 标签的 NVIDIA 开发者论坛分享他们使用这些实验性 Linux 构建的体验。用户反馈有助于改进 NVIDIA RTX Spark 上的 Linux 支持。",
+        "en": "Developers are encouraged to share their experience with these experimental Linux builds with the Canonical Ubuntu and Omarchy teams, and the NVIDIA developer forums using the RTX-Spark-Linux tag. User feedback helps improve Linux support on NVIDIA RTX Spark."
+      },
+      {
+        "t": "h",
+        "zh": "面向设备端智能体的新开放模型",
+        "en": "New Open Models for On-Device Agents"
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA Nemotron 是一个面向长时间运行的智能体人工智能构建的开放模型家族，开发者可以在自己的数据上对其进行后训练，并在自己选择的基础设施上运行。今天在华盛顿特区 GTC 上发布的 Nemotron 4 Super，是新的 NVIDIA Nemotron 4 家族中的首个模型。它专为长时间运行的编码和企业知识工作智能体设计，预计将于明年初上市。",
+        "en": "NVIDIA Nemotron is a family of open models built for long-running agentic AI that developers can post-train on their own data and run on infrastructure they choose. Nemotron 4 Super, announced at GTC Washington, D.C., today, is the first model in the new NVIDIA Nemotron 4 family. It’s designed for long-running coding and enterprise knowledge work agents and is expected to be available early next year."
+      },
+      {
+        "t": "p",
+        "zh": "Nemotron 3.5 Decision 是 NVIDIA 的首个决策模型。这个 8 billion 参数的开放模型帮助智能体对请求分类、选择工具，或把复杂案例升级给人员或更大的模型，并可在 NVIDIA DGX Spark、DGX Station 和 RTX PRO 6000 上通过 vLLM 本地运行。NVIDIA 计划于本月晚些时候发布 Nemotron 3.5 Decision。",
+        "en": "Nemotron 3.5 Decision is NVIDIA’s first decision model. The 8-billion-parameter open model helps agents classify requests, select tools or escalate complex cases to a person or larger model, and runs locally with vLLM on NVIDIA DGX Spark, DGX Station and RTX PRO 6000. NVIDIA plans to release Nemotron 3.5 Decision later this month."
+      },
+      {
+        "t": "p",
+        "zh": "Thinking Machines 的 Inkling 2 Mini 是一个 26.4 billion 参数的开放权重模型，采用新的循环 transformer 架构，在保持较小内存占用的同时提升推理和智能体能力。借助 Unsloth 最近发布的 3-bit 量化，人们已成功在低至 16GB 显存中运行它，使用户能够在消费级硬件（如 NVIDIA RTX Spark 32GB Windows 笔记本电脑）上运行智能体。可从 Hugging Face 下载原始模型权重，或下载 Unsloth 的 3-bit 检查点。",
+        "en": "Thinking Machines’ Inkling 2 Mini is a 26.4-billion-parameter open weight model that features a new looped transformer architecture that improves reasoning and agentic capabilities while maintaining a small memory footprint. With Unsloth’s recently released 3-bit quantization, people are successfully running it in as little as 16GB VRAM, enabling users to run agents in consumer-grade hardware such as NVIDIA RTX Spark 32GB Windows laptops. Download the original model weights from Hugging Face or Unsloth’s 3-bit checkpoint."
+      },
+      {
+        "t": "p",
+        "zh": "Meta 的 Muse Spark Open 是一个用于编码、图像推理和多步工具使用的 816 billion 参数模型，现在拥有优化的 NVIDIA 推理方案，可在一台 DGX Station、两台 DGX Station 系统或八台 DGX Spark 系统上通过 vLLM 运行。",
+        "en": "Meta’s Muse Spark Open, an 816-billion-parameter model for coding, image reasoning and multistep tool use, now has optimized NVIDIA inference recipes to run with vLLM on one DGX Station, two DGX Station systems or eight DGX Spark systems."
+      },
+      {
+        "t": "h",
+        "zh": "在华盛顿特区 GTC 上看什么",
+        "en": "What to See at GTC Washington, D.C."
+      },
+      {
+        "t": "p",
+        "zh": "为更深入了解最新进展，华盛顿特区 GTC 与会者可以收看关于智能体和设备端人工智能的会议，活动结束后可在 NVIDIA On-Demand 上观看回放。",
+        "en": "To dive deeper into the latest developments, GTC Washington, D.C. attendees can tune into sessions on agents and on-device AI, with replays available on NVIDIA On-Demand after the event."
+      },
+      {
+        "t": "p",
+        "zh": "直到周四 12 月 3 日，与会者还可以在 Supplyhouse D.C. 体验现场智能体演示，在 Builder Bar 借助 NVIDIA 工程师的帮助构建本地人工智能智能体，并获取带回家继续构建的资源。与会者可在现场的 Spark Store 购买 NVIDIA RTX Spark、DGX Spark 和 Jetson 开发者套件。",
+        "en": "Through Thursday, Dec. 3, at Supplyhouse D.C., attendees can also explore live agent demos, build a local AI agent with help from NVIDIA engineers at the Builder Bar and get resources to keep building at home. Attendees can purchase NVIDIA RTX Spark, DGX Spark and Jetson developer kits at the on-site Spark Store."
+      },
+      {
+        "t": "p",
+        "zh": "此外，ServiceNow 正在 RTX Spark 上演示其 Arc 桌面智能体——它从其基础开始就构建在 OpenShell 上，现在还拥有由 NeMo Switchyard 和 Nemotron 开放模型驱动的本地模型路由——以实现高性价比推理和数据安全。可在 GTC 华盛顿特区展位 H965 查看演示。",
+        "en": "Plus, ServiceNow is demoing its Arc desktop agent on RTX Spark — built from the ground up on OpenShell, and now with local model routing powered by NeMo Switchyard and Nemotron open models — for cost-efficient inference and data security. Check out the demo at GTC D.C. booth H965."
+      },
+      {
+        "t": "h",
+        "zh": "#ICYMI：NVIDIA 本地人工智能的近期更新",
+        "en": "#ICYMI: Recent Updates From NVIDIA Local AI"
+      },
+      {
+        "t": "p",
+        "zh": "🍐NVIDIA PAIR 1.1。最新版本提供 vLLM 支持，扩展模型下载，并改进配对设备上的路由、启动和可靠性。下载 NVIDIA PAIR。",
+        "en": "🍐NVIDIA PAIR 1.1. The latest release delivers vLLM support, expanding model downloads and improving routing, startup and reliability across paired devices. Download NVIDIA PAIR."
+      },
+      {
+        "t": "p",
+        "zh": "🖥️用 DGX Spark 扩展本地人工智能：查看最新的 NVIDIA 技术博客，了解如何将最多八台 DGX Spark 系统组成集群以运行多模型编排，从而将查询路由到小模型以获得快速回答，或路由到最高 1 万亿参数的模型以获得前沿智能。",
+        "en": "🖥️Scaling Local AI With DGX Spark: Check out the latest NVIDIA technical blog on how clustering up to eight DGX Spark systems to run multi-model orchestration, enabling queries to be routed to small models for quick answers or to up to 1-trillion-parameter models to get access to frontier intelligence."
+      },
+      {
+        "t": "p",
+        "zh": "在 X、Instagram、TikTok 和 Facebook 上关注 NVIDIA RTX Spark——并订阅 NVIDIA Local AI 新闻通讯以保持了解。在 LinkedIn 和 X 上关注 NVIDIA Workstation。",
+        "en": "Follow NVIDIA RTX Spark on X, Instagram, TikTok and Facebook — and stay informed by subscribing to the NVIDIA Local AI newsletter. Follow NVIDIA Workstation on LinkedIn and X."
+      },
+      {
+        "t": "p",
+        "zh": "查看有关软件产品信息的声明。",
+        "en": "See notice regarding software product information."
+      },
+      {
+        "t": "p",
+        "zh": "直播 NVIDIA GTC 华盛顿特区由 NVIDIA 领导人带来的焦点专场，并探索更多会议。",
+        "en": "Livestream the NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions."
+      }
+    ]
+  }
+}

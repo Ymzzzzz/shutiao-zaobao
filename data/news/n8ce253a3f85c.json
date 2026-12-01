@@ -1,0 +1,73 @@
+{
+  "id": "n8ce253a3f85c",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2",
+  "original_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "summary": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2。官方称，40 亿参数、未经蒸馏的 DR-Tulu2-4B 在 10 项基准中的 9 项上达到开源同类最优，并同期开源用于自动构建模拟训练环境的 DR-Anything 框架。",
+  "facts": [
+    {
+      "text": "艾伦人工智能研究所（Ai2）发布开源深度研究智能体 DR Tulu 2，以及用于自动构建并扩展模拟训练环境的框架 DR-Anything。这是该机构“Beyond the Model”系列四次发布中的第二次。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "text": "官方称，仅 40 亿参数且未经蒸馏的 DR-Tulu2-4B，在 10 项具有挑战性的基准中有 9 项达到开源深度研究智能体的最新最优水平。文章指出，今天训练此类智能体常依赖商业网页搜索接口，成本和速率限制会成为瓶颈。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据艾伦人工智能研究所称，DR Tulu 2 是目前最先进、真正开源的深度研究智能体，相关模型、数据和代码已一并公开。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "is_primary": true,
+      "published_at": "2026-12-01T23:56:55+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T23:56:55+08:00",
+  "updated_at": "2026-12-01T23:56:55+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2",
+  "lead_zh": "艾伦人工智能研究所发布开源深度研究智能体 DR Tulu 2 和训练框架 DR-Anything。官方称，仅 40 亿参数且未经蒸馏的版本，在 10 项基准中的 9 项上达到开源深度研究智能体最优水平。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "艾伦人工智能研究所（Ai2）在 Hugging Face 博客发布开源深度研究智能体 DR Tulu 2，以及用于自动构建并扩展其模拟训练环境的框架 DR-Anything。这是该机构“Beyond the Model”活动的第二次发布，该系列计划共有四次完全开源的研究发布。官方同时提供了技术报告、模型、数据和代码链接。",
+        "官方称，仅 **40** 亿参数且未经蒸馏的 DR-Tulu2-4B，在 **10** 项具有挑战性的基准中有 **9** 项达到开源深度研究智能体的最新最优水平。文章还配有十项基准平均准确率与单题接口成本的对比说明，并指出开源智能体的报价不含页面摘要器。",
+        "文章解释，用强化学习训练深度研究智能体，需要带评分标准的问题和可检索的文档环境。目前训练时的搜索环境常常外包给商业网页搜索接口，会带来高成本、速率限制和对第三方服务的依赖，复杂长任务上这些接口甚至会成为比训练算力更严重的瓶颈。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "机构怎么说",
+      "paras": [
+        "据艾伦人工智能研究所称，DR Tulu 2 是目前最先进、真正开源的深度研究智能体，DR-Anything 则用于自动构建和扩展其模拟训练环境。机构表示，这一系列发布是为了提高人工智能研究的透明度和可问责性。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/f030c21cb7ad4cee34a41575af7467a90eccb574.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,72 @@
+{
+  "id": "nbb5e70027525",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "亚马逊发布首个自研开源权重模型 Ergo，参数 1.1 万亿",
+  "original_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+  "summary": "亚马逊发布首个自研开源权重模型 Ergo，有 1.1 万亿参数，可在自有设施或通过 SGLang、vLLM 运行。官方称在 Bedrock 和 Trainium3 上每秒可输出超过 400 个 token，加速模式可达 2200。",
+  "facts": [
+    {
+      "text": "亚马逊周二发布首个内部自研开源权重模型 Ergo，拥有 1.1 万亿参数，专为长周期任务设计，适合与智能体配合。企业可下载到自有基础设施运行，或通过 SGLang 和 vLLM 提供服务；该模型已针对亚马逊自研芯片和系统做了优化。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "text": "官方称，在 Amazon Bedrock 上并用 Trainium3 芯片运行时，Ergo 每秒可输出超过 400 个 token；还有称为 turbo mode 的加速模式。芯片业务副总裁 Ron Diamant 对 TechCrunch 表示，加速模式每秒可输出超过 2000 个、达到 2200 个 token。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据 Diamant 称，客户尤其希望提示词保持私密，同时控制成本；亚马逊认为由云厂商提供高性能开源权重模型可以同时满足这两点。他还表示，亚马逊内部工程团队在时间和成本是主要目标时会使用 Ergo，其他场景仍会使用 Claude。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "is_primary": false,
+      "published_at": "2026-12-02T01:45:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T01:45:00+08:00",
+  "updated_at": "2026-12-02T01:45:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊发布首个自研开源权重模型 Ergo，参数 1.1 万亿",
+  "lead_zh": "亚马逊发布首个内部自研的开源权重模型 Ergo，拥有 1.1 万亿参数，面向长周期任务和智能体，并可在企业自有基础设施上运行，以保护提示词和数据不被专有模型厂商使用。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊周二发布首个内部自研的开源权重模型 Ergo，拥有 **1.1** 万亿参数，面向长周期任务，适合与智能体配合。作为开源权重模型，它可以被下载到企业自有基础设施运行，或通过常见的 SGLang 和 vLLM 提供服务；不过文章指出，该模型已针对亚马逊自研芯片和系统做了优化，一开始能多容易在别处跑起来仍不太清楚。",
+        "其主要性能数字也与自有硬件绑定：官方称，在 Amazon Bedrock 上并用 Trainium3 芯片运行时，Ergo 每秒可输出超过 **400** 个 token。芯片业务副总裁 Ron Diamant 对 TechCrunch 表示，还有加速模式，每秒可输出超过 **2000** 个、达到 **2200** 个 token。该模型已面向编程任务，企业也可以再训练，用于自己选择的其他长周期任务。亚马逊还把它定位为保护企业提示词和数据、也就是所谓“上下文废气”的美国产模型。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 Diamant 称，客户尤其希望“没人看到他们的提示词”，同时也想控制成本；亚马逊认为由云厂商提供高性能开源权重模型可以同时满足这两点。谈到公司内部时，他说有些场景仍愿意使用 Claude，而当每项任务的时间和成本是主要优化目标时，就会使用 Ergo。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/5a2f3a453d5f5a60ada59aa9f46035dcdb6ff835.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ncdef79e1a209",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "评论文章称 Anthropic 密码论文攻击并不实用",
+  "original_title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "summary": "Ars Technica 写道，外界一度担心 Anthropic 协助撰写的论文会给出打破现有加密的实用方法，但全文描述的是针对后量子方案 MLWE 的理论攻击。专家称这一攻击并不实用，不过结构化格的安全余量因此变薄。",
+  "facts": [
+    {
+      "text": "Ars Technica 评论文章指出，在夸张标题和社交媒体讨论之后，这篇由 Anthropic 模型协助撰写的论文并未给出可击败当今密码系统的实用方法，而是描述了对后量子密码方案 MLWE（模误差学习）的一种极度理论化的攻击。MLWE 是 ML-KEM 和 ML-DSA 两项现行后量子标准的基础。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    },
+    {
+      "text": "文章认为，就实际意义而言，该算法目前不构成危险。谷歌后量子密码专家 Sophie Schmieg 对 Ars 表示，即便拥有无限算力和时间，穷举私钥也比这一攻击更快，因此这篇论文本不该走新闻发布流程。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据 StarkWare 联合创始人 Eli Ben-Sasson 称，结构化格的安全余量变薄了，而发现这条裂缝的是人工智能。密码学家 Scott Aaronson 则写道，人们在 NIST 等标准机构建议下改用的一些主要后量子方案，严格来说并不那么“后量子”，但算法中的常数使攻击并不实用；非结构化格未受影响。",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "is_primary": false,
+      "published_at": "2026-12-02T03:17:08+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T03:17:08+08:00",
+  "updated_at": "2026-12-02T03:17:08+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "评论文章称 Anthropic 密码论文攻击并不实用",
+  "lead_zh": "Ars Technica 评论文章指出，Anthropic 模型协助完成的密码学论文并未给出可打破现有加密的实用方法，而是针对后量子方案 MLWE 的一种极度理论化的攻击。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Ars Technica 评论文章写到，周末安全圈曾担心一篇由 Anthropic 模型协助撰写的论文会给出打破现有加密的实用方法；论文发布后，内容并非如此。它描述的是对后量子密码方案 MLWE（模误差学习）的一种极度理论化的攻击，而 MLWE 是 ML-KEM 和 ML-DSA 两项现行后量子标准的基础。",
+        "文章认为，就实际意义而言，该算法目前不构成危险。重要之处在于，它利用了 MLWE 数学中出乎意料的性质：这类问题的“硬度”可能不如数学家和工程师原先以为的那么高。Anthropic 的模型帮助发现了一种理论上可在量子计算机上、以“准多项式”时间求解 MLWE 问题的算法；此前这类被视作安全的算法，其底层问题被认为只能在指数时间内求解。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "专家怎么说",
+      "paras": [
+        "据谷歌后量子密码专家 Sophie Schmieg 对 Ars 表示，即便拥有无限算力和时间，穷举私钥也比这一攻击更快，因此这篇论文本不该走新闻发布流程。StarkWare 联合创始人兼首席执行官 Eli Ben-Sasson 说，结构化格的安全余量变薄了，而发现这条裂缝的是人工智能。密码学家 Scott Aaronson 周一写道，人们在 NIST 等标准机构建议下改用的一些主要后量子方案，严格来说并不那么“后量子”；他也承认算法中的常数使攻击并不实用，非结构化格则未受影响。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    }
+  ],
+  "image_url": "img/18f1862bea4af0c756569c755b4fe189c1270a4b.jpg",
+  "image_source": "Ars Technica",
+  "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

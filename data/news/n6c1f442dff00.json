@@ -1,0 +1,362 @@
+{
+  "id": "n6c1f442dff00",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌 Antigravity 上线文献数据整理与引用核验技能",
+  "original_title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "summary": "谷歌 DeepMind 在 Antigravity 的科学文献插件中上线 Dataset Curator 和 Citation Checker，可从论文、图表和附录提取数据并回链出处，同时对照权威数据库核验参考文献，并改进 Paper Finder 检索公开文献。",
+  "facts": [
+    {
+      "text": "谷歌 DeepMind 在智能体科研工作台 Antigravity 的科学文献插件中，新增 Dataset Curator 和 Citation Checker 两项定制功能，强调数据出处可追溯，并改进 Paper Finder 技能以检索公开的 PDF、XML、图表和附录。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "text": "Dataset Curator 可从论文正文、图表和补充材料中提取定量与定性数据，官方称能把通常耗时数周的表格整理压缩到数小时，并把每个数据点链回原文。Citation Checker 则对照权威数据库核验参考文献，并检查被引文献是否在逻辑上支撑正文中的对应表述。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌 DeepMind 称，这两项功能旨在减少研究者翻检文献的时间，帮助发现可能虚构的参考文献和缺乏依据的归属，从而把更多精力放在科学发现上。",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "is_primary": true,
+      "published_at": "2026-12-02T00:58:29+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T00:58:29+08:00",
+  "updated_at": "2026-12-02T00:58:29+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌 Antigravity 上线文献数据整理与引用核验技能",
+  "lead_zh": "谷歌 DeepMind 在智能体科研工作台 Antigravity 中新增数据集整理和引用核验两项文献技能，用于从论文中提取可追溯数据并核对参考文献是否支撑正文表述。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌 DeepMind 在智能体科研工作台 Antigravity 中，新增面向科学文献的两项定制功能，并作为科学文献插件的一部分上线。Dataset Curator 可从 PDF、图表和补充材料中提取并合并定量与定性数据，把每个数据点链回论文中的出处；Citation Checker 会对照权威数据库核验参考文献条目，并检查被引文献的文本是否在逻辑上支撑正文里的对应表述。",
+        "为支持这些流程，公司还改进了 Paper Finder 技能，用于在公开仓储中程序化检索开放获取的 PDF、XML、图表和附录，并表示会遵守速率限制。官方还提到，为评估智能体复现专家整理数据集的能力，团队在自然科学、物理和社会科学领域用 **12** 个人工整理的基准（共 **1036** 篇论文）做了测试。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌 DeepMind 称，每年发表的论文数以百万计，关键数据常散落在正文、图表和附录表格中，核验引用耗时且容易成为发现瓶颈。公司表示，Dataset Curator 能把通常耗时数周的表格整理压缩到数小时；Citation Checker 则帮助作者、审稿人和读者发现可能虚构的参考文献和缺乏依据的归属。两项功能都强调严格的出处追踪，服务于人与智能体协作。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    }
+  ],
+  "image_url": "img/24a039c8311711ff3c5fa98d4fc995fa27141f45.jpg",
+  "image_source": "Google DeepMind Blog",
+  "image_origin_url": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+  "fulltext_status": "ok",
+  "read_minutes": 10,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl",
+    "author_title_zh": "",
+    "published_at": "2026-12-01",
+    "title_en": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "title_zh": "用 Google Antigravity 进行准确的科学数据整理与引文核验",
+    "dek_en": "Learn how Google Antigravityâs new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+    "dek_zh": "了解 Google Antigravity 新的文献技能 Dataset Curator 和 Citation Checker 如何帮助科学家整理数据集并核验引文",
+    "word_count_zh": 3661,
+    "read_minutes": 10,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "为帮助研究人员减少翻找文献的时间、把更多时间用于推进科学发现，我们正在 Antigravity（我们的智能体科学工作台）中推出新的 Scientific Literature 定制功能。",
+        "en": "To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity, our agentic science workbench."
+      },
+      {
+        "t": "p",
+        "zh": "科学文献是人类知识和发现的累积记录。在设计湿实验检测、训练新的机器学习模型，或检验临床假说之前，研究人员会查阅文献，用已有的同行评审证据核对新想法。",
+        "en": "Scientific literature is humanityâs cumulative record of knowledge and discovery. Before designing a wet-lab assay, training a new machine learning model, or testing a clinical hypothesis, researchers turn to the literature to check new ideas against the existing peer-reviewed evidence."
+      },
+      {
+        "t": "p",
+        "zh": "然而，每年有数百万篇论文发表，处理文献已成为一项耗时的任务，可能成为科学发现过程中的重大瓶颈。关键测量数据可能埋藏在正文、图表和补充电子表格中。对照一手来源核验每一条参考文献和主张十分繁琐。即使是检索完整论文以提取测量数据并核验主张，在大规模进行时也可能缓慢且脆弱。",
+        "en": "Yet with millions of papers published each year, working with literature has become a time-consuming task that can present a major bottleneck in the scientific discovery process. Critical measurements can be buried in prose, figures, and supplementary spreadsheets. Verifying every reference and claim against primary sources is tedious. Even retrieving complete papers to extract measurements and verify claims can be slow and brittle when performed at scale."
+      },
+      {
+        "t": "p",
+        "zh": "我们的两项新 Literature 定制功能现已作为 Scientific Literature 插件的一部分提供，该插件是一套用于与论文和预印本交互的技能和可视化工具。这些新定制功能围绕严格的来源追溯和可追踪性构建，旨在通过加强人与智能体的协作来支持科学家：",
+        "en": "Our two new Literature customizations are now available as part of the Scientific Literature plugin, a suite of skills and visualizers for interacting with papers and preprints. The new customizations are built around strict provenance and traceability and aim to support scientists by enhancing human-agent collaboration:"
+      },
+      {
+        "t": "p",
+        "zh": "• Dataset Curator：提取并合并 PDF、图表和补充材料中的定量和定性数据。它把数周的人工电子表格整理压缩到数小时，同时把提取的数据点直接链接到论文中的来源，以便于来源追踪。",
+        "en": "• Dataset Curator: Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials. It condenses weeks of manual spreadsheet curation into hours, while linking extracted data points directly to their sources in the papers for easy provenance tracking."
+      },
+      {
+        "t": "p",
+        "zh": "• Citation Checker：通过对照权威数据库核验参考文献条目，并检查被引作品的文本是否在逻辑上支持每一项文内主张，来审计科学论文。它帮助作者、审稿人和读者发现可能是幻觉的参考文献以及没有依据的归属。",
+        "en": "• Citation Checker: Audits scientific papers by verifying bibliography entries against authoritative databases and checking whether the cited work's text logically supports each in-text claim. It helps authors, reviewers, and readers catch potentially hallucinated references and ungrounded attributions."
+      },
+      {
+        "t": "p",
+        "zh": "为支持这两项以及其他基于文献的 Antigravity 工作流程，我们还在通过 Paper Finder 技能改进智能体能力，以便在开放仓储中检索开放获取的 PDF、XML、图表和补充材料。这一程序化检索级联能够持续、高效地检索科学家所需的上下文，同时遵守速率限制。",
+        "en": "To support both of these and other literature-based journeys on Antigravity, we are also improving agentic capabilities to retrieve open-access PDFs, XMLs, figures, and supplements across open repositories with the Paper Finder skill. This programmatic retrieval cascade consistently and efficiently retrieves the context scientists need, while respecting rate limits."
+      },
+      {
+        "t": "h",
+        "zh": "Dataset Curator：把非结构化论文变成可核验的数据集",
+        "en": "Dataset Curator: Turning unstructured papers into verifiable datasets"
+      },
+      {
+        "t": "h",
+        "zh": "有价值的数据被困在文本、图表和补充材料中",
+        "en": "Valuable data is trapped across text, figures, and supplements"
+      },
+      {
+        "t": "p",
+        "zh": "训练和评估机器学习模型、开展荟萃分析以及更新生物数据库，都需要来自数百项研究的结构化数据。然而，从病毒中和滴度到作物营养概况等关键测量数据，分散在文本、图表、PDF 表格和多工作表 Excel 补充材料中，而且常常使用不一致的单位和术语。人工整理需要数百个专家小时，而开箱即用的大语言模型和临时脚本会在开放式提示上做出未加说明的模式假设，只读完摘要就停止，未能获取补充文件（例如.xlsx 或.cif 归档）或次要工作表，并且在 PDF 表格跨页时丢失行。",
+        "en": "Training and evaluating ML models, conducting meta-analyses, and updating biological databases all require structured data from hundreds of studies. Yet key measurements, from viral neutralization titers to crop nutrient profiles, are scattered across text, figures, PDF tables, and multi-tab Excel supplements, often using inconsistent units and terminology. Manual curation takes hundreds of expert hours, while out-of-the-box LLMs and ad-hoc scripts make silent schema assumptions on open-ended prompts, stop after reading only an abstract, fail to reach for supplementary files (such as.xlsx or.cif archives) or secondary workbook tabs, and drop rows when PDF tables span page breaks."
+      },
+      {
+        "t": "p",
+        "zh": "借助 Antigravity 中的最新模型和定制功能，用 Gemini 进行数据集整理比以往任何时候都更准确、更可扩展、更值得信赖。",
+        "en": "With the latest models and customizations in Antigravity, dataset curation with Gemini is more accurate, scalable and trustworthy than ever before."
+      },
+      {
+        "t": "h",
+        "zh": "工作流程：带有来源核验的并行提取",
+        "en": "The workflow: Parallel extraction with provenance verification"
+      },
+      {
+        "t": "p",
+        "zh": "为说明这在实践中如何运作，请设想研究人员利用已发表的田间研究，分析森林种植园的碳固存模式。",
+        "en": "To illustrate how this works in practice, imagine researchers analyzing carbon sequestration patterns across forest plantations using published field studies."
+      },
+      {
+        "t": "h",
+        "zh": "在 Curated Dataset Viewer 中自动核验",
+        "en": "Automatic verification in the Curated Dataset Viewer"
+      },
+      {
+        "t": "p",
+        "zh": "Curated Dataset Viewer 把这种协作集中到一个交互式工作区：科学家可以在行流入时检查整理后的数据集，跟踪整理的实时阶段，并查看所用论文的更多细节——然后通过聊天加以完善，或导出为 CSV 或 Excel（.xlsx）。在验证提取数据质量时，来源核验是智能体与科学家协作的核心。内置核验会确定性地检查每一项整理结果是否与其指定的来源文本或图表相符。查看器帮助用户通过点击任意单元格，直接跳转到源论文中高亮的边界框，从而精确确认并理解数据周围的上下文。",
+        "en": "The Curated Dataset Viewer brings this collaboration into one interactive workspace: scientists can inspect the curated dataset as rows stream in, track the live stage of curation, and review further details about the papers used-before refining via chat or exporting to CSV or Excel (.xlsx). Provenance verification is central to agent-scientist collaboration when validating the quality of extracted data. Built-in verification deterministically checks that every curated item matches its assigned source text or figure. The viewer helps users validate the quality of extracted data by clicking any cell to jump straight to its highlighted bounding box in the source paper, allowing for precise confirmation and understanding of the context surrounding the data."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/804bf80aa24952afda7ed221b26ce40f3cd3e680.jpg",
+        "origin_url": "https://lh3.googleusercontent.com/wYzM5bncpu889G1LPuXv9syJWst6EgUUVzRzBnsn0KZh-nc6xY4o3MvOsAC9xacoVWpjHLCxyORCElVXjbDVbVi0uq8uZmdgM9PuWUydxCspphvSsA=w1440",
+        "caption_zh": "在 Curated Dataset Viewer 中点击任一提取的单元格，会打开源论文中用边界框框住该数据的准确页面。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 447
+      },
+      {
+        "t": "h",
+        "zh": "性能指标",
+        "en": "Performance metrics"
+      },
+      {
+        "t": "p",
+        "zh": "为在不使用大语言模型自动评分器的情况下，严格评估智能体系统复现专家整理数据集的能力，我们在自然科学、物理科学和社会科学的 12 个人工整理基准（1,036 篇论文）上对模型和智能体工具框架进行了基准测试。每个基准都以程序化方式，对定量和分类的真实字段——例如酶动力学常数、晶体尺寸、系外行星质量和经济弹性——评分精确率、召回率和 F1。",
+        "en": "To rigorously evaluate agentic systems in reproducing expert-curated datasets without LLM auto-raters, we benchmarked models and agent harnesses across 12 manually curated benchmarks (1,036 papers) from the natural, physical, and social sciences. Each benchmark programmatically scores precision, recall, and F1 on quantitative and categorical ground-truth fieldsâsuch as enzyme kinetic constants, crystal dimensions, exoplanet masses, and economic elasticities."
+      },
+      {
+        "t": "p",
+        "zh": "我们看到，在使用最新的 Gemini 4 模型后，多论文整理的准确性大幅提高。Carbon 将准确性最大化（0.65 F1，每篇约 1.05 美元），而 Neon 提供出色且经济的性能（0.63 F1，每篇约 0.38 美元）。这两个模型都能更彻底地解析全文和补充材料，同时过滤非目标记录，并解决早期模型经常遗漏.cif 或.xlsx 文件的问题。",
+        "en": "We saw that multi-paper curation accuracy has improved massively with the most recent Gemini 4 models. Carbon maximizes accuracy (0.65 F1, ~$1.05 per paper) while Neon provides excellent and economical performance (0.63 F1, ~$0.38 per paper). Both models more thoroughly parse full texts and supplements, while filtering non-target records and addressing earlier models' frequent omissions of.cif or.xlsx files."
+      },
+      {
+        "t": "p",
+        "zh": "在定性方面，我们也在真实世界的科学工作流中看到了很好的结果。",
+        "en": "Qualitatively, we have also seen strong results in real-world scientific workflows."
+      },
+      {
+        "t": "p",
+        "zh": "可在我们的白皮书中阅读全面的方法、基准套件和比较基因组学案例研究。",
+        "en": "Read about our comprehensive methodology, benchmark suite, and comparative genomics case study in our whitepaper."
+      },
+      {
+        "t": "h",
+        "zh": "Citation Checker：自动化参考文献与主张核验",
+        "en": "Citation Checker: Automated bibliography and claim verification"
+      },
+      {
+        "t": "h",
+        "zh": "发现引文错误和没有依据的主张",
+        "en": "Catching citation errors and ungrounded claims"
+      },
+      {
+        "t": "p",
+        "zh": "科学可信度依赖于准确的引文。然而，随着发表量增长以及生成式人工智能进入写作流程，作者、同行审稿人和读者面临两项日益增加的风险：参考文献幻觉（不存在或不匹配的参考文献），以及没有依据的主张归属（引用一篇并不能在逻辑上支持所述主张的真实论文）。人工交叉核对数十条参考文献，并在被引 PDF 中寻找支持段落，可能需要许多小时。",
+        "en": "Scientific credibility relies on accurate citations. Yet as publication volume grows and generative AI enters writing workflows, authors, peer reviewers, and readers face two increasing risks: bibliographic hallucinations (non-existent or mismatched references) and ungrounded claim attributions (citing a real paper that does not logically support the stated claim). Manually cross-checking dozens of references and hunting for supporting passages across cited PDFs can take many hours."
+      },
+      {
+        "t": "p",
+        "zh": "借助 Antigravity 中的 Citation Checker 技能，我们可以可靠地把这些数小时的审阅压缩到数分钟。",
+        "en": "We can reliably condense these hours of review into minutes with our Citation Checker skill in Antigravity."
+      },
+      {
+        "t": "h",
+        "zh": "工作流程：针对存在性和蕴含关系的两层审计",
+        "en": "The workflow: Two-tier auditing for existence and entailment"
+      },
+      {
+        "t": "p",
+        "zh": "假设作者或审稿人想在投稿或发表阶段，审计一份包含 60 条参考文献和超过 100 项文内主张的论文手稿。",
+        "en": "Suppose an author or reviewer wants to audit a paper manuscript containing 60 references and over 100 in-text claims during the submission or publication stages."
+      },
+      {
+        "t": "p",
+        "zh": "智能体使用底层的 Citation Checker 技能提取每一条参考文献条目和文内主张，并运行两层审计：",
+        "en": "The agent uses the underlying Citation Checker skill to extract every bibliography entry and in-text claim, and run a two-tier audit:"
+      },
+      {
+        "t": "p",
+        "zh": "• Reference Existence Check（参考文献存在性检查）：将每条参考文献与 CrossRef、OpenAlex 和标准网络搜索中最接近的匹配结果进行比较，以标记可能需要修正的潜在不一致。",
+        "en": "• Reference Existence Check: Compares each bibliographical reference against the closest matching results in CrossRef, OpenAlex, and standard Web Search to flag potential inconsistencies which may need to be fixed."
+      },
+      {
+        "t": "p",
+        "zh": "• Claim Entailment Check（主张蕴含检查）：获取匹配参考文献的可用开放获取全文，并测试被引论文是否支持归属于它的主张。",
+        "en": "• Claim Entailment Check: Fetches available open-access full texts for matched references and tests whether the cited paper supports the claims that are attributed to it."
+      },
+      {
+        "t": "h",
+        "zh": "在 Citation Check Viewer 中进行交互式审计",
+        "en": "Interactive auditing in the Citation Check Viewer"
+      },
+      {
+        "t": "p",
+        "zh": "Citation Check Viewer 允许用户在交互式查看器中可视化 Reference Existence 和 Claim Attribution 两项检查的结果，并建立在其原始 PDF 的上下文之上。",
+        "en": "The Citation Check Viewer allows users to visualize the results of both the Reference Existence and Claim Attribution checks in an interactive viewer, building on top of the context of their original PDF."
+      },
+      {
+        "t": "p",
+        "zh": "Reference Existence：该检查的目标是提醒用户注意有问题的参考文献（Major inconsistency，重大不一致），或在期刊、版本等属性上存在细微差异的参考文献（Minor inconsistency，轻微不一致）。用户可以按各类别筛选参考文献，并调查发现的任何不一致。如果用户在原始论文中观察到真正的差异，他们可以直接使用格式正确的参考文献。",
+        "en": "Reference Existence: The goal of the check is to alert users to problematic references (Major inconsistency) or those with minor discrepancies in attributes such as journal, version, etc. (Minor inconsistency). Users may filter references in each category and investigate any inconsistencies found. If users observe a true discrepancy in their original paper, they can use the correctly formatted reference directly."
+      },
+      {
+        "t": "p",
+        "zh": "Claim Entailment：Citation Check Viewer 显示与其参考文献相关联的主张，以及被引参考文献全文中支持该主张的上下文。系统邀请用户进一步审阅智能体未能找到决定性支持证据的“Inconclusive”（不确定）主张。如果参考文献全文可作为开放获取在线获取，或由用户直接上传，就可以检索到。",
+        "en": "Claim Entailment: The Citation Check Viewer shows claims associated with their references, alongside the context supporting the claim in the cited reference full text. The system invites users to further review âInconclusiveâ claims where no conclusive supporting evidence could be found by the agent. Reference full texts can be retrieved if available as open-access online or uploaded directly by the user."
+      },
+      {
+        "t": "p",
+        "zh": "人与智能体的协作是有效使用这项审计的关键。核验一项细微主张是否真正得到被引文献支持，往往是一项模糊的任务，需要领域判断。同一发表作品常常有许多不同版本，每个版本都有细微差别。我们的目标不是取代人类判断，而是帮助研究人员与智能体一起亲自完成这些检查。",
+        "en": "Human-agent collaboration is key to effective use of the audit. Verifying whether a nuanced claim is genuinely supported by a cited reference is often a fuzzy task that requires domain judgment. There are often many different versions of a published work with slight variations in each one. Rather than replacing human judgment, our goal is to help researchers work alongside the agent to make these checks for themselves."
+      },
+      {
+        "t": "h",
+        "zh": "性能指标",
+        "en": "Performance metrics"
+      },
+      {
+        "t": "p",
+        "zh": "为评估参考文献存在性检查，我们抽样了 17 篇论文（其中 8 篇由 GPTZero 标记为有问题，9 篇为已发表的 ICLR 2026 对照），共包含 969 条参考文献（74 条有问题 + 895 条有效）。使用 Gemini 4 Argon，我们的 Citation Checker 达到 90.2%（± 0.7%）的精确率和 70.1%（± 1.8%）的召回率。",
+        "en": "To evaluate reference existence checks, we sampled 17 papers (8 problematic flagged by GPTZero and 9 published ICLR 2026 controls) containing 969 total references (74 problematic + 895 valid). Using Gemini 4 Argon, our Citation Checker achieves 90.2% (Â± 0.7%) precision and 70.1% (Â± 1.8%) recall."
+      },
+      {
+        "t": "p",
+        "zh": "主张蕴含检查被分解为两个基本操作：",
+        "en": "The claim entailment check is broken into two primitives:"
+      },
+      {
+        "t": "p",
+        "zh": "• Attributed Claim Identification（归属主张识别）：把逐字主张提炼为带有上下文的、可核验的归属主张。Gemini 4 Carbon 在这项任务上的表现为 74.1% 精确率和 90.8% 召回率，以及在施引论文中 89.1% 的依据性（groundedness）。",
+        "en": "• Attributed Claim Identification: Distilling the verbatim claims into verifiable attributed claims with context. Gemini 4 Carbon performance on this task was 74.1% precision and 90.8% recall, and 89.1% groundedness in the citing paper."
+      },
+      {
+        "t": "p",
+        "zh": "• Attributed Claim Verification（归属主张核验）：判定每一项所述归属主张是否与匹配的来源材料相关，或在逻辑上得到其支持。Gemini 4 Carbon 在这项任务上的表现为 95.1% 精确率和 76.2% 召回率，准确率为 86.0%，就评分者间一致性而言已达到饱和。",
+        "en": "• Attributed Claim Verification: Determining whether each stated attributed claim is relevant or logically supported by the matched source material. Gemini 4 Carbon performance on this task was 95.1% precision and 76.2% recall, with 86.0% accuracy, reaching saturation with respect to inter-rater agreement."
+      },
+      {
+        "t": "p",
+        "zh": "我们已经看到研究人员在我们的 Citation Checker 技能中发现了价值。",
+        "en": "We have already seen researchers find value in our Citation Checker skill."
+      },
+      {
+        "t": "p",
+        "zh": "各组成部分的更多细节和评估见我们随附的白皮书。",
+        "en": "Further details and evaluations of individual components are described in our accompanying whitepaper."
+      },
+      {
+        "t": "h",
+        "zh": "高效、负责任的文献检索",
+        "en": "Efficient, responsible literature retrieval"
+      },
+      {
+        "t": "p",
+        "zh": "通过各种标识符（DOI、PMID、PMCID、arXiv ID、标题）检索开放获取全文、图表和补充材料，需要负责任的速率限制，以尊重网络基础设施，并防止无引导的人工智能浏览浪费 token。",
+        "en": "Retrieving open-access full texts, figures, and supplements across varied identifiers (DOIs, PMIDs, PMCIDs, arXiv IDs, titles) requires responsible rate limiting to respect web infrastructure and prevent token waste from unguided AI browsing."
+      },
+      {
+        "t": "p",
+        "zh": "新的 Paper Finder 技能采用基于脚本的管道，仅在必要时调用智能体，以尽量减少 token 使用。在初始设置时，Paper Finder 会配置可选的礼貌池凭证（例如 OpenAlex API 密钥或 Unpaywall/NCBI 电子邮件），以管理速率限制和身份识别。如果请求的出版物仅存在于付费墙或登录界面之后，智能体被指示通知用户，并且不要试图访问该内容。它可供 Antigravity 中的一般智能体使用，也集成到数据集整理和引文检查工作流中。",
+        "en": "The new Paper Finder skill employs a script-based pipeline that calls agents only when necessary, minimizing token usage. On initial setup, Paper Finder configures optional polite-pool credentials (e.g., OpenAlex API keys or Unpaywall/NCBI emails) to manage rate limits and identification. If a requested publication only exists behind a paywall or login screen, the agent is instructed to notify the user and not attempt to access this content. Available for general agent use in Antigravity, it also integrates into dataset curation and citation checking workflows."
+      },
+      {
+        "t": "h",
+        "zh": "推进可信、以文献为依据的科学",
+        "en": "Advancing trustworthy, literature-grounded science"
+      },
+      {
+        "t": "p",
+        "zh": "Dataset Curator 和 Citation Checker 把严谨的文献工作流带到 Google Antigravity——将自动化提取、审计和检索，与让科学家始终连结一手证据的交互式查看器配对。",
+        "en": "Dataset Curator and Citation Checker bring rigorous literature workflows to Google Antigravity â pairing automated extraction, auditing, and retrieval with interactive viewers that keep scientists connected to primary evidence."
+      },
+      {
+        "t": "p",
+        "zh": "这次发布只是开始：我们将继续致力于扩展基于文献的工作流，扩大对开放科学语料库的负责任访问，并深化科学家与智能体之间的交互式协作。",
+        "en": "This release is just the beginning: we are continuing to work on scaling literature-based workflows, expanding responsible access to open scientific corpora, and deepening interactive collaboration between scientists and agents."
+      },
+      {
+        "t": "p",
+        "zh": "Dataset Curator、Citation Checker 和 Paper Finder 技能今天已可在 Google Antigravity 上使用。下载 Antigravity App，并从 Customizations Marketplace 的 Science Shelf 安装 Scientific Literature Plugin，即可开始使用这些技能。",
+        "en": "The Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity today. Download the Antigravity App and install the Scientific Literature Plugin from the Science Shelf in the Customizations Marketplace to start using these skills."
+      },
+      {
+        "t": "p",
+        "zh": "你也可以作为 Antigravity 的企业用户开始使用 Dataset Curator 和 Citation Checker，方法是选择“Use Business Account”，并用你的 Google Cloud 凭证登录该应用。",
+        "en": "You can also get started with Dataset Curator and Citation Checker as an Enterprise user on Antigravity, by choosing âUse Business Accountâ and logging into the app with your Google Cloud credentials."
+      },
+      {
+        "t": "p",
+        "zh": "如果你想在 Antigravity 中探索其他与文献相关的工作流，请查看 Teamwork 中的 Document Review，该功能最初在 Teamwork: When AI Becomes a Research Partner 中宣布。Document Review 建立在 Antigravity 的多智能体编排框架上，把上传的 PDF 或 LaTeX 手稿拆成逻辑章节，派出并行智能体从多个角度评判每一章，并在合成一份按优先级排列的审阅报告之前，直接对照源页面抽查所报告的问题。Document Review 是 Google Deep Review 在 Antigravity 上的实现，Google Deep Review 是 Google 更广泛的技术文档核验智能体人工智能系统，已为旗舰计算机科学和机器学习会议中的 16,000 多篇手稿提供了反馈。",
+        "en": "If youâd like to explore other literature-related workflows in Antigravity, check out Document Review in Teamwork, first announced in Teamwork: When AI Becomes a Research Partner. Built on Antigravityâs multi-agent orchestration framework, Document Review breaks uploaded PDF or LaTeX manuscripts into logical sections, dispatches parallel agents to critique each section from multiple angles, and spot-checks reported issues directly against the source pages before synthesizing a prioritized review report. Document Review is an Antigravity implementation of Google Deep Review, Googleâs broader agentic AI system for technical document verification that has delivered feedback on more than 16,000 manuscripts across flagship computer science and machine learning conferences."
+      },
+      {
+        "t": "h",
+        "zh": "致谢",
+        "en": "Acknowledgments"
+      },
+      {
+        "t": "p",
+        "zh": "我们感谢 Dataset Curator、Citation Checker、Impact Accelerator 和 Google Antigravity for Science 的团队成员与贡献者：Kathryn Tunyasuvunakool、Karl Kremling、Silu Tang、Elias Hariz、Elisa Wong、Mouad Naciri、Ashley Mosuro、Victoria Johnston、Becky Evangelakos、Nigel Leung、Abi Ramanan、Sailesh Pati、Charlie Taylor、Taylor Applebaum、Josh Abramson、Doug Fritz、Filip Radlinski、Sam Blackwell、James King、Jack Mason、Agata Laydon、Roz Onions、Anna Trostanetski、Richard Green、Artem Sobolev、Ottavia Bertolli、Joshua Pan、Massimiliano Ciaramita、Zoi Tsangalidou、Sukhdeep Singh、Ngân Vũ、Uchechi Okereke、Rebecca Bland、Alex Wilkins、Chris Kwaku-Abdullahi、Rajesh Jayaram、Santiago Balseiro、Vincent Cohen-Addad、Drew Tyler、Yunhan Xu、Sebastian Nowozin 和 Pushmeet Kohli，以及我们在 Pandemic Sciences Institute、The Sainsbury Laboratory、Crops For the Future（以及诺丁汉大学的 Sean Mayes）和 Duke University 的研究合作者。",
+        "en": "We thank the team members and contributors across Dataset Curator, Citation Checker, Impact Accelerator, and Google Antigravity for Science: Kathryn Tunyasuvunakool, Karl Kremling, Silu Tang, Elias Hariz, Elisa Wong, Mouad Naciri, Ashley Mosuro, Victoria Johnston, Becky Evangelakos, Nigel Leung, Abi Ramanan, Sailesh Pati, Charlie Taylor, Taylor Applebaum, Josh Abramson, Doug Fritz, Filip Radlinski, Sam Blackwell, James King, Jack Mason, Agata Laydon, Roz Onions, Anna Trostanetski, Richard Green, Artem Sobolev, Ottavia Bertolli, Joshua Pan, Massimiliano Ciaramita, Zoi Tsangalidou, Sukhdeep Singh, NgÃ¢n VÅ©, Uchechi Okereke, Rebecca Bland, Alex Wilkins, Chris Kwaku-Abdullahi, Rajesh Jayaram, Santiago Balseiro, Vincent Cohen-Addad, Drew Tyler, Yunhan Xu, Sebastian Nowozin, and Pushmeet Kohli, as well as our research collaborators at the Pandemic Sciences Institute, The Sainsbury Laboratory, Crops For the Future (and Sean Mayes at University of Nottingham), and Duke University."
+      },
+      {
+        "t": "h",
+        "zh": "参考文献",
+        "en": "Bibliography"
+      }
+    ]
+  }
+}
