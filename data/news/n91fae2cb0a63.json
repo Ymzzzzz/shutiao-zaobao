@@ -1,0 +1,220 @@
+{
+  "id": "n91fae2cb0a63",
+  "category": "芯片与算力",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达发布开源机器人模型与安全认证芯片",
+  "original_title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+  "summary": "英伟达物理AI仿真副总裁Rev Lebaredian在华盛顿GTC宣布开源人形模型GR00T 2、导航模型Alpamayo 2 Edge，以及通过TÜV Rheinland安全认证的IGX Thor机器人芯片，并称美国超级智能基建投资已超6000亿美元。",
+  "facts": [
+    {
+      "text": "Rev Lebaredian在华盛顿GTC宣布新的开源人形机器人与导航模型、一款通过安全认证的机器人芯片，以及与Agile Robots合作的研究型人形机器人。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    },
+    {
+      "text": "GR00T 2在五项示范后任务成功率达95%；IGX Thor已获TÜV Rheinland安全认证；与Agile Robots合作的Agile ONE SN研究型人形机器人计划于2027年初推出。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Lebaredian称，过去一年美国超级智能基础设施投资超过6000亿美元，占2025年美国GDP增长的25%，并支撑550万个新就业岗位。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "is_primary": true,
+      "published_at": "2026-12-02T09:19:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T09:19:00+08:00",
+  "updated_at": "2026-12-02T09:19:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达发布开源机器人模型与安全认证芯片",
+  "lead_zh": "英伟达在华盛顿GTC宣布开源人形与导航模型及获安全认证的机器人芯片，并称美国相关基建投资已超6000亿美元。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达物理AI仿真副总裁Rev Lebaredian周二在华盛顿举办的GTC上发表演讲，并宣布新的开源人形机器人与导航模型、一款通过安全认证的机器人芯片，以及与Agile Robots合作的研究型人形机器人。",
+        "他介绍，开源模型GR00T 2在**5**次示范后任务成功率达**95%**，Alpamayo 2 Edge则面向机器人和车辆导航。机器人芯片NVIDIA IGX Thor已通过TÜV Rheinland安全认证；与Agile Robots合作的Agile ONE SN研究型人形机器人计划于**2027年**初推出。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Lebaredian称，过去几年的技术浪潮是数字的，下一波将是物理的，超级智能需要大规模能源与基础设施。他表示，过去一年美国超级智能基础设施投资超过**6000亿美元**，占**2025年**美国GDP增长的**25%**，并支撑**550万**个新就业岗位；工厂建设还在创造**30万**个制造业岗位。",
+        "据他称，机器人有望把计算带来的效率增益带入规模约**100万亿美元**的实体产业，以应对约**380万**个制造业空缺和**30万**个建筑业空缺。他还提到，英伟达部分最先进芯片已在亚利桑那州生产。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/0e71b4a04fe8b80b3448106fa12514697a38f6b4.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "NVIDIA Writers",
+    "author_title_zh": "",
+    "published_at": "2026-12-02",
+    "title_en": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "title_zh": "英伟达 Rev Lebaredian：美国工厂回归将人与机器配对",
+    "dek_en": "A new industrial revolution is afoot, said Rev Lebaredian, vice president of physical AI simulation at NVIDIA, on Tuesday at GTC Washington, D.C.",
+    "dek_zh": "英伟达物理人工智能仿真副总裁 Rev Lebaredian 周二在华盛顿特区举办的 GTC 上表示，一场新的产业革命正在到来。",
+    "word_count_zh": 1174,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "英伟达物理人工智能仿真副总裁 Rev Lebaredian 周二在华盛顿特区举办的 GTC 上表示，过去几波技术浪潮是数字的，下一波则是物理的。他在会上宣布了面向人形机器人和导航的新开源模型、一款通过安全认证的机器人芯片，以及与 Agile Robots 合作打造的研究用人形机器人。",
+        "en": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots."
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 说：“我们实际上必须在物理世界中建造物理的东西来为其提供动力。”",
+        "en": "“We have to actually build physical things inside the physical world to power it,” Lebaredian said."
+      },
+      {
+        "t": "p",
+        "zh": "他解释说，超级智能（SI）依靠能源运行，要大规模生产超级智能，就需要大规模建设基础设施，而这会创造就业并在各行业打开增长空间。",
+        "en": "Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout, one that creates jobs and opens up growth across industries, he explained."
+      },
+      {
+        "t": "p",
+        "zh": "过去一年，已有超过 600 billion 美元（6000 亿美元）投入美国超级智能基础设施，占 2025 年美国 GDP 增长的 25%，这项建设支撑着 5.5 million（550 万）个新的美国就业岗位。",
+        "en": "More than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs."
+      },
+      {
+        "t": "p",
+        "zh": "他说，这也会扩大可以建造的范围，因为超级智能正从知识工作走向工厂车间，并帮助重新构想各个产业。",
+        "en": "This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries."
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 说：“这可能是有史以来引入人类的最深刻的技术，而我们才刚刚开始理解它的全部新能力，以及我们可以使用它的全部新方式。”",
+        "en": "“This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/e740e5169787cbe66e67da7863819b6c4d34e380.jpg",
+        "origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-4-960x540.jpg",
+        "caption_zh": "",
+        "source": "NVIDIA Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "美国制造业的新浪潮",
+        "en": "A New Wave of US Manufacturing"
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 表示，三类工厂协同建设运行超级智能的基础设施，而且这三类工厂都在美国建造。",
+        "en": "Lebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S."
+      },
+      {
+        "t": "p",
+        "zh": "第一类是半导体制造厂。芯片生产很大程度上一直在国外，但英伟达的一些最先进芯片现在已在亚利桑那州生产。第二类工厂制造元器件，并将它们与芯片一起组装成驱动基础设施的系统。第三类则是帮助设计和运营前两类工厂的工厂——并在其中运行自动化设备和机器人。",
+        "en": "The first is the semiconductor fab. Chip production has largely been abroad, but some of NVIDIA’s most advanced chips are now made in Arizona. The second makes components and assembles them, along with the chips, into systems that power the infrastructure. The third is the factories that help design and operate the other two — and run the automation and robots inside them."
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 表示，这些工厂的建设正在创造 300,000 个制造业岗位。他解释说：“这正在创造就业和繁荣，而且这是一个将创造越来越多就业和繁荣的飞轮。”",
+        "en": "Lebaredian said the buildout of these factories is creating 300,000 manufacturing jobs. “This is creating jobs and prosperity, and it’s a flywheel that’s going to create more and more,” he explained."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/429a5bd32d5fff19dd64deff1f744cd29fbac64c.jpg",
+        "origin_url": "https://www.youtube.com/watch?v=_TBXorfSSbc",
+        "caption_zh": "英伟达与合作伙伴让美国重新投入建设 | NVIDIA GTC 华盛顿特区 2026",
+        "source": "NVIDIA Blog",
+        "w": 480,
+        "h": 360
+      },
+      {
+        "t": "h",
+        "zh": "把计算的增益带到工厂车间",
+        "en": "Bringing Computing’s Gains to the Factory Floor"
+      },
+      {
+        "t": "p",
+        "zh": "但这些工厂不能再用老办法来建，Lebaredian 说。他说：“未来的关键在于，以最高效的方式使用我们拥有的人，以及机器。”",
+        "en": "But these factories can’t be built the old way, Lebaredian said. “The future is all about using the humans that we have, along with machines, in the most efficient manner,” he said."
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 表示，到目前为止，计算带来的生产率提升主要惠及了知识工作者。机器人可以把这些增益带到价值约 100 万亿美元的实体产业。",
+        "en": "Until now, computing’s productivity gains have gone mostly to knowledge workers, Lebaredian said. Robots could carry those gains into physical industries worth about $100 trillion."
+      },
+      {
+        "t": "p",
+        "zh": "他说，将人与机器配对也有助于应对眼下紧迫的劳动力短缺：3.8 million（380 万）个未填补的制造业岗位，以及 300,000 个空缺的建筑岗位。机器人已经在仓库中搬运集装箱，在美国工厂帮助制造汽车并搬运电器。智能体助手则在指导重型设备操作员。",
+        "en": "Pairing humans and machines also helps address a pressing shortage, he said: 3.8 million unfilled manufacturing jobs and 300,000 open construction jobs. Robots are already moving containers in warehouses, helping build cars and handling appliances in U.S. factories. And agentic assistants are guiding operators of heavy equipment."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/d3501bfe6dc33f75fea99d678253259449acd4c2.jpg",
+        "origin_url": "https://www.youtube.com/watch?v=ak_lEjCEfPs",
+        "caption_zh": "机器人——美国经济增长与生产率的下一个前沿 | NVIDIA GTC 华盛顿特区 2026",
+        "source": "NVIDIA Blog",
+        "w": 480,
+        "h": 360
+      },
+      {
+        "t": "h",
+        "zh": "使之成为可能的英伟达技术",
+        "en": "The NVIDIA Technologies Making It Possible"
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 表示，英伟达花了 20 多年打造物理人工智能技术栈：包括 NVIDIA CUDA-X、Omniverse 和 Isaac 在内的开源库，包括 Nemotron、Cosmos 和 GR00T 在内的开源模型，以及开放数据。该技术栈还包括基于同一架构打造的三类计算机：一类用于训练机器人的智能，一类用于在部署前仿真测试它的虚拟世界，一类安装在机器人内部来运行它。",
+        "en": "NVIDIA has spent more than 20 years building the stack for physical AI, Lebaredian said: open libraries including NVIDIA CUDA-X, Omniverse and Isaac, open models including Nemotron, Cosmos and GR00T, and open data. The stack also includes three kinds of computers built on one architecture: one to train a robot’s intelligence, one to simulate virtual worlds that test it before deployment and one inside the robot to run it."
+      },
+      {
+        "t": "p",
+        "zh": "与此配套，NVIDIA GR00T 2 是一个开源模型，在五次演示后即可在一项任务上达到 95% 的成功率，Alpamayo 2 Edge 模型则是面向机器人和车辆的导航模型。NVIDIA IGX Thor 机器人芯片现已通过 TÜV Rheinland 的安全认证，与 Agile Robots 合作打造的 Agile ONE SN 研究用人形机器人将于 2027 年初交付。",
+        "en": "Supporting this, NVIDIA GR00T 2 is an open model that reaches a 95% success rate on a task after five demonstrations, and Alpamayo 2 Edge model is a navigation model for robots and vehicles. The NVIDIA IGX Thor robot chip is now safety certified by TÜV Rheinland, and the Agile ONE SN research humanoid, built with Agile Robots, will arrive in early 2027."
+      },
+      {
+        "t": "p",
+        "zh": "Lebaredian 说：“我们正在开创如何建设这类基础设施。我们在这方面领先于世界其他地方，而且我们将继续保持下去。”",
+        "en": "“We are pioneering how to build this kind of infrastructure. We’re ahead of the rest of the world on this, and we’re going to keep that going,” Lebaredian said."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/21e2a0df19b7805fa5d24b3ee9801f68c3455c50.jpg",
+        "origin_url": "https://www.youtube.com/watch?v=M-crHeO29KM",
+        "caption_zh": "打造全球唯一的机器人全栈安全系统 | NVIDIA GTC 华盛顿特区 2026",
+        "source": "NVIDIA Blog",
+        "w": 480,
+        "h": 360
+      },
+      {
+        "t": "p",
+        "zh": "观看英伟达领导人在 NVIDIA GTC 华盛顿特区的直播焦点演讲，并探索相关场次。",
+        "en": "Watch the livestreamed NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "n046a8de9f559",
+  "category": "AI公司与融资",
+  "importance": 1,
+  "verified": false,
+  "title": "Sonar首席执行官称AI软件工厂仍离不开人",
+  "original_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+  "summary": "在纽约举行的AI Dev大会上，Sonar首席执行官、前谷歌云总裁塔里克·肖卡特表示，人工智能让写代码更容易，但要判断代码是否可靠、能否融入庞大代码库，仍高度依赖人来提供正确信息和上下文。",
+  "facts": [
+    {
+      "text": "在吴恩达旗下DeepLearning.ai于纽约主办的AI Dev大会上，Sonar首席执行官、前谷歌云总裁塔里克·肖卡特在开场演讲中强调，人工智能驱动开发中一个日益突出的问题是对所生成代码的信心。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据肖卡特称，至少在可预见的未来，人类在确保编程智能体获得正确信息和正确上下文方面仍有巨大作用；不能指望多加几个智能体就得到更好结果，那只会让成本高很多。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "is_primary": false,
+      "published_at": "2026-12-03T01:02:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T01:02:00+08:00",
+  "updated_at": "2026-12-03T01:02:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Sonar首席执行官称AI软件工厂仍离不开人",
+  "lead_zh": "Sonar首席执行官塔里克·肖卡特在纽约开发者大会上表示，人工智能让代码变得充裕，但对代码的信心更加稀缺，软件工厂仍需要人来提供正确上下文。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "本周在纽约举行的AI Dev大会由吴恩达旗下DeepLearning.ai主办，人工智能驱动软件开发中的实际问题成为反复出现的主题。TechCrunch报道，软件工厂模式在关注人工智能的开发者中仍然很受欢迎，但要让这些“工厂”有效运转，往往需要对核心模型和外围框架、上下文做大量细致调整。",
+        "会上较为鲜明的声音之一来自Sonar首席执行官塔里克·肖卡特，他曾任谷歌云总裁。他在开场演讲中强调，人工智能驱动开发里一个日益突出的问题，是对所生成代码的信心：写代码比以往更容易，但要判断这些代码是否足够好、能否融入庞大而复杂的代码库，却更加困难。TechCrunch在会议期间采访了他。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "他怎么说",
+      "paras": [
+        "据肖卡特称，至少在可预见的未来，人类在确保编程智能体获得正确信息和正确上下文方面仍有巨大作用。他谈到，许多展示都发生在非常干净的环境里，一旦进入更真实的代码库，问题就会出现。他还表示，不认为朝一个问题上堆更多智能体就会得到更好结果，“那会让你付出高得多的成本”。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/5779540e36a0e9b431017b89c2b66720ae387311.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

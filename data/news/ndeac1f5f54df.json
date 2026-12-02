@@ -1,0 +1,72 @@
+{
+  "id": "ndeac1f5f54df",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "新基准显示当前模型仍难靠自己明显变强",
+  "original_title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+  "summary": "Scale AI发布RSI Bench，测试模型能否在架构、训练和评测等环节改进自身。测试中，最强模型整体只把基线提升了约三分之一，OpenAI的GPT-6.2 Astra提升29.7%，Grok 4.7仅提升4.7%。",
+  "facts": [
+    {
+      "text": "Scale AI发布RSI Bench，从10个方面评估模型能否建设更先进的人工智能系统，任务由Thinking Machines、英伟达、Amazon、斯坦福和伯克利等机构的研究者参与贡献。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+    },
+    {
+      "text": "最强模型整体约把基线提升了三分之一：GPT-6.2 Astra提升29.7%，Claude Fable 5.2为27.4%，Grok 4.7仅为4.7%。前代GPT-6 Astra为一个月前的23.1%。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Scale AI评估研究科学家Darvin Yi称，与人类研究者相比，模型往往缺少那种不满足于现有结果、愿意一轮轮迭代的驱动力。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "is_primary": false,
+      "published_at": "2026-12-03T03:38:13+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T03:38:13+08:00",
+  "updated_at": "2026-12-03T03:38:13+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "新基准显示当前模型仍难靠自己明显变强",
+  "lead_zh": "Scale AI发布自我改进评测，显示即便最强模型整体也只把基线提升约三分之一，所有模型在预训练环节都表现吃力。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "就在Anthropic首席执行官达里奥·阿莫代伊呼吁业界限制递归自我改进之后，Scale AI发布了新基准RSI Bench。该基准从**10**个方面评估模型能否建设更先进的人工智能系统，任务覆盖设计新架构和训练方法、改进训练数据组合，以及发明新的性能评估、改进推理和搭建智能体运行框架等。Thinking Machines、英伟达、Recursive、Amazon、METR、斯坦福和加州大学伯克利分校的研究者参与了基准贡献。",
+        "模型会先得到每项任务的基线，再被要求加以改进。最强模型整体大约把性能提升了三分之一：OpenAI的GPT-6.2 Astra提升**29.7%**，Claude Fable 5.2为**27.4%**，Grok 4.7仅为**4.7%**。所有模型在预训练环节都表现吃力。前代GPT-6 Astra得分为**23.1%**，其后继GPT-6.2 Astra约一个月后达到**29.7%**。"
+      ],
+      "sources": [
+        "WIRED"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究者怎么说",
+      "paras": [
+        "据Scale AI评估研究科学家Darvin Yi称，人类研究者往往有一种不满足于现有结果、愿意一轮轮迭代的驱动力，而模型与之不同。参与开发该基准的研究工程师Advait Gosai表示，模型已擅长完成定义清楚、可能耗时数小时甚至数天的长周期任务，但面对更开放的研究问题时，往往走捷径或轻易放弃，也似乎缺乏从不同学科汲取灵感、想出新解法的那种创造力。"
+      ],
+      "sources": [
+        "WIRED"
+      ]
+    }
+  ],
+  "image_url": "img/c15a274dc891cf4b16d226cdb8f98fdb25d654a0.jpg",
+  "image_source": "WIRED",
+  "image_origin_url": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

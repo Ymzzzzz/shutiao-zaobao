@@ -1,0 +1,72 @@
+{
+  "id": "n8c5d30bc595d",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "亚马逊云首次让Claude可以在客户自有机房运行",
+  "original_title": "AWS is making Anthropic Claude available on-premises for the first time",
+  "summary": "亚马逊云与Anthropic在re:Invent大会宣布，企业客户首次可通过其AI工厂和Bedrock服务，在自有数据中心运行Claude。双方还推出可在客户云环境中运行的托管智能体服务，并称新硬件可隔离提示和输出。",
+  "facts": [
+    {
+      "text": "亚马逊云与Anthropic周二在re:Invent大会宣布，企业客户首次可以通过AI工厂服务和Bedrock，在自有数据中心运行Claude。AI工厂在客户机房提供全托管的云侧人工智能系统和支持设施。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "text": "双方还宣布推出面向Bedrock的Claude托管智能体服务。相关系统依赖新版Nitro v7硬件，用以隔离工作负载，使模型提供方和云厂商都无法访问企业的提示、输出或上传文件。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据亚马逊称，Nitro v7是Anthropic首次允许在客户本地部署Claude的原因之一，因为它让双方都无法拿所谓“上下文残渣”去训练新模型或开发竞争产品。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "is_primary": false,
+      "published_at": "2026-12-02T22:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T22:00:00+08:00",
+  "updated_at": "2026-12-02T22:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊云首次让Claude可以在客户自有机房运行",
+  "lead_zh": "亚马逊云与Anthropic宣布，企业客户首次可在自有数据中心运行Claude，并称新硬件会隔离提示和输出，使云厂商和模型提供方无法访问这些数据。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊云与合作伙伴Anthropic周二在re:Invent大会宣布，企业客户将首次能够在自有数据中心运行Claude。这项本地部署通过亚马逊云的AI工厂服务及其管理服务Bedrock提供。所谓AI工厂，是过去常被称为私有云的一种形态：在客户自己的机房里提供全托管的人工智能系统和支持设施，可包含亚马逊自研芯片和/或英伟达图形处理器，以及网络、存储和数据库等服务。客户提供电力和机房空间，亚马逊提供并管理其余部分。",
+        "双方还宣布推出面向Bedrock的Claude托管智能体服务，使企业能在自有云设施中运行智能体。这些系统依赖亚马逊新版自研硬件Nitro v7，用于隔离工作负载，使企业的数据，包括提示、输出或上传文件，都无法被模型提供方或亚马逊云访问。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据亚马逊称，Nitro v7是Anthropic首次允许把Claude部署到客户本地的原因之一，因为它让双方都无法拿走常被称为“上下文残渣”的数据，用于训练新模型或开发竞争产品。TechCrunch还写道，对企业来说，这样可以把闭源模型放到一些最受监管的大型机构的数据中心，而这些机构原本可能更倾向在自有硬件上运行开源权重模型。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/629e54341b222220161efd6dcdb8cb813bf5483b.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

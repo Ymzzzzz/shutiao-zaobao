@@ -1,0 +1,72 @@
+{
+  "id": "n8fddd1ad2515",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "亚马逊云与Anthropic推出托管智能体服务",
+  "original_title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+  "summary": "亚马逊云与Anthropic宣布在Bedrock上推出Claude托管智能体服务，可在用户的云环境中长期运行、规划任务并编写代码。该服务已在14个区域上线，本身不另收费，只需为实际使用的模型和云资源付费。",
+  "facts": [
+    {
+      "text": "亚马逊云宣布与Anthropic在Bedrock上推出Claude托管智能体全托管服务，可在用户信任的云环境中运行智能体，输入输出数据留在该环境中，权限沿用现有身份和权限体系。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/008.htm"
+    },
+    {
+      "text": "该服务目前已在覆盖北美、南美、欧洲和亚太的14个云区域提供。服务本身无需额外付费，用户只需为智能体实际使用的模型和云资源付费。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/008.htm"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据IT之家称，开发者可借此构建长期运行的自主智能体，让它们规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤工作，例如改造旧系统、管理安全事件、开展实验和收集审计证据。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/008.htm"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/036/008.htm",
+      "is_primary": false,
+      "published_at": "2026-12-02T22:24:45+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T22:24:45+08:00",
+  "updated_at": "2026-12-02T22:24:45+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊云与Anthropic推出托管智能体服务",
+  "lead_zh": "亚马逊云与Anthropic推出可在用户云环境中运行的托管智能体服务，已在14个区域上线，服务本身不另收费，按实际模型和资源用量计费。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家**12月2日**消息，亚马逊云当天宣布，已联合Anthropic在其Bedrock服务上推出Claude托管智能体全托管服务，用户可在自己信任的云环境中运行这些智能体。智能体的输入和输出数据均保留在该云环境中，访问权限则由用户现有的身份认证和权限管理体系控制。",
+        "该服务目前已在**14**个云区域提供，覆盖北美、南美、欧洲和亚太。托管智能体服务本身无需额外付费，用户只需为智能体实际使用的Claude模型和云资源付费。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "能做什么",
+      "paras": [
+        "据IT之家称，开发者可借助这项服务构建长期运行的自主智能体，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。企业可以自动化处理多种工作，例如改造旧有系统、管理安全事件、开展研究实验以及收集审计证据，同时继续沿用现有的安全控制机制。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

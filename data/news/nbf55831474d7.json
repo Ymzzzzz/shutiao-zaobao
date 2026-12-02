@@ -1,0 +1,153 @@
+{
+  "id": "nbf55831474d7",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": false,
+  "title": "OpenAI把智能体Dots开放给付费会员",
+  "original_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "summary": "OpenAI宣布于9月推出的Dots智能体向全球ChatGPT Plus用户开放，欧洲经济区、英国和瑞士亦可使用，并可调用超过1万个插件处理订餐、邮件等任务；公司同时更新了ChatGPT手机应用。",
+  "facts": [
+    {
+      "text": "OpenAI宣布ChatGPT Plus订阅用户可使用9月推出的Dots智能体，欧洲经济区、英国和瑞士用户也可使用，并正在更新带有Dots标签页的手机应用。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+      "text": "Dots拥有自己的虚拟计算机，可调用超过1万个插件，包括Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian和Instacart，并能监控页面或账号变动。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据OpenAI称，用户可通过新的活动视图监控并停止正在进行的任务；Dots经允许可调用1Password等密码管理器登录网站，美国Plus用户还可使用ChatGPT Wallet让其代为购物。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "is_primary": false,
+      "published_at": "2026-12-02T22:35:00+08:00"
+    },
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/036/035.htm",
+      "is_primary": false,
+      "published_at": "2026-12-02T22:59:52+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T22:35:00+08:00",
+  "updated_at": "2026-12-02T22:59:52+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI把智能体Dots开放给付费会员",
+  "lead_zh": "OpenAI宣布Dots智能体向全球ChatGPT Plus用户开放，欧洲经济区、英国和瑞士也可使用，同时更新了带有Dots标签页的手机应用。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI周三宣布，ChatGPT Plus订阅用户可使用其Dots智能体。该功能于9月推出，当时是为了回应Instinct、Meta的Muse以及Fo等助手。欧洲经济区、英国和瑞士用户也可使用Dots。OpenAI同时推出新的手机端体验，增加Dots标签页。",
+        "Dots拥有自己的虚拟计算机来获取和执行任务，并会利用用户以往与ChatGPT、Codex的对话来记住偏好。它可使用超过**1万**个插件，包括Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian和Instacart，例如代订餐位、代买食品或起草邮件，也可监控页面或账号以提醒日程变化、收集反馈或关注降价。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据OpenAI称，用户现在可通过新的活动视图监控正在进行的任务并随时停止；经用户允许，Dots可调用1Password等密码管理器登录网站，美国Plus用户还可使用ChatGPT的Wallet功能让Dots代为购物。公司还表示，Dots即将拥有自己的电子邮箱，以便管理日程、阅读用户转发的邮件，或加入会议并主动回答问题。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/acb8880d14c09c52d3e7e485f43eb9eb599b5d36.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/461e8733-2bde-43cf-ad87-356458596e28.png",
+  "fulltext_status": "ok",
+  "read_minutes": 2,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Ivan Mehta",
+    "author_title_zh": "",
+    "published_at": "2026-12-02",
+    "title_en": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "title_zh": "OpenAI 向 ChatGPT Plus 推出 Dots 智能体",
+    "dek_en": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+    "dek_zh": "OpenAI 也在更新 ChatGPT 移动应用的设计，新增一个面向 Dots 的标签页。",
+    "word_count_zh": 611,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "OpenAI 周三表示，ChatGPT Plus 订阅用户将可以使用其 Dots 智能体。该智能体最初于 9 月推出，以回应 Instinct、Meta 的 Muse 和 Fo 等其他热门人工智能助手。",
+        "en": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent, which first launched in September in response to other popular AI assistants such as Instinct, Meta’s Muse, and Fo."
+      },
+      {
+        "t": "p",
+        "zh": "该公司表示，欧洲经济区（EEA）、英国和瑞士的用户也将能够使用 Dots。",
+        "en": "Users in the European Economic Area (EEA), the U.K., and Switzerland will also be able to use Dots, the company said."
+      },
+      {
+        "t": "p",
+        "zh": "Dots 拥有自己的虚拟计算机，可以通过它获取并执行任务。该助手会利用你此前与 ChatGPT 和 Codex 的对话上下文来记住你的偏好。",
+        "en": "Dots has its own virtual computer through which it can fetch and execute tasks. The assistant uses context from your previous conversations with ChatGPT and Codex to remember your preferences."
+      },
+      {
+        "t": "p",
+        "zh": "该智能体可以使用超过 10,000 个插件，包括 Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian 和 Instacart，甚至可以使用这些服务中的数据。例如，Dots 可以帮你订位、订购食品杂货，或就特定主题代你起草电子邮件。它还可以监控页面或账户，以标记更新和日程变化、收集客户反馈，或关注降价。",
+        "en": "The agent can use more than 10,000 plug-ins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian, and Instacart, and can even use data from those services. For instance, Dots can book a table for you, order groceries, or draft an email on your behalf on a specific topic. It can also monitor pages or accounts to flag updates and changes in schedules, collect customer feedback, or watch for price drops."
+      },
+      {
+        "t": "p",
+        "zh": "OpenAI 表示，它也为 Dots 带来了新功能。首先，用户现在可以通过新的活动视图监控正在进行的任务，并在需要时停止其中任何一项。用户的 Dot 可以通过 1Password 等密码管理器访问其密码，代为登录网站；美国的 ChatGPT Plus 订阅用户还可以使用 ChatGPT 的 Wallet 功能，让 Dots 进行购买。",
+        "en": "OpenAI said it is also bringing new features to Dots. First, users can now monitor ongoing tasks through a new activity view and stop any of them if they need to. A user’s Dot can access their password through password managers like 1Password to sign in to a website on their behalf, and U.S-based subscribers on the ChatGPT Plus tier can also use ChatGPT’s Wallet function to let Dots make purchases."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/98353947879f6352d1a64d79389bf23271d3e9c9.jpg",
+        "origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Activity-view-coming-soon.jpeg?w=680",
+        "caption_zh": "图片来源：OpenAI",
+        "source": "TechCrunch",
+        "w": 680,
+        "h": 382
+      },
+      {
+        "t": "p",
+        "zh": "该公司表示，Dots 很快将拥有自己的电子邮件地址，从而可以在对话线程中管理日程、阅读用户转发的邮件，或加入会议并主动回答问题。",
+        "en": "The company said Dots will soon have their own email addresses so they can do stuff like managing schedules in a conversation thread, read emails that users forward, or join meetings and answer questions proactively."
+      },
+      {
+        "t": "p",
+        "zh": "值得注意的是，ChatGPT 已经有会议录制功能，但 OpenAI 希望让 Dots 在会议中提供实时协助，而不仅仅是提供摘要和会后见解。",
+        "en": "Notably, ChatGPT already has a meeting recording feature, but OpenAI wants to offer live assistance with Dots in meetings instead of simply providing summaries and post-conversational insights."
+      },
+      {
+        "t": "p",
+        "zh": "OpenAI 也在移动端推出此前处于测试中的全新 ChatGPT 体验，新增一个 Dots 标签页，并可将某个功能固定到标签栏。",
+        "en": "OpenAI is also rolling out a new ChatGPT experience on mobile, which was under testing, with a new tab for Dots, and the ability to pin a function to the tab bar."
+      },
+      {
+        "t": "p",
+        "zh": "OpenAI 表示，ChatGPT 现在拥有 1.2 billion（12 亿）周活跃用户，以及超过 100 million（1 亿）付费订阅用户。OpenAI 也在向其商业和高级套餐推出 Dots。",
+        "en": "OpenAI said ChatGPT now has 1.2 billion weekly active users and more than 100 million paying subscribers. OpenAI is also rolling out Dots to its business and premium plans."
+      },
+      {
+        "t": "p",
+        "zh": "OpenAI 仍将向 Dots 发送短信的功能，限制在美国、加拿大和墨西哥的部分 Pro 用户。",
+        "en": "OpenAI is still keeping the ability to text Dots limited to some Pro users in the U.S., Canada, and Mexico."
+      }
+    ]
+  }
+}

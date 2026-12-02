@@ -1,0 +1,77 @@
+{
+  "id": "n622a06fa28d8",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Ai2发布开源网页浏览智能体并公开训练配方",
+  "original_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "summary": "艾伦人工智能研究所发布开源视觉网页智能体MolmoWeb 2，提供4B至27B三档权重和训练数据。27B模型在Odysseys复杂浏览任务上完美完成率为46.0%，强化学习后Online-Mind2Web成功率由64.8%升至75.3%。",
+  "facts": [
+    {
+      "text": "艾伦人工智能研究所发布MolmoWeb 2开源视觉网页智能体，公开4B至27B三档模型权重、训练数据和训练配方，基础模型为多模态的Qwen3.5。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "text": "27B模型在Odysseys复杂浏览任务上的完美完成率为46.0%，高于Claude Opus 4.6所报告的44.5%；在WebTailBench-Refusals上拒绝了95.5%的有害请求。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "text": "对27B模型，强化学习使Online-Mind2Web成功率由监督微调后的64.8%升至75.3%，Odysseys完美完成率由37.8%升至46.0%。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Hugging Face Blog所载介绍称，结合强化学习、更有挑战性的训练样本和安全训练，可显著提升智能体表现；其异步强化学习设置使每步训练大约比同步方法快3倍。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "is_primary": true,
+      "published_at": "2026-12-02T23:59:23+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T23:59:23+08:00",
+  "updated_at": "2026-12-02T23:59:23+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Ai2发布开源网页浏览智能体并公开训练配方",
+  "lead_zh": "艾伦人工智能研究所发布开源视觉网页智能体MolmoWeb 2，27B模型在复杂浏览任务上的完美完成率为46.0%，并公开权重与训练数据。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "艾伦人工智能研究所在Hugging Face博客发布开源视觉网页智能体MolmoWeb 2，面向较长周期的浏览任务，并公开三档模型权重和训练数据，从小巧的**4B**到最强的**27B**。该系列基于能同时处理图像和文本的Qwen3.5，开发者可在自己关心的网站或工作流上继续适配。",
+        "评估显示，MolmoWeb 2的**27B**模型在Odysseys复杂浏览任务上的完美完成率为**46.0%**，高于Claude Opus 4.6所报告的**44.5%**。它在WebTailBench-Refusals上拒绝了**95.5%**的有害请求，用于衡量智能体能否识别不应执行的欺诈或传播虚假信息等要求。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "如何训练",
+      "paras": [
+        "在两阶段监督训练之后，研究团队用强化学习让智能体在真实网站上自行尝试任务，并由模型评审反馈是否成功。为提高效率，他们采用异步强化学习，使每步训练大约比同步方法快**3倍**，并用一次调用评估整次浏览，而不是为每张截图单独调用模型。对**27B**模型，Online-Mind2Web成功率由监督微调后的**64.8%**升至强化学习后的**75.3%**，Odysseys完美完成率由**37.8%**升至**46.0%**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/1abe0c520bf9f0f7d4bb091743205d5ad2ae5879.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

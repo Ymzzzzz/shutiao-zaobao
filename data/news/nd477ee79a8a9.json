@@ -1,0 +1,72 @@
+{
+  "id": "nd477ee79a8a9",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "语音转写新基准加入公开排行榜，聚焦关键信息对错",
+  "original_title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "summary": "Besimple推出的Voice Code Bench已加入Hugging Face公开语音识别排行榜的英语短音频结果。该基准含300条职场录音和1482个需精确还原的关键值，用来衡量邮箱、路径、金额等能否被准确转写。",
+  "facts": [
+    {
+      "text": "Besimple打造的Voice Code Bench已加入Hugging Face公开语音识别排行榜的英语短音频结果，包含300条人工录制的英语职场片段和1482个标注值。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/voice-code-bench"
+    },
+    {
+      "text": "在该基准上，Whisper large-v3与NVIDIA Parakeet TDT 0.6B v3的词错误率都接近10%，但关键信息匹配分别为87.31%和78.81%，相差约8.5个百分点。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/voice-code-bench"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Hugging Face Blog称，词错误率把每个词同等看待，但邮箱、命令、账号、网址、日期、路径和金额等关键信息必须完全正确，下游系统才能执行。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/voice-code-bench"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "is_primary": true,
+      "published_at": "2026-12-02T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T08:00:00+08:00",
+  "updated_at": "2026-12-02T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "语音转写新基准加入公开排行榜，聚焦关键信息对错",
+  "lead_zh": "Voice Code Bench已加入公开语音识别排行榜，用300条职场录音衡量邮箱、路径和金额等关键信息能否被准确转写。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Besimple打造的Voice Code Bench已进入Hugging Face公开语音识别排行榜的英语短音频结果。该基准包含**300**条人工录制的英语职场片段，以及**1482**个标注值，覆盖命令行参数、文件路径和电话号码等。排行榜在词错误率之外，同时报告关键标记实体匹配，用来衡量转写是否保留了工作流所依赖的精确值。",
+        "在该基准上，Whisper large-v3与NVIDIA Parakeet TDT 0.6B v3的词错误率都接近**10%**，但二者的实体匹配分别为**87.31%**和**78.81%**，在几乎相同的词错误率下相差约**8.5**个百分点。评分使用公开权重模型Qwen3.8-27B的固定检查点作为评审：只要能从转写中还原出该值，不论写成参数形式还是清楚拼出，都可以得分。模型权重、数据集版本和评分代码均已公开。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "为何要做",
+      "paras": [
+        "据该博客称，词错误率衡量转写相似度，却把每个词同等看待；对邮箱、命令、账号标识、网址、日期、文件路径、金额、产品代码和计量单位等关键信息，下游系统需要的是精确值。作者建议，若语音应用要根据人所说的内容采取行动，就应测试这些必须正确的值，并可以按该基准的实体匹配来排序英语短音频结果。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/179ff32e7a0ea28f28041fc9c9b9c0a8cceccbff.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

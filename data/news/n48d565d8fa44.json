@@ -1,0 +1,72 @@
+{
+  "id": "n48d565d8fa44",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "伯克利推出新基准，用论文仓库检验科研智能体",
+  "original_title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "summary": "加州大学伯克利分校BAIR发布FrontierCS 2，从48篇已发表计算机论文的代码仓库中删去关键贡献，要求智能体在五小时内写出优于原作者的补丁。20个模型里，Claude Opus 5.5以28项通过率领先。",
+  "facts": [
+    {
+      "text": "BAIR发布FrontierCS 2，包含跨13个计算机领域的48项开放式研发任务，每项都来自已发表论文的代码仓库，并删去了论文的关键贡献代码。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+    },
+    {
+      "text": "智能体有五小时墙钟时间，最终补丁须在所有指标和所有留出工作负载上超过原作者代码才算通过。在20个模型中，Claude Opus 5.5通过28项，通过率58%；Gemini 4 Carbon为26项，Claude Sonnet 5.5为24项。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据BAIR Blog称，该基准要回答的不是智能体能否解谜，而是它能否完成博士生常见的那种一周工作：接手已发表系统、替换一个组件并在原论文负载上超越原数字。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "is_primary": true,
+      "published_at": "2026-12-02T17:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T17:00:00+08:00",
+  "updated_at": "2026-12-02T17:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "伯克利推出新基准，用论文仓库检验科研智能体",
+  "lead_zh": "加州大学伯克利分校推出FrontierCS 2，从48篇论文的代码仓库中删去关键贡献，要求智能体在五小时内写出优于原作者的补丁。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "加州大学伯克利分校BAIR博客发布FrontierCS 2，这是一套覆盖**13**个计算机领域、共**48**项开放式研发任务的基准，领域包括机器学习系统、高性能计算、数据库、密码学和机器人等。每项任务都来自一篇已发表论文及其作者公开的代码仓库：评测方删去实现论文贡献的代码，其余依赖保持不动，智能体必须在同一仓库里把贡献写回去。",
+        "智能体每次运行有**5**小时墙钟时间，可多次提交补丁并看到开发集分数，但须自行指定一份最终补丁，且只有这份补丁会在智能体从未见过的留出测试集上评分。补丁须在每项指标和每组留出工作负载上超过原作者代码才算通过。智能体沙箱除评测通道外没有网络，以避免直接下载原始实现。在评测的**20**个模型中，Claude Opus 5.5以**28**/**48**项、通过率**58%**领先，Gemini 4 Carbon和Gemini 4 Argon为**26**项，Claude Sonnet 5.5为**24**项。"
+      ],
+      "sources": [
+        "BAIR Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么说",
+      "paras": [
+        "据BAIR介绍，大量计算机科学研究看起来就像博士生每周做的事：接手已发表系统、替换一个组件、重跑论文负载，并检查是否超过原来的数字。现有基准往往用单元测试或评分细则，或只在机器学习领域比较重实现，而不是直接对照作者发布的代码。FrontierCS 2把这条杠设在作者代码和论文自身的工作负载上。"
+      ],
+      "sources": [
+        "BAIR Blog"
+      ]
+    }
+  ],
+  "image_url": "img/520d663fab7d9a533fc6e5383b4b7d249abc962e.jpg",
+  "image_source": "BAIR Blog",
+  "image_origin_url": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

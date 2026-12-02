@@ -1,0 +1,72 @@
+{
+  "id": "n1892b127ca8e",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "语音智能体评测扩展到九种语言",
+  "original_title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "summary": "ServiceNow-AI发布EVA-Bench的多语言扩展EVA-Multilingual，把全部213个企业场景覆盖到英语及其他8种语言，并从实体识别、语法一致性与正式程度、跨语言边界三类问题评估语音智能体。",
+  "facts": [
+    {
+      "text": "ServiceNow-AI发布EVA-Bench的多语言扩展EVA-Multilingual，将全部213个企业场景覆盖到9种语言，包括英语及另外8种语言，并公布了6套语音智能体系统的结果。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    {
+      "text": "场景覆盖航空客户服务、医疗人力资源和IT服务管理三个企业领域，评分包括准确度EVA-A和对话体验EVA-X。语言包括英语、欧洲法语、欧洲西班牙语、意大利语、德语、荷兰语、日语、韩语和印地语。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Hugging Face Blog所载介绍称，仅用英语评测无法反映字母与数字读音相近、动词性别不一致，或呼叫者用印地语拼出英语产品名等真实情况。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "is_primary": true,
+      "published_at": "2026-12-02T23:06:47+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T23:06:47+08:00",
+  "updated_at": "2026-12-02T23:06:47+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "语音智能体评测扩展到九种语言",
+  "lead_zh": "ServiceNow团队发布EVA-Bench多语言扩展，将213个企业场景覆盖到九种语言，以衡量语音智能体在英语之外的真实表现。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "ServiceNow-AI发布语音智能体评测EVA-Bench的多语言扩展EVA-Multilingual，把全部**213**个企业场景覆盖到**9**种语言，即英语再加**8**种其他语言，并介绍了针对六套语音智能体系统的结果。文章指出，包括EVA-Bench最初版本在内的多数现有评测都以英语进行，而企业语音助手经常服务多种语言的呼叫者。",
+        "这些场景覆盖航空客户服务、医疗人力资源和IT服务管理三个领域，每通对话按两组指标评分：准确度EVA-A综合任务完成、忠实度和语音保真，对话体验EVA-X覆盖推进、简洁和轮次。此次覆盖英语、欧洲法语、欧洲西班牙语、意大利语、德语、荷兰语、日语、韩语和印地语，三个领域均有对应场景。团队还与受过训练的母语语言学专家合作，为指标增加了语言感知的评审指引，并对场景数据做了本地化，以便与英语结果保持可比。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "为何要扩展",
+      "paras": [
+        "据该博客介绍，多语言发布针对三类英语评测中不会出现的问题：实体识别，例如日语中字母Q与数字9都可能读作kyū；语法一致与正式程度，例如动词形态与设定人设的性别不符，或法语、日语中的敬体使用不当；以及跨语言边界，例如在印地语中夹用英语产品名，却要把标识符准确传回以英语存储的后台。作者称，仅完成任务但用语不得体，仍会被母语使用者视为错误。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/5f002d7ae7224fef2909d23a6ce55d0efa07a1d4.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

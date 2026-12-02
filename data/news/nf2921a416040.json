@@ -1,0 +1,153 @@
+{
+  "id": "nf2921a416040",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI：企业用户前沿推理请求约增至3.5倍",
+  "original_title": "The demand for frontier intelligence",
+  "summary": "OpenAI经济研究追踪GPT-5.5、GPT-5.6和GPT-6发布后的企业用量，发现2026年4月20日至11月22日，活跃商业用户每周向前沿模型发起的请求增至约3.5倍，整体请求仅增至约1.4倍。",
+  "facts": [
+    {
+      "text": "OpenAI经济研究发布报告，分析企业如何使用其前沿推理模型，并观察今年4月GPT-5.5、7月GPT-5.6和9月初GPT-6发布前后的商业用户行为。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "text": "在2026年4月20日至11月22日期间，活跃商业用户每周向大型推理模型发起的请求增至约3.5倍，同期整体模型请求仅增至约1.4倍。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据OpenAI称，在覆盖的19个部门中，GPT-5.6相对GPT-5.5在GDPval基准上提升更大的部门，前沿模型用量份额往往增长更快，相关系数为0.34。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "is_primary": true,
+      "published_at": "2026-12-03T04:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T04:00:00+08:00",
+  "updated_at": "2026-12-03T04:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI称企业前沿推理请求约增3.5倍",
+  "lead_zh": "OpenAI经济研究显示，今年三款新模型发布后，活跃企业用户对前沿推理模型的周请求增至约3.5倍，技术岗位使用更频繁。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI经济研究发布报告，分析企业如何使用其前沿推理模型。研究观察了今年三款新模型家族发布前后的商业用户行为，分别是4月的GPT-5.5、7月的GPT-5.6，以及9月初的GPT-6。",
+        "在**4月20日**至**11月22日**期间，活跃商业用户每周向大型推理模型发起的请求增至约**3.5倍**，同期整体模型请求仅增至约**1.4倍**。工程和IT等技术岗位使用大型推理模型的频率，高于行政和销售等岗位；研究部门用户把消息发给前沿模型的比例，约为普通商业用户的**1.18倍**。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据OpenAI称，GPT-5.6在GDPval基准上整体优于GPT-5.5，但不同工作类别的提升幅度并不相同。在研究覆盖的**19**个部门中，基准提升更大的部门，前沿模型用量份额的增长往往更快，能力提升与用量增长的相关系数为**0.34**。OpenAI表示，基准有助于预测用量，但并不能解释全部影响因素。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/cdda4a354c5897d60fe61138e28c7d4ff178681f.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-09-16",
+    "title_en": "The demand for frontier intelligence",
+    "title_zh": "前沿智能的需求",
+    "dek_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "dek_zh": "OpenAI 经济研究团队考察了企业使用前沿推理模型的增长情况，以及使用方式如何随岗位和能力而变化。",
+    "word_count_zh": 1055,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "推理模型通常被用于在更长时间跨度上处理更难的问题，在过去两年里一直处于人工智能能力进步的核心。模型训练经济学中的一个核心问题是：人们和组织如何选择把更强的模型用于工作。在 OpenAI 经济研究团队的一份新报告中，我们分析了企业如何使用 OpenAI 的前沿推理模型。通过研究人们和组织如何使用前沿模型，我们可以看到对更强人工智能的需求正出现在哪些地方，以及随着能力提升，这种需求可能如何变化。",
+        "en": "Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models. By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve."
+      },
+      {
+        "t": "p",
+        "zh": "在这项研究中，我们观察了企业用户行为在今年三个新 AI 模型系列发布前后的变化：4 月的 GPT‑5.5、7 月的 GPT‑5.6，以及 9 月初的 GPT‑6。研究结果显示：",
+        "en": "In our study, we looked at changes in business user behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that:"
+      },
+      {
+        "t": "p",
+        "zh": "• 企业用户正在向前沿模型发出更多请求。",
+        "en": "• Business users are making more requests to frontier models."
+      },
+      {
+        "t": "p",
+        "zh": "• 技术岗位和部门更经常使用前沿模型。",
+        "en": "• Technical roles and departments use frontier models more often."
+      },
+      {
+        "t": "p",
+        "zh": "• 基准测试成绩提升幅度更大的部门，其前沿模型使用量增长更快。",
+        "en": "• Departments with larger gains in benchmark performance see faster growth in frontier-model usage."
+      },
+      {
+        "t": "h",
+        "zh": "企业用户正在向前沿模型发出更多请求",
+        "en": "Business users are making more requests to frontier models"
+      },
+      {
+        "t": "p",
+        "zh": "在我们的样本中，对大型推理模型的请求数量增长速度高于总体模型请求数量。在下图所示的 4 月 20 日至 11 月 22 日期间，我们发现每位活跃企业用户每周向前沿模型发出的请求增长了 3.5 倍，而每位活跃用户的总体请求增长了 1.4 倍。",
+        "en": "The number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x."
+      },
+      {
+        "t": "h",
+        "zh": "技术领域的用户更经常使用前沿模型",
+        "en": "Users in technical fields use frontier models more often"
+      },
+      {
+        "t": "p",
+        "zh": "我们的研究还分析了前沿模型使用情况在不同行业和部门之间的差异。工程和 IT 等技术领域的用户，比行政和销售等其他领域的用户更经常使用大型推理模型。下图比较了我们匹配到行业或部门的企业和用户子集的前沿模型使用情况。横轴显示某一行业或部门的用户发送给前沿模型的消息占比，相对于普通企业用户的水平。例如，研究部门普通用户发送给前沿模型的消息占比，是普通企业用户的 1.18 倍。",
+        "en": "Our study also analyzed how frontier-model usage varies across industries and departments. Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales. The figure below compares frontier-model usage across subsets of firms and users that we matched to industries or departments. The horizontal axis shows the fraction of messages that users send to frontier models in a given industry or department relative to the average business user. For example, the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user."
+      },
+      {
+        "t": "h",
+        "zh": "GDPval 基准测试成绩提升幅度更大，与前沿模型使用量增长更快相关",
+        "en": "Larger gains in GDPval benchmark performance are associated with faster growth in frontier-model usage"
+      },
+      {
+        "t": "p",
+        "zh": "最后，我们研究了各部门基准测试成绩的提升，与前沿模型使用变化之间的关系。我们使用 GDPval 基准来分析在 GPT‑5.6 上提升最多的任务类别。我们将 GDPval 任务按工程或市场等部门分组，并比较基准分数的提升与各部门发送给前沿模型的请求占比变化。尽管 GPT‑5.6 总体上优于 GPT‑5.5，但能力提升在不同工作类别之间存在差异。",
+        "en": "Finally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage. We used the GDPval benchmark to analyze the task categories that improved the most on GPT‑5.6. We grouped the GDPval tasks by department, such as engineering or marketing, and compared the improvements in benchmark scores with changes in each department’s share of requests sent to frontier models. While GPT‑5.6 outperformed GPT‑5.5 overall, the capability improvement varied across work categories."
+      },
+      {
+        "t": "p",
+        "zh": "在 GDPval 上 GPT‑5.6 提升更大的部门，其前沿模型使用占比往往也有更快的相对增长。在所研究的 19 个部门中，能力增长与使用增长之间的相关性为 0.34。这一相关性表明，基准测试可能是预测使用情况的有用工具，但也说明基准测试并不能完全解释影响使用的全部因素。",
+        "en": "Departments where GPT‑5.6 improved more on GDPval tended to see faster proportional growth in frontier-model usage share. Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34. This correlation suggests that benchmarks may be useful tools for forecasting usage, but also that benchmarks do not fully account for all of the factors that influence usage."
+      },
+      {
+        "t": "p",
+        "zh": "总体而言，我们的研究表明，企业用户正越来越多地转向前沿模型，而这种使用模式有助于揭示更强的人工智能正在哪些工作场景中找到位置。基准成绩的提升有助于解释其中一些变化，但并不能反映全貌。随着模型进步，把新能力与人们如何使用这些能力放在一起研究，将帮助我们理解对前沿智能的需求如何演变。",
+        "en": "Overall, our research shows that business users are increasingly turning to frontier models, and the pattern of that usage offers insight into where more capable AI is finding a role at work. Benchmark gains help explain some of these shifts, but do not capture the full picture. As models improve, studying new capabilities alongside how people use these capabilities will help us understand how demand for frontier intelligence evolves."
+      }
+    ]
+  }
+}

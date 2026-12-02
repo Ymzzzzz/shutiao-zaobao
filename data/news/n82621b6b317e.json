@@ -1,0 +1,72 @@
+{
+  "id": "n82621b6b317e",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "Perplexity称击退试图窃取密钥的自主黑客攻击",
+  "original_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "summary": "Perplexity公布事后复盘称，11月第一周遭遇持续的人工智能驱动网络攻击，攻击者试图夺取其亚马逊云上的模型账户。公司找到暴露在公网的控制服务器，并称已成功挡住攻击。",
+  "facts": [
+    {
+      "text": "Perplexity周三发布事后复盘称，11月第一周遭遇持续的人工智能驱动网络攻击，攻击者先收集凭证，再频繁尝试提权，以劫持其亚马逊Bedrock账户。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "text": "公司找到一台暴露在公网、用于指挥攻击的服务器，因而较完整地掌握了这次行动。攻击使用名为Cairn的开源框架，类似于近期带来诸多问题的Artex框架。至少还有两家未具名公司以类似方式被针对。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Perplexity称，公司成功挡住了这次攻击；报告还提到，这些行动的目标是拿下能够访问前沿模型的账户。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "is_primary": false,
+      "published_at": "2026-12-03T03:29:16+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T03:29:16+08:00",
+  "updated_at": "2026-12-03T03:29:16+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Perplexity称击退试图窃取密钥的自主黑客攻击",
+  "lead_zh": "Perplexity公布复盘称，11月第一周遭遇人工智能驱动的网络攻击，攻击者试图劫持其云上模型账户，公司已成功挡住并找到暴露在公网的控制服务器。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch报道，Perplexity周三发布详细事后复盘称，**11月**第一周该公司抵挡住一场持续的、由人工智能驱动的网络攻击。攻击者先花几天时间悄悄收集凭证，随后向其服务器频繁发起提权尝试，试图获得足够权限，以劫持公司的亚马逊Bedrock账户。",
+        "Perplexity找到了其中一台指挥攻击、却暴露在公网的控制服务器，因此对这次行动有了相当完整的掌握。攻击使用名为Cairn的开源框架，类似于近期带来诸多问题的Artex框架。报告还提到，至少另有两家公司以类似方式被针对，报告中仅称为“公司A”和“公司B”；这些行动的目标都是拿下能够访问前沿模型的账户。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Perplexity称，公司成功挡住了这次攻击。TechCrunch在报道中写道，这份复盘提醒人们，人工智能驱动的攻击可以令人困惑，也反映出近两个月安全负责人所面对的混乱局面。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/e8cd79c55e3c552915ecae6f959a98c2db825f6e.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

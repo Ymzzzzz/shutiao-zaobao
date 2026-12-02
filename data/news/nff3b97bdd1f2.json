@@ -1,0 +1,72 @@
+{
+  "id": "nff3b97bdd1f2",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌称新一代实时语音模型能快三倍并主动开口",
+  "original_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "summary": "谷歌推出Gemini 4 Live，称响应速度比上一代快三倍，并向开发者提供主动视频功能，可分析实时画面或屏幕并在场景变化时提醒。实时翻译等待时间据称由3秒以上降至2秒，智能眼镜将于12月10日发布。",
+  "facts": [
+    {
+      "text": "谷歌推出Gemini 4 Live，并称响应速度比上一代快三倍。作为更新的一部分，公司向开发者推出主动视频选项，可分析实时摄像头或屏幕画面，并在内容变化时提醒用户。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "text": "Gemini 4 Live已在Gemini应用和Search Live中提供，Live Translate将登陆安卓和iOS上的谷歌翻译应用；两款模型的音频都将带有SynthID水印。智能眼镜定于12月10日发布。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，该模型把翻译等待时间从3秒以上降至2秒，并提供2000多种预设语音；面向视障用户的Aira已在测试主动视频功能。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "is_primary": false,
+      "published_at": "2026-12-03T03:01:43+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T03:01:43+08:00",
+  "updated_at": "2026-12-03T03:01:43+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌称新一代实时语音模型能快三倍并主动开口",
+  "lead_zh": "谷歌推出Gemini 4 Live，称响应速度比上一代快三倍，并上线可分析实时画面、在场景变化时主动提醒的功能，智能眼镜将于12月10日发布。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌推出新一代语音模型Gemini 4 Live，并称其响应速度比上一代快**3倍**。作为更新的一部分，公司向开发者推出“主动视频”选项，允许聊天机器人分析实时摄像头或屏幕画面，并在内容变化时提醒用户。该功能目前可在Google AI Studio和Gemini Live API中使用。面向视障或低视力用户、由远程协助人员解读视觉信息的服务Aira，已在测试这一能力，用于描述周围环境并识别进入画面的物体。",
+        "此次更新正值谷歌智能眼镜将于**12月10日**发布之前。谷歌同时更新了Gemini 4 Live Translate，称把翻译等待时间从**3秒**以上降至**2秒**。开发者还可调节思考等级，并为Gemini 4 Live选用**2000**多种预设语音；Gemini应用中提供美国、英国、印度、印尼、韩国和巴西的本地口音。Gemini 4 Live已在Gemini应用和Search Live中提供，Live Translate将登陆安卓和iOS上的谷歌翻译应用。两款模型的音频都将带有标识AI生成的SynthID水印。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌称，主动视频可以帮助开发者“打造能在恰当时刻介入、而不必等被问起的实时助手”。公司还表示，模型在后台处理多步任务时，仍会“让对话自然进行”。Search Live也将在未来几周同时给出语音回答和屏幕上的文字、视觉信息。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/b4c3fe515f09506eebbdb0ba5f7ecc1d5b5aab41.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
