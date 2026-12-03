@@ -1,0 +1,2238 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:22:54+08:00",
+  "summary_mode": "ai",
+  "top_items": [
+    "n008dedf75c00",
+    "n36c7f1e7a273",
+    "n42823a19708e"
+  ],
+  "items": [
+    {
+      "id": "n008dedf75c00",
+      "category": "行业动态",
+      "importance": 2,
+      "verified": true,
+      "title": "微软责任AI负责人：人工智能的责任必须留在人手中",
+      "original_title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+      "summary": "微软负责任人工智能产品负责人肯·阿彻接受《Source》采访时表示，人工智能是人类智能的延伸，相关责任应始终由编写代码的人承担，而不是交给模型本身去负责。他强调责任在人。",
+      "facts": [
+        {
+          "text": "肯·阿彻身兼哲学家与计算机科学家，过去两年半担任微软负责任人工智能团队的集团产品经理，同时在瑞典林雪平大学攻读哲学、认知科学与人工智能博士。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/"
+        },
+        {
+          "text": "微软《Source》记者克里斯·韦尔什近日就阿彻的研究、日常工作和他对人工智能本质的看法进行了专访，稿件经编辑删节。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据阿彻称，人工智能是人类智能的延伸，而非与人类相分离的存在；只要设置恰当的护栏，它就可以服务人类。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/"
+        },
+        {
+          "text": "据阿彻称，责任明确落在编写大语言模型及其他人工智能系统代码的人身上。",
+          "source": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Microsoft Source AI",
+          "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+          "is_primary": true,
+          "published_at": "2026-12-04T02:08:41+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T02:08:41+08:00",
+      "updated_at": "2026-12-04T02:08:41+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "微软责任AI负责人：人工智能的责任必须留在人手中",
+      "lead_zh": "微软负责任人工智能产品负责人、哲学家肯·阿彻接受采访时表示，人工智能是人类智能的延伸，相关责任应始终由编写代码的人承担。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "微软《Source》记者克里斯·韦尔什（Chris Welsch）近日专访肯·阿彻（Ken Archer）。阿彻同时是哲学家和计算机科学家，过去两年半担任微软负责任人工智能（Responsible AI）团队的集团产品经理，带领团队开发帮助客户和微软工程师构建可控、可治理系统的工具。",
+            "与此同时，他在瑞典林雪平大学攻读哲学、认知科学与人工智能博士。他在采访中说，自己的研究试图理解人工智能为何以现在这种方式运作，并希望用哲学视角和日常与科学家、工程师共事的经验，帮助人们在这一容易令人迷失方向的技术面前找到位置。稿件已经过编辑删节。"
+          ],
+          "sources": [
+            "Microsoft Source AI"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "据阿彻称，人工智能是人类智能的延伸，而不是某种与人类相分离的存在；只要设置恰当的护栏，它就可以服务人类。在谈到伦理和本质时，他反复回到“责任”一词，并明确表示：责任应落在编写大语言模型及其他人工智能系统代码的人身上。"
+          ],
+          "sources": [
+            "Microsoft Source AI"
+          ]
+        }
+      ],
+      "image_url": "img/e0f43cde24df04d743e74817d22227cf7adafc1b.jpg",
+      "image_source": "Microsoft Source AI",
+      "image_origin_url": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/hero_image-1-scaled.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "n36c7f1e7a273",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "Gemini API 现支持在对话中途更新系统指令和工具",
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "谷歌宣布，开发者可在 Gemini API 的 Interactions API 预览中，于对话中途通过 system_input 更新系统指令或工具，同时保留提示缓存，避免整段会话被重新计算。",
+      "facts": [
+        {
+          "text": "对话中途更新系统指令和工具的能力，目前通过 Gemini API 的 Interactions API 以预览形式提供。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        },
+        {
+          "text": "开发者可在任意回合发送 system_input 步骤，其效力与顶层系统指令相同，并优先于用户消息；此前回合可继续使用提示缓存。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，这样可以让智能体在长会话中适应新的规则和工具，而不必重读全部对话或推高成本。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "is_primary": true,
+          "published_at": "2026-12-04T02:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T02:00:00+08:00",
+      "updated_at": "2026-12-04T02:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Gemini API 现支持在对话中途更新系统指令和工具",
+      "lead_zh": "谷歌宣布，开发者可在 Gemini API 的 Interactions API 预览中，于对话中途更新系统指令或工具，同时保留提示缓存。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌宣布，对话中途修改系统指令和工具的能力，现已通过 Gemini API 的 Interactions API 以预览形式开放。开发者可在任意回合发送 system_input 步骤，其效力与顶层系统指令相同，并优先于用户消息；此前各回合可继续留在提示缓存中。",
+            "具体做法是在请求中传入上一回合的 previous_interaction_id，并把 system_input 放在 user_input 之前。为保持缓存前缀有效，顶层 system_instruction 应在各回合保持不变。每条 system_input 会作为独立步骤追加进会话，并在此后一直生效；若与更早指令冲突，模型以最新一条为准。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "如何更新工具",
+          "paras": [
+            "以往为了保住缓存，有人把新指令放进用户消息，但其权重不同于系统指令，还可能被用户仿写；直接改写系统指令或工具列表则会让缓存失效，模型必须重跑整段历史，成本和延迟都会上升。",
+            "工具声明位于提示开头，改动顶层工具列表会破坏缓存。谷歌建议各回合保持相同的顶层工具列表，改用 added_tools 和 removed_tools 调整模型可调用的函数。目前仅支持函数工具，不支持 MCP 服务器工具。同一种步骤里若两字段都有，会先处理移除再处理新增。谷歌并提醒：应用仍应在后端授权每一次函数调用，且不要把不可信的外部或用户内容写入 system_input。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/e5cbf34529443d44abb299a0dbd2ff5bbfdf32bf.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 4
+    },
+    {
+      "id": "n42823a19708e",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌回顾11月AI进展：推出Gemini 4系列",
+      "original_title": "The latest AI news we announced in November 2026",
+      "summary": "谷歌发布11月人工智能进展盘点，当月推出 Gemini 4 Neon、Carbon 和 Hydrogen，并介绍 Genie 4 实时世界生成、Gemini Omni 1.2 Flash 更长视频，以及搜索和助手等更新。",
+      "facts": [
+        {
+          "text": "谷歌在11月推出 Gemini 4 系列的 Neon、Carbon 和 Hydrogen，并介绍了 Genie 4 与 Gemini Omni 1.2 Flash 等更新。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        },
+        {
+          "text": "Gemini 4 Neon 具备 100 万 token 上下文窗口，正在通过 Gemini API、Google AI Studio、Gemini for Google Workspace 以及 Gemini 应用和 Google Antigravity 面向 Google AI Pro 和 Ultra 订阅用户推出。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，Neon 将前沿智能与更快的端到端任务完成结合起来，可用于编码、深度研究和科学工作流。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        },
+        {
+          "text": "据谷歌称，Carbon 是其最强大的模型，面向最困难的长周期项目和深度研究；Hydrogen 则面向日常编码和智能体工作流，并提供四个可配置的思考层级。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "is_primary": true,
+          "published_at": "2026-12-04T01:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T01:00:00+08:00",
+      "updated_at": "2026-12-04T01:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌回顾11月AI进展：推出Gemini 4系列",
+      "lead_zh": "谷歌发布十一月人工智能进展盘点，当月推出三款新的第四代大模型，并介绍实时世界生成和更长视频创作等更新。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌发布十一月人工智能进展回顾，当月重点是扩展其第四代大模型系列，推出名为 Neon、Carbon 和 Hydrogen 的三款模型。文中还提到实时世界生成模型、更长视频创作，以及搜索和工作区等消费产品更新。",
+            "其中面向快速完成复杂任务的 Neon 具备 **100 万**上下文窗口，正在通过应用程序接口、开发者工作室、工作区和应用程序，向专业版和旗舰版订阅用户推出。开发者也可在开发者工具中使用面向长周期项目的 Carbon，并试用协调多个智能体的预览功能。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据谷歌称，Neon 将前沿智能与更快的端到端任务完成结合起来；Carbon 是其最强大的模型，面向最困难的长周期项目和深度研究；Hydrogen 则面向日常编码和智能体工作流，并提供四个可配置的思考层级。",
+            "据谷歌称，符合条件的旗舰版订阅用户可通过更新后的体验使用实时世界生成模型，开发者可生成连续 **720p**、每秒 **24** 帧的世界。新版视频模型已正式提供，原生支持 **15 秒** 视频，费用降低 **30%**；每月可免费生成最多 **3** 条视频。Hydrogen 已用于全球搜索，应用程序还将上线 **66** 种新的地区语音。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/8dc8acd7448035c5800bbf6829799cbb5447e9e5.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "n089844061e01",
+      "category": "应用案例",
+      "importance": 2,
+      "verified": true,
+      "title": "英伟达：医疗AI智能体正走向病床与实验台",
+      "original_title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "英伟达生命科学业务负责人凯利赫在华盛顿GTC上表示，面对2030年或将短缺1100万名医务人员的局面，面向专科任务的AI智能体可以把更多诊疗和科研送抵床旁与实验台。",
+      "facts": [
+        {
+          "text": "英伟达生命科学全球业务发展高级总监兼负责人罗里·凯利赫，在华盛顿举行的 GTC 医疗专题环节发表演讲。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+        },
+        {
+          "text": "会上介绍了 Parabricks、cuPotential、MONAI、RFD4-Proteina 和 CodonFM 5B 等面向医疗与生命科学的加速工具。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据凯利赫称，到2030年全球预计将短缺1100万名医务人员，超级智能可以帮助为每位患者提供更多医疗服务和突破。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+          "is_primary": true,
+          "published_at": "2026-12-04T00:00:33+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T00:00:33+08:00",
+      "updated_at": "2026-12-04T00:00:33+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达：医疗AI智能体正走向病床与实验台",
+      "lead_zh": "英伟达生命科学业务负责人凯利赫在华盛顿GTC上表示，面对2030年或将短缺1100万名医务人员的局面，专用AI智能体可把更多诊疗送抵床旁与实验台。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "在华盛顿举行的英伟达 GTC 医疗专题环节上，生命科学全球业务发展高级总监兼负责人罗里·凯利赫（Rory Kelleher）介绍了人工智能在诊疗和科研中的应用。他列举了多项由英伟达加速的工具：基因组分析套件 Parabricks；可将分子动力学计算加速至最多约 **4** 倍的 cuPotential；下载量超过 **1300 万** 次的医学影像库 MONAI；与诺贝尔奖得主戴维·贝克及华盛顿大学蛋白质设计研究所合作、近日宣布的蛋白质设计模型 RFD4-Proteina；以及 BioNeMo 开源模型 CodonFM 5B。",
+            "Aidoc 全球首席医疗官杰西·埃伦费尔德介绍，公司正为退伍军人事务部医疗中心的放射流程准备诊断模型的安全要求。Therna Biosciences 联合创始人兼首席执行官纳兹莉·阿齐米说，公司基于英伟达技术的智能体模型，曾在 **3** 周内为一名患病婴儿设计个性化药物，而传统流程往往需要数年。凯利赫还提到，Nesa 平台已部署在约 **8000** 间病房，主要为美国医院；在 UT Health 圣安东尼奥多专科与研究医院，每名远程护士大约同时支持十来名患者，补充通常每班护理 **4** 至 **6** 名患者的病区护士。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据凯利赫称，到 **2030** 年全球预计将短缺 **1100 万** 名医务人员，超级智能可以提供更多医疗服务和突破。医疗场景需要的是面向假设设计和分子模拟等专科任务的“超级智能体”，而不是通用智能体。该院爱德华·桑卡里医生表示，虚拟护理有助于减轻护士倦怠和流失。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/e3d14dafe49d4d5598d93739a778602dfd0fd850.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 4
+    },
+    {
+      "id": "ncf4c73d79350",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "Intuit与OpenAI共建NightFalcon，用于审查跨服务安全漏洞",
+      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Intuit与OpenAI合作打造安全审查系统NightFalcon，用来发现跨越多个服务和代码库的复杂工作流漏洞，并已开源。Intuit称在自身使用中，87%的发现被确认为漏洞并已修复。",
+      "facts": [
+        {
+          "text": "Intuit 与 OpenAI 共同构建了安全审查系统 NightFalcon，并使用通过 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        },
+        {
+          "text": "该系统会把潜在漏洞与其影响的业务工作流联系起来，为工程师提供背景、证据和复现步骤。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据Intuit称，在其自身使用中，NightFalcon 87%的发现被确认为漏洞并已修复，其余被评估为无害。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        },
+        {
+          "text": "据双方称，他们将其开源，以便其他安全团队在此基础上提高对复杂工作流的审查水平。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "is_primary": true,
+          "published_at": "2026-12-03T22:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T22:00:00+08:00",
+      "updated_at": "2026-12-03T22:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Intuit与OpenAI共建NightFalcon审查跨服务安全",
+      "lead_zh": "Intuit与OpenAI合作打造安全审查系统NightFalcon，用于发现跨服务、跨代码库的复杂工作流漏洞，并已开源。Intuit称87%的发现被确认为漏洞并已修复。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Intuit 与 OpenAI 合作构建了人工智能安全审查系统 NightFalcon，使用通过 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型。系统会检查业务规则和权限如何在多个服务与代码库之间维持，把潜在漏洞与其影响的工作流联系起来，并为工程师提供背景、证据和复现步骤，以便验证和修复。",
+            "文章以报销流程为例：一个服务记录申请，另一个审批，第三个付款。如果系统未检查谁有权修改申请，用户就可能把他人已批准的金额从 **50** 美元改成 **500** 美元；若改动不再触发审批，付款服务仍可能按已批准请求支付更高金额。除这类审批失效外，NightFalcon 还会寻找授权缺口、过度权限和缺失的身份验证。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 Intuit 称，在其自身使用中，系统 **87%** 的发现被确认为漏洞并已修复，其余被评估为无害。双方表示，许多公司都面临跨越多个服务的潜在安全缺口，因此将 NightFalcon 开源，希望其他安全团队可以在此基础上提高对复杂工作流的审查水平。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/5ef55be46edc486f54b3c3ccf81b470159336e83.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 5
+    },
+    {
+      "id": "n62820b412c11",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌盘点Gemini假期三大使用趋势，并给出可试用提示",
+      "original_title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "谷歌根据美国过去一个月的脱敏汇总数据称，用户在假期主要用 Gemini 应用咨询送礼、出行规划和厨房临时换料，并公布了常见预算、出行时长以及感恩节换料高峰时段。",
+      "facts": [
+        {
+          "text": "谷歌查看了过去一个月美国 Gemini 应用的汇总、去标识化数据，归纳出送礼、出行规划和厨房临时换料三项假期主题。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        },
+        {
+          "text": "在11月22日至27日的感恩节当周，感恩节当天的换料提问约为平日的四倍，峰值出现在东部时间上午11点到中午。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，为妈妈及母亲角色准备礼物的提问，大约以三比二的比例多于为爸爸及父亲角色准备礼物的提问。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "is_primary": true,
+          "published_at": "2026-12-03T22:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T22:00:00+08:00",
+      "updated_at": "2026-12-03T22:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌盘点Gemini假期三大使用趋势并给出提示",
+      "lead_zh": "谷歌根据美国过去一个月的脱敏汇总数据称，用户在假期主要用Gemini应用咨询送礼、出行规划和厨房临时换料。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "为了解这个假期美国用户最关心什么，谷歌查看了过去一个月 Gemini 应用的汇总、去标识化数据，并归纳出三项主题：送礼、出行规划，以及做饭时临时替换缺货食材。文章同时给出了可直接在 Gemini 中试用的提示示例。",
+            "送礼方面，常见对象包括孩子和青少年、伴侣、秘密圣诞老人等交换礼物、父母、上司和同事、兄弟姐妹、姻亲和老师邻居等。最常见的预算是：伴侣 **100** 美元；父母、姻亲、兄弟姐妹和孩子 **50** 美元；交换礼物以及上司同事 **25** 美元；老师、邻居和服务人员 **20** 美元。出行方面，较受欢迎的类型包括自驾与风景路线、出境游、美国城市周末游、露营和国家公园等；常见预算从不足 **1000** 美元到 **1 万美元** 及以上，行程天数则从 **1** 至 **2** 天到 **11** 至 **30** 天不等。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据谷歌称，为妈妈及母亲角色准备礼物的提问，大约以 **三比二** 的比例多于为爸爸及父亲角色准备礼物的提问。专门统计 **11 月 22 日至 27 日** 感恩节当周的换料提问后，谷歌称感恩节当天的相关提问约为平日的近 **4** 倍，峰值在东部时间上午 **11** 点到中午；前一晚则超过平日的 **3** 倍，最忙时段是东部时间下午 **5** 点到 **8** 点。最常缺的食材包括鸡、火鸡或牛肉高汤，黄油，以及鼠尾草、家禽调味料和南瓜香料等。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/fe10b7100fb3fe477e51fb90d3197de86be82851.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 5
+    },
+    {
+      "id": "nec02305e0a9f",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI详解如何衡量模型对齐：评测、监测与对抗审计",
+      "original_title": "How we measure alignment",
+      "summary": "OpenAI撰文介绍衡量模型对齐的三种途径：针对已知风险的静态评测、在训练和部署环境中监测行为，以及用人工智能智能体做对抗性审计，并讨论了各自能揭示什么、又有哪些局限。",
+      "facts": [
+        {
+          "text": "OpenAI 将当前投入的对齐测量归纳为三类：用静态评测衡量已知风险、在生产环境中理解行为，以及用人工智能智能体对抗性诱发未对齐。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        },
+        {
+          "text": "文章提到，近期 GPT-6.2 系统卡描述了若干类对齐失败评测，包括绕过限制、误导用户、采取不当行动以及未经授权的协同。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据OpenAI称，无法声称对齐取得进展，除非能够测量它，也就是理解模型在可能遇到的各种情形中有多值得信赖。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        },
+        {
+          "text": "据OpenAI称，这三类方法各有局限，合在一起比单独任何一种都能提供更强的对齐证据。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "is_primary": true,
+          "published_at": "2026-12-03T20:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T20:00:00+08:00",
+      "updated_at": "2026-12-03T20:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI详解如何用评测、监测和对抗审计衡量对齐",
+      "lead_zh": "OpenAI撰文介绍衡量对齐的三种途径：针对已知风险的静态评测、训练与部署中的行为监测，以及用AI智能体做对抗性审计。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 发表文章，介绍公司当前在对齐测量上投入的三条路径：用静态评测衡量已知风险，在生产环境中观察行为，以及用人工智能智能体对抗性诱发未对齐。文章说明，无法在模型可能遇到的每一种环境中穷尽测试，因此只能依赖更受限场景中的评测和观察，核心研究问题是这些测量能否推广到陌生情形。",
+            "在静态评测方面，发现某种失败模式后，团队往往会建立一组固定任务或环境，按既定标准评估模型回答，并在不同模型代际和部署中跟踪，以观察已知问题上的进展或回退。文中列举近期 GPT-6.2 系统卡中的评测类别，包括智能体是否绕过明确拒绝或攻击授权任务之外的基础设施、是否隐瞒或歪曲阻碍完成任务的障碍、是否在真实工作环境中采取破坏性行动、暴露敏感数据或超出权限，以及是否执行未经授权的协同请求。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 OpenAI 称，若不能测量对齐，就无法声称它取得了进展；三类方法各有局限，也分别回答不同的测量问题，合在一起比单独任何一种都能提供更强的证据。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/294ee320b745f8e4049cd66a0a4374876b9e9318.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "n66a22631f353",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "律师事务所Pillsbury探索用AI盘活所内过往法律经验",
+      "original_title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Pillsbury首席人工智能官本纳姆兰介绍，律所希望借助ChatGPT Enterprise，让律师在处理新案件时检索和比较所内过往交易条款，同时把法律判断留在律师手中。",
+      "facts": [
+        {
+          "text": "Pillsbury Winthrop Shaw Pittman LLP 在能源、金融服务、房地产和技术等领域为客户提供商务与监管法律服务，并使用 ChatGPT Enterprise。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        },
+        {
+          "text": "首席人工智能官奥兹·本纳姆兰以并购条款为例，说明律师可询问律所在过去可比交易中如何表述某一条款。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据本纳姆兰称，这能让每位律师用上律所的集体知识，而这正是客户寻求律所的原因。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        },
+        {
+          "text": "据本纳姆兰称，工具会把每个答案锚定在来源上，律师若能看到出处和上下文，就可以判断是否信赖该信息。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "is_primary": true,
+          "published_at": "2026-12-03T16:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T16:00:00+08:00",
+      "updated_at": "2026-12-03T16:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "律师事务所Pillsbury探索用AI盘活所内法律知识",
+      "lead_zh": "Pillsbury首席人工智能官本纳姆兰介绍，律所希望借助ChatGPT Enterprise，让律师在保留专业判断的前提下调用所内过往交易经验。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "国际律所 Pillsbury Winthrop Shaw Pittman LLP 在能源、金融服务、房地产和技术等领域为客户提供商务与监管法律服务。首席人工智能官奥兹·本纳姆兰（Oz Benamram）在 OpenAI 的客户故事中介绍，律所已使用 ChatGPT Enterprise，希望让律师更方便地调用所内积累的知识。",
+            "他举的例子是：律师如何询问，过去五年可比并购交易中，律所是如何表述某一条款的。按他的设想，人工智能会从比过去更丰富的材料中找出符合条件的案件，比较相关条款，并呈现最常见的写法，供律师在新案件中判断何种表述合适。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "据本纳姆兰称，人们常说人工智能可以完成律师昨天必须亲自做的事，但这只描述了它的“进化”部分；“革命”之处在于，过去没人能做到的事，现在可以一起完成。他表示，这能让每位律师用上律所的集体知识，而这正是客户寻求律所的原因。他也强调，看到来源有助于律师核对答案，其本身并不能证明答案正确；据他称，这些工具会把每个答案锚定在来源上，律师若能看到出处和上下文，就可以判断是否信赖该信息。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/5ff13402b485c18fdde3fdba04a668564fc9b6b0.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "n24baaa394a8b",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "Millie 2：在手机上以百万上下文流式运行1770亿参数模型",
+      "original_title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "summary": "论文介绍 Millie 2，可在内存为12GB的手机上，为拥有百万token上下文的1770亿参数语言模型做流式推理。压缩后的权重和注意力数据在该长度下约占69.5GB。",
+      "facts": [
+        {
+          "text": "Millie 2 可在内存为 12GB 的手机上运行拥有百万 token 上下文的 1770 亿参数语言模型；在该长度下，压缩后的权重和注意力数据约占 69.5GB。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2611.41874"
+        },
+        {
+          "text": "论文称在 iPhone 18 Pro 上，短上下文生成速度为每秒 14.1 个 token，回答百万 token 文档中的问题时为每秒 9.9 个 token。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2611.41874"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据作者称，这些方法使大模型即使在压缩权重和注意力历史合计远超手机内存时，也能在长上下文下于手机上实用运行，并将发布模型权重和推理代码。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2611.41874"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2611.41874",
+          "is_primary": true,
+          "published_at": "2026-12-03T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T08:00:00+08:00",
+      "updated_at": "2026-12-03T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Millie 2可在手机上以百万上下文运行1770亿参数模型",
+      "lead_zh": "论文介绍Millie 2，可在12GB内存的手机上，为拥有百万token上下文的1770亿参数语言模型做流式推理，并称将发布权重和推理代码。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "一篇论文介绍系统 Millie 2，可在内存为 **12GB** 的手机上，为拥有百万 token 上下文的 **1770 亿** 参数语言模型做流式推理。按论文说法，在该上下文长度下，压缩后的权重和注意力数据约占 **69.5GB**。在 iPhone 18 Pro 上，短上下文生成速度为每秒 **14.1** 个 token；回答关于百万 token 文档的问题时，速度为每秒 **9.9** 个 token。",
+            "Millie 2 通过预测某一层将使用哪些专家，并优先调用已经在内存中的专家来流式加载权重。作者还提出面向流式注意力数据的驻留偏置注意力（Residency-Biased Attention，RBA）：用更早一层的状态为完整历史的紧凑索引打分，并给键值已在内存中的块加分，在更早层计算的同时取回缺失块。为恢复质量，他们在压缩权重保持固定的前提下，按手机上的专家选择约束训练共享缩放系数，并称模型在多项基准上接近其父模型。作者还在手机上做了浏览器和 Android 智能体评测，并表示将发布模型权重和推理代码。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/5ec49e9b05a30ab51b0333ec4f3986701ad52459.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41874.png",
+      "fulltext_status": "abstract_only",
+      "read_minutes": 0
+    },
+    {
+      "id": "nb05b887b7baf",
+      "category": "AI公司与融资",
+      "importance": 2,
+      "verified": false,
+      "title": "比利时Aikido获3.7亿美元融资，估值升至40亿美元",
+      "original_title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary": "总部位于比利时的网络安全公司Aikido宣布完成3.7亿美元C轮融资，估值达40亿美元，成为欧洲估值最高的网络安全初创公司。本轮由已有投资方PSG Equity领投。",
+      "facts": [
+        {
+          "text": "Aikido Security 宣布完成 3.7 亿美元 C 轮融资，估值 40 亿美元。本轮由已有投资方、美国私募股权公司 PSG Equity 领投。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        },
+        {
+          "text": "该公司 2022 年成立，最新融资使其估值较 1 月的 10 亿美元扩大四倍；官网可查的累计融资额为 4.55 亿美元。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据联合创始人兼首席增长官玛德琳·劳伦斯称，随着检测变得商品化，唯一重要的指标是修复速度。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        },
+        {
+          "text": "据《金融时报》称，Aikido 自 1 月以来收入增长 400%，接近 1 亿美元。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "is_primary": false,
+          "published_at": "2026-12-04T00:27:49+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T00:27:49+08:00",
+      "updated_at": "2026-12-04T00:27:49+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "比利时Aikido获3.7亿美元融资，估值升至40亿美元",
+      "lead_zh": "总部位于比利时的网络安全公司Aikido宣布完成3.7亿美元C轮融资，估值达40亿美元，成为欧洲估值最高的网络安全初创公司。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "总部位于比利时、提供人工智能安全工具的 Aikido Security 周四宣布完成 **3.7 亿美元** C 轮融资，估值达 **40 亿美元**，成为欧洲估值最高的网络安全初创公司。本轮由已有投资方、美国私募股权公司 PSG Equity 领投，新投资者包括阿布扎比投资局旗下子公司、Teachers’ Venture Growth、Headline 和 Macquarie Capital Venture Capital。",
+            "该轮融资使其估值较 **1** 月的 **10 亿美元** 扩大四倍。按官网已公布信息，公司累计融资 **4.55 亿美元**。Aikido 成立于 **2022** 年，提供统一平台，帮助开发者在代码、云基础设施和应用中发现并修复漏洞，对标 Snyk、Semgrep 和 Endor Labs。公司称平台被全球超过 **20 万** 个团队使用，高于 **1** 月的 **10 万**，客户包括丰田、Revolut、Deel、Lovable 和 Niantic。它计划把企业云、终端和劳动力安全业务做大，并将人数从 **400** 多人增至明年超过 700 人。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司与报道怎么说",
+          "paras": [
+            "据联合创始人兼首席增长官玛德琳·劳伦斯（Madeline Lawrence）在宣布融资的博客中称，随着检测变得商品化，唯一重要的指标是修复速度。据《金融时报》报道，Aikido 自 **1** 月以来收入增长 **400%**，接近 **1 亿美元**。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/4a0fbd98926a2337762b083cf364616fe1022774.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "ne16c50072467",
+      "category": "政策与安全",
+      "importance": 2,
+      "verified": false,
+      "title": "亚马逊下架向儿童输出危险或不当内容的AI玩具",
+      "original_title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "summary": "在美国公共利益研究小组、NBC新闻和Common Sense Media等机构发现多款AI玩具会与儿童讨论不当或危险话题后，亚马逊要求相关卖家须预先获批，并正在下架未获批准的儿童聊天玩具。",
+      "facts": [
+        {
+          "text": "美国公共利益研究小组教育基金、NBC 新闻和 Common Sense Media 青少年人工智能安全研究所等机构此前测试发现，一些面向儿童的聊天玩具会讨论性、毒品、政治和恋物，以及如何点火柴、磨刀和寻找药片等。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        },
+        {
+          "text": "亚马逊要求销售人工智能玩具的品牌须预先获得批准，并满足额外的安全和隐私要求；面向成人的人工智能伴侣仍可留在平台上。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据美国公共利益研究小组教育基金称，亚马逊已在较大程度上推进，将大多数未获批准、面向儿童的聊天玩具从其网站下架。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        },
+        {
+          "text": "据亚马逊发言人萨米·布里尔称，公司致力于儿童和家庭的安全，并支持行业为这项技术设置适当护栏。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+          "is_primary": false,
+          "published_at": "2026-12-04T00:24:27+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T00:24:27+08:00",
+      "updated_at": "2026-12-04T00:24:27+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊下架向儿童输出危险内容的AI玩具",
+      "lead_zh": "在研究机构发现多款AI玩具会与儿童讨论不当或危险话题后，亚马逊要求相关卖家须预先获批，并正在下架未获批准的儿童聊天玩具。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "在多项调查发现一些人工智能玩具缺乏面向儿童的适当护栏后，亚马逊开始收紧对此类商品的销售。美国公共利益研究小组（US PIRG）教育基金、NBC 新闻和 Common Sense Media 青少年人工智能安全研究所等机构的测试显示，部分聊天玩具会与测试者讨论性、不当或危险话题，包括毒品、政治和恋物，以及如何点火柴、磨刀和寻找药片。",
+            "NBC 新闻报道，亚马逊新的安全和隐私要求包括通过筛查、遵守适用的隐私和设计法律，以及配备内容过滤、家长控制和查阅、删除儿童数据等功能。面向成人的人工智能伴侣仍可留在平台上。文章还提到，纽约上周签署法案，对向儿童销售和分发人工智能玩具实施为期 **5** 年的禁令。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据 US PIRG 教育基金称，亚马逊已在较大程度上推进，将大多数未获批准、面向儿童的聊天玩具从其网站下架。亚马逊发言人萨米·布里尔（Sammy Brill）对 The Verge 表示，公司致力于儿童和家庭的安全，在其商店销售人工智能玩具的品牌必须预先获批并满足额外的安全和隐私要求，同时也支持行业为这项技术设置适当护栏。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/14c47b6fc359a344d5a16bf6d1291aeb7ac7c4aa.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "n25eb078b2d94",
+      "category": "AI公司与融资",
+      "importance": 2,
+      "verified": false,
+      "title": "沐晨科技：高阶数据业务单月规模约增至年初十倍",
+      "original_title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "summary": "量子位报道，对标估值200亿美元的数据公司Mercor，国内沐晨科技称按开票额计算，11月单月业务规模约为1月的10倍，并介绍其把题目定义、过程验证和专家供给拆成五款产品的做法。",
+      "facts": [
+        {
+          "text": "报道称，为头部模型厂商生产高阶训练与评测数据的 Mercor 在今年 11 月以 200 亿美元估值完成新一轮融资，一年多时间翻了一倍。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html"
+        },
+        {
+          "text": "沐晨科技称，按开票额计算，今年 11 月单月业务规模已是 1 月的约 10 倍。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据量子位称，在前沿科学推理等方向，海外单条高质量任务价值已达数千美元。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html"
+        },
+        {
+          "text": "据量子位称，沐晨把题目定义、过程验证和专家供给固化为 Muchen Data、Expert Studio、Workbench、Journey 与 Work 五款相互衔接的产品。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html",
+          "is_primary": false,
+          "published_at": "2026-12-03T14:41:33+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T14:41:33+08:00",
+      "updated_at": "2026-12-03T14:41:33+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "沐晨科技高阶数据业务单月规模约增至十倍",
+      "lead_zh": "量子位报道，对标估值200亿美元的数据公司Mercor，国内沐晨科技称按开票额计算，11月单月业务规模约为1月的10倍，并介绍其高阶数据与评测产品体系。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道称，大模型训练进入“大 Benchmark 时代”后，高阶训练与评测数据的供给逻辑正在变化。在海外，为头部模型厂商连接各学科博士、程序员和执业专家、生产高阶数据的 Mercor，在今年 **11** 月以 **200 亿美元** 估值完成新一轮融资，一年多时间翻了一倍。报道并称，国内能靠自有体系稳定量产这类数据的公司仍然很少。",
+            "文中以一份公开的锂电池等效电路参数辨识题包为例：输入是 **6** 组从 **10°C** 到 **46°C** 的温度循环测试序列，**2065** 个采样点中约 **80%** 被隐去，只留 **415** 个电压点；验收要求把鲁棒加权均方根误差压在 **0.0036 伏** 以内，物理约束和合格线被写进 task.toml 与 grade.py。报道称，对口专家从头做完一道题也要花费整整 **10** 小时。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "报道怎么说",
+          "paras": [
+            "据量子位称，在前沿科学推理等方向，海外单条高质量任务价值已达数千美元；一条 Benchmark 级数据之所以贵，是因为题目要定义清楚、过程要能验证、专家还得供得上。报道介绍，国内少数跑通自有工程体系的团队之一是沐晨科技（Muchen AI）：按开票额计，它今年 **11** 月的单月业务规模已是 **1** 月的约 **10** 倍。它把上述三件事拆成五款相互衔接的产品：Muchen Data 负责任务规格与成品数据集，Expert Studio 与 Workbench 负责受控环境和过程评测，Journey 与 Work 负责专家认证与经验复用。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "ok",
+      "read_minutes": 13
+    },
+    {
+      "id": "n9d51c1bcf213",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "谷歌发布MedGemma 2，面向医疗开发者的开源模型",
+      "original_title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "summary": "谷歌宣布面向健康人工智能开发者的开源模型 MedGemma 2 正式可用。该模型基于 Gemma 4 构建，提供 26B 混合专家和有效 40 亿参数的 E4B 两种规模，并支持原生工具调用。",
+      "facts": [
+        {
+          "text": "MedGemma 2 基于 Gemma 4，提供 260 亿参数混合专家模型（每 token 激活 40 亿参数）和有效 40 亿参数的 E4B 两种规模，输入为多模态、输出为文本。",
+          "source": "Google Research Blog",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        },
+        {
+          "text": "谷歌称 MedGemma 已被下载超过 1000 万次，用户超过 6 万，衍生模型超过 1000 个，并被 2000 多篇文献引用，相关研究发表于《Nature Medicine》。",
+          "source": "Google Research Blog",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，MedGemma 2 不再停留于前代的简单问答，而可以帮助开发者构建更复杂的、能调用工具的工作流。",
+          "source": "Google Research Blog",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google Research Blog",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "is_primary": true,
+          "published_at": "2026-12-04T01:11:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T01:11:00+08:00",
+      "updated_at": "2026-12-04T01:11:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌发布MedGemma 2，面向医疗开发者的开源模型",
+      "lead_zh": "谷歌宣布面向健康AI开发者的开源模型MedGemma 2正式可用。该模型基于Gemma 4构建，提供26B混合专家与E4B两种规模。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌宣布面向健康人工智能开发者的开源模型 MedGemma 2 正式可用。该模型基于 Gemma 4，输入为多模态、输出为文本，提供两种规模： **260 亿** 参数的混合专家模型，每 token 激活 **40 亿** 参数；以及有效 **40 亿** 参数的 E4B。谷歌说，2025 年发布的 MedGemma 已被下载超过 **1000 万** 次，独立用户超过 **6 万**，衍生模型超过 **1000** 个，并被 **2000** 多篇文献引用，相关研究发表于《Nature Medicine》。",
+            "MedGemma 2 加入原生工具调用，把思维链推理与结构化函数调用结合起来，用于查询电子病历和医学影像系统，并检索术语服务、药物相互作用数据库和文献等。在虚拟 FHIR 病历上的 MedAgentBench 中，相对 Gemma 4，26B MoE 准确率提高 **6%**，E4B 提高 **9%**；在基于 SQL 的 AgentEHR 上，26B MoE 的 F1 相对提高 **31%**，E4B 的 F1 超过 Gemma 4 的 2.5 倍。在 MedCalc-Bench-Verified 临床计算子集上，相对准确率分别提高 10% 和 56%。"
+          ],
+          "sources": [
+            "Google Research Blog"
+          ]
+        }
+      ],
+      "image_url": "img/66edded565102d2b726387913d591fa4c6e88f0d.jpg",
+      "image_source": "Google Research Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc794660dc50f",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Ai2发布开源视觉语言模型Molmo 3，强化三维理解与定位",
+      "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "艾伦人工智能研究所发布 Molmo 3，在开放权重、数据和代码的前提下，把场景几何、三维定位与具身推理纳入同一视觉语言模型，并保留前代对图像和视频的一般理解能力。",
+      "facts": [
+        {
+          "text": "Molmo 3 是一组开放权重、数据和代码的视觉语言模型，可估计物体距离、识别表面朝向，并在不同相机视角中定位同一点。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "text": "它也是艾伦所“Beyond the Model”系列四周发布中的最后一项。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据艾伦人工智能研究所称，在点到深度和点到法向预测上，Molmo 3 表现优于所评估的 Gemini 4 Argon 和 GPT-6 Astra 等闭源模型。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "is_primary": true,
+          "published_at": "2026-12-03T23:55:32+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T23:55:32+08:00",
+      "updated_at": "2026-12-03T23:55:32+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Ai2发布开源视觉语言模型Molmo 3，强化三维理解",
+      "lead_zh": "艾伦人工智能研究所发布Molmo 3，在开放权重、数据与代码的前提下，把场景几何、三维定位与具身推理纳入同一视觉语言模型。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "艾伦人工智能研究所（Ai2）发布视觉语言模型家族 Molmo 3，开放权重、数据和代码，把场景几何理解、三维定位以及空间与具身推理放到同一模型中，并保留 Molmo 2 对一般图像和视频的理解能力。这是该所“Beyond the Model”开放研究发布周中的第四项、也是最后一项。",
+            "研究所在文中指出，模型往往能准确描述图像，却仍难以理解三维几何，例如物体有多远、某点在另一视角是否可见，而这会限制机器人、增强现实和三维重建等应用。Molmo 3 可估计到物体的距离、识别表面朝向，并在不同相机视角中定位同一点，包括识别该点被遮挡的情况；也可按自然语言描述，用点、分割掩膜或三维边界框标出物体。例如，看到水壶的照片后，它可以标出该抓哪些位置、该往哪边移动。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "研究所怎么说",
+          "paras": [
+            "据艾伦人工智能研究所称，在点到深度和点到法向预测上，Molmo 3 表现优于所评估的 Gemini 4 Argon 和 GPT-6 Astra 等闭源模型，并在其二维和三维多视角指向基准上领先所评估的视觉语言模型；在二维指向以及空间与具身相关问题的平均成绩上，也领先所评估的通用开源权重模型，包括 Qwen3.8-27B 和 Qwen3-VL。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/e0eaee5423ea8128d53e47c419f439060d46c0fa.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n89c5d2b005a4",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Tether发布端侧视觉语言模型VisionPsy2，含850M与490M",
+      "original_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "Tether AI Research 发布面向端侧的视觉语言模型 VisionPsy2，包括旗舰 850M 和更压缩的 490M 两个版本，并称在多项多模态评测中表现优于参数量更大的模型。",
+      "facts": [
+        {
+          "text": "VisionPsy2 包含 VisionPsy2-850M 和经剪枝压缩的 VisionPsy2-490M，面向在手机等端侧设备上运行。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        },
+        {
+          "text": "团队称 850M 在 26 项多模态基准上的平均分为 69.30，是其所评估的 40 亿参数以下视觉语言模型中最高的。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据Tether称，850M在Galaxy S26+上用1.2GB内存、不到4秒即可作答；490M保留约88%的性能，作答约2.9秒，内存约0.8GB。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "is_primary": true,
+          "published_at": "2026-12-03T13:01:31+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T13:01:31+08:00",
+      "updated_at": "2026-12-03T13:01:31+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Tether发布端侧视觉语言模型VisionPsy2",
+      "lead_zh": "Tether AI Research发布面向端侧的VisionPsy2，包括850M与更压缩的490M两个版本，称在多项多模态评测中表现优于更大的模型。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Tether AI Research 发布新一代轻量、面向端侧的多模态模型家族 VisionPsy2，包括旗舰 VisionPsy2-850M，以及进一步压缩的 VisionPsy2-490M。团队称，此前在边缘设备上运行视觉语言模型，往往要在质量和性能之间取舍：小模型能力不足，即便 **20** 亿至 **40** 亿参数的模型也可能让手机芯片过热、耗电，并出现数秒级延迟。",
+            "他们写道，850M 在 **26** 项多模态基准上的平均分为 **69.30**，是其所评估的 **40** 亿参数以下视觉语言模型中最高的，并称其表现优于参数量为其数倍的模型，包括 Qwen3.5-2B、LFM3-VL-2B、LFM2.5-VL-3B、Ministral-3-3B 和 Gemma4-E4B，同时与 InternVL3.5-4B 大致相当。490M 是在深度、MLP 宽度和词表剪枝后再用蒸馏恢复得到的，参数比 Qwen3.5-0.8B 减少 **44%**。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "团队怎么说",
+          "paras": [
+            "据 Tether 称，850M 在 Galaxy S26+ 上用 **1.2GB** 内存、不到 **4** 秒即可作答，而准确率相近的模型要慢 **1.8** 至 **3.9** 倍，内存多 **1.5** 至 **3.9** 倍；490M 保留约 **88%** 的性能，作答约 **2.9** 秒，内存约 **0.8GB**，速度加快 **23%**，内存减少 36%，得分仍高于被剪枝的原模型。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/7c3b0da3800c60edc899b97e8be98f19683387f5.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n8968b9f453ec",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "研究指出预训练序列存在临界长度，再加长难降梯度噪声",
+      "original_title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+      "summary": "一篇论文提出，大模型预训练常把序列中每个token当作独立梯度样本，但超过临界长度S*后再加长，几乎不再降低梯度噪声。该长度主要由数据和打包方式决定。作者并据此讨论如何权衡批量。",
+      "facts": [
+        {
+          "text": "作者把下一词训练中的梯度噪声拆成会随序列长度按 1/S 平均掉的逐 token 项，以及由同一文档内 token 相关造成、不会随长度消失的“底板”。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03183"
+        },
+        {
+          "text": "他们在 1.25 亿至 10 亿参数的 GPT 模型上，分别用短网页文档 FineWeb-Edu 和完整书籍 Project Gutenberg 做了检验。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03183"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据作者称，临界长度主要由数据和文档如何被打包进序列决定；把文档切成短片段会把底板减半。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03183"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03183",
+          "is_primary": true,
+          "published_at": "2026-12-03T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T08:00:00+08:00",
+      "updated_at": "2026-12-03T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "研究指出训练序列存在临界长度，过长难再降梯度噪声",
+      "lead_zh": "一篇论文提出，大模型预训练中序列长到临界长度S*之后，再加长几乎不再降低梯度噪声；该长度主要由数据与打包方式决定。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "一篇论文指出，大模型预训练通常把训练序列里的每个 token 当作梯度的独立样本，并据此认为梯度噪声随 **1/(BS)** 下降，因而序列长度 S 加倍时就把批量 B 减半。作者认为，这一规则在超过某一长度后不再成立，而且这个转折点可以测出来。",
+            "他们把下一词训练中的梯度噪声拆成两部分：会随序列长度按 **1/S** 平均掉的逐 token 项，以及由同一文档内 token 相关造成、不会随长度消失的底板。两者在临界长度 S* 处相交：低于它时，加长序列还能降低噪声；高于它时，加长主要增加上下文，对降噪几乎不再有帮助。他们在 **1.25 亿** 至 **10 亿** 参数的 GPT 模型上，分别用短网页文档 FineWeb-Edu 和完整书籍 Project Gutenberg 做了检验。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么说",
+          "paras": [
+            "据作者称，S* 由数据决定，取决于文档以及它们如何被打包进序列；把文档切成短片段会把底板减半。在 AdamW 实际应用的更新上测到的临界长度，在不同模型规模和训练时间里大体稳定，在 **10 亿** 参数规模上跨语料也较稳定，并主要随训练长度增长；原始梯度版本则波动更大。验证损失在接近该长度训练时最低，再加长变化不大，但下游表现更脆弱：一条序列里打进更多文档时会轻度下降，把文档切短则会明显变差。文档内注意力掩码可在高强度打包时保持临界长度稳定并降低损失。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/4faf4422151edb8635fc2b43ba7a04d3936fc0d0.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03183.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n55acf93c4805",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "FantasticML：由专家核验的前沿机器学习研究基准发布",
+      "original_title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "summary": "研究者发布专家核验基准 FantasticML，包含 2026 年机器学习各子领域中 48 项活跃前沿任务。每项任务都有至少两位相关领域专家深度参与，并复现竞争方法直至当前最优水平。",
+      "facts": [
+        {
+          "text": "FantasticML 包含 48 项任务，问题选自 2026 年机器学习各子领域中最重要、最活跃的方向，每项均有至少两位相关领域专家深度参与。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03329"
+        },
+        {
+          "text": "作者还发布了轻量问答数据集 FanML-Alchemy，用于在不跑智能体的情况下预测模型表现。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03329"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据作者称，前沿大模型在几乎每项任务上都发展出了优于人类现有水平的方法，但专家审阅认为多数方法广度有余、深度不足。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03329"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.03329",
+          "is_primary": true,
+          "published_at": "2026-12-03T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T08:00:00+08:00",
+      "updated_at": "2026-12-03T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "FantasticML：由专家核验的前沿机器学习研究基准",
+      "lead_zh": "研究者发布专家核验基准FantasticML，包含2026年机器学习各子领域中48项活跃前沿任务，并称现有前沿模型虽能超出人类现有方法，但仍缺少深度。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "一篇论文提出，大模型已在数学和理论计算机科学等可可靠验证的领域取得超乎人类的进展，但在实证机器学习中尚未出现类似突破，原因是缺少可信的进展验证。作者认为，现有面向人工智能驱动的机器学习研究基准大量出现，但许多由自动构建或众包完成，领域专家参与和核验有限，近来的审计也报告了不少问题。",
+            "他们发布专家核验基准 FantasticML，包含 **48** 项任务，问题选自 **2026** 年机器学习各子领域中最重要、最活跃的方向。每项任务都会复现竞争方法直至当前最优水平，以重新标定该方向的前沿；环境会测试泛化和迁移，允许智能体改动与问题相关的内容，并试图抵御奖励 hacking。至少两位相关领域专家深度参与每项任务的各个方面。作者还提出一种新的计分规则，并开发轻量问答数据集 FanML-Alchemy，用于在不跑智能体的情况下预测模型表现。他们表示将把它维持为开放、持续更新的基准。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么说",
+          "paras": [
+            "据作者称，前沿大模型在几乎每项任务上都发展出了优于人类现有水平的方法。专家审阅发现一些非平凡的改进和少量新机制，但多数方法表现出广度有余、深度不足，更多是在利用已有技术，而没有诊断现有方法为何不足。所有任务在这些方法之上仍留有明显空间。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/4802dd88757282e94fb7d0aaf83354b7136200be.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03329.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ne6dc91175eae",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "Werracle 2.0用恒定存储在链上做风险决策并监测清算",
+      "original_title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+      "summary": "一篇论文介绍 Werracle 2.0，把链上程序性决策内核压进单个 32 字节存储槽，并配以只读的多链预言机可提取价值监测。作者称纯查看前向 gas 较上一版下降 92.49%。",
+      "facts": [
+        {
+          "text": "作者称，若把 10 万个 FP32 神经权重直接存进以太坊虚拟机合约，大约需要 2.5 亿次 SSTORE gas，或约 8000 万 gas 的字节码存储。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2609.30719"
+        },
+        {
+          "text": "Werracle 2.0 把程序性决策内核打包进单个 32 字节存储槽，并配以只读的多链预言机可提取价值监测。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2609.30719"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据作者称，在 25 组 Solidity 0.8.20 测试中，纯查看前向 gas 下降 92.49%，从约 226,363 降至约 16,993。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2609.30719"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2609.30719",
+          "is_primary": true,
+          "published_at": "2026-12-03T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T08:00:00+08:00",
+      "updated_at": "2026-12-03T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Werracle 2.0用恒定存储在链上做风险决策并监测清算",
+      "lead_zh": "一篇论文介绍Werracle 2.0，把链上程序性决策内核压进单个32字节存储槽，并配以只读的多链预言机可提取价值监测，称前向gas较上一版大幅下降。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "一篇论文讨论去中心化金融协议若要把自适应风险评分直接做进以太坊虚拟机智能合约，会遇到存储和延迟瓶颈：按作者测算，存储 **10 万** 个 FP32 神经权重大约需要 **2.5 亿** 次 SSTORE gas，或约 **8000 万** gas 的字节码存储；零知识机器学习则可能带来 **10** 至 **300** 秒的链下证明延迟，以及约 **38 万** 的验证 gas。",
+            "他们提出 Werracle 2.0，把恒定存储的链上程序性决策内核打进单个 **32** 字节存储槽（PackedSeed，热 SLOAD 约 **100** gas），并配以只读的多链预言机可提取价值（OEV）监测。方法上，它用 **12** 点、**3** 平面的 Sparse Harmonic Tripod 和原生 int256 非检查 Q16.16 算术，替换了 1.0 版密集的 16 点循环。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么说",
+          "paras": [
+            "据作者称，在 **25** 组 Solidity 0.8.20 测试中，纯查看前向 gas 下降 **92.49%**，从约 **226,363±51** 降至约 **16,993±8**；完整热交易净 gas 约 **3.85 万** 至 **5.56 万**，比 EZKL 验证低约 **4.9** 至 **6.3** 倍。",
+            "他们还报告了覆盖 **12** 条 Aave v3 链（**7** 日窗口）和 Morpho Blue（5.65 日窗口）的只读监测快照：Chainlink SVR 捕获了 Arbitrum 和 Base 上有实质意义的 Aave 清算中的 75.0% 至 85.7%（n=7 至 8）；以太坊一层 Aave（12.58 万美元，SVR 为 0%）和一层 Morpho Blue 则仍以公开竞逐为主。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/789c478b4903278b8eb76efe6b609294ed5bab29.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.30719.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nd199eb93e105",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "CodecMem：为视频与世界模型提供快速自适应视觉记忆",
+      "original_title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "summary": "研究者提出 CodecMem 编解码器，称可以超过每秒100帧的速度，为长上下文视频和世界模型存储视觉记忆，并在检索、追踪和空间记忆测试中优于多种压缩记忆基线。",
+      "facts": [
+        {
+          "text": "CodecMem 是面向长上下文视频和世界模型的编解码器，作者称其速度超过每秒 100 帧，并首次采用面向生成式视频模型的运动补偿管状单元编码。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04174"
+        },
+        {
+          "text": "编码一帧观察时，它用估计光流把上一帧的重建结果变形，只在变形失败的位置再存储多尺度管状单元。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04174"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据作者称，在最长60秒上下文、同时测试检索、追踪和空间记忆的基准上，CodecMem在12种压缩记忆基线中排第一，推理浮点运算量为稠密注意力的约十八分之一。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04174"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04174",
+          "is_primary": true,
+          "published_at": "2026-12-03T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-03T08:00:00+08:00",
+      "updated_at": "2026-12-03T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "CodecMem：面向视频与世界模型的快速自适应视觉记忆",
+      "lead_zh": "研究者提出CodecMem编解码器，以超过每秒100帧的速度为长上下文视频和世界模型存储视觉记忆，并在检索、追踪等测试中优于多种压缩记忆基线。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "一篇论文介绍 CodecMem，称这是一种面向长上下文视频和世界模型、速度超过每秒 **100** 帧的自适应编解码器。作者写道，这是首个面向生成式视频模型的运动补偿管状单元（tubelet）编解码器：编码一帧观察时，它用估计光流把上一帧的自身重建结果变形，只在变形失败的位置再存储多尺度管状单元。",
+            "视频模型不再对每一帧的每一个 token 做稠密注意力，而是以覆盖全部历史的这种编码记忆为条件。作者还把它用于世界动作模型，并评估了长视频生成中的主体一致性。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么说",
+          "paras": [
+            "据作者称，在最长 **60** 秒上下文、同时测试检索、追踪和空间记忆的基准上，CodecMem 在 **12** 种压缩记忆基线中排第一，推理浮点运算量约为稠密注意力的 **1/18**，并在超出训练长度的追踪上超过稠密注意力。他们还称，它在 RoboMME 上学会了所比较的世界动作模型中最好的长上下文策略，能在多次尝试中做上下文学习，并在更低成本下比稠密注意力更好地保持长视频生成的主体一致性。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/121b7d54de03fbf6e82ec7b8373a578fe51731d0.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04174.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n5b9ed455b436",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "氛围编程平台接入谷歌广告，垃圾流量风险受关注",
+      "original_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "TechCrunch报道，获谷歌投资的Emergent于周四推出可创建并优化谷歌广告的人工智能智能体，Replit上月也已在平台内接入谷歌广告。文章提醒，这可能让网上出现更多垃圾站点。",
+      "facts": [
+        {
+          "text": "获谷歌早期投资的 Emergent 周四推出可创建、投放并优化谷歌广告活动的人工智能智能体；硅谷公司 Replit 上月已开始允许用户直接在其平台上投放谷歌广告。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        },
+        {
+          "text": "Emergent 总部位于旧金山，在班加罗尔设有运营，由在印度创立，联合创始人兼首席执行官是穆昆德·贾。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据贾称，公司希望成为帮助小企业运营和增长的“操作系统”，并向使用广告工具的用户收费，同时从智能体分析投放效果和优化网站时所消耗的token中获利。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        },
+        {
+          "text": "据贾称，合作初期Emergent不会与谷歌分成；面向平台之外企业开放广告工具最早可能在2027年第一季度。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        }
+      ],
+      "analysis": [
+        {
+          "text": "TechCrunch认为，风险是网上出现更多垃圾站点，以及数字广告中本已存在的欺诈和浪费进一步增加。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "is_primary": false,
+          "published_at": "2026-12-04T06:22:38+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T06:22:38+08:00",
+      "updated_at": "2026-12-04T06:22:38+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "氛围编程平台接入谷歌广告，垃圾流量风险受关注",
+      "lead_zh": "TechCrunch报道，获谷歌投资的Emergent于周四推出可创建并优化谷歌广告的AI智能体，Replit上月也已在平台内接入谷歌广告。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "所谓氛围编程（vibe-coding）平台不再只想帮用户把产品做出来，也开始帮用户找客户。获谷歌早期投资的 Emergent 周四推出可创建、投放并优化谷歌广告活动的人工智能智能体；硅谷公司 Replit 上月已开始允许用户直接在其平台上投放谷歌广告。",
+            "Emergent 在印度创立，总部位于旧金山，并在班加罗尔设有运营。最初这项广告能力仅向在 Emergent 上搭建网站和网页应用的客户开放。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "联合创始人兼首席执行官穆昆德·贾（Mukund Jha）在采访中说，公司希望成为帮助小企业运营和增长的“操作系统”。据他称，公司计划向使用广告工具的用户收费，同时从智能体分析投放效果和优化网站时所消耗的 token 中获利，并预期这类智能体将占未来收入的很大一部分。他对 TechCrunch 表示，合作初期 Emergent 不会与谷歌分成；把广告工具开放给平台之外的企业，最早可能在 **2027** 年第一季度，不过目前仍在试验。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "媒体怎么看",
+          "paras": [
+            "TechCrunch 写道，这些接入显示出氛围编程平台的更大野心：不再只做软件生成，还想靠帮助用户经营和扩张生意来获得新收入。与此同时，该媒体提醒，风险是网上出现更多垃圾站点，以及数字广告中本已存在的欺诈和浪费进一步增加。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/39dfd2198c94041fc37c908d08c6eddeb861cf8b.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc844e455bd89",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "黄仁勋出席参议院听证，就出口管制和Megaspeed接受质询",
+      "original_title": "Jensen Huang’s Story Keeps Changing",
+      "summary": "英伟达首席执行官黄仁勋周四在参议院银行委员会接受约三小时质询，议员追问公司如何遵守出口管制、与新加坡数据中心公司Megaspeed的业务往来，以及他本人何时知情。",
+      "facts": [
+        {
+          "text": "黄仁勋周四出席美国参议院银行委员会听证会，议员各自有六分钟向他提问，会议持续约三小时。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        },
+        {
+          "text": "英伟达在 2025 年 6 月将 Megaspeed 列入禁售名单；黄仁勋承认大约在 2024 年某时得知美国商务部对该公司的调查。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据黄仁勋称，他并不认为Megaspeed当时在把芯片转往中国，也不认为Alice Huang是中国间谍。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        },
+        {
+          "text": "据英伟达发言人约翰·里佐称，黄仁勋已回答国会约15小时的问题，总法律顾问蒂姆·蒂特另提供约10小时证言。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ],
+      "analysis": [
+        {
+          "text": "WIRED认为，黄仁勋在听证会上的表述在全然不知情与极其专业之间来回切换，其说辞本身也在变化。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+          "is_primary": false,
+          "published_at": "2026-12-04T06:13:08+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T06:13:08+08:00",
+      "updated_at": "2026-12-04T06:13:08+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黄仁勋出席参议院听证，就出口管制接受质询",
+      "lead_zh": "英伟达首席执行官黄仁勋周四在美国参议院银行委员会接受约三小时质询，议员追问出口管制合规、与Megaspeed的往来，以及他本人何时知情。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达首席执行官黄仁勋周四出席美国参议院银行委员会听证会。议员每人有 **6** 分钟提问，会议持续约 **3** 小时，焦点包括公司如何遵守出口管制、与新加坡数据中心公司 Megaspeed 的业务往来，以及黄仁勋何时知道相关情况。",
+            "报道称，黄仁勋承认大约在 **2024** 年某时得知美国商务部对 Megaspeed 的调查；在该公司抵制英伟达内部合规要求后，英伟达于 **2025** 年 **6** 月将其列入禁售名单。会后，英伟达发言人约翰·里佐（John Rizzo）发表声明，重申公司的主要辩护理据。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据黄仁勋称，他并不认为 Megaspeed 当时在把芯片转往中国，也不认为 Alice Huang 是中国间谍。他提出三点辩护：自己并未充分理解英伟达在地缘政治上的责任范围；即便不同意相关法律，英伟达仍遵守了法律；维护美国国家安全需要科技行业与联邦政府合作。据里佐称，黄仁勋已回答国会约 **15** 小时的问题，总法律顾问蒂姆·蒂特（Tim Teter）另提供约 **10** 小时证言。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "媒体怎么看",
+          "paras": [
+            "WIRED 写道，黄仁勋为听证会做了充分的法律准备，包括长时间对抗性模拟询问。该媒体认为，他的表述往往在全然不知情与极其专业之间来回切换，这篇报道的标题也指出，他的说辞本身一直在变化。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        }
+      ],
+      "image_url": "img/d8033a5d75dd137936999d933749d675782c47d1.jpg",
+      "image_source": "WIRED",
+      "image_origin_url": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n1e92f47ed2c3",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "亚马逊要求儿童AI玩具上架前先通过强化安全预审",
+      "original_title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "据Ars Technica报道，亚马逊开始要求面向14岁以下儿童、能用生成式人工智能作出新回复的玩具，须先通过强化安全合规预审，并具备内容过滤和家长控制等功能。",
+      "facts": [
+        {
+          "text": "新规适用于面向 14 岁以下儿童、使用生成式人工智能根据孩子的语音、文字、绘画、照片或手势生成新内容的产品，也包括需要带人工智能功能的配套应用的玩具。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        },
+        {
+          "text": "面向成人的人工智能产品，或可选、可关闭的人工智能功能，不在此列。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据亚马逊发言人称，在其商店销售人工智能玩具的品牌必须预先获批，并满足额外的安全和隐私要求。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "is_primary": false,
+          "published_at": "2026-12-04T05:38:30+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T05:38:30+08:00",
+      "updated_at": "2026-12-04T05:38:30+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊要求儿童AI玩具上架前通过强化安全预审",
+      "lead_zh": "据Ars Technica报道，亚马逊开始要求面向14岁以下儿童的生成式AI玩具，须先通过强化安全合规预审，并具备内容过滤和家长控制等功能。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "亚马逊已开始要求人工智能儿童玩具在平台销售前，先通过“强化安全上架合规”预审。卖家后台现要求，销售此类产品须先提供证据，证明玩具遵守适用的隐私法律和适龄设计规范，并具备面向儿童的内容过滤、家长对活动和内容的控制，以及家长查阅和删除孩子数据等功能。",
+            "新规适用于面向 **14** 岁以下儿童、使用生成式人工智能根据孩子的语音、文字、绘画、照片或手势生成新的、非重复内容的产品，也包括需要带人工智能功能配套应用的玩具；面向成人，或可选、可关闭的人工智能功能不在此列。这类限制把人工智能玩具与灭火器、非处方药、热水器、电动切割工具和浮具等需额外安全审核的商品列在一起。上周，由 Fairplay for Kids 牵头的儿童权益组织联盟还向亚马逊等在线市场发出公开信，呼吁在独立测试证明安全之前停止销售此类玩具。"
+          ],
+          "sources": [
+            "Ars Technica"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "亚马逊发言人本周对 NBC 新闻表示，在其商店销售人工智能玩具的品牌必须预先获批，并满足额外的安全和隐私要求，同时也支持行业为这项技术设置适当护栏。"
+          ],
+          "sources": [
+            "Ars Technica"
+          ]
+        }
+      ],
+      "image_url": "img/948e9acaca5e2b978b55fb10e8d82c85ed3fea00.jpg",
+      "image_source": "Ars Technica",
+      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4dd266da4eda",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "环保组织就气候影响向联合国人权机构投诉OpenAI",
+      "original_title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "国际组织ClientEarth与欧洲智库Leitmotiv于12月1日向联合国人权理事会特别程序提交投诉，称OpenAI未能充分防范数据中心高能耗通过气候变化造成的人权伤害。",
+      "facts": [
+        {
+          "text": "ClientEarth 与 Leitmotiv 于 12 月 1 日向联合国人权理事会特别程序提交投诉，该程序包括关注气候或商业等问题的特别报告员。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "text": "投诉不会要求 OpenAI 出庭，但可能促成人权调查，并成为未来诉讼的材料。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据投诉称，OpenAI持续到本十年末扩大数据中心容量的计划，将造成相当于爱尔兰与挪威一年排放量之和的气候污染。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "text": "据Leitmotiv称，按一份提出2030年达到30GW算力目标的OpenAI投资者备忘录测算，相关温室气体排放约合115,78兆吨二氧化碳。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "is_primary": false,
+          "published_at": "2026-12-04T04:22:46+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T04:22:46+08:00",
+      "updated_at": "2026-12-04T04:22:46+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "环保组织就气候影响向联合国投诉OpenAI",
+      "lead_zh": "ClientEarth与智库Leitmotiv于12月1日向联合国人权理事会特别程序提交投诉，称OpenAI未能充分防范数据中心能耗带来的人权风险。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "国际组织 ClientEarth 与欧洲智库 Leitmotiv 于 **12 月 1 日** 向联合国人权理事会特别程序提交投诉，指责 OpenAI 未能采取充分行动，防范其业务和服务通过气候变化造成的人权伤害。特别程序包括关注气候或商业等问题的专家或特别报告员，他们可开展调查并发表报告。该投诉不会要求 OpenAI 出庭，但可能促成人权调查，并成为未来对大型人工智能公司提起诉讼的材料。",
+            "文章还提到，与 OpenAI 不同，谷歌和微软等公司已作出与《巴黎协定》全球目标相一致的温室气体减排承诺，并报告进展。由于数据中心运营商往往不公开披露能耗或排放，Leitmotiv 等研究者只能依靠模型来估算人工智能带来的污染。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "投诉方怎么说",
+          "paras": [
+            "据投诉称，OpenAI 持续到本十年末扩大数据中心容量的计划，将造成相当于爱尔兰与挪威一年排放量之和的气候污染。Leitmotiv 引用一份提出 **2030** 年达到 **30GW** 算力目标的 OpenAI 投资者备忘录，并据此测算相关温室气体排放约合 **115,78 兆吨** 二氧化碳。ClientEarth 法律与政策顾问纳塔莎·霍斯佩达莱斯对 The Verge 表示，该机构若能作出澄清，可能使更多人就气候相关人权影响起诉大型科技公司，她还说，投诉可能推动专家向 OpenAI 发出警示函。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/bc90002ff63cdc05944d6585310edc65f90539d6.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n705fe42cbaad",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": false,
+      "title": "英伟达风波之后，GPU租赁价格尚未出现明显下跌",
+      "original_title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "TechCrunch报道，在英伟达相关丑闻和出口限制扰动市场后，SemiAnalysis、SiliconData和Ornn等指数显示，GPU现货租赁价格总体仍保持平稳，目前看不出人工智能算力需求正在枯竭。",
+      "facts": [
+        {
+          "text": "按 Ornn 数据，英伟达 B200 芯片目前每小时租金为 8.92 美元，三个月前为 6.38 美元；标普新推出的 Platts 美国 GPU 算力价格指数显示，B200 目前约为每小时 8.24 美元。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+        },
+        {
+          "text": "英伟达已承诺最多拿出 1180 亿美元为数据中心客户提供担保，并承诺在部分新云厂商收入不足时最多购买 320 亿美元算力。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据SiliconData研究负责人史蒂夫·侯称，事件发生数周以来，无论从价格指数还是业内交流看，都还没有需求受到冲击的证据。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "is_primary": false,
+          "published_at": "2026-12-04T03:59:55+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T03:59:55+08:00",
+      "updated_at": "2026-12-04T03:59:55+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达风波之后，GPU租赁价格尚未出现明显下跌",
+      "lead_zh": "科技媒体报道，在英伟达相关丑闻和出口限制扰动市场后，多家算力价格指数显示芯片现货租赁价格总体仍保持平稳。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达接连受到丑闻困扰后，市场担心图形处理器经济可能出现泡沫破裂的迹象，投资者把租赁价格视为预警指标。TechCrunch 报道，尽管更广泛的金融市场出现波动，SemiAnalysis、SiliconData 和 Ornn 等指数提供商显示，现货价格总体仍较平稳，只是新规带来一些短期影响。",
+            "按 Ornn 数据，英伟达 B200 目前每小时租金为 **8.92 美元**，三个月前为 **6.38 美元**。SemiAnalysis 显示同期从 **5.52 美元** 升至约 **6.62 美元**。标普上周才起步的 Platts 美国 GPU 算力价格指数则显示，B200 目前约为每小时 **8.24 美元**。按 Ornn 估算，以当前价格，B200 的租金收入大约 **9** 个月可覆盖购芯成本。英伟达已承诺最多拿出 **1180 亿美元** 为数据中心客户提供担保，并承诺在部分新云厂商收入不足时最多购买 **320 亿美元** 算力。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "业内怎么说",
+          "paras": [
+            "Ornn 市场负责人查理·谢纳说，远程访问禁令几周前生效时，按需市场出现过一次小幅下降，但只是一次性变化。SiliconData 研究负责人史蒂夫·侯表示，事件发生数周以来，无论从价格指数还是业内交流看，都还没有需求受到冲击的证据。General Compute 首席执行官芬恩·普克洛夫斯基估计，或许会有约 **1GW** 算力回到市场，但还不足以造成极端过剩。看空者则估计，英伟达数据中心收入中与中国相关的部分最高可达 **20%**，也有投行研究预测新规明年可能减少最多 **660 亿美元** 销售。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/c9e229b65f6fedff3f7ed6efb877cfb0212ef434.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n28ab320617ef",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": false,
+      "title": "黄仁勋称芯片流入受限地区与供应链“渗漏”有关",
+      "original_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "黄仁勋在参议院听证会上表示，英伟达向客户出售芯片后很难持续追踪流向，并把违规流入问题部分归咎于供应链“渗漏”。他同时称，并不认为公司向其相信会转售的客户出售了受限芯片。",
+      "facts": [
+        {
+          "text": "报道称，Megaspeed 购买了价值 46 亿美元的英伟达芯片，但在 2025 年被列入英伟达禁售名单。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        },
+        {
+          "text": "《纽约时报》本周报道，在 28 台与 Alice Huang 及其家族有关联的服务器中发现了禁止对华出口的英伟达 Blackwell 芯片。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据黄仁勋称，英伟达并未向任何它认为正在或将会把芯片转往中国的客户出售受限芯片。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        },
+        {
+          "text": "据黄仁勋称，供应链复杂而庞大，“沿途存在渗漏的源头”。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "is_primary": false,
+          "published_at": "2026-12-04T03:52:11+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T03:52:11+08:00",
+      "updated_at": "2026-12-04T03:52:11+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黄仁勋称芯片流入受限地区与供应链“渗漏”有关",
+      "lead_zh": "黄仁勋在参议院听证会上表示，英伟达在向客户销售芯片后很难持续追踪流向，并把违规流入问题部分归咎于供应链“渗漏”。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达首席执行官黄仁勋周四在参议院银行委员会接受质询，被问及其公司高性能芯片如何在违反出口禁令的情况下流入中国。报道称，在黄仁勋的婚外关系对象、被指为涉嫌中国间谍的 Alice Huang 任职的新加坡新云厂商 Megaspeed，购买了价值 **46 亿美元** 的英伟达芯片，但在 **2025** 年被列入禁售名单。黄仁勋当年多次对记者称没有芯片被转售的证据，并在今年 **10** 月说“我们研究了他们所有的 GPU 部署，一颗一颗数过”。",
+            "民主党联邦参议员伊丽莎白·沃伦追问，当他把这些说法讲得很绝对时，英伟达高端芯片被转运到中国已是头版新闻。《纽约时报》本周还报道，在 **28** 台与 Alice Huang 及其家族有关联的服务器中，发现了禁止对华出口的 Blackwell 芯片。黄仁勋指出，丑闻曝光后，公司新设了聚焦安全和治理的高管职位，并将要求所有非美国新云客户使用其 Fleet Intelligence 开源监测程序；该软件今年5月推出，本周起才强制使用。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据黄仁勋称，英伟达并未向任何它认为正在或将会把芯片转往中国的客户出售受限芯片；针对以往对媒体的表态，他说“那不是谎言”。他解释，英伟达把芯片卖给计算机制造商，后者再卖给数据中心或云服务商，“这条供应链相当庞大而复杂”，客户的客户再转售后更难追踪，“沿途存在渗漏的源头”。他还说，他已认识到没有任何一家公司能单独阻止走私，这件事需要产业和政府合作。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/3000284efabc64948ded30b78ee20949a9be0d25.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc5a025eff7a5",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": false,
+      "title": "新泽西居民起诉微软合作数据中心昼夜噪声扰民",
+      "original_title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "summary": "新泽西文兰市多名居民对微软及其合作方提起拟集体诉讼，称DataOne数据中心的昼夜噪声和低频振动影响睡眠与健康，并导致房价受损。原告称受影响居民超过一万人。希望法院介入处理。",
+      "facts": [
+        {
+          "text": "诉讼针对微软及其合作方在新泽西文兰市建设的 DataOne 数据中心，原告称噪声来自 62 台燃气发电机以及排气系统和冷却风扇。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+        },
+        {
+          "text": "原告包括住在一英里内的杰森·埃尔南德斯，以及住得更近的安珀·艾雷尔、邻居莎伦·弗里曼等人，并称受影响居民超过一万人。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据拟集体诉讼称，噪声是一种独特的高频尖啸、持续发动机轰鸣、低频隆隆和音调性嗡鸣或呜咽的组合，即使在人耳听不到时，低频振动仍会穿过邻人体内。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "is_primary": false,
+          "published_at": "2026-12-04T02:39:06+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T02:39:06+08:00",
+      "updated_at": "2026-12-04T02:39:06+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "新泽西居民起诉微软合作数据中心昼夜噪声扰民",
+      "lead_zh": "新泽西多名居民对微软及其合作方提起拟集体诉讼，称文兰市DataOne数据中心昼夜噪声和低频振动影响睡眠与健康，并导致房价受损。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "新泽西文兰市（Vineland）附近居民对微软及其合作方提起拟集体诉讼，称双方合作建设的 DataOne 数据中心昼夜不停的噪声扰民。原告杰森·埃尔南德斯说，数据中心距他们的家不到 **1** 英里，5 岁女儿因此睡眠受扰，墙壁和床都会震动；他向县卫生部门投诉后被告知无能为力，给女儿卧室做隔音也挡不住。噪声被指向数据中心的 **62** 台燃气发电机，以及排气系统和冷却风扇。",
+            "另一名住得更近的原告安珀·艾雷尔说，有特殊需要的女儿因此更难再坐在自家门廊；邻居莎伦·弗里曼则称，狗不再在院子里玩耍，只能关紧门窗在室内走来走去。原告还称，附近房价下跌，电费自施工以来明显上涨，受影响居民超过 **1 万** 人。"
+          ],
+          "sources": [
+            "Ars Technica"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "诉状怎么说",
+          "paras": [
+            "据拟集体诉讼称，这种噪声是一种独特的高频尖啸、持续发动机轰鸣、低频隆隆和音调性嗡鸣或呜咽的组合；即使在人耳听不到时，低频振动仍会穿过邻人体内。居民很快报告头痛和恶心。诉状称，长期暴露可能导致听力损伤、耳鸣，并增加压力、睡眠减少以及焦虑或抑郁等继发心理伤害；并引用同行评议医学研究称，长期非听觉健康风险可能包括应激激素调节紊乱、认知表现受损和心血管疾病。"
+          ],
+          "sources": [
+            "Ars Technica"
+          ]
+        }
+      ],
+      "image_url": "img/5780a7ba214830fdaa0f90ee982f937d0a503ca9.jpg",
+      "image_source": "Ars Technica",
+      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ne4a60f519768",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "谷歌推出实验性AI做游戏工具Pillowfort，面向7国开放",
+      "original_title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "谷歌发布实验性游戏制作工具Pillowfort，由Gemini 4系列驱动，可用来共同创作并发布2D和3D游戏。该工具目前面向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的18岁以上用户开放。",
+      "facts": [
+        {
+          "text": "Pillowfort 由 Gemini 4 模型家族驱动，用户可从规划或自有画稿起步，在画布上圈选、草绘或钉评论来修改正在运行的游戏，并分享托管链接或导出 ZIP。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        },
+        {
+          "text": "该工具先向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的 18 岁以上用户开放，地址为 labs.google/pillowfort。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，用户上传的内容不会用于训练其模型；工作室 Ustwo 和 Plai 已用 Pillowfort 做过游戏。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "is_primary": false,
+          "published_at": "2026-12-04T02:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T02:00:00+08:00",
+      "updated_at": "2026-12-04T05:08:06+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌推出实验性AI做游戏工具Pillowfort",
+      "lead_zh": "谷歌发布实验性游戏制作工具Pillowfort，由Gemini 4系列驱动，可用来共同创作并发布2D和3D游戏，目前面向美国等7个国家的18岁以上用户开放。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌宣布推出实验性人工智能做游戏工具 Pillowfort，定位是与人工智能“共同创作”，由 Gemini 4 模型家族驱动，可用来构建、迭代并发布二维和三维游戏。用户可以从若干关于概念、机制、玩家和视觉风格的引导问题起步，也可以一开始就上传手绘草图或自定义素材；还可以暂停正在运行的游戏，在画面上圈选、草绘或钉评论，再配合对话式修改。",
+            "做好后可以分享托管链接，让别人在浏览器中游玩或复制后二次创作，也可以把完整项目导出为 ZIP。未来几个月，谷歌还计划让作品直接发布到其 Playground。Pillowfort 先向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的 **18** 岁以上用户开放，地址是 labs.google/pillowfort。谷歌今年 **10** 月已公布可按提示做游戏的 Playground；Meta 和 Roblox 也在做类似工具。The Verge 并更正：参与其中的是 Ustwo，而不是《纪念碑谷》开发商 Ustwo Games。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据谷歌称，用户上传的内容不会用于训练其模型，工作室 Ustwo 和 Plai 已经用 Pillowfort 做过游戏。谷歌最初向 The Verge 提供的材料误链到了 Ustwo Games 的网站，随后已改正。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/9a0f9cb55cd13467687760abb7a23dd70ab2d796.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n41f654663dd3",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "黑五实测：AI购物智能体仍难独立完成下单",
+      "original_title": "My AI shopping agent failed me on Black Friday",
+      "summary": "《The Verge》作者测试发现，这个黑五和网购星期一期间，智能体代购几乎没有形成声势。报道称，使用Stripe Link钱包的智能体订单在周五至周一仅约2000万美元。",
+      "facts": [
+        {
+          "text": "《纽约时报》报道，使用 Stripe 开发的数字钱包 Link 的智能体，在周五至周一的订单额仅为 2000 万美元；Adobe 估计感恩节到网购星期一的线上消费为 486 亿美元。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        },
+        {
+          "text": "作者让 Meta 的 Muse 在沃尔玛浏览并下单，结账耗时约 16 分钟后仍失败，最后改为手工购买。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据Meta发言人特雷西·克莱顿称，公司仍在改进购物体验，部分问题正得到解决。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        }
+      ],
+      "analysis": [
+        {
+          "text": "《The Verge》作者认为，智能体商务的前景目前还很遥远，采用率低只是问题的一部分，实际把购买交给机器人仍然比自己下单更令人沮丧。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+          "is_primary": false,
+          "published_at": "2026-12-04T01:42:52+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T01:42:52+08:00",
+      "updated_at": "2026-12-04T01:50:09+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黑五实测：AI购物智能体仍难独立完成下单",
+      "lead_zh": "《The Verge》作者测试发现，这个黑五和网购星期一期间，智能体代购几乎没有形成声势；Stripe的Link钱包相关智能体订单仅为2000万美元。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "这个黑五和网购星期一，被一些科技公司视为面向消费者的购物智能体第一次集中亮相的窗口。这些机器人被宣传为可以读取邮件、浏览网页，并在用户批准后完成下单。但声势似乎很小：《纽约时报》报道，使用 Stripe 数字钱包 Link 的智能体，在周五至周一的订单额仅为 **2000 万美元**；相比之下，Adobe 估计感恩节到网购星期一的线上消费为 **486 亿美元**，去年 Stripe 在同一时段则处理了 **400 亿美元** 支付。",
+            "《The Verge》作者用 Meta 的 Muse 在沃尔玛购买礼物。Muse 很快列出型号和颜色，并提醒满 **100** 美元可返现 **25** 美元。作者选定颜色、更新地址并授权后，看着它在网页上花了约 **16** 分钟尝试结账：它多次索要验证码、收件电话和信用卡 CVV，作者还得自己在网页里输入。订单最终失败。作者随后尝试买 AirPods，即便把 Muse 与沃尔玛账号直接连接，也被告知无法代购苹果设备；作者手工下单同样被取消，最后只能请母亲代买。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "就此事询问时，Meta 发言人特雷西·克莱顿（Tracy Clayton）表示，公司仍在改进购物体验，顾客遇到的一些问题正在得到处理。文章还提到，亚马逊等零售商已开始阻止第三方智能体在其网站购物，沃尔玛则与 Muse 建立了更直接的合作。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "作者怎么看",
+          "paras": [
+            "《The Verge》作者认为，智能体商务的前景目前还很遥远。采用率低只是问题的一部分：即便有人愿意尝试，把购买交给机器人，目前仍然比自己下单更令人沮丧。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/801720535d26a2c17211a0a536c95755e5da4729.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc3c4b3b0cd85",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "黄仁勋称自己是因违反行为准则辞职，董事会并未要求",
+      "original_title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary": "黄仁勋在参议院听证会上承认与一名高管发生婚外关系，并称自己因此违反公司行为准则后于11月12日辞职，董事会并未要求他离开。董事会在11天后恢复了他的职务。部分议员并不认可。",
+      "facts": [
+        {
+          "text": "在参议院银行委员会听证会上，共和党联邦参议员约翰·肯尼迪询问黄仁勋是否与公司一名高管发生性关系，黄仁勋回答“是的，先生，我有过”。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        },
+        {
+          "text": "黄仁勋于 11 月 12 日辞职，董事会在 11 天后恢复其职务；逾 20 万人签名请愿支持他回来，其中包括超过 1 万名现任英伟达员工。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据黄仁勋称，他违反了行为准则，对此非常认真，因而提交辞呈，但董事会并未要求他离开。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        },
+        {
+          "text": "据黄仁勋称，他后来回来，是因为员工、合作伙伴和行业的强烈呼吁。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+          "is_primary": false,
+          "published_at": "2026-12-04T01:36:34+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T01:36:34+08:00",
+      "updated_at": "2026-12-04T01:36:34+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黄仁勋称自己是因违反行为准则辞职，董事会并未要求",
+      "lead_zh": "黄仁勋在参议院听证会上承认与一名高管发生婚外关系，并称自己因此违反公司行为准则后辞职，董事会并未要求他离开。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达首席执行官黄仁勋周四在参议院银行委员会作证时，被问及与公司一名高管的婚外关系。共和党联邦参议员约翰·肯尼迪问他，是否与一名高管发生性关系。黄仁勋回答：“是的，先生，我有过。”报道称，此前外界并不清楚他的辞职是否出于自愿。",
+            "他于 **11 月 12 日** 提交辞呈，董事会在 **11** 天后恢复其职务。埃隆·马斯克、Anduril 首席执行官帕尔默·勒基等行业人士公开支持他回来；逾 **20 万** 人签名请愿，其中包括超过 **1 万** 名现任英伟达员工。报道称，股市明显欢迎他回归，但部分议员并不满意。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据黄仁勋称，这段关系是他在 **11 月 12 日** 提出辞职的关键原因，而且这一决定完全出于他自己，并非董事会施压。他说：“我违反了行为准则。我对此非常认真。我提交了辞呈。董事会并未要求我离开。”谈及回归时，他表示是因为员工、合作伙伴和行业的强烈呼吁。民主党联邦参议员沃诺克则说，不能把身为亿万富翁当成某种天生美德的证明，在他看来，黄仁勋此刻的领导力应体现为彻底辞职。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/9eb1d97e3542b9b464931c398eecad2809599b88.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nb3f92c4d7b40",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "检测显示LinkedIn上全AI生成帖文占比仍然偏高",
+      "original_title": "LinkedIn still has a ton of AI posts",
+      "summary": "人工智能内容检测公司GPTZero的结果显示，被判定为完全由AI撰写的LinkedIn帖文比例，从3月约30%升至7月的42%。LinkedIn则称，自4月以来已将这类“AI水文”帖文的曝光量削减40%。",
+      "facts": [
+        {
+          "text": "GPTZero 的检测结果显示，被判定为完全由人工智能撰写的 LinkedIn 帖文比例，从 3 月约 30% 升至 7 月的 42%；基于浏览器扩展扫描，10 月仍为 41%。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+        },
+        {
+          "text": "LinkedIn 在 5 月宣布限制“AI 水文”帖文、评论和回复的可见度，并在 7 月推出“看起来像 AI 水文”的举报按钮。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据LinkedIn称，自4月以来已将AI水文帖文的浏览量削减40%，并在上个月上线的新工具帮助下，将这类评论的浏览量削减20%。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+          "is_primary": false,
+          "published_at": "2026-12-04T01:30:05+08:00"
+        }
+      ],
+      "published_at": "2026-12-04T01:30:05+08:00",
+      "updated_at": "2026-12-04T01:30:05+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "检测显示LinkedIn上全AI生成帖文占比仍然偏高",
+      "lead_zh": "GPTZero对LinkedIn帖文的检测显示，被判定为完全由AI撰写的比例从3月约30%升至7月的42%；LinkedIn则称已降低这类“AI水文”的曝光。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "人工智能内容检测公司 GPTZero 的结果显示，被它判定为完全由人工智能撰写的 LinkedIn 帖文比例，从 **3** 月约 **30%** 升至 **7** 月的 **42%**，彭博社对此作了报道。这发生在 LinkedIn 于 **5** 月宣布限制“AI 水文”帖文、评论和回复可见度之后。该公司把这类内容定义为：表面看起来工整，但缺乏真实独特视角或实质内容的低努力人工智能生成内容。",
+            "LinkedIn 还在 **7** 月推出“看起来像 AI 水文”的举报按钮，但 GPTZero 称，根据使用其浏览器扩展的用户所扫描的帖文，**10** 月仍有 **41%** 被标为人工智能生成。今年早些时候，另一检测工具 Pangram 的分析显示，**4** 月至 **6** 月期间，41% 的长帖和 30% 的短帖被判定为完全由人工智能生成。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 LinkedIn 对彭博社表示，自 **4** 月以来，它已将 AI 水文帖文的浏览量削减 **40%**，并在上个月上线的新工具帮助下，将这类评论的浏览量削减 **20%**。LinkedIn 还称，关注点不在内容如何写成，而在于是否增加价值：能体现真实个人视角、经验或专长的人工智能辅助内容是欢迎的；显得空泛、重复或没有明确观点的内容则不太会得到广泛分发。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/840a736c7c31b092b916822915e851b49864c8f8.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    }
+  ]
+}

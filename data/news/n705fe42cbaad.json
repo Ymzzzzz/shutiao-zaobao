@@ -1,0 +1,72 @@
+{
+  "id": "n705fe42cbaad",
+  "category": "芯片与算力",
+  "importance": 1,
+  "verified": false,
+  "title": "英伟达风波之后，GPU租赁价格尚未出现明显下跌",
+  "original_title": "The most important indicator in AI hasn’t turned red yet",
+  "summary": "TechCrunch报道，在英伟达相关丑闻和出口限制扰动市场后，SemiAnalysis、SiliconData和Ornn等指数显示，GPU现货租赁价格总体仍保持平稳，目前看不出人工智能算力需求正在枯竭。",
+  "facts": [
+    {
+      "text": "按 Ornn 数据，英伟达 B200 芯片目前每小时租金为 8.92 美元，三个月前为 6.38 美元；标普新推出的 Platts 美国 GPU 算力价格指数显示，B200 目前约为每小时 8.24 美元。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    },
+    {
+      "text": "英伟达已承诺最多拿出 1180 亿美元为数据中心客户提供担保，并承诺在部分新云厂商收入不足时最多购买 320 亿美元算力。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据SiliconData研究负责人史蒂夫·侯称，事件发生数周以来，无论从价格指数还是业内交流看，都还没有需求受到冲击的证据。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "is_primary": false,
+      "published_at": "2026-12-04T03:59:55+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T03:59:55+08:00",
+  "updated_at": "2026-12-04T03:59:55+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达风波之后，GPU租赁价格尚未出现明显下跌",
+  "lead_zh": "科技媒体报道，在英伟达相关丑闻和出口限制扰动市场后，多家算力价格指数显示芯片现货租赁价格总体仍保持平稳。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达接连受到丑闻困扰后，市场担心图形处理器经济可能出现泡沫破裂的迹象，投资者把租赁价格视为预警指标。TechCrunch 报道，尽管更广泛的金融市场出现波动，SemiAnalysis、SiliconData 和 Ornn 等指数提供商显示，现货价格总体仍较平稳，只是新规带来一些短期影响。",
+        "按 Ornn 数据，英伟达 B200 目前每小时租金为 **8.92 美元**，三个月前为 **6.38 美元**。SemiAnalysis 显示同期从 **5.52 美元** 升至约 **6.62 美元**。标普上周才起步的 Platts 美国 GPU 算力价格指数则显示，B200 目前约为每小时 **8.24 美元**。按 Ornn 估算，以当前价格，B200 的租金收入大约 **9** 个月可覆盖购芯成本。英伟达已承诺最多拿出 **1180 亿美元** 为数据中心客户提供担保，并承诺在部分新云厂商收入不足时最多购买 **320 亿美元** 算力。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "业内怎么说",
+      "paras": [
+        "Ornn 市场负责人查理·谢纳说，远程访问禁令几周前生效时，按需市场出现过一次小幅下降，但只是一次性变化。SiliconData 研究负责人史蒂夫·侯表示，事件发生数周以来，无论从价格指数还是业内交流看，都还没有需求受到冲击的证据。General Compute 首席执行官芬恩·普克洛夫斯基估计，或许会有约 **1GW** 算力回到市场，但还不足以造成极端过剩。看空者则估计，英伟达数据中心收入中与中国相关的部分最高可达 **20%**，也有投行研究预测新规明年可能减少最多 **660 亿美元** 销售。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/c9e229b65f6fedff3f7ed6efb877cfb0212ef434.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

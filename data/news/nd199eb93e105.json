@@ -1,0 +1,72 @@
+{
+  "id": "nd199eb93e105",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "CodecMem：为视频与世界模型提供快速自适应视觉记忆",
+  "original_title": "Fast and Adaptive Visual Memory for Video and World Models",
+  "summary": "研究者提出 CodecMem 编解码器，称可以超过每秒100帧的速度，为长上下文视频和世界模型存储视觉记忆，并在检索、追踪和空间记忆测试中优于多种压缩记忆基线。",
+  "facts": [
+    {
+      "text": "CodecMem 是面向长上下文视频和世界模型的编解码器，作者称其速度超过每秒 100 帧，并首次采用面向生成式视频模型的运动补偿管状单元编码。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04174"
+    },
+    {
+      "text": "编码一帧观察时，它用估计光流把上一帧的重建结果变形，只在变形失败的位置再存储多尺度管状单元。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04174"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，在最长60秒上下文、同时测试检索、追踪和空间记忆的基准上，CodecMem在12种压缩记忆基线中排第一，推理浮点运算量为稠密注意力的约十八分之一。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04174"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04174",
+      "is_primary": true,
+      "published_at": "2026-12-03T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T08:00:00+08:00",
+  "updated_at": "2026-12-03T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "CodecMem：面向视频与世界模型的快速自适应视觉记忆",
+  "lead_zh": "研究者提出CodecMem编解码器，以超过每秒100帧的速度为长上下文视频和世界模型存储视觉记忆，并在检索、追踪等测试中优于多种压缩记忆基线。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一篇论文介绍 CodecMem，称这是一种面向长上下文视频和世界模型、速度超过每秒 **100** 帧的自适应编解码器。作者写道，这是首个面向生成式视频模型的运动补偿管状单元（tubelet）编解码器：编码一帧观察时，它用估计光流把上一帧的自身重建结果变形，只在变形失败的位置再存储多尺度管状单元。",
+        "视频模型不再对每一帧的每一个 token 做稠密注意力，而是以覆盖全部历史的这种编码记忆为条件。作者还把它用于世界动作模型，并评估了长视频生成中的主体一致性。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，在最长 **60** 秒上下文、同时测试检索、追踪和空间记忆的基准上，CodecMem 在 **12** 种压缩记忆基线中排第一，推理浮点运算量约为稠密注意力的 **1/18**，并在超出训练长度的追踪上超过稠密注意力。他们还称，它在 RoboMME 上学会了所比较的世界动作模型中最好的长上下文策略，能在多次尝试中做上下文学习，并在更低成本下比稠密注意力更好地保持长视频生成的主体一致性。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/121b7d54de03fbf6e82ec7b8373a578fe51731d0.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04174.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

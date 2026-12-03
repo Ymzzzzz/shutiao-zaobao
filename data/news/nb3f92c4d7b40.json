@@ -1,0 +1,72 @@
+{
+  "id": "nb3f92c4d7b40",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "检测显示LinkedIn上全AI生成帖文占比仍然偏高",
+  "original_title": "LinkedIn still has a ton of AI posts",
+  "summary": "人工智能内容检测公司GPTZero的结果显示，被判定为完全由AI撰写的LinkedIn帖文比例，从3月约30%升至7月的42%。LinkedIn则称，自4月以来已将这类“AI水文”帖文的曝光量削减40%。",
+  "facts": [
+    {
+      "text": "GPTZero 的检测结果显示，被判定为完全由人工智能撰写的 LinkedIn 帖文比例，从 3 月约 30% 升至 7 月的 42%；基于浏览器扩展扫描，10 月仍为 41%。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+    },
+    {
+      "text": "LinkedIn 在 5 月宣布限制“AI 水文”帖文、评论和回复的可见度，并在 7 月推出“看起来像 AI 水文”的举报按钮。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据LinkedIn称，自4月以来已将AI水文帖文的浏览量削减40%，并在上个月上线的新工具帮助下，将这类评论的浏览量削减20%。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "is_primary": false,
+      "published_at": "2026-12-04T01:30:05+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T01:30:05+08:00",
+  "updated_at": "2026-12-04T01:30:05+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "检测显示LinkedIn上全AI生成帖文占比仍然偏高",
+  "lead_zh": "GPTZero对LinkedIn帖文的检测显示，被判定为完全由AI撰写的比例从3月约30%升至7月的42%；LinkedIn则称已降低这类“AI水文”的曝光。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "人工智能内容检测公司 GPTZero 的结果显示，被它判定为完全由人工智能撰写的 LinkedIn 帖文比例，从 **3** 月约 **30%** 升至 **7** 月的 **42%**，彭博社对此作了报道。这发生在 LinkedIn 于 **5** 月宣布限制“AI 水文”帖文、评论和回复可见度之后。该公司把这类内容定义为：表面看起来工整，但缺乏真实独特视角或实质内容的低努力人工智能生成内容。",
+        "LinkedIn 还在 **7** 月推出“看起来像 AI 水文”的举报按钮，但 GPTZero 称，根据使用其浏览器扩展的用户所扫描的帖文，**10** 月仍有 **41%** 被标为人工智能生成。今年早些时候，另一检测工具 Pangram 的分析显示，**4** 月至 **6** 月期间，41% 的长帖和 30% 的短帖被判定为完全由人工智能生成。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 LinkedIn 对彭博社表示，自 **4** 月以来，它已将 AI 水文帖文的浏览量削减 **40%**，并在上个月上线的新工具帮助下，将这类评论的浏览量削减 **20%**。LinkedIn 还称，关注点不在内容如何写成，而在于是否增加价值：能体现真实个人视角、经验或专长的人工智能辅助内容是欢迎的；显得空泛、重复或没有明确观点的内容则不太会得到广泛分发。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/840a736c7c31b092b916822915e851b49864c8f8.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

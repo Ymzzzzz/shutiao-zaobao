@@ -1,0 +1,72 @@
+{
+  "id": "nc794660dc50f",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Ai2发布开源视觉语言模型Molmo 3，强化三维理解与定位",
+  "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "summary": "艾伦人工智能研究所发布 Molmo 3，在开放权重、数据和代码的前提下，把场景几何、三维定位与具身推理纳入同一视觉语言模型，并保留前代对图像和视频的一般理解能力。",
+  "facts": [
+    {
+      "text": "Molmo 3 是一组开放权重、数据和代码的视觉语言模型，可估计物体距离、识别表面朝向，并在不同相机视角中定位同一点。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "text": "它也是艾伦所“Beyond the Model”系列四周发布中的最后一项。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据艾伦人工智能研究所称，在点到深度和点到法向预测上，Molmo 3 表现优于所评估的 Gemini 4 Argon 和 GPT-6 Astra 等闭源模型。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "is_primary": true,
+      "published_at": "2026-12-03T23:55:32+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T23:55:32+08:00",
+  "updated_at": "2026-12-03T23:55:32+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Ai2发布开源视觉语言模型Molmo 3，强化三维理解",
+  "lead_zh": "艾伦人工智能研究所发布Molmo 3，在开放权重、数据与代码的前提下，把场景几何、三维定位与具身推理纳入同一视觉语言模型。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "艾伦人工智能研究所（Ai2）发布视觉语言模型家族 Molmo 3，开放权重、数据和代码，把场景几何理解、三维定位以及空间与具身推理放到同一模型中，并保留 Molmo 2 对一般图像和视频的理解能力。这是该所“Beyond the Model”开放研究发布周中的第四项、也是最后一项。",
+        "研究所在文中指出，模型往往能准确描述图像，却仍难以理解三维几何，例如物体有多远、某点在另一视角是否可见，而这会限制机器人、增强现实和三维重建等应用。Molmo 3 可估计到物体的距离、识别表面朝向，并在不同相机视角中定位同一点，包括识别该点被遮挡的情况；也可按自然语言描述，用点、分割掩膜或三维边界框标出物体。例如，看到水壶的照片后，它可以标出该抓哪些位置、该往哪边移动。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究所怎么说",
+      "paras": [
+        "据艾伦人工智能研究所称，在点到深度和点到法向预测上，Molmo 3 表现优于所评估的 Gemini 4 Argon 和 GPT-6 Astra 等闭源模型，并在其二维和三维多视角指向基准上领先所评估的视觉语言模型；在二维指向以及空间与具身相关问题的平均成绩上，也领先所评估的通用开源权重模型，包括 Qwen3.8-27B 和 Qwen3-VL。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/e0eaee5423ea8128d53e47c419f439060d46c0fa.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

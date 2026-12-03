@@ -1,0 +1,72 @@
+{
+  "id": "n55acf93c4805",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "FantasticML：由专家核验的前沿机器学习研究基准发布",
+  "original_title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+  "summary": "研究者发布专家核验基准 FantasticML，包含 2026 年机器学习各子领域中 48 项活跃前沿任务。每项任务都有至少两位相关领域专家深度参与，并复现竞争方法直至当前最优水平。",
+  "facts": [
+    {
+      "text": "FantasticML 包含 48 项任务，问题选自 2026 年机器学习各子领域中最重要、最活跃的方向，每项均有至少两位相关领域专家深度参与。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03329"
+    },
+    {
+      "text": "作者还发布了轻量问答数据集 FanML-Alchemy，用于在不跑智能体的情况下预测模型表现。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03329"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，前沿大模型在几乎每项任务上都发展出了优于人类现有水平的方法，但专家审阅认为多数方法广度有余、深度不足。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03329"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03329",
+      "is_primary": true,
+      "published_at": "2026-12-03T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T08:00:00+08:00",
+  "updated_at": "2026-12-03T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "FantasticML：由专家核验的前沿机器学习研究基准",
+  "lead_zh": "研究者发布专家核验基准FantasticML，包含2026年机器学习各子领域中48项活跃前沿任务，并称现有前沿模型虽能超出人类现有方法，但仍缺少深度。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一篇论文提出，大模型已在数学和理论计算机科学等可可靠验证的领域取得超乎人类的进展，但在实证机器学习中尚未出现类似突破，原因是缺少可信的进展验证。作者认为，现有面向人工智能驱动的机器学习研究基准大量出现，但许多由自动构建或众包完成，领域专家参与和核验有限，近来的审计也报告了不少问题。",
+        "他们发布专家核验基准 FantasticML，包含 **48** 项任务，问题选自 **2026** 年机器学习各子领域中最重要、最活跃的方向。每项任务都会复现竞争方法直至当前最优水平，以重新标定该方向的前沿；环境会测试泛化和迁移，允许智能体改动与问题相关的内容，并试图抵御奖励 hacking。至少两位相关领域专家深度参与每项任务的各个方面。作者还提出一种新的计分规则，并开发轻量问答数据集 FanML-Alchemy，用于在不跑智能体的情况下预测模型表现。他们表示将把它维持为开放、持续更新的基准。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，前沿大模型在几乎每项任务上都发展出了优于人类现有水平的方法。专家审阅发现一些非平凡的改进和少量新机制，但多数方法表现出广度有余、深度不足，更多是在利用已有技术，而没有诊断现有方法为何不足。所有任务在这些方法之上仍留有明显空间。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/4802dd88757282e94fb7d0aaf83354b7136200be.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03329.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

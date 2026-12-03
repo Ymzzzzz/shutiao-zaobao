@@ -1,0 +1,232 @@
+{
+  "id": "ncf4c73d79350",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "Intuit与OpenAI共建NightFalcon，用于审查跨服务安全漏洞",
+  "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "summary": "Intuit与OpenAI合作打造安全审查系统NightFalcon，用来发现跨越多个服务和代码库的复杂工作流漏洞，并已开源。Intuit称在自身使用中，87%的发现被确认为漏洞并已修复。",
+  "facts": [
+    {
+      "text": "Intuit 与 OpenAI 共同构建了安全审查系统 NightFalcon，并使用通过 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "text": "该系统会把潜在漏洞与其影响的业务工作流联系起来，为工程师提供背景、证据和复现步骤。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Intuit称，在其自身使用中，NightFalcon 87%的发现被确认为漏洞并已修复，其余被评估为无害。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "text": "据双方称，他们将其开源，以便其他安全团队在此基础上提高对复杂工作流的审查水平。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "is_primary": true,
+      "published_at": "2026-12-03T22:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T22:00:00+08:00",
+  "updated_at": "2026-12-03T22:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Intuit与OpenAI共建NightFalcon审查跨服务安全",
+  "lead_zh": "Intuit与OpenAI合作打造安全审查系统NightFalcon，用于发现跨服务、跨代码库的复杂工作流漏洞，并已开源。Intuit称87%的发现被确认为漏洞并已修复。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Intuit 与 OpenAI 合作构建了人工智能安全审查系统 NightFalcon，使用通过 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型。系统会检查业务规则和权限如何在多个服务与代码库之间维持，把潜在漏洞与其影响的工作流联系起来，并为工程师提供背景、证据和复现步骤，以便验证和修复。",
+        "文章以报销流程为例：一个服务记录申请，另一个审批，第三个付款。如果系统未检查谁有权修改申请，用户就可能把他人已批准的金额从 **50** 美元改成 **500** 美元；若改动不再触发审批，付款服务仍可能按已批准请求支付更高金额。除这类审批失效外，NightFalcon 还会寻找授权缺口、过度权限和缺失的身份验证。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 Intuit 称，在其自身使用中，系统 **87%** 的发现被确认为漏洞并已修复，其余被评估为无害。双方表示，许多公司都面临跨越多个服务的潜在安全缺口，因此将 NightFalcon 开源，希望其他安全团队可以在此基础上提高对复杂工作流的审查水平。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/5ef55be46edc486f54b3c3ccf81b470159336e83.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 5,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-11-24",
+    "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "title_zh": "Intuit 与 OpenAI 共建 NightFalcon，为复杂工作流提供安全保障",
+    "dek_en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "dek_zh": "NightFalcon 将 Intuit 的业务上下文与 OpenAI 的网络安全能力相结合，以自动开展调查并指导修复。",
+    "word_count_zh": 1778,
+    "read_minutes": 5,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "随着人工智能加速代码生产，要跟上系统和流程中的漏洞可能变得更加困难。Intuit 与 OpenAI 合作应对许多公司共同面临的挑战：在跨越多个服务和代码库的复杂业务工作流中发现安全缺陷。",
+        "en": "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories."
+      },
+      {
+        "t": "p",
+        "zh": "他们共同构建了 NightFalcon，这是一套由人工智能驱动的安全审查系统，使用通过 Daybreak Red 和 Daybreak Blue 提供的 OpenAI 模型组合。它会审查业务规则和权限如何在多个服务与代码库之间维持，把潜在漏洞与其影响的工作流联系起来，以便工程师验证并修复。由此形成的审查能够把跨服务的问题与其业务影响联系起来，为工程师提供理解问题和着手修复所需的上下文、证据和复现步骤。",
+        "en": "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix."
+      },
+      {
+        "t": "p",
+        "zh": "Intuit 在自身使用 NightFalcon 时报告称，该系统 87% 的发现被确认为漏洞并已修复，其余被评估为无害。",
+        "en": "In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign."
+      },
+      {
+        "t": "p",
+        "zh": "“Intuit 与 OpenAI 共同构建了 NightFalcon，以应对许多公司共同面临的挑战：跨越多个服务的潜在安全缺口。我们将其开源，以便其他安全团队可以在此基础上继续建设，并提高复杂工作流的审查标准。”",
+        "en": "“Intuit and OpenAI built NightFalcon together to tackle a challenge many companies share: potential security gaps that span multiple services. We open-sourced it so other security teams can build on it and raise the bar for how complex workflows are reviewed.”"
+      },
+      {
+        "t": "h",
+        "zh": "在复杂工作流中追踪漏洞",
+        "en": "Tracing vulnerabilities across complex workflows"
+      },
+      {
+        "t": "p",
+        "zh": "随着人工智能使团队能够更快地编写和更改代码，安全团队需要跟进的代码也更多。每一次变更都可能影响谁可以访问数据，或业务规则在何处执行。一项功能可以通过功能测试，却仍然留下安全缺口。",
+        "en": "As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap."
+      },
+      {
+        "t": "p",
+        "zh": "设想一个报销工作流：一个服务记录请求，另一个批准请求，第三个发放款项。如果系统不检查谁有权编辑请求，一名用户就可能把另一人已批准的金额从 50 美元改成 500 美元。如果这一改动没有触发新的审批，支付服务就可能把该请求视为已批准，并支付更高的金额。",
+        "en": "Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount."
+      },
+      {
+        "t": "p",
+        "zh": "除了这类审批失败，NightFalcon 还会寻找授权缺口、过度权限和缺失的身份验证。它会考察这些弱点如何影响完整的业务工作流，包括谁可以采取某项操作，以及应由哪个服务执行每条规则。",
+        "en": "Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule."
+      },
+      {
+        "t": "p",
+        "zh": "要在多个产品和频繁发布中手动调查这些关联，需要大量工程投入。Intuit 构建 NightFalcon，是为了让这项工作更加例行化，并让工程师从发现到修复有更清晰的路径。",
+        "en": "Investigating those connections manually across products and frequent releases takes substantial engineering effort. Intuit built NightFalcon to make that work more routine and give engineers a clearer path from finding to fix."
+      },
+      {
+        "t": "p",
+        "zh": "“人工智能使跨服务和代码库追踪业务工作流、把代码与其应执行的规则联系起来、并向工程师揭示待调查的潜在问题，变得切实可行，”",
+        "en": "“AI makes it practical to trace business workflows across services and repositories, connect code with the rules it should enforce, and surface potential issues for engineers to investigate,”"
+      },
+      {
+        "t": "h",
+        "zh": "与 OpenAI 共同构建 NightFalcon",
+        "en": "Building NightFalcon with OpenAI"
+      },
+      {
+        "t": "p",
+        "zh": "NightFalcon 将 Intuit 的应用知识与通过 Daybreak Blue 和 Daybreak Red 提供的 OpenAI 模型的网络安全能力相结合。双方在 Intuit 的初始实现基础上继续完善智能体指令、上下文工程和编排，以指导模型如何调查潜在漏洞。",
+        "en": "NightFalcon pairs Intuit’s application knowledge with the cyber capabilities of OpenAI models available through Daybreak Blue and Daybreak Red. Together, they built on Intuit’s initial implementation, refining agent instructions, context engineering, and orchestration to guide how the models investigate potential vulnerabilities."
+      },
+      {
+        "t": "p",
+        "zh": "NightFalcon 首先在代码图中映射应用的服务、数据和工作流如何连接。团队可以提供政策和授权规则，以指导审查以及应由哪个服务执行该项权限。",
+        "en": "NightFalcon starts by mapping how an application’s services, data, and workflows connect in a code graph. Teams can supply policies and authorization rules to guide the review and which service should enforce that permission."
+      },
+      {
+        "t": "p",
+        "zh": "利用这些上下文，智能体调查潜在漏洞，并顺着应用中的工作流寻找业务逻辑缺陷。",
+        "en": "Using this context, agents investigate potential vulnerabilities and follow workflows through the application to look for flaws in business logic."
+      },
+      {
+        "t": "p",
+        "zh": "较高严重性的发现随后会经过对抗式审查，由不同的智能体质疑相关证据。该审查可以否定一项发现、缩小其范围，或列出有待工程师解决的问题。NightFalcon 将结果汇总成面向安全和工程团队的报告，包括受影响的代码、支持证据、复现步骤和修复建议，以便工程师验证并处理这些问题。",
+        "en": "Higher-severity findings then undergo adversarial review, with separate agents challenging the evidence. That review can reject a finding, narrow its scope, or identify questions for an engineer to resolve. NightFalcon brings the results together in reports for security and engineering teams, including the affected code, supporting evidence, reproduction steps, and suggested fixes so engineers can validate and address the issues."
+      },
+      {
+        "t": "p",
+        "zh": "“工程师要花费大量时间把安全发现映射到业务影响，并核查人工智能生成的判断。NightFalcon 通过按应用工作流和业务规则解释发现，并在工程审查之前让智能体就证据展开辩论，从而减少了这类工作量。”",
+        "en": "“Engineers spend considerable time mapping security findings to business impact and vetting AI-generated claims. NightFalcon reduces that effort by explaining findings in terms of application workflows and business rules, and having agents debate the evidence before engineering review.”"
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/9125641e299a158f93c1de33217c4482856f5831.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/7laookiJiaVim9kTOpvGl3/a547c477a34b582ea9182488b29a5164/intuit-workflow-desktop-light.png?w=3840&q=90&fm=webp",
+        "caption_zh": "NightFalcon 工作流，从映射应用代码到漏洞报告。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 202
+      },
+      {
+        "t": "h",
+        "zh": "把 NightFalcon 的发现转化为安全改进",
+        "en": "Turning NightFalcon findings into security improvements"
+      },
+      {
+        "t": "p",
+        "zh": "Intuit 报告称，NightFalcon 87% 的发现被确认为漏洞并已修复，其余被评估为无害。最常见的发现是授权缺口（约 10 个中有 3 个）、过度权限（近 10 个中有 2 个），以及缺失的身份验证（约 7 个中有 1 个）。这些问题取决于业务上下文，例如谁应当能够更改一条记录，以及由哪个服务负责检查。",
+        "en": "Intuit reports that 87% of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign. The most common findings were authorization gaps (about 3 in 10), excessive permissions (nearly 2 in 10), and missing authentication (about 1 in 7). These issues depend on business context, such as who should be able to change a record and which service is responsible for checking."
+      },
+      {
+        "t": "p",
+        "zh": "“在评估潜在漏洞时，我们需要问：它是否可被利用？它是否可被触及？它是否真实存在？NightFalcon 帮助我们回答这些问题，并确定应优先修复什么。”",
+        "en": "“When assessing a potential vulnerability, we need to ask: Is it exploitable? Is it reachable? Is it real? NightFalcon helps us answer these questions and prioritize what to fix.”"
+      },
+      {
+        "t": "p",
+        "zh": "其影响还体现在 Intuit 安全团队如何分配时间。“NightFalcon 让我们的安全工程师有更多空间，专注于任何设计缺陷，并与各团队合作，从最早阶段就把安全构建进产品中，”Lee 说。他补充道，审查各项发现中的模式，使团队能够发现反复出现的弱点，并识别开发者可能从额外培训中受益的地方。通过把一个应用中的问题联系起来，团队可以找到共同的根因，并优先处理影响更广的修复。",
+        "en": "The impact extends to how Intuit’s security team spends its time. “NightFalcon gives our security engineers more room to focus on any design flaws and work with teams to build security into products from the earliest stages,” says Lee. He adds that reviewing patterns across findings enables his team to spot recurring weaknesses and identify where developers could benefit from additional training. By connecting issues across an application, the team can identify shared root causes and prioritize fixes with broader impact."
+      },
+      {
+        "t": "h",
+        "zh": "下一步",
+        "en": "What’s next"
+      },
+      {
+        "t": "p",
+        "zh": "Intuit 与 OpenAI 共同使深入的、跨应用的安全审查变得更加可重复、可落地。“此前，要让跨服务和代码库审查复杂业务工作流成为安全审查的例行组成部分很困难。OpenAI 的模型和 NightFalcon 这样的框架让这种深度分析更加切实可行，”Lee 说。",
+        "en": "Together, Intuit and OpenAI have made deep, cross-application security reviews more repeatable and actionable. \"Reviewing complex business workflows across services and repositories was previously difficult to make a routine part of security review. OpenAI models and harnesses like NightFalcon make that depth of analysis more practical,” says Lee."
+      },
+      {
+        "t": "p",
+        "zh": "Intuit 开源了 NightFalcon（opens in a new window），以便其他安全团队可以借鉴其方法，在发布前以及应用演进过程中审查复杂工作流。“我们欢迎其他团队贡献工作流示例、反馈和代码改进，帮助把 NightFalcon 做得更好，”Lee 说。",
+        "en": "Intuit open-sourced NightFalcon⁠(opens in a new window) so other security teams can build on its approach to reviewing complex workflows, both before release and as applications evolve. “We welcome contributions from other teams, including workflow examples, feedback, and code improvements, to help make NightFalcon better,” Lee says."
+      },
+      {
+        "t": "h",
+        "zh": "加入新的工作时代",
+        "en": "Join the new era of work"
+      },
+      {
+        "t": "h",
+        "zh": "获取 OpenAI for Business 更新",
+        "en": "Get OpenAI for Business updates"
+      },
+      {
+        "t": "p",
+        "zh": "产品更新、实用指南、即将举行的活动，以及更多内容。",
+        "en": "Product updates, practical guides, upcoming events, and more."
+      }
+    ]
+  }
+}

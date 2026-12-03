@@ -1,0 +1,523 @@
+{
+  "id": "n62820b412c11",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌盘点Gemini假期三大使用趋势，并给出可试用提示",
+  "original_title": "3 Gemini holiday trends — and prompts to try",
+  "summary": "谷歌根据美国过去一个月的脱敏汇总数据称，用户在假期主要用 Gemini 应用咨询送礼、出行规划和厨房临时换料，并公布了常见预算、出行时长以及感恩节换料高峰时段。",
+  "facts": [
+    {
+      "text": "谷歌查看了过去一个月美国 Gemini 应用的汇总、去标识化数据，归纳出送礼、出行规划和厨房临时换料三项假期主题。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "text": "在11月22日至27日的感恩节当周，感恩节当天的换料提问约为平日的四倍，峰值出现在东部时间上午11点到中午。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，为妈妈及母亲角色准备礼物的提问，大约以三比二的比例多于为爸爸及父亲角色准备礼物的提问。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "is_primary": true,
+      "published_at": "2026-12-03T22:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T22:00:00+08:00",
+  "updated_at": "2026-12-03T22:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌盘点Gemini假期三大使用趋势并给出提示",
+  "lead_zh": "谷歌根据美国过去一个月的脱敏汇总数据称，用户在假期主要用Gemini应用咨询送礼、出行规划和厨房临时换料。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "为了解这个假期美国用户最关心什么，谷歌查看了过去一个月 Gemini 应用的汇总、去标识化数据，并归纳出三项主题：送礼、出行规划，以及做饭时临时替换缺货食材。文章同时给出了可直接在 Gemini 中试用的提示示例。",
+        "送礼方面，常见对象包括孩子和青少年、伴侣、秘密圣诞老人等交换礼物、父母、上司和同事、兄弟姐妹、姻亲和老师邻居等。最常见的预算是：伴侣 **100** 美元；父母、姻亲、兄弟姐妹和孩子 **50** 美元；交换礼物以及上司同事 **25** 美元；老师、邻居和服务人员 **20** 美元。出行方面，较受欢迎的类型包括自驾与风景路线、出境游、美国城市周末游、露营和国家公园等；常见预算从不足 **1000** 美元到 **1 万美元** 及以上，行程天数则从 **1** 至 **2** 天到 **11** 至 **30** 天不等。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌称，为妈妈及母亲角色准备礼物的提问，大约以 **三比二** 的比例多于为爸爸及父亲角色准备礼物的提问。专门统计 **11 月 22 日至 27 日** 感恩节当周的换料提问后，谷歌称感恩节当天的相关提问约为平日的近 **4** 倍，峰值在东部时间上午 **11** 点到中午；前一晚则超过平日的 **3** 倍，最忙时段是东部时间下午 **5** 点到 **8** 点。最常缺的食材包括鸡、火鸡或牛肉高汤，黄油，以及鼠尾草、家禽调味料和南瓜香料等。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/fe10b7100fb3fe477e51fb90d3197de86be82851.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 5,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Sarah Armstrong",
+    "author_title_zh": "撰稿人",
+    "published_at": "2026-12-03",
+    "title_en": "3 Gemini holiday trends — and prompts to try",
+    "title_zh": "3 个 Gemini 假期趋势——以及可以试用的提示",
+    "dek_en": "From brainstorming holiday gifts and mapping out seasonal getaways to finding last-minute ingredient swaps, here’s what people are asking Gemini — plus prompts you can try right now.",
+    "dek_zh": "从头脑风暴节日礼物、规划季节性出行，到寻找最后时刻的食材替换，看看人们正在向 Gemini 询问什么——再加上你现在就可以试用的提示。",
+    "word_count_zh": 1859,
+    "read_minutes": 5,
+    "omitted_note": "原文另有 1 条脚注，未收录",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "假期里要兼顾的事情可能很多。眼下，人们正以求助各种方式，转向 Gemini 应用来帮自己把这一切安排妥当。",
+        "en": "The holidays can be a lot to juggle. Right now, people are turning to the Gemini app for help keeping on top of it all — in all sorts of ways."
+      },
+      {
+        "t": "p",
+        "zh": "为了了解这个季节美国各地人们最关心什么，我们查看了过去一个月里经过汇总和去标识的 Gemini 应用数据。有三个假期主题尤为突出：人们在与 Gemini 聊天，寻求礼物采购、旅行规划，以及厨房里最后时刻的食材替换方面的帮助。以下是数据所显示的内容——再加几条提示，供你试用，让自己的假期准备更轻松一些。",
+        "en": "To see what’s top of mind across the U.S. this season, we looked at aggregate, de-identified Gemini app data from the past month. Three holiday themes stand out: People are chatting with Gemini for help with gift shopping, travel planning, and last-minute ingredient swaps in the kitchen. Here’s what the data shows — plus a few prompts you can try to make your own holiday prep a little easier."
+      },
+      {
+        "t": "h",
+        "zh": "1. 节日礼物创意",
+        "en": "1. Holiday gift ideas"
+      },
+      {
+        "t": "p",
+        "zh": "人们在向 Gemini 为自己名单上的人征询礼物创意。以下是他们在为谁购物，以及打算花多少钱：",
+        "en": "People are asking Gemini for gift ideas for the people on their list. Here’s who they’re shopping for and what they’re looking to spend:"
+      },
+      {
+        "t": "p",
+        "zh": "最常见的礼物对象：",
+        "en": "Top gift recipients:"
+      },
+      {
+        "t": "p",
+        "zh": "• 儿童和青少年",
+        "en": "• Kids and teens"
+      },
+      {
+        "t": "p",
+        "zh": "• 伴侣",
+        "en": "• Significant others"
+      },
+      {
+        "t": "p",
+        "zh": "• 团体礼物交换（比如秘密圣诞老人和白象礼物交换）",
+        "en": "• Group gift exchanges (think Secret Santa and White Elephant swaps)"
+      },
+      {
+        "t": "p",
+        "zh": "• 父母",
+        "en": "• Parents"
+      },
+      {
+        "t": "p",
+        "zh": "• 老板和同事",
+        "en": "• Bosses and coworkers"
+      },
+      {
+        "t": "p",
+        "zh": "• 兄弟姐妹",
+        "en": "• Siblings"
+      },
+      {
+        "t": "p",
+        "zh": "• 姻亲",
+        "en": "• In-laws"
+      },
+      {
+        "t": "p",
+        "zh": "• 老师、邻居和服务提供者",
+        "en": "• Teachers, neighbors, and service providers"
+      },
+      {
+        "t": "p",
+        "zh": "购物者询问妈妈的次数多于爸爸：",
+        "en": "Shoppers ask about Mom more than Dad:"
+      },
+      {
+        "t": "p",
+        "zh": "• 为妈妈和母亲形象征询礼物的查询，大约以三比二的比例超过为爸爸和父亲形象的查询。",
+        "en": "• Gift queries for moms and mother figures outpace those for dads and father figures by roughly three to two."
+      },
+      {
+        "t": "p",
+        "zh": "按对象划分最受欢迎的预算：",
+        "en": "The most popular budgets by recipient:"
+      },
+      {
+        "t": "p",
+        "zh": "• 100 美元 — 伴侣",
+        "en": "• $100 — Significant others"
+      },
+      {
+        "t": "p",
+        "zh": "• 50 美元 — 妈妈、爸爸、姻亲、兄弟姐妹，以及儿童和青少年",
+        "en": "• $50 — Moms, dads, in-laws, siblings, and kids and teens"
+      },
+      {
+        "t": "p",
+        "zh": "• 25 美元 — 团体礼物交换",
+        "en": "• $25 — Group gift exchanges"
+      },
+      {
+        "t": "p",
+        "zh": "• 25 美元 — 老板和同事",
+        "en": "• $25 — Bosses and coworkers"
+      },
+      {
+        "t": "p",
+        "zh": "• 20 美元 — 老师、邻居和服务提供者",
+        "en": "• $20 — Teachers, neighbors, and service providers"
+      },
+      {
+        "t": "p",
+        "zh": "用这些提示在 Gemini 中试试：",
+        "en": "Try it in Gemini with these prompts:"
+      },
+      {
+        "t": "p",
+        "zh": "• “给我 5 个 100 美元以下、送给已经拥有一切的户外型爸爸的有创意的礼物点子，再给我 5 个 100 美元以下、送给喜欢园艺和舒适周末的妈妈的贴心礼物点子。”",
+        "en": "• “Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.”"
+      },
+      {
+        "t": "p",
+        "zh": "• “建议 5 份 25 美元以下、适合同事的受欢迎秘密圣诞老人礼物，再加上 5 份接近 50 美元、适合办公室或团体礼物交换的升级选项。”",
+        "en": "• \"Suggest 5 crowd-pleasing Secret Santa gifts under $25 for a coworker, plus 5 upgraded options closer to $50 for an office or group gift exchange.\""
+      },
+      {
+        "t": "p",
+        "zh": "• “帮我想一份令伴侣难忘的节日礼物——把实物礼物和我们可以一起享受的体验点子结合起来。我的预算是 100 美元。”",
+        "en": "• \"Help me brainstorm a memorable holiday gift for my partner — mix tangible gifts with experience ideas we can enjoy together. My budget is $100.\""
+      },
+      {
+        "t": "p",
+        "zh": "• “为我的婆婆和公公、姐姐、侄女、老板以及隔壁邻居列一份节日礼物清单。总计不要超过 350 美元。”",
+        "en": "• \"Build a holiday gift checklist for my MIL and FIL, sister, niece, boss, and next-door neighbor. Don’t go over $350 total.\""
+      },
+      {
+        "t": "h",
+        "zh": "2. 假日旅行规划",
+        "en": "2. Holiday travel planning"
+      },
+      {
+        "t": "p",
+        "zh": "旅行者正依靠 Gemini 规划行程、寻找沿途停靠点，并组织季节性出游。以下是他们要去的地方，以及他们在询问什么：",
+        "en": "Travelers are relying on Gemini to plan itineraries, find route stops, and organize seasonal getaways. Here’s where they’re headed and what they’re asking for:"
+      },
+      {
+        "t": "p",
+        "zh": "最受欢迎的出行类型：",
+        "en": "Most popular trip types:"
+      },
+      {
+        "t": "p",
+        "zh": "• 公路旅行和风景驾车路线",
+        "en": "• Road trips and scenic drives"
+      },
+      {
+        "t": "p",
+        "zh": "• 国际和海外冒险",
+        "en": "• International and overseas adventures"
+      },
+      {
+        "t": "p",
+        "zh": "• 美国城市周末出游",
+        "en": "• U.S. city weekend getaways"
+      },
+      {
+        "t": "p",
+        "zh": "• 露营和国家公园",
+        "en": "• Camping and national parks"
+      },
+      {
+        "t": "p",
+        "zh": "• 邮轮和全包海滩度假村",
+        "en": "• Cruises and all-inclusive beach resorts"
+      },
+      {
+        "t": "p",
+        "zh": "• 主题公园和家庭景点",
+        "en": "• Theme parks and family attractions"
+      },
+      {
+        "t": "p",
+        "zh": "• 滑雪、冰雪和山地出行",
+        "en": "• Ski, snow, and mountain escapes"
+      },
+      {
+        "t": "p",
+        "zh": "旅行者最常请 Gemini 帮忙的事项：",
+        "en": "What travelers ask Gemini to help with most:"
+      },
+      {
+        "t": "p",
+        "zh": "• 行程、路线和住宿",
+        "en": "• Itineraries, routes, and stays"
+      },
+      {
+        "t": "p",
+        "zh": "• 预算、优惠和积分",
+        "en": "• Budgets, deals, and points"
+      },
+      {
+        "t": "p",
+        "zh": "• 打包、装备和衣着",
+        "en": "• Packing, gear, and wardrobe"
+      },
+      {
+        "t": "p",
+        "zh": "• 孩子和家庭后勤",
+        "en": "• Kids and family logistics"
+      },
+      {
+        "t": "p",
+        "zh": "• 航班、机场和 TSA",
+        "en": "• Flights, airports, and TSA"
+      },
+      {
+        "t": "p",
+        "zh": "最受欢迎的旅行预算：",
+        "en": "Most popular trip budgets:"
+      },
+      {
+        "t": "p",
+        "zh": "• 1,000 美元以下",
+        "en": "• Under $1,000"
+      },
+      {
+        "t": "p",
+        "zh": "• 1,000–1,999 美元",
+        "en": "• $1,000–$1,999"
+      },
+      {
+        "t": "p",
+        "zh": "• 5,000–9,999 美元",
+        "en": "• $5,000–$9,999"
+      },
+      {
+        "t": "p",
+        "zh": "• 3,000–4,999 美元",
+        "en": "• $3,000–$4,999"
+      },
+      {
+        "t": "p",
+        "zh": "• 2,000–2,999 美元",
+        "en": "• $2,000–$2,999"
+      },
+      {
+        "t": "p",
+        "zh": "• 10,000 美元或以上",
+        "en": "• $10,000 or more"
+      },
+      {
+        "t": "p",
+        "zh": "他们希望出行的天数：",
+        "en": "How many days they want to travel for:"
+      },
+      {
+        "t": "p",
+        "zh": "• 3–4 天",
+        "en": "• 3–4 days"
+      },
+      {
+        "t": "p",
+        "zh": "• 8–10 天",
+        "en": "• 8–10 days"
+      },
+      {
+        "t": "p",
+        "zh": "• 5–6 天",
+        "en": "• 5–6 days"
+      },
+      {
+        "t": "p",
+        "zh": "• 7 天",
+        "en": "• 7 days"
+      },
+      {
+        "t": "p",
+        "zh": "• 1–2 天",
+        "en": "• 1–2 days"
+      },
+      {
+        "t": "p",
+        "zh": "• 11–30 天",
+        "en": "• 11–30 days"
+      },
+      {
+        "t": "p",
+        "zh": "在 Gemini 中试试：",
+        "en": "Try it in Gemini:"
+      },
+      {
+        "t": "p",
+        "zh": "• “规划一趟为期 6 天、从[出发城市]到[目的地]、每天预算 300 美元的假日公路旅行，并建议每隔两小时设置有趣的停靠点，包括当地小餐馆和风景观景点。”",
+        "en": "• \"Plan a 6-day holiday road trip from [starting city] to [destination] on a budget of $300 a day, and suggest fun stops every two hours with local diners and scenic viewpoints.\""
+      },
+      {
+        "t": "p",
+        "zh": "• “我们在 4 天城市周末、4 天滑雪旅行、主题公园之旅和 7 天全包海滩度假村之间做选择。请为每一种列出切实的逐日预算，好让我们看看钱花在哪里最划算。”",
+        "en": "• \"We’re deciding between a 4-day city weekend, a 4-day ski trip, a theme park trip, and a 7-day all-inclusive beach resort. Break down a realistic day-by-day budget for each so we can see where our money goes the furthest.\""
+      },
+      {
+        "t": "p",
+        "zh": "• “起草一份在[目的地]、为期 8 天、总预算不超过 4,500 美元的假日行程，适合多代同堂的家庭旅行，在主要景点和放松的午后休息之间取得平衡。”",
+        "en": "• \"Draft an 8-day holiday itinerary in [destination] for a multi-generational family trip under $4,500 total, balancing major sights with relaxed afternoon downtime.\""
+      },
+      {
+        "t": "p",
+        "zh": "• “制定一份在美国西南部、为期 5 天、每天大约 350 美元的露营和国家公园行程——并给我一个独自健康静修版本和一个预算背包旅行版本。”",
+        "en": "• \"Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.\""
+      },
+      {
+        "t": "h",
+        "zh": "3. 厨房食材替换",
+        "en": "3. Kitchen ingredient swaps"
+      },
+      {
+        "t": "p",
+        "zh": "当家庭厨师做到菜谱中途才发现缺了某种食材时，他们会向 Gemini 寻求快速帮助。专门查看感恩节那一周（11 月 22–27 日）的食材替换查询，以下是最让厨师们卡壳的内容：",
+        "en": "When home cooks realize mid-recipe that they’re out of an ingredient, they turn to Gemini for quick help. Looking specifically at ingredient-swap queries during Thanksgiving week (Nov. 22–27), here’s what tripped cooks up most:"
+      },
+      {
+        "t": "p",
+        "zh": "厨房替换高峰出现在：",
+        "en": "When kitchen swaps peak:"
+      },
+      {
+        "t": "p",
+        "zh": "• 感恩节当天，替换问题达到日常水平的近四倍，高峰在东部时间上午 11 点至中午",
+        "en": "• Thanksgiving Day, when swap questions ran nearly four times their typical daily level, peaking between 11 a.m. and noon ET"
+      },
+      {
+        "t": "p",
+        "zh": "• 感恩节前夜，这类问题增加到三倍以上，最忙的时段是东部时间下午 5 点至 8 点",
+        "en": "• Thanksgiving Eve, when they more than tripled and were busiest between 5 and 8 p.m. ET"
+      },
+      {
+        "t": "p",
+        "zh": "引发最多替换问题的菜肴：",
+        "en": "Dishes that prompted the most swap questions:"
+      },
+      {
+        "t": "p",
+        "zh": "• 火鸡、节日火腿和主菜烤肉",
+        "en": "• Turkey, holiday ham, and main roasts"
+      },
+      {
+        "t": "p",
+        "zh": "• 饼干、蛋糕和其他节日烘焙",
+        "en": "• Cookies, cakes, and other holiday baking"
+      },
+      {
+        "t": "p",
+        "zh": "• 南瓜、山核桃和其他节日派及派皮",
+        "en": "• Pumpkin, pecan, and other holiday pies and crusts"
+      },
+      {
+        "t": "p",
+        "zh": "• 青豆砂锅、通心粉芝士和其他配菜",
+        "en": "• Green bean casserole, mac and cheese, and other sides"
+      },
+      {
+        "t": "p",
+        "zh": "• 肉汁、油面酱和锅底汁",
+        "en": "• Gravy, roux, and pan drippings"
+      },
+      {
+        "t": "p",
+        "zh": "• 土豆泥、红薯和山药",
+        "en": "• Mashed potatoes, sweet potatoes, and yams"
+      },
+      {
+        "t": "p",
+        "zh": "• 填馅和调味馅料",
+        "en": "• Stuffing and dressing"
+      },
+      {
+        "t": "p",
+        "zh": "• 餐包、饼干面包和玉米面包",
+        "en": "• Dinner rolls, biscuits, and cornbread"
+      },
+      {
+        "t": "p",
+        "zh": "最常缺失的五种食材：",
+        "en": "Top five missing ingredients:"
+      },
+      {
+        "t": "p",
+        "zh": "• 鸡汤、火鸡汤或牛肉汤及高汤",
+        "en": "• Chicken, turkey, or beef broth and stock"
+      },
+      {
+        "t": "p",
+        "zh": "• 黄油",
+        "en": "• Butter"
+      },
+      {
+        "t": "p",
+        "zh": "• 香草和节日香料，如鼠尾草、禽肉调味料和南瓜香料",
+        "en": "• Herbs and holiday spices like sage, poultry seasoning, and pumpkin spice"
+      },
+      {
+        "t": "p",
+        "zh": "• 淡奶油、打发奶油和半脂半奶油",
+        "en": "• Heavy cream, whipping cream, and half-and-half"
+      },
+      {
+        "t": "p",
+        "zh": "• 牛奶",
+        "en": "• Milk"
+      },
+      {
+        "t": "p",
+        "zh": "在 Gemini 中试试：",
+        "en": "Try it in Gemini:"
+      },
+      {
+        "t": "p",
+        "zh": "• “我现在正在做节日肉汁，才发现没有高汤和玉米淀粉了。我可以用哪些基本的橱柜常备食材替换，让它仍然浓郁顺滑？”",
+        "en": "• \"I’m making holiday gravy right now and realized I’m out of broth and cornstarch. What can I swap in using basic pantry staples so it still turns out rich and smooth?\""
+      },
+      {
+        "t": "p",
+        "zh": "• “我正在做节日烘焙：派皮没有鸡蛋，我需要酪乳替代，发酵粉和淡奶油也不够。厨房里还有什么可以代替？”",
+        "en": "• \"I’m in the middle of holiday baking: I have no eggs for my pie crust, I need a buttermilk substitute, and I’m short on baking powder and heavy cream. What can I use from my kitchen instead?\""
+      },
+      {
+        "t": "p",
+        "zh": "• “我怎样把一道经典派食谱改成无乳制品、无麸质，以照顾有过敏的客人？如果红糖或香草精用完了，我可以换成什么？”",
+        "en": "• \"How can I adapt a classic pie recipe to be dairy-free and gluten-free for a guest with allergies, and what can I swap in if I run out of brown sugar or vanilla extract?\""
+      },
+      {
+        "t": "p",
+        "zh": "• 我冰箱里还剩 [食材 1]、[食材 2] 和 [食材 3]。请给我 3 道简单、大家都爱吃、可以用这一组食材在 30 分钟内做完的食谱。",
+        "en": "• I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes."
+      },
+      {
+        "t": "p",
+        "zh": "准备好处理你自己的假期待办清单了吗？打开 Gemini 应用，亲自试试这些提示。",
+        "en": "Ready to tackle your own holiday to-do list? Open the Gemini app to try these prompts yourself."
+      }
+    ]
+  }
+}

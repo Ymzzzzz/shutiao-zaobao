@@ -1,0 +1,88 @@
+{
+  "id": "n41f654663dd3",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "黑五实测：AI购物智能体仍难独立完成下单",
+  "original_title": "My AI shopping agent failed me on Black Friday",
+  "summary": "《The Verge》作者测试发现，这个黑五和网购星期一期间，智能体代购几乎没有形成声势。报道称，使用Stripe Link钱包的智能体订单在周五至周一仅约2000万美元。",
+  "facts": [
+    {
+      "text": "《纽约时报》报道，使用 Stripe 开发的数字钱包 Link 的智能体，在周五至周一的订单额仅为 2000 万美元；Adobe 估计感恩节到网购星期一的线上消费为 486 亿美元。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    },
+    {
+      "text": "作者让 Meta 的 Muse 在沃尔玛浏览并下单，结账耗时约 16 分钟后仍失败，最后改为手工购买。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Meta发言人特雷西·克莱顿称，公司仍在改进购物体验，部分问题正得到解决。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "《The Verge》作者认为，智能体商务的前景目前还很遥远，采用率低只是问题的一部分，实际把购买交给机器人仍然比自己下单更令人沮丧。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "is_primary": false,
+      "published_at": "2026-12-04T01:42:52+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T01:42:52+08:00",
+  "updated_at": "2026-12-04T01:50:09+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "黑五实测：AI购物智能体仍难独立完成下单",
+  "lead_zh": "《The Verge》作者测试发现，这个黑五和网购星期一期间，智能体代购几乎没有形成声势；Stripe的Link钱包相关智能体订单仅为2000万美元。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "这个黑五和网购星期一，被一些科技公司视为面向消费者的购物智能体第一次集中亮相的窗口。这些机器人被宣传为可以读取邮件、浏览网页，并在用户批准后完成下单。但声势似乎很小：《纽约时报》报道，使用 Stripe 数字钱包 Link 的智能体，在周五至周一的订单额仅为 **2000 万美元**；相比之下，Adobe 估计感恩节到网购星期一的线上消费为 **486 亿美元**，去年 Stripe 在同一时段则处理了 **400 亿美元** 支付。",
+        "《The Verge》作者用 Meta 的 Muse 在沃尔玛购买礼物。Muse 很快列出型号和颜色，并提醒满 **100** 美元可返现 **25** 美元。作者选定颜色、更新地址并授权后，看着它在网页上花了约 **16** 分钟尝试结账：它多次索要验证码、收件电话和信用卡 CVV，作者还得自己在网页里输入。订单最终失败。作者随后尝试买 AirPods，即便把 Muse 与沃尔玛账号直接连接，也被告知无法代购苹果设备；作者手工下单同样被取消，最后只能请母亲代买。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "就此事询问时，Meta 发言人特雷西·克莱顿（Tracy Clayton）表示，公司仍在改进购物体验，顾客遇到的一些问题正在得到处理。文章还提到，亚马逊等零售商已开始阻止第三方智能体在其网站购物，沃尔玛则与 Muse 建立了更直接的合作。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "作者怎么看",
+      "paras": [
+        "《The Verge》作者认为，智能体商务的前景目前还很遥远。采用率低只是问题的一部分：即便有人愿意尝试，把购买交给机器人，目前仍然比自己下单更令人沮丧。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/801720535d26a2c17211a0a536c95755e5da4729.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

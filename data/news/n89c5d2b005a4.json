@@ -1,0 +1,72 @@
+{
+  "id": "n89c5d2b005a4",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Tether发布端侧视觉语言模型VisionPsy2，含850M与490M",
+  "original_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "summary": "Tether AI Research 发布面向端侧的视觉语言模型 VisionPsy2，包括旗舰 850M 和更压缩的 490M 两个版本，并称在多项多模态评测中表现优于参数量更大的模型。",
+  "facts": [
+    {
+      "text": "VisionPsy2 包含 VisionPsy2-850M 和经剪枝压缩的 VisionPsy2-490M，面向在手机等端侧设备上运行。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
+    {
+      "text": "团队称 850M 在 26 项多模态基准上的平均分为 69.30，是其所评估的 40 亿参数以下视觉语言模型中最高的。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Tether称，850M在Galaxy S26+上用1.2GB内存、不到4秒即可作答；490M保留约88%的性能，作答约2.9秒，内存约0.8GB。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "is_primary": true,
+      "published_at": "2026-12-03T13:01:31+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T13:01:31+08:00",
+  "updated_at": "2026-12-03T13:01:31+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Tether发布端侧视觉语言模型VisionPsy2",
+  "lead_zh": "Tether AI Research发布面向端侧的VisionPsy2，包括850M与更压缩的490M两个版本，称在多项多模态评测中表现优于更大的模型。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Tether AI Research 发布新一代轻量、面向端侧的多模态模型家族 VisionPsy2，包括旗舰 VisionPsy2-850M，以及进一步压缩的 VisionPsy2-490M。团队称，此前在边缘设备上运行视觉语言模型，往往要在质量和性能之间取舍：小模型能力不足，即便 **20** 亿至 **40** 亿参数的模型也可能让手机芯片过热、耗电，并出现数秒级延迟。",
+        "他们写道，850M 在 **26** 项多模态基准上的平均分为 **69.30**，是其所评估的 **40** 亿参数以下视觉语言模型中最高的，并称其表现优于参数量为其数倍的模型，包括 Qwen3.5-2B、LFM3-VL-2B、LFM2.5-VL-3B、Ministral-3-3B 和 Gemma4-E4B，同时与 InternVL3.5-4B 大致相当。490M 是在深度、MLP 宽度和词表剪枝后再用蒸馏恢复得到的，参数比 Qwen3.5-0.8B 减少 **44%**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "团队怎么说",
+      "paras": [
+        "据 Tether 称，850M 在 Galaxy S26+ 上用 **1.2GB** 内存、不到 **4** 秒即可作答，而准确率相近的模型要慢 **1.8** 至 **3.9** 倍，内存多 **1.5** 至 **3.9** 倍；490M 保留约 **88%** 的性能，作答约 **2.9** 秒，内存约 **0.8GB**，速度加快 **23%**，内存减少 36%，得分仍高于被剪枝的原模型。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/7c3b0da3800c60edc899b97e8be98f19683387f5.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

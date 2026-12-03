@@ -1,0 +1,84 @@
+{
+  "id": "n24baaa394a8b",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "Millie 2：在手机上以百万上下文流式运行1770亿参数模型",
+  "original_title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+  "summary": "论文介绍 Millie 2，可在内存为12GB的手机上，为拥有百万token上下文的1770亿参数语言模型做流式推理。压缩后的权重和注意力数据在该长度下约占69.5GB。",
+  "facts": [
+    {
+      "text": "Millie 2 可在内存为 12GB 的手机上运行拥有百万 token 上下文的 1770 亿参数语言模型；在该长度下，压缩后的权重和注意力数据约占 69.5GB。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.41874"
+    },
+    {
+      "text": "论文称在 iPhone 18 Pro 上，短上下文生成速度为每秒 14.1 个 token，回答百万 token 文档中的问题时为每秒 9.9 个 token。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.41874"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，这些方法使大模型即使在压缩权重和注意力历史合计远超手机内存时，也能在长上下文下于手机上实用运行，并将发布模型权重和推理代码。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.41874"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.41874",
+      "is_primary": true,
+      "published_at": "2026-12-03T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T08:00:00+08:00",
+  "updated_at": "2026-12-03T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Millie 2可在手机上以百万上下文运行1770亿参数模型",
+  "lead_zh": "论文介绍Millie 2，可在12GB内存的手机上，为拥有百万token上下文的1770亿参数语言模型做流式推理，并称将发布权重和推理代码。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一篇论文介绍系统 Millie 2，可在内存为 **12GB** 的手机上，为拥有百万 token 上下文的 **1770 亿** 参数语言模型做流式推理。按论文说法，在该上下文长度下，压缩后的权重和注意力数据约占 **69.5GB**。在 iPhone 18 Pro 上，短上下文生成速度为每秒 **14.1** 个 token；回答关于百万 token 文档的问题时，速度为每秒 **9.9** 个 token。",
+        "Millie 2 通过预测某一层将使用哪些专家，并优先调用已经在内存中的专家来流式加载权重。作者还提出面向流式注意力数据的驻留偏置注意力（Residency-Biased Attention，RBA）：用更早一层的状态为完整历史的紧凑索引打分，并给键值已在内存中的块加分，在更早层计算的同时取回缺失块。为恢复质量，他们在压缩权重保持固定的前提下，按手机上的专家选择约束训练共享缩放系数，并称模型在多项基准上接近其父模型。作者还在手机上做了浏览器和 Android 智能体评测，并表示将发布模型权重和推理代码。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/5ec49e9b05a30ab51b0333ec4f3986701ad52459.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41874.png",
+  "fulltext_status": "abstract_only",
+  "read_minutes": 0,
+  "fulltext": {
+    "status": "abstract_only",
+    "source_lang": "en",
+    "author": "Ben Krause",
+    "author_title_zh": "",
+    "published_at": "2026-11-30",
+    "title_en": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "title_zh": "Millie 2：在手机上以百万 token 上下文流式运行 177-billion-parameter 语言模型",
+    "dek_en": "",
+    "dek_zh": "",
+    "word_count_zh": 442,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Millie 2 可在内存为 12 GB 的手机上，运行一个具有 100 万 token 上下文的 177-billion-parameter（1770 亿参数）语言模型。在这样的长度下，其压缩后的权重和注意力数据占用 69.5 GB。在 iPhone 18 Pro 上，它在短上下文时生成速度为每秒 14.1 个 token，在回答关于一份 100 万 token 文档的问题时为每秒 9.9 个 token。Millie 2 通过预测某一层将使用哪些专家，并优先使用权重已在内存中的专家，来流式传输模型权重。我们提出驻留偏置注意力（Residency-Biased Attention，RBA），用于流式传输注意力数据。Millie 2 使用更早一层的状态，为完整历史的紧凑索引打分，并对键和值已在内存中的块给予加分。模型在更早的层计算时获取缺失的块。目标层随后用其选定块的逐 token 键和值计算注意力。为恢复模型质量，我们保持压缩权重固定，并在与手机上相同的专家选择约束下训练它们的共享缩放系数。得到的模型在推理、编程、指令遵循和智能体基准上的得分接近其父模型。我们还在手机上用模型推理评估了浏览器和 Android 智能体。这些方法使得即便压缩权重和注意力历史加在一起远远超出手机内存，也能在手机上以长上下文运行大语言模型，变得切实可行。我们发布了模型权重和推理代码。",
+        "en": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the phone. The resulting model scores close to its parent across reasoning, coding, instruction-following, and agentic benchmarks. We also evaluate browser and Android agents with model inference on the phones. These methods make it practical to run a large language model at long context on a phone even when its compressed weights and attention history together far exceed the phone's RAM. We release the model weights and inference code."
+      }
+    ],
+    "note": "arXiv 只读摘要页，翻译的是摘要"
+  }
+}

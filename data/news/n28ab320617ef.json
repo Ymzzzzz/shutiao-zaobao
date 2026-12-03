@@ -1,0 +1,77 @@
+{
+  "id": "n28ab320617ef",
+  "category": "芯片与算力",
+  "importance": 1,
+  "verified": false,
+  "title": "黄仁勋称芯片流入受限地区与供应链“渗漏”有关",
+  "original_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "summary": "黄仁勋在参议院听证会上表示，英伟达向客户出售芯片后很难持续追踪流向，并把违规流入问题部分归咎于供应链“渗漏”。他同时称，并不认为公司向其相信会转售的客户出售了受限芯片。",
+  "facts": [
+    {
+      "text": "报道称，Megaspeed 购买了价值 46 亿美元的英伟达芯片，但在 2025 年被列入英伟达禁售名单。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    },
+    {
+      "text": "《纽约时报》本周报道，在 28 台与 Alice Huang 及其家族有关联的服务器中发现了禁止对华出口的英伟达 Blackwell 芯片。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据黄仁勋称，英伟达并未向任何它认为正在或将会把芯片转往中国的客户出售受限芯片。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    },
+    {
+      "text": "据黄仁勋称，供应链复杂而庞大，“沿途存在渗漏的源头”。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "is_primary": false,
+      "published_at": "2026-12-04T03:52:11+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T03:52:11+08:00",
+  "updated_at": "2026-12-04T03:52:11+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "黄仁勋称芯片流入受限地区与供应链“渗漏”有关",
+  "lead_zh": "黄仁勋在参议院听证会上表示，英伟达在向客户销售芯片后很难持续追踪流向，并把违规流入问题部分归咎于供应链“渗漏”。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达首席执行官黄仁勋周四在参议院银行委员会接受质询，被问及其公司高性能芯片如何在违反出口禁令的情况下流入中国。报道称，在黄仁勋的婚外关系对象、被指为涉嫌中国间谍的 Alice Huang 任职的新加坡新云厂商 Megaspeed，购买了价值 **46 亿美元** 的英伟达芯片，但在 **2025** 年被列入禁售名单。黄仁勋当年多次对记者称没有芯片被转售的证据，并在今年 **10** 月说“我们研究了他们所有的 GPU 部署，一颗一颗数过”。",
+        "民主党联邦参议员伊丽莎白·沃伦追问，当他把这些说法讲得很绝对时，英伟达高端芯片被转运到中国已是头版新闻。《纽约时报》本周还报道，在 **28** 台与 Alice Huang 及其家族有关联的服务器中，发现了禁止对华出口的 Blackwell 芯片。黄仁勋指出，丑闻曝光后，公司新设了聚焦安全和治理的高管职位，并将要求所有非美国新云客户使用其 Fleet Intelligence 开源监测程序；该软件今年5月推出，本周起才强制使用。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据黄仁勋称，英伟达并未向任何它认为正在或将会把芯片转往中国的客户出售受限芯片；针对以往对媒体的表态，他说“那不是谎言”。他解释，英伟达把芯片卖给计算机制造商，后者再卖给数据中心或云服务商，“这条供应链相当庞大而复杂”，客户的客户再转售后更难追踪，“沿途存在渗漏的源头”。他还说，他已认识到没有任何一家公司能单独阻止走私，这件事需要产业和政府合作。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/3000284efabc64948ded30b78ee20949a9be0d25.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

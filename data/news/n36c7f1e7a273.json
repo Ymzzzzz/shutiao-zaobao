@@ -1,0 +1,228 @@
+{
+  "id": "n36c7f1e7a273",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "Gemini API 现支持在对话中途更新系统指令和工具",
+  "original_title": "Introducing mid-conversation instructions in the Gemini API",
+  "summary": "谷歌宣布，开发者可在 Gemini API 的 Interactions API 预览中，于对话中途通过 system_input 更新系统指令或工具，同时保留提示缓存，避免整段会话被重新计算。",
+  "facts": [
+    {
+      "text": "对话中途更新系统指令和工具的能力，目前通过 Gemini API 的 Interactions API 以预览形式提供。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "text": "开发者可在任意回合发送 system_input 步骤，其效力与顶层系统指令相同，并优先于用户消息；此前回合可继续使用提示缓存。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，这样可以让智能体在长会话中适应新的规则和工具，而不必重读全部对话或推高成本。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "is_primary": true,
+      "published_at": "2026-12-04T02:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T02:00:00+08:00",
+  "updated_at": "2026-12-04T02:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Gemini API 现支持在对话中途更新系统指令和工具",
+  "lead_zh": "谷歌宣布，开发者可在 Gemini API 的 Interactions API 预览中，于对话中途更新系统指令或工具，同时保留提示缓存。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌宣布，对话中途修改系统指令和工具的能力，现已通过 Gemini API 的 Interactions API 以预览形式开放。开发者可在任意回合发送 system_input 步骤，其效力与顶层系统指令相同，并优先于用户消息；此前各回合可继续留在提示缓存中。",
+        "具体做法是在请求中传入上一回合的 previous_interaction_id，并把 system_input 放在 user_input 之前。为保持缓存前缀有效，顶层 system_instruction 应在各回合保持不变。每条 system_input 会作为独立步骤追加进会话，并在此后一直生效；若与更早指令冲突，模型以最新一条为准。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "如何更新工具",
+      "paras": [
+        "以往为了保住缓存，有人把新指令放进用户消息，但其权重不同于系统指令，还可能被用户仿写；直接改写系统指令或工具列表则会让缓存失效，模型必须重跑整段历史，成本和延迟都会上升。",
+        "工具声明位于提示开头，改动顶层工具列表会破坏缓存。谷歌建议各回合保持相同的顶层工具列表，改用 added_tools 和 removed_tools 调整模型可调用的函数。目前仅支持函数工具，不支持 MCP 服务器工具。同一种步骤里若两字段都有，会先处理移除再处理新增。谷歌并提醒：应用仍应在后端授权每一次函数调用，且不要把不可信的外部或用户内容写入 system_input。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/e5cbf34529443d44abb299a0dbd2ff5bbfdf32bf.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Trey Nguyen",
+    "author_title_zh": "Gemini API 产品经理",
+    "published_at": "2026-12-03",
+    "title_en": "Introducing mid-conversation instructions in the Gemini API",
+    "title_zh": "在 Gemini API 中引入对话中途指令",
+    "dek_en": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.",
+    "dek_zh": "开发者现在可以在对话中途更新系统指令或工具，同时保持提示缓存完好。",
+    "word_count_zh": 1505,
+    "read_minutes": 4,
+    "omitted_note": "原文另有 3 段代码，未收录",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "即日起，对话中途修改系统指令和工具的能力，已通过 Interactions API 在 Gemini API 中以预览形式开放。这让智能体可以在会话中途适应新的规则和工具，而不必重新读取整段对话，也不会推高成本。",
+        "en": "Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API. This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs."
+      },
+      {
+        "t": "p",
+        "zh": "长时间运行的智能体往往会跨越几十轮、甚至上百轮交互。过程中，规则、权限和可用工具都会发生变化。在此之前，你无法在不使缓存失效的情况下，向模型给出新的系统指令或更新工具。",
+        "en": "Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache."
+      },
+      {
+        "t": "p",
+        "zh": "开发者通常依赖两种变通办法：",
+        "en": "Developers have commonly relied on two workarounds:"
+      },
+      {
+        "t": "p",
+        "zh": "• 把指令放进用户消息：为了保留缓存，你可以把新的系统指令作为用户消息发送。但它们不具备顶层系统指令同等的分量，而且用户可以尝试模仿这些指令。",
+        "en": "• Putting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them."
+      },
+      {
+        "t": "p",
+        "zh": "• 改写系统指令或工具：改写系统指令或更改工具会使提示缓存失效。模型会重新处理整段对话历史，从而增加成本和延迟。",
+        "en": "• Rewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency."
+      },
+      {
+        "t": "p",
+        "zh": "Interactions API 现在允许你在任意回合发送带有系统指令或工具变更的 system_input 步骤。它与顶层系统指令具有同等效力，并优先于用户消息，同时此前各回合仍保留在缓存中。",
+        "en": "The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/0edb322c7d615c94146896d52fafce7dbf5dd12b.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/inline_option_2_infra_2352x1458.width-1200.format-webp.webp",
+        "caption_zh": "对话中途更新的内联选项 2 预览。在不重置缓存的情况下添加指令和工具",
+        "source": "Google AI Blog",
+        "w": 750,
+        "h": 464
+      },
+      {
+        "t": "h",
+        "zh": "工作原理",
+        "en": "How it works"
+      },
+      {
+        "t": "p",
+        "zh": "要在对话中途发送指令，请在 previous_interaction_id 中传入上一回合的 ID，并在 input 数组里把 system_input 步骤直接放在 user_input 之前。各回合保持顶层 system_instruction 不变，这样提示前缀在缓存中仍然有效：",
+        "en": "To send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:"
+      },
+      {
+        "t": "p",
+        "zh": "每一个 system_input 都会作为独立步骤追加到对话历史中，并在会话剩余时间里与顶层 system_instruction 一并生效。涉及不同主题的规则会同时保持有效。当较新的 system_input 与先前指令冲突时，模型会采信最新的指令。",
+        "en": "Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction. Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction."
+      },
+      {
+        "t": "p",
+        "zh": "当你用 client.interactions.get(id=turn2.id) 检索一次交互时，每个 system_input 步骤会按顺序与 user_input 和 model_output 一同出现，使多轮智能体轨迹易于审计和调试：",
+        "en": "When you retrieve an interaction with client.interactions.get(id=turn2.id), each system_input step appears in order alongside user_input and model_output, making multi-turn agent traces straightforward to audit and debug:"
+      },
+      {
+        "t": "p",
+        "zh": "由于 system_input 是在当前回合边界追加的，此前所有 token 在各回合之间保持一致，因而可以复用提示缓存。你可以在每一回合、直接位于 user_input 之前发送一个 system_input 步骤，其中可包含文本内容、工具更新，或两者都有。",
+        "en": "Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one system_input step per turn directly before user_input, containing text content, tool updates, or both."
+      },
+      {
+        "t": "h",
+        "zh": "对话中途的工具更新如何工作",
+        "en": "How mid-conversation tool updates work"
+      },
+      {
+        "t": "p",
+        "zh": "工具声明位于提示开头，因此在各回合之间更改顶层 tools 列表会破坏提示缓存。使用 system_input 时，我们建议你在每一回合保留相同的顶层 tools 列表，并使用 added_tools 和 removed_tools 来随着会话演进更新模型可调用的函数。目前仅支持通过 added_tools 和 removed_tools 更新函数工具，不支持 MCP 服务器工具。",
+        "en": "Tool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With system_input, we recommend you leave the same top-level tools list on every turn and use added_tools and removed_tools to update which functions the model can call as the session evolves. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools."
+      },
+      {
+        "t": "p",
+        "zh": "在这个例子中，一个客服智能体起初拥有 get_store_hours 和 issue_refund。在下一回合，应用移除 issue_refund 并添加 create_escalation_ticket，同时保持顶层 tools 列表不变：",
+        "en": "In this example, a support agent starts with get_store_hours and issue_refund. On the next turn, the app removes issue_refund and adds create_escalation_ticket while keeping the top-level tools list identical:"
+      },
+      {
+        "t": "p",
+        "zh": "工具更新会持续生效，直到后来的 system_input 再次更改它们。当同一步骤包含这两个字段时，API 会先处理 removed_tools，再处理 added_tools，这样你可以就地替换一个工具定义。在移除工具时附加一句简短文字说明，也可以给模型提供上下文，以便解释为何某项操作不可用。",
+        "en": "Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools, letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable."
+      },
+      {
+        "t": "p",
+        "zh": "请记住，system_input、added_tools 和 removed_tools 用于引导模型行为，并作为编排控制。你的应用仍应在后端执行每一次函数调用之前对其进行授权，并且不要把不受信任的外部或最终用户内容放入 system_input。",
+        "en": "Keep in mind that system_input, added_tools, and removed_tools steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of system_input."
+      },
+      {
+        "t": "h",
+        "zh": "可以如何使用",
+        "en": "How you can use it"
+      },
+      {
+        "t": "p",
+        "zh": "依赖会话的约束：在对话进行到中途时应用新发现的规则，例如工作区设置、账户权益或支出限额。",
+        "en": "Session-dependent constraints: Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits."
+      },
+      {
+        "t": "p",
+        "zh": "长周期指令强化：在多轮会话深入、上下文不断增长时，再次强调关键的格式、语气或政策规则。",
+        "en": "Long-horizon instruction reinforcement: Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows."
+      },
+      {
+        "t": "p",
+        "zh": "动态权限与模式切换：在完成身份验证或方案批准后启用写入或账户操作类工具，回到只读审阅时再将其移除。",
+        "en": "Dynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review."
+      },
+      {
+        "t": "p",
+        "zh": "实时运维变更：当下游依赖下线时，在会话中途禁用某项工具并更新指引，待服务恢复后再重新启用。",
+        "en": "Live operational changes: Disable a tool and update guidance mid-session when a downstream dependency goes offline, then restore it once service recovers."
+      },
+      {
+        "t": "p",
+        "zh": "大型工具目录：先从一小部分工具起步，随着任务需要再添加更多，而不必一开始就声明全部工具，也不会破坏缓存。",
+        "en": "Large tool catalogs: Start with a small set of tools and add more as the task needs them, without declaring every tool up front or breaking the cache."
+      },
+      {
+        "t": "h",
+        "zh": "定价与支持的模型如何运作",
+        "en": "How pricing and supported models work"
+      },
+      {
+        "t": "p",
+        "zh": "对话中途的系统指令不另行收费。system_input 步骤中的 token 按你所调用模型的标准输入 token 费率计费。在规则或工具发生变化时，此前各回合仍可适用缓存 token 费率。",
+        "en": "Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change."
+      },
+      {
+        "t": "p",
+        "zh": "对话中途系统指令已在 Gemini API 的 Interactions API（通过 v1beta 端点）中，面向所有 Gemini 4 模型以公开预览形式提供。对 Gemini Enterprise Agent Platform 的支持即将推出。",
+        "en": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint), in the Gemini API. Support for Gemini Enterprise Agent Platform to come soon."
+      },
+      {
+        "t": "p",
+        "zh": "立即开始：阅读文档，比较 Gemini 模型以为你的工作负载找到合适的 Gemini 4 模型，并加入 AI Developer Forum 上的讨论。",
+        "en": "Get started today by reading the documentation, comparing Gemini models to find the right Gemini 4 model for your workload, and join the discussion on the AI Developer Forum."
+      }
+    ]
+  }
+}

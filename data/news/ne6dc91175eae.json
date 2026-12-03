@@ -1,0 +1,73 @@
+{
+  "id": "ne6dc91175eae",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "Werracle 2.0用恒定存储在链上做风险决策并监测清算",
+  "original_title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+  "summary": "一篇论文介绍 Werracle 2.0，把链上程序性决策内核压进单个 32 字节存储槽，并配以只读的多链预言机可提取价值监测。作者称纯查看前向 gas 较上一版下降 92.49%。",
+  "facts": [
+    {
+      "text": "作者称，若把 10 万个 FP32 神经权重直接存进以太坊虚拟机合约，大约需要 2.5 亿次 SSTORE gas，或约 8000 万 gas 的字节码存储。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2609.30719"
+    },
+    {
+      "text": "Werracle 2.0 把程序性决策内核打包进单个 32 字节存储槽，并配以只读的多链预言机可提取价值监测。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2609.30719"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，在 25 组 Solidity 0.8.20 测试中，纯查看前向 gas 下降 92.49%，从约 226,363 降至约 16,993。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2609.30719"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2609.30719",
+      "is_primary": true,
+      "published_at": "2026-12-03T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T08:00:00+08:00",
+  "updated_at": "2026-12-03T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Werracle 2.0用恒定存储在链上做风险决策并监测清算",
+  "lead_zh": "一篇论文介绍Werracle 2.0，把链上程序性决策内核压进单个32字节存储槽，并配以只读的多链预言机可提取价值监测，称前向gas较上一版大幅下降。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一篇论文讨论去中心化金融协议若要把自适应风险评分直接做进以太坊虚拟机智能合约，会遇到存储和延迟瓶颈：按作者测算，存储 **10 万** 个 FP32 神经权重大约需要 **2.5 亿** 次 SSTORE gas，或约 **8000 万** gas 的字节码存储；零知识机器学习则可能带来 **10** 至 **300** 秒的链下证明延迟，以及约 **38 万** 的验证 gas。",
+        "他们提出 Werracle 2.0，把恒定存储的链上程序性决策内核打进单个 **32** 字节存储槽（PackedSeed，热 SLOAD 约 **100** gas），并配以只读的多链预言机可提取价值（OEV）监测。方法上，它用 **12** 点、**3** 平面的 Sparse Harmonic Tripod 和原生 int256 非检查 Q16.16 算术，替换了 1.0 版密集的 16 点循环。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，在 **25** 组 Solidity 0.8.20 测试中，纯查看前向 gas 下降 **92.49%**，从约 **226,363±51** 降至约 **16,993±8**；完整热交易净 gas 约 **3.85 万** 至 **5.56 万**，比 EZKL 验证低约 **4.9** 至 **6.3** 倍。",
+        "他们还报告了覆盖 **12** 条 Aave v3 链（**7** 日窗口）和 Morpho Blue（5.65 日窗口）的只读监测快照：Chainlink SVR 捕获了 Arbitrum 和 Base 上有实质意义的 Aave 清算中的 75.0% 至 85.7%（n=7 至 8）；以太坊一层 Aave（12.58 万美元，SVR 为 0%）和一层 Morpho Blue 则仍以公开竞逐为主。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/789c478b4903278b8eb76efe6b609294ed5bab29.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.30719.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

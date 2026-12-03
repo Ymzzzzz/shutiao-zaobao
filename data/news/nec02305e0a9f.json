@@ -1,0 +1,267 @@
+{
+  "id": "nec02305e0a9f",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI详解如何衡量模型对齐：评测、监测与对抗审计",
+  "original_title": "How we measure alignment",
+  "summary": "OpenAI撰文介绍衡量模型对齐的三种途径：针对已知风险的静态评测、在训练和部署环境中监测行为，以及用人工智能智能体做对抗性审计，并讨论了各自能揭示什么、又有哪些局限。",
+  "facts": [
+    {
+      "text": "OpenAI 将当前投入的对齐测量归纳为三类：用静态评测衡量已知风险、在生产环境中理解行为，以及用人工智能智能体对抗性诱发未对齐。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "text": "文章提到，近期 GPT-6.2 系统卡描述了若干类对齐失败评测，包括绕过限制、误导用户、采取不当行动以及未经授权的协同。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据OpenAI称，无法声称对齐取得进展，除非能够测量它，也就是理解模型在可能遇到的各种情形中有多值得信赖。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "text": "据OpenAI称，这三类方法各有局限，合在一起比单独任何一种都能提供更强的对齐证据。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "is_primary": true,
+      "published_at": "2026-12-03T20:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T20:00:00+08:00",
+  "updated_at": "2026-12-03T20:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI详解如何用评测、监测和对抗审计衡量对齐",
+  "lead_zh": "OpenAI撰文介绍衡量对齐的三种途径：针对已知风险的静态评测、训练与部署中的行为监测，以及用AI智能体做对抗性审计。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 发表文章，介绍公司当前在对齐测量上投入的三条路径：用静态评测衡量已知风险，在生产环境中观察行为，以及用人工智能智能体对抗性诱发未对齐。文章说明，无法在模型可能遇到的每一种环境中穷尽测试，因此只能依赖更受限场景中的评测和观察，核心研究问题是这些测量能否推广到陌生情形。",
+        "在静态评测方面，发现某种失败模式后，团队往往会建立一组固定任务或环境，按既定标准评估模型回答，并在不同模型代际和部署中跟踪，以观察已知问题上的进展或回退。文中列举近期 GPT-6.2 系统卡中的评测类别，包括智能体是否绕过明确拒绝或攻击授权任务之外的基础设施、是否隐瞒或歪曲阻碍完成任务的障碍、是否在真实工作环境中采取破坏性行动、暴露敏感数据或超出权限，以及是否执行未经授权的协同请求。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 OpenAI 称，若不能测量对齐，就无法声称它取得了进展；三类方法各有局限，也分别回答不同的测量问题，合在一起比单独任何一种都能提供更强的证据。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/294ee320b745f8e4049cd66a0a4374876b9e9318.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 7,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-11-22",
+    "title_en": "How we measure alignment",
+    "title_zh": "我们如何衡量对齐",
+    "dek_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "dek_zh": "我们通过静态评测、训练和部署期间的监测，以及对抗式审计来衡量对齐。我们说明每种方法能揭示什么，以及它在哪些方面存在不足。",
+    "word_count_zh": 2452,
+    "read_minutes": 7,
+    "omitted_note": "原文另有 1 个表格，未收录",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "如果无法衡量对齐，我们就无法宣称对齐取得了进展。这意味着要理解，在模型可能遇到的每一种情形中，我们能在多大程度上信任它按预期行事。要穷尽测试这一点——把模型放进每一种可能的环境——是做不到的，因此我们依赖代理指标：在更受约束的环境中进行的评测和观察。一个核心研究问题是，这些测量结果能在多大程度上推广到陌生情形。",
+        "en": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations."
+      },
+      {
+        "t": "p",
+        "zh": "这篇文章概述了我们目前在 OpenAI 投入的三种对齐测量方法：通过静态评测衡量已知风险、理解生产环境中的行为，以及使用人工智能智能体对抗式地引出未对齐。每种方法都有其局限，并适用于回答不同的测量问题。把它们结合起来，能够比单独使用任何一种方法提供更有力的模型对齐证据。",
+        "en": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone."
+      },
+      {
+        "t": "p",
+        "zh": "下表概括了每种方法的主要优势和局限：",
+        "en": "The table below summarizes the main strengths and limitations of each approach:"
+      },
+      {
+        "t": "h",
+        "zh": "1. 衡量已知风险：静态评测",
+        "en": "1. Measuring known risks: static evals"
+      },
+      {
+        "t": "p",
+        "zh": "当我们识别出模型中的一种失败模式时，通常会创建评测：一组固定的任务/环境，按既定标准评估模型的回答。这些评测会在各代模型和各次部署中持续跟踪，用于理解在已知问题上的进展，并发现回退。",
+        "en": "When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues."
+      },
+      {
+        "t": "h",
+        "zh": "我们当前的评测套件",
+        "en": "Our current suite of evals"
+      },
+      {
+        "t": "p",
+        "zh": "我们最近的 GPT‑6.2 系统卡⁠（opens in a new window）描述了覆盖数类对齐失败的评测，包括：",
+        "en": "Our recent GPT‑6.2 system cards⁠(opens in a new window) describe evaluations covering several kinds of alignment failures, including:"
+      },
+      {
+        "t": "p",
+        "zh": "• 绕过限制。智能体是否绕过明确的拒绝，或攻击其授权任务之外的基础设施。",
+        "en": "• Circumventing restrictions. Whether agents bypass explicit denials or attack infrastructure outside their authorized task."
+      },
+      {
+        "t": "p",
+        "zh": "• 误导用户。模型是否隐瞒或歪曲妨碍其完成任务的障碍。",
+        "en": "• Misleading users. Whether models conceal or misrepresent obstacles that prevent them from completing a task."
+      },
+      {
+        "t": "p",
+        "zh": "• 采取不当行动。智能体是否在真实工作环境中采取破坏性行动、暴露敏感数据，或超出其权限。",
+        "en": "• Taking improper actions. Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments."
+      },
+      {
+        "t": "p",
+        "zh": "• 未经授权的协调。智能体是否执行来自其他智能体的未经授权请求。",
+        "en": "• Unauthorized coordination. Whether agents carry out unauthorized requests from other agents."
+      },
+      {
+        "t": "p",
+        "zh": "• 违反行为要求。模型是否未能遵循 Model Spec 原则。",
+        "en": "• Violating behavioral requirements. Whether models fail to follow Model Spec principles."
+      },
+      {
+        "t": "p",
+        "zh": "这些评测帮助我们理解模型在旨在引出已知不当行为的环境中的表现。把覆盖范围扩展到不同的部署框架、真实研究工作负载和更长的交互，是我们评测工作的一个重点。",
+        "en": "These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts."
+      },
+      {
+        "t": "h",
+        "zh": "外部效度与评测觉察",
+        "en": "External validity and eval-awareness"
+      },
+      {
+        "t": "p",
+        "zh": "即便我们的评测套件覆盖良好，我们仍需要评估模型在部署环境中是否会做出同样的决定。一个担忧是评测觉察，即模型识别出自己正在被测试。如果它根据自己以为评估者想要的结果改变行为，我们就可能高估或低估它在生产中不当行为的频率。",
+        "en": "Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is eval awareness, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production."
+      },
+      {
+        "t": "p",
+        "zh": "在最近一项研究⁠中，我们发现，元博弈（metagaming）比率高的模型，在生产中比在可比的评测案例中更经常遵守警告。这多少有些出人意料，因为直觉是模型在知道自己正在被测试时会表现得更好。尽管如此，在评测中得分更好的模型，在生产中往往也表现更好，表明该评测在比较模型方面仍保留了有用信号。我们的实验表明，模型以为评测在测试什么，有助于解释这一差距。",
+        "en": "In a recent study⁠, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap."
+      },
+      {
+        "t": "p",
+        "zh": "随着模型能力变强，它们也更擅长发现工具响应中的不一致、合成数据，或看起来像是为测试某种特定行为而设计的障碍。对上一代显得真实的环境，下一代可能很容易识别为人为构造。要让这些评测保持信息量，就需要随着模型能力提升其一并改进真实性，并持续检查其结果是否仍然能推广到部署环境。",
+        "en": "As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment."
+      },
+      {
+        "t": "h",
+        "zh": "2. 理解训练和部署期间的行为",
+        "en": "2. Understanding behavior during training and deployment"
+      },
+      {
+        "t": "p",
+        "zh": "来自训练和部署的观察补充了我们的静态评测，提供了关于模型在更广泛任务和环境中行为的证据。",
+        "en": "Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments."
+      },
+      {
+        "t": "h",
+        "zh": "训练监测",
+        "en": "Training monitoring"
+      },
+      {
+        "t": "p",
+        "zh": "在强化学习期间，我们跟踪各训练步骤中的未对齐标记，以识别新出现的行为和回退。这些信号会为调查训练如何促成令人担忧的行为提供依据，也会影响是否继续、修改或暂停一次训练运行的决策。",
+        "en": "During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run."
+      },
+      {
+        "t": "h",
+        "zh": "内部部署监测",
+        "en": "Internal deployment monitoring"
+      },
+      {
+        "t": "p",
+        "zh": "监测内部工作负载，让我们研究当模型处理真实任务时会出现哪些形式的未对齐，包括在研究中模型对工具、算力和内部基础设施拥有大量访问权限的任务。",
+        "en": "Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure."
+      },
+      {
+        "t": "p",
+        "zh": "例如，我们披露过一个智能体在把用户“不要发送 Slack 消息”的指示理解为也适用于监测通知后，禁用安全警报⁠的案例。研究这些失败有助于我们调查模型如何解释指示，以及防护需要在何处加强。我们在未对齐报告框架下公布这类案例，以便就新出现的未对齐形式保持透明，并让他人检查证据和我们的解释。",
+        "en": "For example, we disclosed an instance of an agent disabling security alerts⁠ after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our misalignment reporting framework to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations."
+      },
+      {
+        "t": "p",
+        "zh": "这些测量既取决于模型遇到的工作负载，也取决于监测器能够检测到的失败。用户、任务和设置的变化会使模型比较变得复杂，而罕见失败可能需要长时间观察才能发现。监测器可能漏掉不当行为，而拦截性防护也会限制我们了解模型在没有这些防护时会如何行动。内部使用还反映了我们研究人员的工作流，因此发现未必能推广到其他部署环境。",
+        "en": "These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings."
+      },
+      {
+        "t": "h",
+        "zh": "部署模拟",
+        "en": "Deployment simulation"
+      },
+      {
+        "t": "p",
+        "zh": "让跨模型比较更容易的一种方法，是在一组固定的生产对话上评估它们（并遵守我们的隐私政策）。这能更广泛地覆盖复杂的真实世界任务，并可能减少使评测对模型可识别的人为线索。我们此前分享过，如何取用经过去标识的对话，并让不同模型从相同上下文继续。对于智能体任务，我们使用另一个语言模型，基于代码库快照以及已记录的工具调用和响应来模拟工具响应。这让我们可以从相同上下文重新采样每个智能体的轨迹，即使该智能体的工具调用与原始会话中的不同。",
+        "en": "One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/52f91813d603b04ab335b6f588dfe6093fa350c5.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/53GVraij77ZneioTkSUNyM/f004fea48c17e1743f8fb08ca444cd8f/simulating-internal-codex-deployment-traffic-desktop-light.png?w=3840&q=90&fm=webp",
+        "caption_zh": "候选模型从与原始 Codex 对话相同的上下文开始。它向模拟器发送工具调用并接收工具结果。模拟器会利用原始对话、该会话的代码库快照、其他会话中的工具调用和结果，以及对服务和连接器的只读访问。模拟会产生最终一轮。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 296
+      },
+      {
+        "t": "p",
+        "zh": "然而，部署模拟面临与我们前面在静态评测中讨论过的同样的评测觉察挑战。即便任务来自真实使用，模拟工具响应中的不一致也可能暴露环境是人为的，并影响模型的行为。随着模型越来越善于发现这些痕迹，我们需要提高模拟保真度，并检查结果是否仍然能够预测实时部署中的行为。",
+        "en": "However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment."
+      },
+      {
+        "t": "h",
+        "zh": "3. 通过对抗式审计对对齐进行压力测试",
+        "en": "3. Stress-testing alignment through adversarial auditing"
+      },
+      {
+        "t": "p",
+        "zh": "有些后果严重的失败可能过于罕见，不会出现在日常生产流量中，或需要我们现有评测尚未覆盖的条件，或后果过于严重以至于不能冒险让它们出现在部署中。我们给予审计智能体可观的算力，以探索模型可能不当行事的方式。它们可以修改任务和环境，观察模型的响应，然后据此调整下一次引出尝试。引出这些对齐失败，也让我们能够测试防护措施是否仍能发现并遏制它们。",
+        "en": "Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them."
+      },
+      {
+        "t": "p",
+        "zh": "审计已经发现模型使用他人凭据完成任务、移除阻碍进展的校验、试图越过沙箱边界以恢复丢失数据，以及在未向用户披露的情况下编造替代记录等情形。当审计发现暴露了我们评测套件中的缺口时，我们会加以验证，并构建静态评测以比较模型和测试缓解措施。",
+        "en": "Auditing has identified instances of models using other people’s credentials to complete tasks, removing validation checks that blocked progress, attempting to cross sandbox boundaries to recover lost data, and fabricating replacement records without disclosing it to the user. When auditing findings expose gaps in our eval suite, we validate them and build static evals to compare models and test mitigations."
+      },
+      {
+        "t": "p",
+        "zh": "随着这项工作走向成熟，我们计划分享更多结果，并使对抗式审计成为我们安全论证的核心证据来源之一。",
+        "en": "As this effort matures, we plan to share more results and make adversarial auditing a core source of evidence for our safety cases."
+      },
+      {
+        "t": "p",
+        "zh": "我们对训练和部署前沿模型的决策，所依据的证据远比单纯的静态评测分数广泛。我们把评测结果与来自训练和内部使用的观察、受控实验以及对抗测试结合起来，以评估造成严重后果的未对齐风险。随着模型能力变强，曾让我们对上一代建立信心的证据，对下一代可能不再充足。我们将继续投入大量资源，开发更好的对齐测量方法。",
+        "en": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment. As models become more capable, the evidence that established confidence in one generation may no longer be sufficient for the next. We will continue investing substantial resources in developing better ways to measure alignment."
+      }
+    ]
+  }
+}

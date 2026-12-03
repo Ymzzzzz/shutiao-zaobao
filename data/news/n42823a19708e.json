@@ -1,0 +1,179 @@
+{
+  "id": "n42823a19708e",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌回顾11月AI进展：推出Gemini 4系列",
+  "original_title": "The latest AI news we announced in November 2026",
+  "summary": "谷歌发布11月人工智能进展盘点，当月推出 Gemini 4 Neon、Carbon 和 Hydrogen，并介绍 Genie 4 实时世界生成、Gemini Omni 1.2 Flash 更长视频，以及搜索和助手等更新。",
+  "facts": [
+    {
+      "text": "谷歌在11月推出 Gemini 4 系列的 Neon、Carbon 和 Hydrogen，并介绍了 Genie 4 与 Gemini Omni 1.2 Flash 等更新。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "text": "Gemini 4 Neon 具备 100 万 token 上下文窗口，正在通过 Gemini API、Google AI Studio、Gemini for Google Workspace 以及 Gemini 应用和 Google Antigravity 面向 Google AI Pro 和 Ultra 订阅用户推出。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，Neon 将前沿智能与更快的端到端任务完成结合起来，可用于编码、深度研究和科学工作流。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "text": "据谷歌称，Carbon 是其最强大的模型，面向最困难的长周期项目和深度研究；Hydrogen 则面向日常编码和智能体工作流，并提供四个可配置的思考层级。",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "is_primary": true,
+      "published_at": "2026-12-04T01:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T01:00:00+08:00",
+  "updated_at": "2026-12-04T01:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌回顾11月AI进展：推出Gemini 4系列",
+  "lead_zh": "谷歌发布十一月人工智能进展盘点，当月推出三款新的第四代大模型，并介绍实时世界生成和更长视频创作等更新。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌发布十一月人工智能进展回顾，当月重点是扩展其第四代大模型系列，推出名为 Neon、Carbon 和 Hydrogen 的三款模型。文中还提到实时世界生成模型、更长视频创作，以及搜索和工作区等消费产品更新。",
+        "其中面向快速完成复杂任务的 Neon 具备 **100 万**上下文窗口，正在通过应用程序接口、开发者工作室、工作区和应用程序，向专业版和旗舰版订阅用户推出。开发者也可在开发者工具中使用面向长周期项目的 Carbon，并试用协调多个智能体的预览功能。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据谷歌称，Neon 将前沿智能与更快的端到端任务完成结合起来；Carbon 是其最强大的模型，面向最困难的长周期项目和深度研究；Hydrogen 则面向日常编码和智能体工作流，并提供四个可配置的思考层级。",
+        "据谷歌称，符合条件的旗舰版订阅用户可通过更新后的体验使用实时世界生成模型，开发者可生成连续 **720p**、每秒 **24** 帧的世界。新版视频模型已正式提供，原生支持 **15 秒** 视频，费用降低 **30%**；每月可免费生成最多 **3** 条视频。Hydrogen 已用于全球搜索，应用程序还将上线 **66** 种新的地区语音。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/8dc8acd7448035c5800bbf6829799cbb5447e9e5.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 7,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "News from Google Team",
+    "author_title_zh": "",
+    "published_at": "2026-12-03",
+    "title_en": "The latest AI news we announced in November 2026",
+    "title_zh": "我们在 2026 年 11 月宣布的最新人工智能新闻",
+    "dek_en": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.",
+    "dek_zh": "以下回顾我们 11 月的一些重大更新，包括推出 Gemini 4 Neon、Carbon 和 Hydrogen。",
+    "word_count_zh": 2412,
+    "read_minutes": 7,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "20 多年来，我们持续投入机器学习与人工智能的研究、工具和基础设施，以打造让更多人日常生活变得更好的产品。谷歌各部门的团队正在探索如何在医疗、危机响应和教育等广泛领域释放人工智能的益处。为了让你及时了解我们的进展，我们将定期汇总谷歌最新的人工智能新闻。",
+        "en": "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news."
+      },
+      {
+        "t": "p",
+        "zh": "以下回顾我们 11 月的一些人工智能公告。",
+        "en": "Here’s a look back at some of our AI announcements from November."
+      },
+      {
+        "t": "p",
+        "zh": "本月的头条属于我们不断扩展的 Gemini 4 系列，我们推出了 Gemini 4 Neon、Carbon 和 Hydrogen。这些模型旨在平衡快速执行与深度推理，能够处理从复杂编程、自主安全工作流，到快速完成日常任务的各种工作。我们还拓展了新的创意与空间前沿，包括 Genie 4 的实时世界生成，以及 Gemini Omni 1.2 Flash 中更长的视频创作。在整个消费产品生态中，Gemini 正让日常事务变得更简单——为搜索提供更丰富的回答，为 Google Workspace 提供虚拟任务，并在 Pixel 10、Apple CarPlay 以及我们新的智能眼镜上带来免手操作的便利。最后，我们还公布了科学与基础设施方面的关键突破，扩展了第八代 TPU 产品线，并展示了我们如何用 AlphaGenome 加速疾病研究。",
+        "en": "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with AlphaGenome."
+      },
+      {
+        "t": "p",
+        "zh": "用 Gemini 4 Neon 更快推进复杂工作。我们最新的模型将前沿水平的智能与快速的端到端任务完成能力结合起来，帮助你处理编程、深度研究和科学工作流，而不必等待更慢的系统。凭借 100 万 token 的上下文窗口，Neon 能够以出色的精度处理电子表格、PDF 和高分辨率图像等密集文件。它正在通过 Google AI Studio 中的 Gemini API、Gemini for Google Workspace，以及面向 Google AI Pro 和 Ultra 订阅用户的 Gemini 应用和 Google Antigravity 推出。",
+        "en": "Move faster on complex work with Gemini 4 Neon. Our newest model pairs frontier-level intelligence with fast end-to-end task completion, helping you handle coding, deep research, and scientific workflows without waiting on slower systems. Backed by a 1 million-token context window, Neon processes dense files like spreadsheets, PDFs, and high-resolution images with unmatched precision. It’s rolling out now through the Gemini API in Google AI Studio, Gemini for Google Workspace, and in the Gemini app and Google Antigravity for Google AI Pro and Ultra subscribers."
+      },
+      {
+        "t": "p",
+        "zh": "让 Gemini 4 Carbon 为你最艰巨的项目出力。Gemini 4 Carbon——我们最强大的模型，可帮助完成最困难的长周期项目和深度研究——现已面向开发者、企业、科学家和消费者开放。开发者可以在 Google AI Studio 和 Android Studio 中开始用 Carbon 进行构建，同时 Google Antigravity 中新增 /swarm 预览，可从一条提示协调一组协作智能体。如果你在寻找灵感，可以看看五位构建者已经在用 Gemini 4 Carbon 创作什么。",
+        "en": "Put Gemini 4 Carbon to work on your toughest projects. Gemini 4 Carbon — our most powerful model that helps on your hardest long-horizon projects and deep research — is now available for developers, enterprises, scientists, and consumers alike. Developers can start building with Carbon across Google AI Studio and Android Studio, alongside a new /swarm preview in Google Antigravity to coordinate a team of collaborative agents from a single prompt. If you are looking for inspiration, discover what five builders are already creating with Gemini 4 Carbon."
+      },
+      {
+        "t": "p",
+        "zh": "用 Gemini 4 Hydrogen 把前沿智能带入日常工作。Gemini 4 Hydrogen 专为日常编程和智能体工作流的速度与效率而设计，在速度和智能上都实现了显著跃升，在其同级别的许多开发者和企业工作流中优于其他模型。对于正在交付软件的人来说，Gemini 4 Hydrogen 能加快日常编程、调试和实时网页原型开发，并提供四种可配置的思考层级——既可以单独运行，也可以与 Carbon 等前沿模型并肩工作。",
+        "en": "Bring cutting-edge intelligence to everyday work with Gemini 4 Hydrogen. Designed for speed and efficiency in everyday coding and agentic workflows, Gemini 4 Hydrogen delivers significant leaps in both speed and intelligence, outperforming other models in its class across many developer and enterprise workflows. For those shipping software, Gemini 4 Hydrogen speeds up everyday coding, debugging, and live web prototyping across four configurable thinking levels — running solo or right alongside frontier models like Carbon."
+      },
+      {
+        "t": "p",
+        "zh": "用 Genie 4 走进交互式世界。我们正通过更新后的 Project Genie 体验，向符合条件的 Google AI Ultra 订阅用户开放 Genie 4 这一实时世界生成模型。现在，你可以用自然语言提示即时引导环境——改变天气、添加角色，并听到自适应的原生音频——与新的 Project Genie 智能体协作，并在社区画廊中分享你的创作。此外，开发者可以在 Gemini API 和 Google AI Studio 中使用 Genie 4，根据文本提示或参考图像生成连续的 720p 世界，帧率为每秒 24 帧。",
+        "en": "Step inside interactive worlds with Genie 4. We’re opening access to Genie 4, our real-time world generation model, for eligible Google AI Ultra subscribers through an updated Project Genie experience. Now you can steer environments on the fly with natural-language prompts — changing the weather, adding characters, and hearing adaptive native audio — team up with the new Project Genie agent, and share your creations in a community gallery. Plus, developers can build with Genie 4 in the Gemini API and Google AI Studio to generate continuous 720p worlds at 24 frames per second from text prompts or reference images."
+      },
+      {
+        "t": "p",
+        "zh": "用 Gemini Omni 1.2 Flash 生成更长、更一致的人工智能视频。Gemini Omni 1.2 Flash 现已在 Gemini API 和 Gemini for Google Workspace 全面可用，引入了原生 15 秒视频创作、更强的视觉一致性，以及多轮对话式编辑——同时成本降低 30%。你也不必是开发者才能试用：任何拥有 Google 账户或 Workspace 订阅的用户，都可以在 Google Vids 中每月免费生成最多三条 15 秒的 Omni 1.2 Flash 视频。",
+        "en": "Generate longer, more consistent AI videos with Gemini Omni 1.2 Flash. Now generally available across the Gemini API and Gemini for Google Workspace, Gemini Omni 1.2 Flash introduces native 15-second video creation, stronger visual consistency, and multi-turn conversational editing — all at a 30% lower cost. You don’t need to be a developer to try it, either: anyone with a Google account or Workspace subscription can generate up to three 15-second Omni 1.2 Flash videos per month in Google Vids at no cost."
+      },
+      {
+        "t": "p",
+        "zh": "借助搜索中的 Gemini 4 Hydrogen，更轻松地应对微妙和多步骤的问题。这是我们迄今对 Google 搜索最大的模型升级，Gemini 4 Hydrogen 已在全球范围内提供。通过更深入地理解你的意图（包括难以辨认的拼写错误）并改进查询扩展（query fan out），搜索现在能提供更丰富、甚至更可视化的回答，并配有有用的图表、表格，以及更广泛的可进一步探索的直接链接。",
+        "en": "Navigate nuanced and multi-step questions with ease with Gemini 4 Hydrogen in Search. In our biggest model upgrade to Google Search yet, Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses complete with helpful charts, tables, and a broader range of direct links to explore further."
+      },
+      {
+        "t": "p",
+        "zh": "把日常琐事交给 Gemini。借助 Gemini 4 Hydrogen，Gemini 中的 Tasks 现已在美国、日本、韩国、加拿大、澳大利亚和印度免费推出——并在美国提供新功能，例如 Gemini 可以代你拨打电话和付款，帮助你完成更多事情。在美国，你还可以把 Google Wallet 连接到 Gemini，获得个性化的支出和预算洞察；同时，Gemini 应用正在 Android 和 iOS 上推出 66 种新的地区语音，让对话听起来更自然、更熟悉。",
+        "en": "Hand off everyday chores to Gemini. Using Gemini 4 Hydrogen, Tasks in Gemini is now rolling out free of charge across the U.S., Japan, Korea, Canada, Australia, and India — with new features in the U.S., like the ability for Gemini to make calls and payments on your behalf, to help you get more done. In the U.S., you can also connect Google Wallet to Gemini for personalized spending and budgeting insights, while 66 new regional voices are rolling out in the Gemini app on Android and iOS so conversations sound more natural and familiar."
+      },
+      {
+        "t": "p",
+        "zh": "用 Ask Maps 减轻假日出行和跑腿的压力。新的 Ask Maps 功能可帮助你设计公路旅行行程、预约本地服务，并在已保存列表中搜索有即时空位的地点。我们还将 Ask Maps 扩展到欧洲 30 多个国家；如果你沿途还要完成礼物清单，谷歌的人工智能购物工具可以方便地追踪降价并找到优惠。",
+        "en": "Take the stress out of holiday travel and errands with Ask Maps. New Ask Maps features help you design road-trip itineraries, book local appointments, and search your saved lists for places with immediate openings. We’re also expanding Ask Maps to more than 30 countries across Europe, and if you’re ticking off your gift list along the way, Google’s AI shopping tools make it easy to track price drops and find the best deals."
+      },
+      {
+        "t": "p",
+        "zh": "预购我们配备免手操作 Gemini 的全新智能眼镜。这批轻便的智能眼镜系列与 Gentle Monster 和 Warby Parker 合作设计、由三星工程实现，现已开放预购，将于 12 月 10 日到货。镜架配备 12 兆像素摄像头和最长九小时电池续航，把 Gemini 带入你的日常，用于实时翻译、导航和出行中的视觉帮助。我们也在介绍如何在设计智能眼镜时为佩戴者和旁观者内置隐私保护——包括向外的 LED 指示灯、自动人脸遮挡，以及物理电源开关。",
+        "en": "Pre-order our new intelligent eyewear with hands-free Gemini. Designed in collaboration with Gentle Monster and Warby Parker and engineered by Samsung, our lightweight intelligent eyewear collections are now open for pre-order ahead of their December 10 arrival. Featuring a 12-megapixel camera and up to nine hours of battery life, the frames bring Gemini right into your day for real-time translations, directions, and visual help on the go. We’re also sharing how we’re designing intelligent eyewear with privacy protections built in for both wearers and bystanders — including an outward LED indicator light, automatic face redaction, and a physical power switch."
+      },
+      {
+        "t": "p",
+        "zh": "通过 11 月的 Pixel Drop，为 Pixel 10 带来新的实用功能。我们最新的 Pixel Drop 将 Gemini Intelligence 带到 Pixel 10——解锁 Rambler，把口头想法变成措辞完整的消息，在你需要时提供主动建议，以及从点外卖到叫车等事项的多步骤任务帮助——此外还有自定义微件、Google Messages 中的 HiLight 提醒，以及新的 Pixel Tag。这是更大规模推送的一部分，将把 Gemini Intelligence 和扩展能力带到更多 Android 设备，包括摩托罗拉的新机 motorola signature 27。",
+        "en": "Get new helpful features on Pixel 10 with our November Pixel Drop. Our latest Pixel Drop brings Gemini Intelligence to Pixel 10 — unlocking Rambler to turn spoken thoughts into polished messages, proactive suggestions when you need them, and multi-step task help for everything from ordering takeout to booking a ride — alongside custom widgets, HiLight alerts in Google Messages, and the new Pixel Tag. It’s part of a broader rollout bringing Gemini Intelligence and expanded capabilities to more Android devices, including Motorola’s new motorola signature 27."
+      },
+      {
+        "t": "p",
+        "zh": "在 Apple CarPlay 上与 Gemini Live 自然聊天。Gemini Live 现已登陆 Apple CarPlay，让你在日常通勤中充分利用时间，而不必把视线离开道路。你可以用语音处理邮件、查看日历、为即将到来的演示做练习，或在自然的免手对话中头脑风暴创意。",
+        "en": "Chat naturally with Gemini Live on Apple CarPlay. Gemini Live is now available on Apple CarPlay so you can make the most of your daily commute without taking your eyes off the road. Use your voice to catch up on emails, review your calendar, practice for an upcoming presentation, or brainstorm creative ideas in natural, hands-free conversation."
+      },
+      {
+        "t": "p",
+        "zh": "用 Stitch Loop 持续改进你已上线的产品。Google Labs 的一项新实验 Stitch Loop，是一个始终在线的产品智能体，旨在帮助精益团队在软件上线后进行维护和迭代。它直接连接你的代码库和实时指标，全天候发现错误、提出安全修复、提升性能，并打开供你审阅的拉取请求。",
+        "en": "Keep improving what you ship with Stitch Loop. A new experiment from Google Labs, Stitch Loop is an always-on product agent built to help lean teams maintain and evolve software after launch. By connecting directly to your codebase and live metrics, it works around the clock to spot bugs, surface security fixes, boost performance, and open pull requests ready for your review."
+      },
+      {
+        "t": "p",
+        "zh": "用我们最新的 TPU 为高要求的智能体工作流提供动力。我们在一年内推出四套新的 TPU 系统，扩展了第八代产品组合，新增用于硬件级机密推理的 TPU 8tx，以及用于超大上下文窗口的 TPU 8i Max。它们与用于大规模训练的 TPU 8t 和用于实时推理的 TPU 8i 一起，构成覆盖高要求智能体工作负载各阶段的专用基础设施，并得到更广泛的 PyTorch 和开源生态系统支持。",
+        "en": "Power demanding agentic workflows with our newest TPUs. Marking four new TPU systems in a single year, we’ve expanded our eighth-generation portfolio with TPU 8tx for hardware-level confidential inference and TPU 8i Max for massive context windows. Joining TPU 8t for large-scale training and TPU 8i for real-time reasoning, the full lineup delivers specialized infrastructure for every stage of demanding agentic workloads, backed by broader PyTorch and open-source ecosystem support."
+      },
+      {
+        "t": "p",
+        "zh": "看看人工智能基因组图谱如何帮助科学家解读疾病。人类基因组有 30 亿个碱基对，要找出哪一个 DNA 变化导致某种遗传病，就像大海捞针。我们的新模型 AlphaGenome 2 可预测 DNA 序列及其变异如何影响特定的人类细胞类型，为科学家提供了揭示疾病细胞驱动因素的有力新工具。在我们最新的 Ask a Scientist 栏目中，Google DeepMind 的 Žiga Avsec 解释了 AlphaGenome 技术的工作原理。",
+        "en": "See how AI genome mapping is helping scientists decode disease. With 3 billion base pairs in the human genome, pinpointing which single DNA change drives a genetic disease can feel like finding a needle in a haystack. Our new model AlphaGenome 2 predicts how DNA sequences and their variations impact specific human cell types, giving scientists a powerful new tool to uncover the cellular drivers of disease. In our latest Ask a Scientist feature, Google DeepMind’s Žiga Avsec explains how the AlphaGenome technology works."
+      }
+    ]
+  }
+}

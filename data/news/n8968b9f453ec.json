@@ -1,0 +1,72 @@
+{
+  "id": "n8968b9f453ec",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "研究指出预训练序列存在临界长度，再加长难降梯度噪声",
+  "original_title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+  "summary": "一篇论文提出，大模型预训练常把序列中每个token当作独立梯度样本，但超过临界长度S*后再加长，几乎不再降低梯度噪声。该长度主要由数据和打包方式决定。作者并据此讨论如何权衡批量。",
+  "facts": [
+    {
+      "text": "作者把下一词训练中的梯度噪声拆成会随序列长度按 1/S 平均掉的逐 token 项，以及由同一文档内 token 相关造成、不会随长度消失的“底板”。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03183"
+    },
+    {
+      "text": "他们在 1.25 亿至 10 亿参数的 GPT 模型上，分别用短网页文档 FineWeb-Edu 和完整书籍 Project Gutenberg 做了检验。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03183"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，临界长度主要由数据和文档如何被打包进序列决定；把文档切成短片段会把底板减半。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03183"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.03183",
+      "is_primary": true,
+      "published_at": "2026-12-03T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T08:00:00+08:00",
+  "updated_at": "2026-12-03T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "研究指出训练序列存在临界长度，过长难再降梯度噪声",
+  "lead_zh": "一篇论文提出，大模型预训练中序列长到临界长度S*之后，再加长几乎不再降低梯度噪声；该长度主要由数据与打包方式决定。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一篇论文指出，大模型预训练通常把训练序列里的每个 token 当作梯度的独立样本，并据此认为梯度噪声随 **1/(BS)** 下降，因而序列长度 S 加倍时就把批量 B 减半。作者认为，这一规则在超过某一长度后不再成立，而且这个转折点可以测出来。",
+        "他们把下一词训练中的梯度噪声拆成两部分：会随序列长度按 **1/S** 平均掉的逐 token 项，以及由同一文档内 token 相关造成、不会随长度消失的底板。两者在临界长度 S* 处相交：低于它时，加长序列还能降低噪声；高于它时，加长主要增加上下文，对降噪几乎不再有帮助。他们在 **1.25 亿** 至 **10 亿** 参数的 GPT 模型上，分别用短网页文档 FineWeb-Edu 和完整书籍 Project Gutenberg 做了检验。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，S* 由数据决定，取决于文档以及它们如何被打包进序列；把文档切成短片段会把底板减半。在 AdamW 实际应用的更新上测到的临界长度，在不同模型规模和训练时间里大体稳定，在 **10 亿** 参数规模上跨语料也较稳定，并主要随训练长度增长；原始梯度版本则波动更大。验证损失在接近该长度训练时最低，再加长变化不大，但下游表现更脆弱：一条序列里打进更多文档时会轻度下降，把文档切短则会明显变差。文档内注意力掩码可在高强度打包时保持临界长度稳定并降低损失。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/4faf4422151edb8635fc2b43ba7a04d3936fc0d0.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03183.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

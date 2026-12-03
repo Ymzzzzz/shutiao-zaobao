@@ -1,0 +1,62 @@
+{
+  "id": "n9d51c1bcf213",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "谷歌发布MedGemma 2，面向医疗开发者的开源模型",
+  "original_title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+  "summary": "谷歌宣布面向健康人工智能开发者的开源模型 MedGemma 2 正式可用。该模型基于 Gemma 4 构建，提供 26B 混合专家和有效 40 亿参数的 E4B 两种规模，并支持原生工具调用。",
+  "facts": [
+    {
+      "text": "MedGemma 2 基于 Gemma 4，提供 260 亿参数混合专家模型（每 token 激活 40 亿参数）和有效 40 亿参数的 E4B 两种规模，输入为多模态、输出为文本。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+      "text": "谷歌称 MedGemma 已被下载超过 1000 万次，用户超过 6 万，衍生模型超过 1000 个，并被 2000 多篇文献引用，相关研究发表于《Nature Medicine》。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，MedGemma 2 不再停留于前代的简单问答，而可以帮助开发者构建更复杂的、能调用工具的工作流。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "is_primary": true,
+      "published_at": "2026-12-04T01:11:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T01:11:00+08:00",
+  "updated_at": "2026-12-04T01:11:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌发布MedGemma 2，面向医疗开发者的开源模型",
+  "lead_zh": "谷歌宣布面向健康AI开发者的开源模型MedGemma 2正式可用。该模型基于Gemma 4构建，提供26B混合专家与E4B两种规模。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌宣布面向健康人工智能开发者的开源模型 MedGemma 2 正式可用。该模型基于 Gemma 4，输入为多模态、输出为文本，提供两种规模： **260 亿** 参数的混合专家模型，每 token 激活 **40 亿** 参数；以及有效 **40 亿** 参数的 E4B。谷歌说，2025 年发布的 MedGemma 已被下载超过 **1000 万** 次，独立用户超过 **6 万**，衍生模型超过 **1000** 个，并被 **2000** 多篇文献引用，相关研究发表于《Nature Medicine》。",
+        "MedGemma 2 加入原生工具调用，把思维链推理与结构化函数调用结合起来，用于查询电子病历和医学影像系统，并检索术语服务、药物相互作用数据库和文献等。在虚拟 FHIR 病历上的 MedAgentBench 中，相对 Gemma 4，26B MoE 准确率提高 **6%**，E4B 提高 **9%**；在基于 SQL 的 AgentEHR 上，26B MoE 的 F1 相对提高 **31%**，E4B 的 F1 超过 Gemma 4 的 2.5 倍。在 MedCalc-Bench-Verified 临床计算子集上，相对准确率分别提高 10% 和 56%。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/66edded565102d2b726387913d591fa4c6e88f0d.jpg",
+  "image_source": "Google Research Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
