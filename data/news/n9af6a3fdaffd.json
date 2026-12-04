@@ -1,0 +1,103 @@
+{
+  "id": "n9af6a3fdaffd",
+  "category": "AI公司与融资",
+  "importance": 2,
+  "verified": false,
+  "title": "报道称OpenAI年化收入约500亿美元，低于内部预期近两成",
+  "original_title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+  "summary": "The Decoder援引华尔街日报称，OpenAI截至11月底年化收入约500亿美元，近两月几乎未增，低于内部季度预期近20%，主因指向GPT-6.2推介疲软。",
+  "facts": [
+    {
+      "text": "华尔街日报援引知情人士称，OpenAI截至11月底年化收入为500亿美元，较两月前几乎未变，并低于内部季度预期近20%。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+    },
+    {
+      "text": "消息人士将疲软主要归因于GPT-6.2推介平淡；9月发布的GPT-6则反响较好。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据OpenAI称，公司计划在ChatGPT广告业务年化收入达30亿美元后扩大广告；本周还在欧盟推出AI智能体Dots。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "is_primary": false,
+      "published_at": "2026-12-04T19:23:35+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T19:23:35+08:00",
+  "updated_at": "2026-12-04T19:23:35+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "报道称OpenAI收入低于内部预期近两成",
+  "lead_zh": "华尔街日报称OpenAI截至11月底年化收入约500亿美元，近两月几乎未增，低于内部季度预期近20%，主因GPT-6.2推介疲软。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder援引《华尔街日报》报道称，OpenAI在潜在IPO前落于内部营收目标之后。知情人士称，截至**11月**底，其年化收入约**500亿美元**，较两月前几乎未变，并低于内部季度预期近**20%**。",
+        "消息人士将放缓主因指向GPT-6.2推介疲软；**9月**发布的GPT-6则更受用户欢迎。报道称，这一放缓使OpenAI更难追赶Anthropic——后者在编程与AI生产力工具上领先，并在IPO中募资约**810亿美元**。OpenAI已承诺到本年代末投入约**7500亿美元**算力，并缩减了最新一轮融资规模。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据OpenAI称，公司计划在ChatGPT广告业务年化收入达到**30亿美元**后扩大广告投放；还在准备网络安全等领域的新模型，并在本周于欧盟推出AI智能体Dots。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Maximilian Schreiner",
+    "author_title_zh": "",
+    "published_at": "2026-12-04",
+    "title_en": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+    "title_zh": "报道称，OpenAI 在潜在 IPO 前未达自身收入预测近 20%",
+    "dek_en": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO.",
+    "dek_zh": "OpenAI 未达到内部收入预测近 20%。其年化收入停滞在 500 亿美元，主要原因是 GPT-6.2 推出效果疲弱。与此同时，竞争对手 Anthropic 在 IPO 中筹资 810 亿美元。",
+    "word_count_zh": 273,
+    "read_minutes": 1,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "OpenAI 在潜在 IPO 之前落后于其内部收入目标。《华尔街日报》援引知情人士的话报道称，截至 11 月底，OpenAI 的年化收入为 500 亿美元。该报称，这一数字与两个月前大致持平，并比其内部季度预测低近 20%。",
+        "en": "OpenAI is falling behind its internal revenue targets ahead of a potential IPO. The Wall Street Journal, citing people familiar with the matter, reports that OpenAI's annualized revenue stood at $50 billion at the end of November. That figure is roughly unchanged from two months earlier and nearly 20 percent below its internal quarterly forecast, according to the paper."
+      },
+      {
+        "t": "p",
+        "zh": "消息人士主要指向 GPT-6.2 的平淡推出，而 9 月发布的 GPT-6 则受到用户好评。这一放缓使 OpenAI 追赶 Anthropic 的努力变得更为复杂，后者已在编程和 AI 生产力工具方面取得领先，并最近在 IPO 中筹资 810 亿美元。OpenAI 已承诺到本年代末投入约 7500 亿美元用于算力，并缩减了其最新一轮融资的规模。",
+        "en": "Sources point primarily to the muted rollout of GPT-6.2, while GPT-6, released in September, was well received by users. The slowdown complicates OpenAI's effort to catch Anthropic, which has pulled ahead in coding and AI productivity tools and recently raised $81 billion in its IPO. OpenAI has committed about $750 billion for compute through the end of the decade and scaled back its latest funding round."
+      },
+      {
+        "t": "p",
+        "zh": "该公司表示，计划在 ChatGPT 中扩大广告业务，该业务的年化收入已达到 30 亿美元。它还在为网络安全等领域准备新模型，并于本周在欧盟推出了其 AI 智能体 Dots。",
+        "en": "The company says it plans to expand ads in ChatGPT after that business reached $3 billion in annualized revenue. It's also preparing new models for areas such as cybersecurity and this week rolled out its AI agent Dots in the EU."
+      }
+    ]
+  }
+}

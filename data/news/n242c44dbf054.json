@@ -1,0 +1,72 @@
+{
+  "id": "n242c44dbf054",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "眼镜反光去除基准OcuBench与方法OcuFlow发布",
+  "original_title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+  "summary": "arXiv论文提出眼镜反光去除多源基准OcuBench，含10280对可控合成样本等，并给出眼部自适应像素MeanFlow方法OcuFlow，面向手机成像与会议场景。",
+  "facts": [
+    {
+      "text": "论文提出多源基准OcuBench：10280对可控合成样本、732对真实输入伪配对，以及458张独立真实测试图。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2610.10703"
+    },
+    {
+      "text": "同时提出OcuFlow，基于眼部自适应像素MeanFlow，用于高效且保留细节的复原。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2610.10703"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，现有数据集覆盖的反光条件有限，制约复杂真实场景泛化与系统评估。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2610.10703"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2610.10703",
+      "is_primary": true,
+      "published_at": "2026-12-04T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T08:00:00+08:00",
+  "updated_at": "2026-12-04T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "眼镜反光去除基准OcuBench与OcuFlow发布",
+  "lead_zh": "研究提出含逾万对合成样本的多源基准OcuBench，以及眼部自适应像素MeanFlow方法OcuFlow，用于眼镜反光去除。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "arXiv论文关注眼镜反光去除，称该任务对手机成像、视频会议等以人脸为中心的应用很重要。难点在于反光可从轻度光度污染到严重遮挡眼部，需要选择性校正，并在不改变身份与自然外观的前提下完成合理重建。",
+        "作者推出多源基准OcuBench，包含**10280**对可控合成样本、**732**对真实输入伪配对，以及**458**张独立真实测试图像，既支持配对评估，也可在生成监督之外做评估。同时提出OcuFlow，一种眼部自适应像素MeanFlow框架，用于高效且保留细节的复原，并结合几何自适应表示等设计。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，现有数据集覆盖的反光条件有限，制约模型在复杂真实场景中的泛化与系统评估；OcuBench旨在补齐这一评测缺口，使不同强度反光与真实成像条件可被更系统地比较。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/a15b276f353523adcf29b5cf784391b06abe1e31.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.10703.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

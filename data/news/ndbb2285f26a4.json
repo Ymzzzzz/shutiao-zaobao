@@ -1,0 +1,72 @@
+{
+  "id": "ndbb2285f26a4",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "阿里Qwen4-35B-A3B登陆Hugging Face，支持百万上下文",
+  "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "summary": "Hugging Face介绍阿里Qwen团队发布的Qwen4-35B-A3B：原生多模态MoE，约35B主参数、每token约3.8B激活，支持文本图像视频与1M上下文，Apache-2.0授权。",
+  "facts": [
+    {
+      "text": "阿里Qwen团队在Hugging Face发布Qwen4-35B-A3B，为原生多模态混合专家模型。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "text": "模型约35B主参数、每token约3.8B激活参数，另有约20.5B层间N-gram嵌入，总计约56B，上下文窗口1M token，Apache-2.0授权。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qwen4"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Hugging Face称，已与Qwen团队合作提供transformers、llama.cpp、vLLM、SGLang、MLX等day-0支持。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qwen4"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qwen4",
+      "is_primary": true,
+      "published_at": "2026-12-04T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T08:00:00+08:00",
+  "updated_at": "2026-12-04T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "阿里Qwen4-35B-A3B登陆HF并支持百万上下文",
+  "lead_zh": "阿里通义新一代混合专家模型上线开源平台，主参数约三百五十亿、每词元激活约三十八亿，原生支持文本图像视频与百万级上下文。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "开源平台发文欢迎阿里通义团队的新一代模型正式上线。该模型把此前架构预览中的混合设计落地为产品：原生多模态混合专家，主参数约**350亿**，每词元激活约**38亿**，另有约**205亿**层间嵌入参数，合计约**560亿**。",
+        "模型原生支持文本、图像与视频输入，上下文窗口可达**一百万**词元，并以宽松开源许可发布。文中还提到路由专家数量达二百五十六，并提供多种精度与量化检查点，以及可调节的推理力度选项，方便在本地与云端部署。详见原文说明。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "平台怎么说",
+      "paras": [
+        "据平台称，已与通义团队合作，在主流推理框架、本地运行工具与微调链路提供首日支持，并介绍了架构要点、运行方式与微调路径，方便开发者尽快试用、评估与部署到自有业务场景，便于在不同硬件与业务场景中快速落地验证。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/35c6d5f71e06f042553cec20b2ee4428b06d9fab.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

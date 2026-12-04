@@ -1,0 +1,364 @@
+{
+  "id": "n2f4c9c47f44a",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "谷歌提出Commitment Tuning：无标注推理轨迹也能训推理模型",
+  "original_title": "Commitment tuning: Training reasoning models without annotated rationales",
+  "summary": "谷歌研究提出Commitment Tuning与GARL，用承诺参数统一SFT与可验证奖励强化学习，仅凭问答对单阶段训练推理模型，并在多项基准上验证冷启动相变。",
+  "facts": [
+    {
+      "text": "谷歌研究提出以承诺参数q索引的JQ损失族，将SFT与可验证奖励强化学习视为同一谱系的两端。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    },
+    {
+      "text": "据此得到的GARL算法可在无标注推理轨迹、仅有问答对的情况下单阶段训练推理模型。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌研究称，在无提示冷启动下，普通GRPO在FinQA等基准上准确率为零，而足够高的q可使GARL逃逸冷启动。",
+      "source": "Google Research Blog",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "is_primary": true,
+      "published_at": "2026-12-05T00:05:12+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T00:05:12+08:00",
+  "updated_at": "2026-12-05T00:05:12+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌提出无标注推理轨迹的Commitment Tuning",
+  "lead_zh": "谷歌研究用承诺参数统一SFT与强化学习，提出GARL，仅凭问答对即可单阶段训练推理模型，并验证冷启动阈值。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌研究指出，推理模型后训练通常先做带标注推理轨迹的监督微调，再用可验证奖励强化学习提升准确率，但依赖干净轨迹，且在机器人、跨模态与科学等场景中轨迹往往难以标注。团队提出称为“承诺”的参数，并展示在Commitment Tuning中将其设得足够高时，模型可仅凭问答对学会推理。",
+        "研究构建以承诺q（**0**到**1**）索引的JQ损失族：q=**0**对应可验证奖励强化学习，q=**1**对应对正确答案的对数似然。由此得到的GARL可单阶段、无标注轨迹训练；例如在未提示的Qwen 3 0.6B上，成功概率约**10⁻⁹**时，q=**1**可将相对强化学习的梯度放大约十亿倍。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么说",
+      "paras": [
+        "据谷歌研究称，冷启动且无提示时，普通GRPO在FinQA、HotPotQA与MuSiQue上准确率为零；Qwen 3 0.6B上q≤**0.5**的GARL同样失败，而q≥**0.75**可在三项基准逃逸冷启动。团队称最佳q下的GARL，在各模型与基准上优于带提示与重塑奖励的GRPO。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/6aea562e54eacffe040fa44ee365f1d3b9898684.jpg",
+  "image_source": "Google Research Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png",
+  "fulltext_status": "ok",
+  "read_minutes": 9,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-05",
+    "title_en": "Commitment tuning: Training reasoning models without annotated rationales",
+    "title_zh": "Commitment Tuning：无需标注推理依据即可训练推理模型",
+    "dek_en": "",
+    "dek_zh": "",
+    "word_count_zh": 3505,
+    "read_minutes": 9,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "对推理模型进行后训练的标准配方有两个阶段。首先是引导阶段——通常是在标注的推理轨迹上做监督微调（SFT），有时也用蒸馏或精心设计的提示——让模型按所需格式逐步推理。然后，基于可验证奖励的强化学习（RLVR）提升模型在任务上的准确率。",
+        "en": "The standard recipe for post-training a reasoning model has two stages. First, a bootstrapping stage — usually supervised fine-tuning (SFT) on annotated reasoning traces, sometimes distillation or careful prompting — teaches the model to reason step-by-step in the required format. Then reinforcement learning from verifiable rewards (RLVR) improves the model's accuracy on the task."
+      },
+      {
+        "t": "p",
+        "zh": "尽管这一两阶段配方被广泛使用且行之有效，但仍有若干根本问题尚未解答：",
+        "en": "Although this two-stage recipe is widely used and effective, it leaves several fundamental questions open:"
+      },
+      {
+        "t": "p",
+        "zh": "• 为什么没有 SFT 预热，RLVR 就会停滞？",
+        "en": "• Why does RLVR stall without an SFT warmup?"
+      },
+      {
+        "t": "p",
+        "zh": "• SFT 贡献了什么是 RL 无法提供的？",
+        "en": "• What does SFT contribute that RL cannot?"
+      },
+      {
+        "t": "p",
+        "zh": "• 为什么这两个阶段要按这个顺序进行，而不是反过来？",
+        "en": "• Why should these two stages run in this order, rather than the reverse?"
+      },
+      {
+        "t": "p",
+        "zh": "这一配方还有一个前提：必须存在干净的推理轨迹。如果无法引出这样的轨迹，引导阶段就没有可拟合的对象；若模型一开始几乎从不成功，仅靠 RLVR 也会停滞。当轨迹或答案带有噪声时，SFT 会拟合噪声。这两个问题会随着后训练走出文本、进入机器人、跨模态控制和科学领域而加剧——在这些领域，推理轨迹往往不是自然语言，且难以标注，例如机器人移动前规划的路径点、智能体在应用中的点击，或化学反应背后的键变序列。",
+        "en": "The recipe also has a precondition: clean reasoning traces have to exist. Where none can be elicited, bootstrapping has nothing to fit, and RLVR alone stalls if the model almost never succeeds at first. When the traces or answers are noisy, SFT fits the noise. Both problems grow as post-training moves beyond text, and into robotics, cross-modal control, and science, where the reasoning trace is often not natural language and is hard to annotate, such as the waypoints a robot plans before it moves, the clicks an agent makes in an app, or the sequence of bond changes behind a chemical reaction."
+      },
+      {
+        "t": "p",
+        "zh": "在我们的研究中，我们用一个称为 commitment 的单一参数回答了全部三个问题，并表明在 commitment tuning 中将其设得足够高，就能让模型仅从问答对中学会推理。我们的实验覆盖文本问答，但该方法的设计目标是也能用于上文所述更具挑战性的领域。",
+        "en": "In our research, we answer all three questions with a single parameter that we call commitment, and show that setting it high enough during commitment tuning enables a model to learn to reason from question-answer pairs alone. Our experiments cover text question-answering, but the approach is designed to work for even the more challenging domains described above."
+      },
+      {
+        "t": "h",
+        "zh": "由 commitment 索引的损失函数族",
+        "en": "A loss family indexed by commitment"
+      },
+      {
+        "t": "p",
+        "zh": "在机器学习中，Tsallis q-对数此前已被用来替换交叉熵中的自然对数，以实现稳健分类。在本工作中，我们提出基于 Tsallis q-对数构建的 JQlosses，将 SFT 与 RLVR 统一为同一谱系的两个端点。",
+        "en": "In machine learning, the Tsallis q-logarithm has previously been used to replace the natural logarithm in cross entropy for robust classification. In this work we propose JQlosses, built on the Tsallis q-logarithm, to unify SFT and RLVR as two endpoints of a spectrum."
+      },
+      {
+        "t": "p",
+        "zh": "该损失函数族由 commitment q 索引，q 是一个介于 0 与 1 之间的标量参数。",
+        "en": "The loss family is indexed by the commitment q, a scalar parameter between 0 and 1."
+      },
+      {
+        "t": "p",
+        "zh": "• 当 q = 0 时：损失即为 RLVR。在精确匹配监督下，模型的成功概率等于其期望准确率，因此最大化该概率就是在可验证奖励上做强化学习。",
+        "en": "• At q = 0: The loss is RLVR. Under exact-match supervision, the model's success probability equals its expected accuracy, so maximizing it is reinforcement learning on a verifiable reward."
+      },
+      {
+        "t": "p",
+        "zh": "• 当 q = 1 时：目标函数是将推理轨迹作为潜变量边缘化后、正确答案的对数似然。在标注的推理依据上做 SFT，是在最大化该目标的一个下界，只不过轨迹被固定为标注，而不是保持自由。",
+        "en": "• At q = 1: The objective is the log-likelihood of the correct answer with the reasoning trace marginalized out as a latent variable. SFT on annotated rationales maximizes a lower bound on this objective, with the trace fixed to the annotation instead of left free."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/268318eabfe71c09c185e791c93ed56336cd724b.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-research2023-media/images/CommitmentTuning1_Continuum.width-1250.png",
+        "caption_zh": "Tsallis Q 损失谱系示意图，在 q=0 处的 RLVR 与 q=1 处的 SFT 之间插值",
+        "source": "Google Research Blog",
+        "w": 750,
+        "h": 364
+      },
+      {
+        "t": "p",
+        "zh": "JQ 损失函数族是利用损失（q = 0，RLVR）与密度估计损失（q = 1，对数边缘似然）这一轴两端之间的连续谱。commitment q 设定逐样本的梯度放大，即成功概率的 −q 次方。高 q 能快速摆脱冷启动，但也会记忆噪声；低 q 能过滤噪声，却无法摆脱冷启动。",
+        "en": "The JQ loss family is a continuum between an exploitation loss (q = 0, RLVR) and a density-estimation loss (q = 1, log marginal likelihood), the two ends of the axis. Commitment q sets a per-example gradient amplification, the success probability raised to the power −q. High q escapes cold start fast but also memorizes noise; low q filters noise but cannot escape cold start."
+      },
+      {
+        "t": "p",
+        "zh": "该轴上每一点的梯度方向相同。commitment 参数 q 所改变的，只是一个逐实例的缩放因子。该因子按模型当前成功概率的反比放大每个训练样本的梯度，从而提高模型当前认为不太可能的目标答案的权重。全局学习率无法复现这一点，因为它会让每个样本的步长一起移动，而这个因子是逐样本的。",
+        "en": "Every point along the axis shares the same gradient direction. What the commitment parameter q changes is a single, per-instance scaling factor. This factor amplifies each training example's gradient inversely with the model's current success probability, upweighting the target answers that the model currently deems unlikely. A global learning rate cannot reproduce this because it moves every example's step together, while this factor is per-example."
+      },
+      {
+        "t": "p",
+        "zh": "例如，对于 FinQA 中一个模型从未正确回答过的复杂金融推理问题，模型给出正确数值答案的概率接近零，因此普通的梯度步进几乎不会推动它。在高 commitment 下，逐实例因子会大幅放大该样本的梯度。它最用力地拉向模型当前做失败的问题，提供开始解决这些问题所需的牵引力。",
+        "en": "For example, on a complex financial reasoning query from FinQA that the model has never answered correctly, its probability of producing the right numerical answer is near zero, so an ordinary gradient step barely moves it. At high commitment, the per-instance factor scales that example's gradient up sharply. It pulls hardest on the questions that the model is currently failing, providing the traction needed to start solving them."
+      },
+      {
+        "t": "p",
+        "zh": "commitment 是推理温度在训练时的对应物。在采样时，推理温度决定模型对其自身分布的承诺有多尖锐。在训练时，commitment 决定每次训练更新被拉向模型尚未产生的监督信号（包括与当前预测相矛盾的信号）的力度有多强。高 commitment 使这一拉力变强，从而快速摆脱冷启动；低 commitment 使拉力变弱，从而使训练对有噪声的监督更加稳健。",
+        "en": "Commitment is the training-time counterpart of inference temperature. At sampling time, inference temperature sets how sharply the model commits to its own distribution. During training, commitment sets how strongly each training update is pulled toward supervisory signals the model does not yet produce, including signals that contradict its current predictions. High commitment makes that pull strong, driving fast escape from cold start; low commitment makes it weak, making training robust to noisy supervision."
+      },
+      {
+        "t": "h",
+        "zh": "为什么 SFT 要在 RL 之前进行",
+        "en": "Why SFT comes before RL"
+      },
+      {
+        "t": "p",
+        "zh": "通过 commitment 连续谱来看待这一流程，可以澄清为何标准工作流要求 SFT 先于 RL。该轴两端的差别在于摆脱冷启动——即模型几乎从不给出正确答案的状态——所需的时间，以及每一端为这种速度付出的代价。",
+        "en": "Viewing the pipeline through the commitment continuum clarifies why standard workflows require that SFT precede RL. The two ends of the axis differ in how long it takes to escape a cold start—the regime where the model almost never produces a correct answer—and in what each end pays for the speed."
+      },
+      {
+        "t": "p",
+        "zh": "• 高 commitment 摆脱得快。随着初始成功概率趋近于零，摆脱时间仅呈对数增长，但损失会精确拟合训练信号，包括其中的错误。",
+        "en": "• High commitment escapes fast. The escape time grows only logarithmically as the initial success probability falls toward zero, but the loss fits the training signal exactly, errors included."
+      },
+      {
+        "t": "p",
+        "zh": "• 低 commitment 对噪声稳健，因为它的有界损失会过滤被污染的监督。然而，其摆脱时间至少按初始成功概率的倒数增长，因此处于冷启动的模型几乎不会移动。",
+        "en": "• Low commitment is noise-robust because its bounded loss filters corrupted supervision. However, its escape time grows at least as the inverse of the initial success probability, so a cold model barely moves."
+      },
+      {
+        "t": "p",
+        "zh": "这种不对称性解释了标准配方。高 commitment 下的 SFT 将模型从冷启动中拉出。低 commitment 下的 RLVR 放在第二步，因为其对有噪声奖励的稳健性，只有在模型已经起步之后才有用。",
+        "en": "This asymmetry explains the standard recipe. SFT at high commitment lifts the model out of cold start. RLVR at low commitment comes second because its robustness to noisy reward is useful only once the model is already off the ground."
+      },
+      {
+        "t": "p",
+        "zh": "若按相反顺序进行，模型在 q = 0 时几乎无法摆脱冷启动，随后又在 q = 1 时暴露于噪声记忆。",
+        "en": "Run in the reverse order, the model barely escapes cold start at q = 0, and then becomes exposed to noise memorization at q = 1."
+      },
+      {
+        "t": "h",
+        "zh": "单阶段训练，无需推理依据",
+        "en": "Training in one stage, without rationales"
+      },
+      {
+        "t": "p",
+        "zh": "一旦该流程成为单一轴，从高到低的突然跳转就不再是唯一可行路径。一个中间设置既能保留足够的放大以摆脱冷启动，又能保持对噪声的稳健性。它不需要标注的推理依据，因为逐实例放大承担了原先由 SFT 完成的冷启动工作。",
+        "en": "Once the pipeline is a single axis, the abrupt high-to-low jump is not the only viable path. A single intermediate setting keeps enough amplification to escape cold start while remaining noise-robust. It needs no annotated rationales, because the per-instance amplification does the cold-start work that SFT used to do."
+      },
+      {
+        "t": "p",
+        "zh": "由此得到的算法 GARL（梯度放大强化学习，Gradient-Amplified RL）仅从输入-输出对出发，以单阶段训练推理模型。GARL 从模型中采样推理轨迹，并用上文所述的逐样本因子放大其上的 RL 梯度。在 q = 1 时，这相当于在模型自己采样的轨迹上做 SFT，每条轨迹按通向正确答案的可能性加权。对于模型几乎从未解出的样本，比如成功概率为 10⁻⁹（处于我们在无任务提示的 Qwen 3 0.6B 上测得的范围），q = 1 会相对 RL 将其梯度放大十亿倍。随着 commitment 从 1 降到 0，GARL 从 SFT 走向 RL；在 q = 0 时，它退化为 VeriFree 算法。",
+        "en": "The resulting algorithm, GARL (Gradient-Amplified RL), trains a reasoning model in a single stage from input-output pairs alone. GARL samples reasoning traces from the model and amplifies the RL gradient on them by the per-example factor described above. At q = 1, this amounts to SFT on the model's own sampled traces, each weighted by how likely it is to lead to the correct answer. For an example the model almost never solves, say with success probability 10⁻⁹ (in the range we measured for Qwen 3 0.6B without task prompts), q = 1 amplifies its gradient a billion-fold relative to RL. As commitment decreases from 1 to 0, GARL moves from SFT toward RL; at q = 0 it reduces to the VeriFree algorithm."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/f68d0d44266212df8593f77ce2a562df03ad416e.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-research2023-media/images/CommitmentTuning2_GradientAmplification.width-1250.png",
+        "caption_zh": "对数-对数图：梯度放大随成功概率反向缩放，覆盖不同 commitment 取值 q",
+        "source": "Google Research Blog",
+        "w": 750,
+        "h": 328
+      },
+      {
+        "t": "p",
+        "zh": "commitment 作为梯度放大：各损失的梯度相对 RL（REINFORCE，q = 0）的比率，作为样本成功概率的函数。在对数-对数坐标轴上，曲线是斜率为 −q 的直线，这种加权在 Adam 等自适应优化器下得以保留。对于无提示的 Qwen 3 0.6B，冷启动时各基准问题上的初始成功概率 ≤ 10⁻⁸。在该区间（10⁻⁹，圆点），q = 0.75 将梯度放大约 560 万倍，q = 1 则放大十亿倍。",
+        "en": "Commitment as gradient amplification: ratio of each loss's gradient relative to RL (REINFORCE, q = 0) as a function of example success probability. On log-log axes, curves are straight lines of slope −q, a weighting preserved under adaptive optimizers like Adam. At cold start for unprompted Qwen 3 0.6B, initial success probability is ≤ 10⁻⁸ across benchmark questions. In that regime (10⁻⁹, dots), q = 0.75 amplifies the gradient ~5.6 million-fold and q = 1 by one billion-fold."
+      },
+      {
+        "t": "h",
+        "zh": "预测的相变",
+        "en": "Predicted phase transition"
+      },
+      {
+        "t": "p",
+        "zh": "在冷启动训练下——仅有问答对，无提示，无推理依据——采用 Group Relative Policy Optimization（GRPO）的普通 RLVR 在我们的三个模型上均无法起步，在 FinQA、HotPotQA 和 MuSiQue 上的准确率均为零。在 Qwen 3 0.6B 上，q ≤ 0.5 的 GARL 同样如此，而 q = 0.75 及以上在全部三个基准上都摆脱了冷启动。在 Qwen 3 8B 上，该阈值升至 q = 0.85；在 Gemma 4 E4B 上，FinQA 和 HotPotQA 的阈值为 q = 0.5，MuSiQue 为 q = 0.75。",
+        "en": "Trained cold—question-answer pairs only, no prompts, no rationales — plain RLVR with Group Relative Policy Optimization (GRPO) never gets off the ground on any of our three models, recording zero accuracy on FinQA, HotPotQA, and MuSiQue. On Qwen 3 0.6B, GARL at q ≤ 0.5 shares this fate, while q = 0.75 and above escapes on all three benchmarks. On Qwen 3 8B the threshold rises to q = 0.85, and on Gemma 4 E4B it is q = 0.5 on FinQA and HotPotQA and q = 0.75 on MuSiQue."
+      },
+      {
+        "t": "p",
+        "zh": "这些经验观察与我们的理论预测一致：随着 commitment 减小，摆脱时间迅速增长，因此对于任何固定的训练预算，都存在一个临界 q，低于该值时训练永远无法摆脱冷启动，从而表现为尖锐的阈值，而非逐渐下降。",
+        "en": "The empirical observations align with our theoretical predictions: escape time grows rapidly as commitment shrinks, so for any fixed training budget there is a critical q below which training never escapes, giving a sharp threshold rather than a gradual falloff."
+      },
+      {
+        "t": "p",
+        "zh": "我们以三种方式衡量在留出测试问题上的准确率：",
+        "en": "We measure accuracy on held-out test questions in three ways:"
+      },
+      {
+        "t": "p",
+        "zh": "• pass@1：单个样本正确的频率",
+        "en": "• pass@1: how often a single sample is correct"
+      },
+      {
+        "t": "p",
+        "zh": "• pass@16：16 个样本中至少有一个正确的频率",
+        "en": "• pass@16: how often at least one of 16 samples is correct"
+      },
+      {
+        "t": "p",
+        "zh": "• majority vote @16：16 个样本中最常见答案正确的频率，如下图所示",
+        "en": "• majority vote @16: how often the most common answer among 16 samples is correct, as shown in the following figure"
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/699225d766746be4fd360c92da85ad1060c364cc.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-research2023-media/images/CommitmentTuning3_ColdStart.width-1250.png",
+        "caption_zh": "折线图：一旦 commitment q 超过临界阈值，冷启动准确率从零跃升",
+        "source": "Google Research Blog",
+        "w": 750,
+        "h": 317
+      },
+      {
+        "t": "p",
+        "zh": "冷启动相变。无任务提示训练的 GARL 在 16 个样本上按多数票计算的测试准确率，作为 commitment q 的函数。低于特定于模型的阈值（竖线）时，GARL 无法摆脱冷启动，得分为零，无提示训练的 GRPO 也是如此。在其最佳 q 下，GARL 在每个模型和每个基准上都超过了带提示并使用重塑奖励训练的 GRPO（水平虚线）。Qwen 3 0.6B 的结果对最多三个随机种子取平均；其余为单次运行。",
+        "en": "Cold-start phase transition. Test accuracy by majority vote over 16 samples for GARL trained without task prompts, as a function of commitment q. Below a model-specific threshold (vertical lines), GARL never escapes cold start and scores zero, as does GRPO trained without prompts. At its best q, GARL beats GRPO trained with prompts and the reshaped reward (horizontal dashed lines) on every model and benchmark. Qwen 3 0.6B results average up to three seeds; the rest are single runs."
+      },
+      {
+        "t": "h",
+        "zh": "预测的噪声稳健性",
+        "en": "Predicted noise robustness"
+      },
+      {
+        "t": "p",
+        "zh": "摆脱时间的不对称性有其镜像。低 commitment 摆脱冷启动缓慢，恰恰是因为它的有界损失拒绝追逐低概率目标。同样的拒绝应使其忽略被污染的监督，因为对模型而言，一个标错的样本只不过是又一个低概率目标，有界损失拒绝向其作出承诺。高 commitment 通过用力拉向被告知的任何内容而快速摆脱，应会像学习真实信号一样轻易地记忆这些污染。因此理论预测的稳健性排序与摆脱排序相反：摆脱最快的那一端对噪声最为脆弱。",
+        "en": "The escape-time asymmetry has a mirror image. Low commitment escapes cold-start slowly precisely because its bounded loss refuses to chase low-probability targets. This same refusal should make it ignore corrupted supervision, since a mislabeled example is, to the model, just another low-probability target that the bounded loss declines to commit to. High commitment, which escapes fast by pulling hard on whatever it is told, should memorize that corruption as readily as it learns genuine signals. The theory thus predicts a robustness ordering opposite to the escape ordering: the end that escapes fastest is the most fragile to noise."
+      },
+      {
+        "t": "p",
+        "zh": "我们在 FinQA 上通过直接污染监督来检验这一点：对 20% 的训练样本，我们用另一道训练题的答案替换原答案。我们从冷启动训练 Qwen 3 0.6B，取 q = 1 和 q = 0.75 这两种在该规模下能摆脱冷启动的设置，并分别与在干净数据上用相同设置训练的结果相比较。",
+        "en": "We tested this on FinQA by corrupting the supervision directly: for 20% of training examples, we replaced the answer with the answer to a different training question. We trained Qwen 3 0.6B from cold start at q = 1 and q = 0.75, the two settings that escape cold start at this scale, and compared each with the same setting trained on clean data."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/6ae890cd191b7bb0a113725e5a65f61f46efb100.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-research2023-media/images/CommitmentTuning4_Robustness.width-1250.png",
+        "caption_zh": "在 20% 标签噪声下的准确率柱状图：q=1 下降 12% 至 29%，而 q=0.75 最多下降 3%",
+        "source": "Google Research Blog",
+        "w": 750,
+        "h": 380
+      },
+      {
+        "t": "p",
+        "zh": "较低的 commitment 能抵抗标签噪声。我们在 FinQA 上用冷启动 GARL（无任务提示）训练 Qwen 3 0.6B，commitment 取 q = 1（对数边缘似然）或 q = 0.75，分别使用干净标签（实心）或将 20% 的训练答案替换为其他问题的答案（斜线）。百分比给出噪声下的相对下降：q = 1 时为 12–29%，q = 0.75 时最多 3%。误差棒：3 个随机种子上的 ±1 标准差；其余柱均为单次运行。",
+        "en": "Lower commitment resists label noise. We trained Qwen 3 0.6B on FinQA with cold-start GARL (no task prompt) at commitment q = 1 (log marginal likelihood) or q = 0.75, on clean labels (solid) or with 20% of training answers replaced by answers to other questions (hatched). Percentages give the relative drop under noise: 12–29% at q = 1, at most 3% at q = 0.75. Error bars: ±1 s.d. over 3 seeds; all other bars are single runs."
+      },
+      {
+        "t": "p",
+        "zh": "高 commitment 明显下降，而稍低的 commitment 几乎没有变化：",
+        "en": "High commitment degraded markedly, while slightly lower commitment barely moved:"
+      },
+      {
+        "t": "p",
+        "zh": "• 在 q = 1 时，pass@1 相对下降 29%（21.9 → 15.6），pass@16 下降 12%，多数票下降 19%。",
+        "en": "• At q = 1, pass@1 fell by 29% relative (21.9 → 15.6), pass@16 by 12%, and majority vote by 19%."
+      },
+      {
+        "t": "p",
+        "zh": "• 在 q = 0.75 时，同样的污染在任一指标上最多造成 3% 的相对损失。",
+        "en": "• At q = 0.75, the same corruption cost at most 3% relative on any metric."
+      },
+      {
+        "t": "p",
+        "zh": "连同相变一起，这从两端框定了 commitment 轴：q = 1 能摆脱冷启动但会拟合噪声，而 q ≤ 0.5 在该规模下完全无法摆脱。在两者之间，q = 0.75 两者兼得：它能摆脱冷启动，且 20% 的标签噪声几乎不影响它。",
+        "en": "Together with the phase transition, this brackets the commitment axis from both ends: q = 1 escapes cold start but fits noise, and q ≤ 0.5 cannot escape at all at this scale. In between, q = 0.75 gets both: it escapes cold start, and 20% label noise barely affects it."
+      },
+      {
+        "t": "h",
+        "zh": "冷启动 GARL 可与带提示、经奖励重塑的 GRPO 相媲美",
+        "en": "Cold-start GARL is competitive with prompted, reward-shaped GRPO"
+      },
+      {
+        "t": "p",
+        "zh": "GARL 不需要依赖任务先验知识的那些标准冷启动补救手段，例如提示和奖励重塑。即便面对同时使用二者的 GRPO，GARL 也表现更佳：在验证数据上选定 q 后，它在我们尝试的每个模型和每个基准上，majority vote @16 和 pass@16 都更高，尽管 GRPO 直接在我们用来评估的奖励上训练。其多数票领先幅度在 Qwen 3 0.6B 上为 +1.5 至 +2.0 分，在 Qwen 3 8B 上为 +3.7 至 +6.9，在 Gemma 4 E4B 上为 +2.8 至 +29.7，而 pass@16 的领先幅度更大（+3.6 至 +43.6）。",
+        "en": "GARL does not need the standard remedies for cold start that rely on prior knowledge of the task, such as prompting and reward shaping. Even against GRPO with both, GARL compares favorably: with q chosen on validation data, it scores higher on majority vote @16 and pass@16 for every model and benchmark we tried, although GRPO trains directly on the reward we evaluate with. Its majority-vote lead is +1.5 to +2.0 points on Qwen 3 0.6B, +3.7 to +6.9 on Qwen 3 8B, and +2.8 to +29.7 on Gemma 4 E4B, and its pass@16 lead is larger (+3.6 to +43.6)."
+      },
+      {
+        "t": "h",
+        "zh": "展望：超越自然语言推理",
+        "en": "Looking ahead: Beyond natural language reasoning"
+      },
+      {
+        "t": "p",
+        "zh": "此处的实验面向文本问答，模型为 0.6B 和 8B 的 Qwen 3，以及 Gemma 4 E4B。该方法面向本帖开头所述的那些难以或无法收集标注推理依据的领域。在那些设定下，引导阶段没有可拟合的对象，而仅从输入-输出对即可摆脱冷启动的单阶段损失，提供了标准流程所没有的一条路径。",
+        "en": "The experiments here are on text question-answering, on Qwen 3 at 0.6B and 8B, and Gemma 4 E4B. The approach is aimed at the domains described at the start of this post, where annotated rationales are hard or impossible to collect. In those settings the bootstrapping stage has nothing to fit, and a single-stage loss that escapes cold start from input-output pairs alone offers a path the standard pipeline does not."
+      },
+      {
+        "t": "h",
+        "zh": "致谢",
+        "en": "Acknowledgements"
+      },
+      {
+        "t": "p",
+        "zh": "我们感谢 Jun Qin、Jieru Mei、Ming Zhang 和 Arya McCarthy 对本研究提供的宝贵反馈。",
+        "en": "We thank Jun Qin, Jieru Mei, Ming Zhang, and Arya McCarthy for their valuable feedback on the research."
+      }
+    ]
+  }
+}

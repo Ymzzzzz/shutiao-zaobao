@@ -1,0 +1,328 @@
+{
+  "id": "nfbb2fc1e71c4",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS介绍如何监控Quick与Kiro组织用量",
+  "original_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+  "summary": "AWS机器学习博客介绍用开源脚本把Quick用量日志写入自有S3桶，并创建聊天、智能体小时、反馈与索引四类数据集，便于自然语言查询与按团队分摊成本，相关细节仍以原文披露为准。",
+  "facts": [
+    {
+      "text": "AWS Quick提供原生用量数据集，记录谁在用Quick与Kiro、用量多少以及智能体小时去向。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    },
+    {
+      "text": "开源引导脚本可将四类用量日志投递到账户自有S3，并创建Quick数据集与可选入门仪表盘。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据AWS称，示例中Athena统计与仪表盘一致，如某统计期970条消息、8名用户。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "is_primary": true,
+      "published_at": "2026-12-04T23:47:36+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T23:47:36+08:00",
+  "updated_at": "2026-12-04T23:47:36+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS介绍如何监控Quick与Kiro组织用量",
+  "lead_zh": "AWS博客介绍用开源脚本把Quick用量写入自有S3，创建聊天、智能体小时等四类数据集，并可扩展Kiro与组织维度。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "AWS机器学习博客介绍如何监控组织内AWS Quick与Kiro的用量与采用情况。Quick可将用量事件作为供货日志发布；开源设置脚本创建CloudWatch Logs投递，把聊天活动、智能体小时、反馈与索引用量四类日志写入账户自有Amazon S3，再创建Glue表、Athena工作组和四个SPICE数据集，并可生成入门仪表盘。",
+        "脚本需在每个要报告的区域运行；启用后，每日**02:00 UTC**全量刷新数据集。日志中的user_arn常含用户名或邮箱，属于可识别个人的数据；在Quick中，默认仅数据集所有者可用，分享后每位查看者都能看到个人活动明细。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "文章怎么说",
+      "paras": [
+        "据AWS称，可用自然语言提问；示例中Athena返回**970**条消息、**8**名用户，与仪表盘一致。反馈页示例显示**227**次评分中**23.3%**（**53**次）为Not Useful。另有脚本可接入Kiro用量与IAM Identity Center组织属性；文中称示例一周日志约**89 KB**，数据集约占**0.3 MB** SPICE，每日刷新Athena扫描约**77 KB**。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/e95eb00febeb806af06963397a962269f51491ce.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png",
+  "fulltext_status": "ok",
+  "read_minutes": 6,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-04",
+    "title_en": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+    "title_zh": "监控整个组织内的 AWS Quick 与 Kiro 用量及采用情况",
+    "dek_en": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+    "dek_zh": "AWS Quick 提供原生用量数据集，记录谁在使用 Quick 和 Kiro、用量多少，以及智能体时长用在何处。本文介绍如何设置这四个用量数据集、用自然语言向它们提问、控制谁可以读取它们，以及如何用 Kiro 和组织数据加以扩展。",
+    "word_count_zh": 2326,
+    "read_minutes": 6,
+    "omitted_note": "原文另有 5 段代码，未收录",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "当管理层问谁在使用 AWS Quick 和 Kiro、用量多少、以及智能体时长用在何处时，你需要能够追溯到记录的答案。管理员还会询问按团队统计的智能体时长，以支持按团队进行内部成本分摊，以及按使用界面（例如桌面端和网页端）统计的用量。",
+        "en": "When leadership asks who uses AWS Quick and Kiro, how much, and where agent hours go, you need answers that trace back to records. Administrators also ask for agent hours by team, which supports internal cost allocation by team, and for usage by surface, such as desktop and web."
+      },
+      {
+        "t": "p",
+        "zh": "Quick 提供用量数据集，将这些记录保存在你的账户中。一个带引导的开源设置脚本会把四类用量日志投递到你拥有的 Amazon Simple Storage Service（Amazon S3）存储桶中。这些日志涵盖聊天活动、智能体时长、反馈和索引用量。脚本随后基于它们创建 Quick 数据集和一个可选的入门仪表板。你可以用自然语言向这些数据集提问，在仪表板上探索它们，并将它们与 Kiro 用量报告和组织数据关联。",
+        "en": "Quick provides usage datasets that hold those records in your account. A guided, open source setup script delivers four kinds of usage logs to an Amazon Simple Storage Service (Amazon S3) bucket that you own. The logs cover chat activity, agent hours, feedback, and index usage. The script then creates Quick datasets and an optional starter dashboard on them. You can ask the datasets questions in plain language, explore them on the dashboard, and join them with Kiro usage reports and organizational data."
+      },
+      {
+        "t": "p",
+        "zh": "在本文中，我们展示如何设置用量数据集并向它们提问。我们还会介绍谁可以读取它们、如何使用另外两个脚本用 Kiro 和组织数据加以扩展，以及它们无法回答什么。",
+        "en": "In this post, we show how to set up the usage datasets and ask questions about them. We also cover who can read them, how to extend them with Kiro and organizational data using two additional scripts, and what they can’t answer."
+      },
+      {
+        "t": "h",
+        "zh": "解决方案概述",
+        "en": "Solution overview"
+      },
+      {
+        "t": "p",
+        "zh": "AWS Quick 以 vended logs 的形式发布用量事件。设置脚本会创建 Amazon CloudWatch Logs 投递，将这些事件写入你拥有的 S3 存储桶。随后它会创建 AWS Glue 表、Amazon Athena 工作组和四个 SPICE 数据集：聊天活动、智能体时长、反馈和索引用量。",
+        "en": "AWS Quick publishes usage events as vended logs. The setup script creates Amazon CloudWatch Logs deliveries that write those events to an S3 bucket that you own. It then creates AWS Glue tables, an Amazon Athena workgroup, and four SPICE datasets: chat activity, agent hours, feedback, and index usage."
+      },
+      {
+        "t": "p",
+        "zh": "图 1 展示了这一流程。这些数据支持用量报告和内部成本分摊。",
+        "en": "Figure 1 shows the flow. The data supports usage reporting and internal cost allocation."
+      },
+      {
+        "t": "p",
+        "zh": "图 1：AWS Quick 用量数据从 vended logs 到 Quick 数据集的流程",
+        "en": "Figure 1: AWS Quick usage data flow from vended logs to Quick datasets"
+      },
+      {
+        "t": "p",
+        "zh": "在图 1 中，S3 中的 Kiro 报告和 AWS IAM Identity Center 用户会成为数据集，与基础数据集关联，并为其他仪表板提供数据。",
+        "en": "In Figure 1, Kiro reports in S3 and AWS IAM Identity Center users become datasets that join the base datasets and feed additional dashboards."
+      },
+      {
+        "t": "p",
+        "zh": "在你要报告的每个区域运行该脚本。日志记录在设置完成后开始（使用 CloudWatch Logs 监控 AWS Quick）。启用后，每日计划会在 02:00 UTC 完整刷新每个数据集，你也可以选择 Refresh now 以更快得到结果。",
+        "en": "Run the script in each Region that you report on. Logging starts when setup finishes (Monitoring AWS Quick using CloudWatch Logs). When enabled, the daily schedule refreshes each dataset in full at 02:00 UTC, and you can choose Refresh now for sooner results."
+      },
+      {
+        "t": "h",
+        "zh": "先决条件与访问权限",
+        "en": "Prerequisites and access"
+      },
+      {
+        "t": "p",
+        "zh": "你需要具备以下条件：",
+        "en": "You need the following:"
+      },
+      {
+        "t": "p",
+        "zh": "• 一个在你要报告的区域中已启用 AWS Quick 的 AWS 账户，例如 us-east-1。",
+        "en": "• An AWS account with AWS Quick in the Region that you want to report on, such as us-east-1."
+      },
+      {
+        "t": "p",
+        "zh": "• 一个具有 Admin 或 Admin Pro 角色的 Quick 用户，该用户将成为数据集所有者。",
+        "en": "• A Quick user with the Admin or Admin Pro role, who becomes the dataset owner."
+      },
+      {
+        "t": "p",
+        "zh": "• 同一账户中具有运行该脚本所需权限的角色。该脚本会创建 S3 存储桶、CloudWatch Logs 投递、Athena 和 AWS Glue 资源、IAM 策略以及 Quick 资源。",
+        "en": "• A role in the same account with the right permissions to run the script. The script creates S3 buckets, CloudWatch Logs deliveries, Athena and AWS Glue resources, IAM policies, and Quick resources."
+      },
+      {
+        "t": "p",
+        "zh": "• 来自 GitHub 仓库的设置脚本。",
+        "en": "• The setup script from the GitHub repository."
+      },
+      {
+        "t": "p",
+        "zh": "这些日志可以识别到人，因为每个 user_arn 都包含 Quick 用户名，通常是电子邮件地址。IAM 访问与 Quick 共享是分开的。任何对存储桶具有 IAM 访问权限的人都可以读取这些记录。在 Quick 中，在你共享之前，只有数据集所有者可以使用这些数据集和仪表板，而共享之后每位查看者都能看到个人活动。",
+        "en": "The logs identify people, because each user_arn includes the Quick username, often an email address. IAM access and Quick sharing are separate. Anyone with IAM access to the bucket can read the records. In Quick, only the dataset owner can use the datasets and dashboard until you share them, and every viewer then sees individual activity."
+      },
+      {
+        "t": "p",
+        "zh": "将默认访问策略设为 Deny 是可选的，且作用于整个 Quick 账户。没有 IAM 策略分配的用户和组将失去对当前使用的 S3、Athena、Amazon Redshift 和 Amazon Relational Database Service（Amazon RDS）数据的访问权限，管理员也包括在内。你可以随时切回 Allow。",
+        "en": "Setting the default access policy to Deny is optional and applies to the whole Quick account. Users and groups without an IAM policy assignment lose access to the S3, Athena, Amazon Redshift, and Amazon Relational Database Service (Amazon RDS) data they use today, administrators included. You can switch back to Allow at any time."
+      },
+      {
+        "t": "h",
+        "zh": "设置、验证并提问",
+        "en": "Set up, verify, and ask a question"
+      },
+      {
+        "t": "p",
+        "zh": "在同一区域的 AWS CloudShell 中，选择 Actions，然后选择 Upload file，并上传 quick_usage_datasets_setup.py。预览后运行：",
+        "en": "In AWS CloudShell in the same Region, choose Actions, then Upload file, and upload quick_usage_datasets_setup.py. Preview, then run:"
+      },
+      {
+        "t": "p",
+        "zh": "确认你的账户 ID，然后输入每个步骤显示的短语，例如 CREATE BUCKET。保留提示用于设置日志在新存储桶中保存的天数，默认值为 365。--bucket 用于复用你拥有的存储桶，脚本只会在 quick-usage-analytics/ 下添加文件。对于默认访问，输入 DENY DEFAULT ACCESS 或 SKIP AND ACCEPT EXPOSURE。",
+        "en": "Confirm your account ID, then enter the phrase that each step shows, such as CREATE BUCKET. The retention prompt sets how many days logs stay in a new bucket, 365 by default. --bucket reuses a bucket that you own, and the script adds files only under quick-usage-analytics/. For default access, enter DENY DEFAULT ACCESS or SKIP AND ACCEPT EXPOSURE."
+      },
+      {
+        "t": "p",
+        "zh": "要验证设置，请检查以下各项：",
+        "en": "To verify the setup, check the following:"
+      },
+      {
+        "t": "p",
+        "zh": "• 投递：运行 aws s3 ls s3://<BUCKET_NAME>/quick-usage-analytics/ --recursive，并在每个数据集前缀下查找 .log.gz 文件。",
+        "en": "• Delivery: Run aws s3 ls s3://<BUCKET_NAME>/quick-usage-analytics/ --recursive and look for.log.gz files under each dataset prefix."
+      },
+      {
+        "t": "p",
+        "zh": "• 摄取：10 到 15 分钟后，在每个 quick-usage-* 数据集上选择 Refresh now，并确认它已加载行。",
+        "en": "• Ingestion: After 10 to 15 minutes, choose Refresh now on each quick-usage-* dataset and confirm that it loads rows."
+      },
+      {
+        "t": "p",
+        "zh": "• 查看者访问：以预定查看者的身份打开仪表板，并确认你未与之共享的人无法打开。",
+        "en": "• Viewer access: Open the dashboard as an intended viewer, and confirm that someone you didn’t share it with can’t."
+      },
+      {
+        "t": "p",
+        "zh": "现在提出一个具有明确指标和时段的问题。在 Quick 聊天中询问：「在报告期内，不同用户发送了多少条聊天消息？」一条消息对应一条聊天记录，用户是不同的 user_arn 值。要核对答案，请在 Athena 中按与仪表板筛选器相同的日期统计相同的记录：",
+        "en": "Now ask a question with a defined metric and period. In Quick chat, ask: “How many chat messages did distinct users send in the reporting period?” A message is one chat record, and users are distinct user_arn values. To reconcile the answer, count the same records in Athena for the same dates as the dashboard filters:"
+      },
+      {
+        "t": "p",
+        "zh": "在该示例中，Athena 返回了 8 位用户的 970 条消息，与图 2 中的 Messages 和 Active users 图块相符。这些图使用一个报告期和 Month 时间尺度，因此每个图块覆盖整个时段。",
+        "en": "In the example, Athena returned 970 messages from 8 users, matching the Messages and Active users tiles in Figure 2. The figures use one reporting period and the Month time scale, so each tile covers the whole period."
+      },
+      {
+        "t": "p",
+        "zh": "图 2：聊天采用情况与表现工作表",
+        "en": "Figure 2: Chat adoption and performance sheet"
+      },
+      {
+        "t": "p",
+        "zh": "对于反馈，Not Useful 占比等于该时段内 Not Useful 评分除以全部评分。在该示例中，图 3 显示有 227 条评分，其中 23.3%（53 条）为 Not Useful。Athena 返回了相同的计数。",
+        "en": "For feedback, the Not Useful share is Not Useful ratings divided by all ratings in the period. In the example, Figure 3 shows 227 ratings, and 23.3% (53) were Not Useful. Athena returned the same counts."
+      },
+      {
+        "t": "p",
+        "zh": "图 3：反馈工作表",
+        "en": "Figure 3: Feedback sheet"
+      },
+      {
+        "t": "p",
+        "zh": "图 4 显示按服务统计的智能体时长。",
+        "en": "Figure 4 shows agent hours by service."
+      },
+      {
+        "t": "p",
+        "zh": "图 4：智能体时长工作表",
+        "en": "Figure 4: Agent hours sheet"
+      },
+      {
+        "t": "h",
+        "zh": "添加 Kiro 用量",
+        "en": "Add Kiro usage"
+      },
+      {
+        "t": "p",
+        "zh": "完成基础设置后，另外一个脚本用于添加 Kiro 用量。你需要在同一账户中拥有 Kiro 配置文件、Kiro 管理员权限，以及在该配置文件所在区域中的 CloudShell。",
+        "en": "After the base setup, an additional script adds Kiro usage. You need a Kiro profile in the same account, Kiro administrator permissions, and CloudShell in that profile’s Region."
+      },
+      {
+        "t": "p",
+        "zh": "该脚本会创建 kiro-usage-* 数据集以及「AWS Quick 与 Kiro 用量」仪表板。Kiro 为每个用户、每一天和每个客户端报告一行，因此在月度报告中应统计不同用户数，而不是行数。",
+        "en": "The script creates the kiro-usage-* datasets and the AWS Quick and Kiro usage dashboard. Kiro reports one row for each user, day, and client, so count distinct users, not rows, for monthly reporting."
+      },
+      {
+        "t": "p",
+        "zh": "kiro-usage-quick_kiro_by_user 数据集为每个用户和每一天保存一行，按 user_id 关联。来自不同身份存储的身份会显示为两行，user_id 为空的记录无法匹配。在该示例中，kiro-usage-user_report 加载了与文件相同的 399 行（图 5）。",
+        "en": "The kiro-usage-quick_kiro_by_user dataset holds one row for each user and day, joined on user_id. Identities from a different identity store appear as two rows, and records with an empty user_id can’t match. In the example, kiro-usage-user_report loaded the same 399 rows as the files (Figure 5)."
+      },
+      {
+        "t": "p",
+        "zh": "图 5：Kiro 用量用户报告数据集",
+        "en": "Figure 5: Kiro usage user report dataset"
+      },
+      {
+        "t": "h",
+        "zh": "添加组织上下文",
+        "en": "Add organizational context"
+      },
+      {
+        "t": "p",
+        "zh": "第二个脚本用于添加组织上下文。Quick 必须通过 AWS IAM Identity Center 进行身份验证，并且你的用户需要已填写其组织字段。",
+        "en": "A second script adds organizational context. Quick must authenticate through AWS IAM Identity Center, and your users need their organizational fields filled in."
+      },
+      {
+        "t": "p",
+        "zh": "该脚本会创建 quick-org-identity-center-users、每个用量数据集的 quick-usage-<dataset>-with-org 副本，以及「按组织统计的 AWS Quick 用量」仪表板。只有 -with-org 数据集才会获得 org_ 属性，例如成本中心和部门。它们会随用量数据一起刷新，但这些属性只有在你重新运行 quick_usage_org.py 时才会改变。用户数据集属于个人数据。",
+        "en": "The script creates quick-org-identity-center-users, a quick-usage-<dataset>-with-org copy of each usage dataset, and the AWS Quick usage by organization dashboard. Only the -with-org datasets receive the org_ attributes, such as cost center and department. They refresh with the usage data, but the attributes change only when you rerun quick_usage_org.py. The user dataset is personal data."
+      },
+      {
+        "t": "p",
+        "zh": "图 6 展示了组织仪表板，它为每个工作表添加了事业部、部门和成本中心筛选器。",
+        "en": "Figure 6 shows the organization dashboard, which adds division, department, and cost center filters to each sheet."
+      },
+      {
+        "t": "p",
+        "zh": "图 6：按组织统计的 AWS Quick 用量仪表板",
+        "en": "Figure 6: AWS Quick usage by organization dashboard"
+      },
+      {
+        "t": "h",
+        "zh": "成本与清理",
+        "en": "Costs and cleanup"
+      },
+      {
+        "t": "p",
+        "zh": "成本来自每次刷新的 Athena 扫描、SPICE 容量、S3 存储以及 CloudWatch Logs 投递（Quick、Athena、S3 和 Amazon CloudWatch 定价）。在一个示例周中，日志约为 89 KB，数据集使用了约 0.3 MB 的 SPICE 容量，每日刷新在 Athena 中扫描约 77 KB。",
+        "en": "Costs come from Athena scans for each refresh, SPICE capacity, S3 storage, and CloudWatch Logs delivery (Quick, Athena, S3, and Amazon CloudWatch pricing). In one example week, the logs were about 89 KB, the datasets used about 0.3 MB of SPICE capacity, and a daily refresh scanned about 77 KB in Athena."
+      },
+      {
+        "t": "p",
+        "zh": "要清理，请先对 Kiro 和组织脚本运行 --destroy，因为它们会读取基础数据集。然后运行此命令：",
+        "en": "To clean up, run --destroy on the Kiro and organization scripts first, because they read the base datasets. Then run this command:"
+      },
+      {
+        "t": "p",
+        "zh": "每次删除都会要求输入各自的短语。它会删除入门分析和仪表板，包括你的自定义内容。它会删除 quick-usage-analytics/ 下的日志文件，保留你自带的存储桶，并在存储桶策略中留下投递语句。已删除的用量日志无法恢复。",
+        "en": "Each removal asks for its own phrase. It deletes the starter analysis and dashboard, including your customizations. It deletes the log files under quick-usage-analytics/, keeps a bucket that you brought, and leaves the delivery statement in the bucket policy. Deleted usage logs can’t be recovered."
+      },
+      {
+        "t": "h",
+        "zh": "结语",
+        "en": "Conclusion"
+      },
+      {
+        "t": "p",
+        "zh": "我们展示了如何设置 AWS Quick 用量数据集，并用自然语言向它们提问。我们还介绍了入门仪表板、谁可以读取这些数据，以及这些数据的边界。有关索引存储的更多信息，请参阅「监控索引存储用量」。要开始使用，请使用 GitHub 仓库及其 README。要运行你自己的管道，请参阅「为 AWS Quick 构建企业可观测性解决方案」。",
+        "en": "We showed how to set up the AWS Quick usage datasets and ask questions about them in natural language. We also covered the starter dashboard, who can read the data, and where the data stops. For more information about index storage, see Monitor index storage usage. To start, use the GitHub repository and its README. To run your own pipeline, see Build an enterprise observability solution for AWS Quick."
+      },
+      {
+        "t": "h",
+        "zh": "关于作者",
+        "en": "About the authors"
+      }
+    ]
+  }
+}

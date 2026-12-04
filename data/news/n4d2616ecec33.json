@@ -1,0 +1,72 @@
+{
+  "id": "n4d2616ecec33",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "AI视频可“重构图”真实影像，真假边界更模糊",
+  "original_title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "summary": "The Verge称，2026年新工具能以真实拍摄画面为锚生成多机位甚至航拍视角，使内容介于全真与纯AI之间，并提到AMD以82亿美元收购World Labs等动态。",
+  "facts": [
+    {
+      "text": "文章称最新视频工具可用真实世界拍摄画面锚定生成内容，从而得到既非全真也非纯AI的多机位甚至航拍镜头。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    },
+    {
+      "text": "报道提到AMD以82亿美元收购World Labs，该公司参与此类新工具相关技术。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，此类基于真实细节的重构图视频，观感往往比纯文本提示生成的内容更“真”。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "is_primary": false,
+      "published_at": "2026-12-04T20:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T20:00:00+08:00",
+  "updated_at": "2026-12-04T21:20:48+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AI视频重构图真实影像令真假更难分辨",
+  "lead_zh": "新工具能以真实拍摄为锚生成多机位甚至航拍视角，使视频介于全真与纯AI之间，真假边界更加模糊。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Verge撰文称，AI生成视频本身不是真实影像；但若视频以真实素材开场、呈现真实人物，又加入伪造机位，观感会更复杂。**2026年**，最新视频工具已能用真实世界拍摄画面锚定生成内容，一个人可用三脚架自拍，再在AI平台生成多机位甚至航拍镜头，而无需真正移动摄像机。",
+        "文章还描述，借助多部手机，新工具甚至能做出类似《黑客帝国》子弹时间、环绕运镜的效果。作者体验并调查了相关重构图技术，并提到AMD以**82亿美元**收购World Labs——该公司参与此类工具背后的部分技术。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，这类视频并不比好莱坞特效更“真实”，但由于保留真实面孔与细节，往往比纯提示词生成更难一眼识破，也让科技公司更容易用“神奇剪辑”功能吸引用户；若此类内容大量涌入网络，真假边界将更难划分。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/40dccf25757ec99a3529ee0d5f9a9aed54028d6f.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

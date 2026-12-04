@@ -1,0 +1,72 @@
+{
+  "id": "n9ec6c79df9c5",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "报道称OpenAI与Anthropic未公开研究推动后量子密码警告",
+  "original_title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+  "summary": "The Decoder援引金融时报称，OpenAI与Anthropic的未公开研究发现推动美国机构与科技公司发出加密警告，显示AI或比预期更早冲击部分现用算法。",
+  "facts": [
+    {
+      "text": "金融时报称，OpenAI与Anthropic的未公开研究触发了美国机构与科技公司近期关于加密的警告。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    },
+    {
+      "text": "知情人士称RSA-2048目前未受影响；英国国家网络安全中心CTO称新发现影响的是其他仍在使用的算法。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据金融时报称，具体细节因担心披露漏洞帮助攻击者而保密；机构认为暂无即时危险，但业界要求政府给出更清晰说明。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "is_primary": false,
+      "published_at": "2026-12-04T19:27:36+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T19:27:36+08:00",
+  "updated_at": "2026-12-04T19:27:36+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "报道称两家实验室研究推动后量子密码警告",
+  "lead_zh": "金融时报称OpenAI与Anthropic未公开研究推动美方加密警告，显示人工智能或比预期更早冲击部分现用密码算法。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder援引《金融时报》报道称，OpenAI与Anthropic的未公开研究触发了美国机构与科技公司近期关于加密的警告，显示人工智能或比预期更早冲击现有标准，从而推动向后量子密码迁移的呼声。知情人士称，网站、网银与邮件广泛使用的RSA-**2048**目前尚未受影响，因此Anthropic周一公布的理论量子攻击研究并不是此次触发因素。",
+        "英国国家网络安全中心首席技术官Ollie Whitehouse称，新发现影响的是其他仍在使用的算法。《纽约时报》此前还报道，NSA曾要求OpenAI与Anthropic暂停密码学研究，并把后续工作限制在与该机构协调的小团队内。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据《金融时报》称，具体细节因担心披露漏洞会给攻击者开门而不公开。相关机构认为暂无即时危险，但行业人士表示科技公司正敦促美国政府给出更清晰说明，以缓解外界担忧。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/9e5e1c2487ee1f0b93ae396aeb4d94f2de85020c.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/Anthropic-Kryptographie.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

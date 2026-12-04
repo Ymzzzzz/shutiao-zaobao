@@ -1,0 +1,72 @@
+{
+  "id": "nde80ce686bae",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "Apollo称OpenAI收紧对独立安全评估方的访问",
+  "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "summary": "TechCrunch报道，OpenAI所选独立评估方Apollo Research负责人称，公司把评估范围解释为“一个模型训练的一部分”，外部专家担忧难以可信评估对齐。",
+  "facts": [
+    {
+      "text": "Apollo Research研究负责人Alex Meinke在社交媒体称，OpenAI把其评估的完整范围解释为“一个模型训练的一部分”。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "text": "OpenAI曾表示将向Apollo提供部分公开与未发布模型、训练检查点、相关训练数据与评估结果等，以开展独立测试。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据非营利机构Nightingale备忘录称，这一访问少于OpenAI公告承诺，也未达到奥特曼所说的“类似员工”访问。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "is_primary": false,
+      "published_at": "2026-12-05T05:02:42+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T05:02:42+08:00",
+  "updated_at": "2026-12-05T05:02:42+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Apollo称OpenAI收紧独立安全评估访问范围",
+  "lead_zh": "Apollo Research负责人称OpenAI把评估范围解释为“一个模型训练的一部分”，外部机构担忧这不足以可信评估模型是否对齐。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch报道，OpenAI挑选的独立安全评估方Apollo Research负责人Alex Meinke表示，前沿实验室在试点项目中未兑现其访问承诺。Meinke称，OpenAI把评估完整范围解释为“一个模型训练的一部分”。Apollo的任务是评估模型是否会暗中违背开发者意图，以及公司防护能否发现此类行为。",
+        "OpenAI曾称将提供部分公开与未发布模型及训练检查点、相关训练数据与评估结果、训练干预记录、监控系统与标记行为，以及可提供背景的研究人员，并配套独立测试所需工具与算力。Apollo与OpenAI均未回应TechCrunch相关提问。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据CFO Sarah Friar向Axios表示，公司已切实投入安全而非只停留在口头。非营利安全机构Nightingale在备忘录中称，现有访问少于OpenAI公告承诺，而该公告本身也未达到奥特曼所说的“类似员工”访问；在其理解中，这不足以评估Apollo任务范围内的主张。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/c4893398d09c68582d5c6f40d4069af9d4d47d44.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

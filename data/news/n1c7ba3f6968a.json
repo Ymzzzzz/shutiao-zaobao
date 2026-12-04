@@ -1,0 +1,72 @@
+{
+  "id": "n1c7ba3f6968a",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "Black Forest Labs发布FLUX 3.1 Image，1百万像素约3秒",
+  "original_title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+  "summary": "The Decoder报道，Black Forest Labs称新模型FLUX 3.1 Image可在约3秒生成或编辑1百万像素图像，最高支持16百万像素；快速模式每张约1.5美分起。",
+  "facts": [
+    {
+      "text": "Black Forest Labs发布FLUX 3.1 Image，称可在约3秒生成或编辑1百万像素图像，15秒内处理最高16百万像素。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+    },
+    {
+      "text": "快速模式每张1百万像素图像约1.5美分，质量模式约3美分，价格均含输入图像。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据该公司称，外部基准上新模型较FLUX 3 Image上升14位，并领先Nano Banana 2.1。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "is_primary": false,
+      "published_at": "2026-12-05T01:56:52+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T01:56:52+08:00",
+  "updated_at": "2026-12-05T01:56:52+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "BFL发布FLUX 3.1 Image约3秒出百万像素",
+  "lead_zh": "Black Forest Labs称FLUX 3.1 Image可在约3秒生成或编辑1百万像素图像，最高16百万像素，快速模式每张约1.5美分。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，Black Forest Labs发布图像模型FLUX 3.1 Image。公司称其可在约**3秒**生成或编辑**1**百万像素图像，并在不到**15秒**内处理最高**16**百万像素分辨率。快速模式与质量模式功能相同：快速模式每张**1**百万像素约**1.5**美分，质量模式约**3**美分，价格均包含输入图像。",
+        "用户可蒙版编辑区域、指定精确色号，并用边界框定位物体。企业可授权模型并在自有数据上微调；个人可免费试用，开发者可通过API与文档接入。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Black Forest Labs称，在外部基准上，该模型较FLUX 3 Image上升**14**位，并领先Nano Banana 2.1。公司还将其定位给需要人物与产品在多图、多参考间保持外观一致的广告客户。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/fdf1731bf124c1d3a789a64c845b376fc11b8b6b.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/flux_31_edits-2.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,72 @@
+{
+  "id": "n0b2713b1e3f4",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "Meta限制未标注逼真AI内容进入Instagram推荐",
+  "original_title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+  "summary": "The Decoder报道，Meta将把未标注且逼真的AI内容挡在Instagram推荐之外，并把标注要求扩至照片级图像；屡犯者整个账号内容会被移出推荐，细节以公开报道为准。",
+  "facts": [
+    {
+      "text": "Meta正阻止未标注、逼真的AI内容进入Instagram推荐，并把标注要求扩展到照片级真实感图像。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+    },
+    {
+      "text": "创作者需自行标注；若缺失标注，Instagram会限制帖子触达，屡犯者整个主页及全部内容会被移出推荐。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Meta称，轻度编辑内容或卡通无需标注；公司用C2PA与IPTC等技术标准检测AI内容，并承认系统仍可能误标。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "is_primary": false,
+      "published_at": "2026-12-04T19:38:39+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T19:38:39+08:00",
+  "updated_at": "2026-12-04T19:38:39+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Meta限制未标注逼真AI内容进Instagram推荐",
+  "lead_zh": "Meta将拦截未标注的逼真AI内容进入Instagram推荐，并把标注要求从音视频扩展到照片级图像，屡犯者全号降权。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，Meta正阻止未标注、看起来逼真的AI内容进入Instagram推荐，并把标注要求从原先主要针对视频与音频，扩展到照片级真实感图像。此举回应合成网红与更难辨识的虚假信息在平台上扩散。轻度编辑内容或卡通按规则不必标注。",
+        "创作者需自行给帖子打标；若缺失标注，Instagram会限制该帖触达。屡次违规者，其整个主页及全部内容都会被移出推荐。在Facebook上，Meta还把“AI创作者”标签改为“AI生成主页”，并限制以AI生成人物为主、却未标注的主页触达。检测侧使用C2PA与IPTC等嵌入文件的来源与元数据标准。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Meta称，检测技术仍会出错，可能把真实照片标成AI生成，也可能漏掉真正的AI内容。公司表示，Instagram与Edits应用很快会在系统发现AI信号时提前警告创作者。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/949f9f07a3845b583170fbd8011dc2975aefb927.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/instagram_ai_images.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

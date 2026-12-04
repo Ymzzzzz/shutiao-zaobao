@@ -1,0 +1,72 @@
+{
+  "id": "n294380d1fa5d",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Multiverse推出边缘端物理AI模型Ash，体积约减六成",
+  "original_title": "Ash: a leading Physical AI model built for the edge",
+  "summary": "Hugging Face博客介绍Multiverse Computing基于π0.5压缩得到的Ash-Droid与Ash-Libero，参数约少60%，基准更高，并可在Jetson等边缘设备运行。",
+  "facts": [
+    {
+      "text": "Ash由CompactifAI技术压缩Physical Intelligence的π0.5得到，含Ash-Droid与Ash-Libero，约比原版小60%。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "text": "Ash-Droid参数1.51B，Ash-Libero为1.46B；原版π0.5为3.62B。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，两版在公开基准上得分更高，运行时间少约40%-50%，显存约减半，并可装进现成边缘电脑。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "is_primary": true,
+      "published_at": "2026-12-04T23:30:06+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T23:30:06+08:00",
+  "updated_at": "2026-12-04T23:30:06+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Multiverse推出可上边缘设备的物理AI模型Ash",
+  "lead_zh": "团队把开源机器人模型压缩成Ash两个版本，参数约少六成，延迟与显存约减半，并可在边缘计算设备上运行。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Multiverse Computing在Hugging Face介绍物理人工智能模型Ash：用压缩技术处理Physical Intelligence开源机器人模型后，得到通用版与桌面操作专项版，体积约比原版小**60%**。原版参数约三十六亿、权重约七点五吉字节；压缩后两版参数约十五亿左右，权重约三吉字节。",
+        "作者自测显示，通用版在MolmoSpaces与RoboLab等公开基准上得分更高；专项版在LIBERO-PRO上也有提升。在高端数据中心显卡上延迟可降到约**17**毫秒量级；在八吉字节的边缘开发板上，原版默认精度装不下，压缩版仍可运行，延迟约两百多毫秒。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "团队怎么说",
+      "paras": [
+        "据作者称，视觉语言动作模型常需云端算力，网络延迟与掉线会影响机器人控制；Ash旨在让模型跟随机器人本地运行，时间与显存约减半，并可装进现成边缘电脑。上述对比均来自作者公布的自测结果。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/57e16f3d6fc1ce466f7067f3ebaa95dfb6f8d51d.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

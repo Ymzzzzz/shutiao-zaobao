@@ -1,0 +1,72 @@
+{
+  "id": "n2e4e456e3eb3",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "DoorDash称遭自动化AI工具攻击，用户联系方式外泄",
+  "original_title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "summary": "The Verge报道，DoorDash披露11月遭遇网络攻击，攻击者使用“自动化AI工具”进入系统，多数受影响数据为姓名、邮箱、电话与配送地址等联系信息，相关细节仍以原文披露为准。",
+  "facts": [
+    {
+      "text": "DoorDash披露11月遭网络攻击后发生数据泄露，攻击者使用“自动化AI工具”访问其系统。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+      "text": "公司称绝大多数受影响数据为姓名、邮箱、电话与配送/投递地址等联系信息，未涉及完整银行信息或密码。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据DoorDash称，发现攻击后已立即遏制并修补受影响系统，并正与执法部门及独立安全公司合作。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "is_primary": false,
+      "published_at": "2026-12-04T21:57:34+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T21:57:34+08:00",
+  "updated_at": "2026-12-05T01:11:26+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "DoorDash称遭自动化AI工具攻击致数据泄露",
+  "lead_zh": "DoorDash披露11月遭网络攻击，攻击者使用“自动化AI工具”，多数受影响数据为姓名、邮箱、电话与配送地址等联系信息。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Verge报道，DoorDash披露在**11月**遭遇网络攻击后发生数据泄露。公司通知称，攻击者使用“自动化AI工具”进入系统，并已直接联系信息可能受影响的用户。DoorDash未说明受影响用户规模，也未说明发现前数据暴露多久。",
+        "公司称，受影响用户数据因人而异，但绝大多数是姓名、邮箱、电话号码以及配送地址或投递位置等联系信息；对较小一部分骑手（Dasher），还可能涉及配送单量、首次配送日期以及部分推荐奖金信息。完整银行信息与密码未在事件中被访问。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据DoorDash称，识别攻击后已立即遏制并修补受影响系统，建议用户警惕钓鱼与异常活动，但称无需更新密码。公司还表示正与执法部门及独立网络安全公司合作，并称已在用AI查找与修复漏洞，将扩大相关工作以吸取此次事件教训。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/de4a2201624347751a7b27c7d224ea220f514257.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

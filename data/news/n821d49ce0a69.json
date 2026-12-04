@@ -1,0 +1,72 @@
+{
+  "id": "n821d49ce0a69",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌Gemini Interactions API支持会话中改指令",
+  "original_title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
+  "summary": "IT之家报道，谷歌在Gemini Interactions API预览中支持会话中途追加系统指令并动态调整工具列表，通过system_input与added_tools等字段尽量保留提示缓存。",
+  "facts": [
+    {
+      "text": "谷歌在Gemini Interactions API中推出会话中途修改系统指令和工具列表的能力，目前处于预览阶段。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/286.htm"
+    },
+    {
+      "text": "开发者可用system_input追加指令，并用added_tools与removed_tools调整函数工具，而不必重写整段历史。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/286.htm"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，应保持顶层system_instruction与tools不变，把动态规则放进独立system_input，以免提示缓存失效。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/286.htm"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/037/286.htm",
+      "is_primary": false,
+      "published_at": "2026-12-04T22:08:20+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T22:08:20+08:00",
+  "updated_at": "2026-12-04T22:08:20+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌Interactions API支持会话中改系统指令",
+  "lead_zh": "谷歌为Gemini Interactions API预览加入会话中途追加系统指令与动态改工具能力，以减少重算历史并尽量保留提示缓存。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家报道，谷歌宣布在Gemini Interactions API中推出会话中途修改系统指令与工具列表的功能，目前处于预览阶段。开发者可在智能体运行过程中的任意一轮追加新系统指令，或动态调整可调用工具，无需重新处理此前完整对话历史，也不因此产生额外的历史上下文处理成本。",
+        "更新引入system_input字段：后续请求可传入previous_interaction_id，并在输入数组中把system_input放在user_input之前。工具侧则建议保持顶层tools不变，改用added_tools与removed_tools添加或移除函数工具；目前动态更新仅支持函数工具，尚不支持MCP服务器工具。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌建议，应保持顶层system_instruction不变，把需动态调整的规则放入独立system_input，以保留提示词前缀缓存有效性。新指令会作为独立步骤追加并与原指令共同生效；若冲突，模型优先遵循最新指令。同一请求中若同时提供removed_tools与added_tools，API会先移除再添加。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "img/9f3a175a46cae4825b64d67303594b56714e2d42.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/b0ca9ebe-39ef-498a-b5ba-d3d39f56a6a8.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,72 @@
+{
+  "id": "n0edf264b7eaf",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "ARC3D用大模型智能体重建完整可分解驾驶三维场景",
+  "original_title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+  "summary": "arXiv论文提出ARC3D：以大模型智能体结合多视角视频与激光雷达，在构建-审计-修复循环中重建完整、且可按物体实例分解的室外驾驶三维场景模型，相关细节仍以原文披露为准。",
+  "facts": [
+    {
+      "text": "ARC3D用大模型智能体从多视角视频与激光雷达重建室外驾驶场景，目标是几何完整且可分解为独立物体实例。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.02599"
+    },
+    {
+      "text": "关键是智能体控制器，在构建-审计-修复循环中调用预定义工具，并把每个物体写成决定形状与位姿的规格参数。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.02599"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，确定性构建器会把规格转换成独立网格，使场景模型超出可见表面并保持可分解。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.02599"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.02599",
+      "is_primary": true,
+      "published_at": "2026-12-04T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T08:00:00+08:00",
+  "updated_at": "2026-12-04T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "ARC3D用智能体重建完整可分解三维驾驶场景",
+  "lead_zh": "研究提出ARC3D，让大模型智能体用多视角视频与激光雷达，在构建-审计-修复循环中重建完整且可分解的室外驾驶三维场景。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "重建室外驾驶场景需要把只被部分观测到的建筑、车辆与街道物体组装成连贯三维世界。论文提出ARC3D：由大模型智能体基于多视角视频与激光雷达，重建几何延伸到可见表面之外、且可分解为独立物体实例的场景模型。",
+        "核心贡献是智能体控制器：在构建-审计-修复循环中运行大模型智能体，调用预定义工具包，并使用参数化场景表示——每个物体由决定形状与摆放的短参数列表描述。智能体可用工具测量物体，例如从激光雷达读取车辆高度，再把数值写入规格，最后由确定性构建器生成网格。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，这一流程旨在得到完整且可分解的场景模型，使被遮挡或未充分观测的结构也能被补全，并保持物体级规格可编辑、可审计，从而服务自动驾驶等需要结构化三维世界的应用。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/1f7f5a739283ccb8c7b920be10d73b8bf350c475.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02599.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

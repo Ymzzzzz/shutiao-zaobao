@@ -1,0 +1,72 @@
+{
+  "id": "nd75a151fb41d",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌：2027年3月起Chrome将拒不信任旧证书链",
+  "original_title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+  "summary": "The Decoder报道，Chrome安全团队宣布自2027年3月15日起停止信任使用ECDSA P-256作为根或中间证书的证书链，以推动后量子密码迁移，否则将全屏警告。",
+  "facts": [
+    {
+      "text": "Chrome安全团队宣布，自2027年3月15日起停止信任使用ECDSA P-256密钥作为根或中间证书的证书链。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+    },
+    {
+      "text": "受影响网站需在此之前切换到新证书链，理想情况下符合CNSA 1.0；否则Chrome访问者将看到全页警告。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌称，该变更将加速向后量子密码学迁移，并建议站点更换服务器密钥并采用混合ML-KEM密钥交换。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "is_primary": false,
+      "published_at": "2026-12-04T20:21:26+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T20:21:26+08:00",
+  "updated_at": "2026-12-04T20:21:26+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Chrome将于2027年3月停止信任部分旧证书",
+  "lead_zh": "谷歌称自2027年3月15日起，Chrome将停止信任以ECDSA P-256作根或中间证书的证书链，未升级网站将现全屏警告。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，谷歌计划调整Chrome信任的证书，以推进后量子密码。Chrome安全团队宣布，自**2027年3月15日**起，浏览器将停止信任使用ECDSA P-256密钥作为根或中间证书的证书链。受影响站点需在截止日期前切换到新证书链，理想情况下符合CNSA 1.0标准，否则访问者将看到全页警告。",
+        "团队还在开发面向**2027年**初的量子安全Merkle Tree证书，兼容性测试已经开始。报道并提到，美国NSA、CISA与ONCD曾警告AI可能威胁现有加密；德国BSI敦促加快量子安全加密；Cloudflare已把自身迁移目标从**2029**提前到**2027**。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌称，这一变更将加速向后量子密码学迁移。团队建议站点运营者更换服务器密钥，并采用混合ML-KEM密钥交换，以完成过渡并避免Chrome全屏警告。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/7c5f0ccda48fe39e9c848b10460bbd5c92f476db.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/chrome_browser.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

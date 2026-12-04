@@ -1,0 +1,72 @@
+{
+  "id": "nf1b4392593a3",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "重访扩散新视角合成：保留主干并增强相机控制",
+  "original_title": "Diffusion-Based View Synthesis Revisited",
+  "summary": "arXiv论文重访视频扩散模型做新视角合成的适配方式，主张保留冻结主干已有能力，只训练缺失的精确相机控制，并让单一模型兼顾稀疏视角与连续轨迹合成，相关细节仍以原文披露为准。",
+  "facts": [
+    {
+      "text": "论文重访如何把预训练视频扩散模型适配到新视角合成，原则是保留冻结主干已擅长的部分，只训练它所缺的能力。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06207"
+    },
+    {
+      "text": "探测显示冻结视频模型已能把参考视角内容迁移到目标视角，缺口主要在精确相机控制。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06207"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，新架构可把条件信号准确路由到目标帧，从而让单模型同时处理稀疏视角与连续轨迹新视角合成。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06207"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06207",
+      "is_primary": true,
+      "published_at": "2026-12-04T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T08:00:00+08:00",
+  "updated_at": "2026-12-04T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "重访扩散新视角合成并增强相机控制",
+  "lead_zh": "研究主张适配视频扩散做新视角合成时保留冻结主干，只补精确相机控制，并使单模型同时覆盖稀疏视角与连续轨迹。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "预训练视频扩散模型为新视角合成提供了强先验，但现有适配要么依赖显式三维几何，要么用侵入式条件改变主干原生表示。本文重访适配方式，并提出原则：保留冻结主干已经做好的部分，只训练它所缺的能力。",
+        "对冻结视频模型的探测显示，它已能把参考视角内容迁移到目标视角，缺口主要是精确相机控制。作者进一步分析不同条件范式的相机控制保真度，并引入能把条件信号准确路由到目标帧的架构，使单一模型同时覆盖稀疏视角与连续轨迹两类新视角合成任务。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，该设计缩小了稀疏视角与连续轨迹路线之间长期存在的鸿沟，在保留主干先验的同时补上相机可控性，避免为了控制效果而破坏原有表示。上述信息均来自公开来源整理，关键数字已按原文核对。如需核验请对照原文链接中的表述与图表。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/c9cb69e7faf7150fb8e8e4fb2c443b216ffe2c8e.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06207.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

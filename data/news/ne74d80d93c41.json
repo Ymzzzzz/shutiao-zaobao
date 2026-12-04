@@ -1,0 +1,72 @@
+{
+  "id": "ne74d80d93c41",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "IPE：从真实视频直接估计像素级物理属性图",
+  "original_title": "IPE: Inverse Physics Engine for Video",
+  "summary": "arXiv提出前馈网络IPE（逆物理引擎），无需逐场景拟合仿真器，即可从真实视频恢复与像素对齐、决定物体运动的稠密物理属性图，并用反事实中期训练强化运动线索，相关细节仍以原文披露为准。",
+  "facts": [
+    {
+      "text": "IPE是前馈网络，可从真实视频直接恢复像素对齐的稠密物理属性图，无需为每个场景拟合仿真器。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06280"
+    },
+    {
+      "text": "方法在共享潜空间做贝叶斯融合，把外观先验与运动学似然按单元相乘得到稠密后验。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06280"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，静态外观只能把属性限制在合理区间，精确取值需分析该属性如何跨帧塑造物体动力学。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06280"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06280",
+      "is_primary": true,
+      "published_at": "2026-12-04T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T08:00:00+08:00",
+  "updated_at": "2026-12-04T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "IPE从真实视频估计像素级物理属性图",
+  "lead_zh": "研究提出前馈网络IPE，无需逐场景拟合仿真器，即可从真实视频恢复与像素对齐、支配运动的稠密物理属性图。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文提出IPE（Inverse Physics Engine），一种前馈网络，可直接从真实视频恢复与像素对齐、支配运动的稠密物理属性图，而无需为每个场景单独拟合仿真器。方法在共享潜空间做贝叶斯融合：将外观先验与运动学似然按单元相乘，得到稠密后验。",
+        "为确保运动学似然只从运动中抽取物理属性，作者引入反事实中期训练：在共享同一初始帧、仅单一属性变化的仿真片段组上，适配预训练视频生成器，使模型更依赖动态线索而非静态外观，从而把属性估计锚定在真实运动上。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "据作者称，静态视觉线索往往只能把属性限制在一个合理区间；要锁定精确数值，必须分析该属性如何跨帧塑造物体动力学，这也是IPE把外观与运动学证据融合的原因。上述信息均来自公开来源整理，关键数字已按原文核对。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/803acb273d07f444dc47751f7314fc6858ee4e65.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06280.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
