@@ -1,0 +1,77 @@
+{
+  "id": "n46dcd412a3bf",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "WIRED：含混表态加剧加密已被攻破的恐慌",
+  "original_title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+  "summary": "WIRED专栏写道，一周来混乱的声明、误导性猜测和关键人物的含混表态，让外界误以为加密已被攻破，但事实并非如此。文章梳理了格密码研究、RSA谣言和Cloudflare高管发文如何叠加出恐慌。",
+  "facts": [
+    {
+      "text": "WIRED写道，一周来的混乱声明和含混表态让外界担心加密已被攻破，但文章明确表示事实并非如此。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    },
+    {
+      "text": "密码学事件审查组曾在感恩节后上线写有“即将发表声明”的网页，在声明公布前引发数日紧张。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    },
+    {
+      "text": "针对有人传言某前沿实验室已破解2048位RSA，马斯克在X上称“我从几个人那里听到了这个”，但本周公布的内容并未具体支持该传言。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    }
+  ],
+  "claims": [],
+  "analysis": [
+    {
+      "text": "WIRED认为，公众的恐慌很大程度上来自知名技术人士的大胆公开猜测，以及大量无益的含混表态。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "is_primary": false,
+      "published_at": "2026-12-05T21:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T21:00:00+08:00",
+  "updated_at": "2026-12-05T21:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "WIRED：含混表态加剧加密已被攻破的恐慌",
+  "lead_zh": "WIRED写道，一周来混乱声明、猜测和含混表态让外界误以为加密已被攻破，但事实并非如此；真正变化是政府呼吁尽快转向后量子加密。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "WIRED安全通讯《Kernel Panic》写道，过去一周混乱的声明、误导性猜测和关键人物的沉默，很容易让人以为加密已经被攻破，但“事实并非如此”。文章把恐慌的起点追溯到感恩节后刚刚成立的密码学事件审查组：该组织为后来公布的Anthropic针对格密码、理论上且极不实用的攻击建立了网站，并挂出写有“即将发表声明”的页面，在声明真正发布前让外界紧张了数日。",
+        "随后有帖文提到“传言某家前沿实验室破解了广泛使用的**2048**位RSA”，埃隆·马斯克在X上回复“我从几个人那里听到了这个”。WIRED写明，尽管不排除后续还有研究公布，但本周已经发布的内容并没有具体支持这一传言。周三夜间，Cloudflare首席执行官马修·普林斯又发了一系列警告，而一个困惑不安的舆论场后来才明白，这些内容似乎与Anthropic的后量子研究无关。"
+      ],
+      "sources": [
+        "WIRED"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "媒体怎么看",
+      "paras": [
+        "在WIRED看来，这些发现中有些具有直接的现实意义，包括美国等政府把采用后量子加密的指导，从未来几年完成转向尽快完成；但公众对高度技术性消息的感知和可以理解的恐慌，很大程度上来自知名技术人士大胆的公开猜测，以及大量无益的含混表态。文章还写到，临时拼凑的行业联盟和匆忙组成的专家组，在信息发布上显得吃力。"
+      ],
+      "sources": [
+        "WIRED"
+      ]
+    }
+  ],
+  "image_url": "img/62de04f6aded34ca92b5f4430365ada92722cff5.jpg",
+  "image_source": "WIRED",
+  "image_origin_url": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

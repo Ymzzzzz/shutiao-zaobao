@@ -1,0 +1,77 @@
+{
+  "id": "nac261975db69",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI否认已证明P等于BQP并威胁现有加密的传闻",
+  "original_title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+  "summary": "The Decoder报道，马丁·什克雷利在X上声称OpenAI已向美国情报机构报告P等于BQP的证明，可能影响RSA和比特币所用加密。OpenAI研究人员迅速否认，并称不应因此分心、忽视转向抗量子密码。",
+  "facts": [
+    {
+      "text": "马丁·什克雷利在X上声称，OpenAI已向美国情报机构报告P等于BQP的证明，但未提供证据。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+    },
+    {
+      "text": "OpenAI研究人员丹·罗伯茨和马克·陈迅速否认公司已证明P等于BQP。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+    },
+    {
+      "text": "什克雷利后来仍坚持该说法，但把证明归到一名接近OpenAI、并不在该公司任职的数学家。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据OpenAI研究人员称，这一传言不应分散各方把关键系统迁到抗量子密码的努力。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "is_primary": false,
+      "published_at": "2026-12-05T18:50:03+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T18:50:03+08:00",
+  "updated_at": "2026-12-05T18:50:03+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI否认已证明P等于BQP并威胁现有加密的传闻",
+  "lead_zh": "什克雷利声称OpenAI已向情报机构报告P等于BQP的证明，可能影响RSA和比特币加密；OpenAI研究人员迅速否认，并称不应因此分心。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，马丁·什克雷利在X上声称，OpenAI已向美国情报机构报告P等于BQP的证明，并称这可能影响广泛使用的加密和数字签名方案。他引用了未具名消息源和自己的网站Godel Terminal，但没有提供证据。OpenAI研究人员丹·罗伯茨和马克·陈迅速否认公司已证明这一结果。什克雷利后来仍坚持该说法，但把证明归到一名接近OpenAI、并不在该公司任职的数学家；这一版本与研究人员的否认并不矛盾。他承认自己并不理解该主题，称“醒来接到电话，就把听到的报了出去”。",
+        "报道解释，如果P等于BQP，古典计算机原则上就能在多项式时间内，解决量子计算机可在多项式时间内可靠解决的是非问题，这会牵动RSA以及比特币、以太坊所用的椭圆曲线签名；但仅有证明，并不必然意味着已有实用的破解方法。文章还提到，美国国家安全局、网络安全与基础设施安全局和ONCD等机构，连同德国BSI以及包括OpenAI在内的九家科技公司，已在**12月**初敦促迅速转向抗量子加密。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据这两名OpenAI研究人员称，这一传言不应分散把关键系统迁到抗量子密码的努力。密码学家纳迪姆·科贝西等人对什克雷利的说法提出了尖锐批评。报道还写到，Cloudflare随后把替换RSA和椭圆曲线密码、改用后量子方案的期限提前了两年，改到**2027年**。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/5ea28c12523e8192b14da60d663ce4a7b009cdb9.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

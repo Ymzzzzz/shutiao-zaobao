@@ -1,0 +1,77 @@
+{
+  "id": "ne6f66c0db05c",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI声称证伪四维光滑庞加莱猜想仍待独立验证",
+  "original_title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+  "summary": "IT之家报道，OpenAI在公开数学仓库发布一组关于四维光滑庞加莱猜想的预印本，声称内部模型构造出了反例。六篇论文约465页，并附有Lean形式化证明，但公司称合并时并未运行检查，结论仍待独立审查。",
+  "facts": [
+    {
+      "text": "OpenAI在公开数学研究仓库发布一组关于四维光滑庞加莱猜想的预印本，声称利用内部模型构造出了该猜想的反例。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/501.htm"
+    },
+    {
+      "text": "六篇论文合计约465页，从霍瓦诺夫同调和规范场论两个方向展开。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/501.htm"
+    },
+    {
+      "text": "OpenAI提供了Lean形式化证明，但称此次合并过程中并未运行Lean和Comparator检查，覆盖范围也仅限核心命题。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/501.htm"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据论文称，所构造的空间在拓扑意义上可变成标准四维球面，但不存在相应的光滑变换。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/501.htm"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/037/501.htm",
+      "is_primary": false,
+      "published_at": "2026-12-05T17:41:23+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T17:41:23+08:00",
+  "updated_at": "2026-12-05T17:41:23+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI声称证伪四维光滑庞加莱猜想仍待独立验证",
+  "lead_zh": "OpenAI发布一组预印本，声称内部模型为四维光滑庞加莱猜想构造出反例；六篇论文约465页，形式化证明仍待实际运行和独立审查。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家报道，OpenAI在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本，声称利用内部人工智能模型构造出了该猜想的反例。打头的论文《利用霍瓦诺夫同调检测奇异四维球面》提出一系列光滑同伦四维球面，并试图证明它们虽与标准四维球面有相同拓扑结构，却无法通过光滑变换相互转换。仓库中另外五篇预印本分别研究粘贴理论、扭结的二维球面、Yamabe不变量、非阿贝尔单极子计数和连通和结构，六篇合计约**465**页。",
+        "OpenAI还提供了Lean形式化证明，说明针对的是该猜想不成立这一命题，但采用了不同于配套论文的路线，利用环面填充和非阿贝尔单极子计数直接排除相关流形与标准四维球面光滑微分同胚的可能性。公司称，此次合并过程中并未运行Lean和Comparator检查；形式化证明也不覆盖柄分解、无穷多个不同光滑结构等全部结论。这些论文仍是预印本，尚未获得独立数学研究者的公开确认。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "四维光滑庞加莱猜想认为，任何与标准四维球面具有相同同伦类型的闭光滑四维流形，都应当与标准四维球面光滑同胚。据论文称，其构造的四维空间可以在拓扑意义上变成标准四维球面，但不存在相应的光滑变换。OpenAI在仓库说明中把相关成果描述为未经充分润色的原始研究材料，并提醒部分尚未形式化的结果可能存在问题。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "img/ee6a13345fc1954415bc8e6d536a1ceddf4038ad.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/854e300e-384a-4454-9bd8-f73908167320.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

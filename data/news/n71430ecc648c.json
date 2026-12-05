@@ -1,0 +1,77 @@
+{
+  "id": "n71430ecc648c",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "两家实验室确认未发布模型发现加密弱点并提前至2027年升级",
+  "original_title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+  "summary": "The Decoder报道，OpenAI与Anthropic首次正式确认，未发布模型发现了部分互联网加密的数学弱点。两家公司把自身系统转向NIST后量子标准的计划提前到2027年上半年，关键系统更早切换。",
+  "facts": [
+    {
+      "text": "OpenAI与Anthropic确认，研究人员各自使用未发布模型，发现了互联网所用密码学中的数学弱点。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+    },
+    {
+      "text": "联合声明证实了《纽约时报》早前报道，但未指明受影响的算法。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+    },
+    {
+      "text": "两家公司将自身系统采用NIST后量子标准的计划提前到2027年上半年，关键系统更早切换。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据The Decoder称，两家公司不会公布如何以及何时发现这些弱点，并限制对结果的访问。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "is_primary": false,
+      "published_at": "2026-12-06T04:04:56+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T04:04:56+08:00",
+  "updated_at": "2026-12-06T04:04:56+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "两家实验室确认未发布模型发现加密弱点并提前升级",
+  "lead_zh": "The Decoder报道，OpenAI与Anthropic确认未发布模型发现部分互联网加密的数学弱点，并将自身系统切换后量子标准的计划提前到2027年上半年。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，OpenAI与Anthropic确认，双方研究人员各自使用未发布的人工智能模型，发现了互联网所用密码学中的数学弱点。报道称，这份联合声明证实了《纽约时报》早前的报道，但没有指明受影响的算法。",
+        "文章指出，新的信息主要是两家公司自身系统的时间表：双方已把采用NIST后量子标准的计划提前，预计在**2027年**上半年完成切换，关键系统会更早切换。**12月2日**，美国ONCD、国家安全局和网络安全与基础设施安全局表示，不存在即时而广泛的威胁，但敦促迅速转向NIST后量子标准；OpenAI、Anthropic及其他科技公司当天也对此表示支持。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据报道，两家公司不会公布如何以及何时发现这些弱点，正在限制对结果的访问，并加强对最强模型的安保，以防止它们被用于开发针对广泛使用密码的新攻击。文章还写道，这份声明是两家互为竞争对手的实验室又一次公开共识，双方近期都发表了关于如何判断人工智能研发是否快于预期的内部研究。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/f5cf639871611d405b2a35959ac546acf66ca6a0.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

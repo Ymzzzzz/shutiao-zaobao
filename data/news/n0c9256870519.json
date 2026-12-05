@@ -1,0 +1,78 @@
+{
+  "id": "n0c9256870519",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "报道称中国开发者在封锁后转向蒸馏谷歌Gemini 4",
+  "original_title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+  "summary": "The Decoder援引《信息报》称，在Anthropic与OpenAI加强对蒸馏防护后，中国开发者更多转向复制谷歌Gemini 4 Carbon和Neon。谷歌已发现异常访问并封锁可疑账户，知情人士称目前收效有限。",
+  "facts": [
+    {
+      "text": "《信息报》报道，中国开发者正更多尝试通过蒸馏复制谷歌Gemini 4 Carbon和Gemini 4 Neon的能力。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    },
+    {
+      "text": "Anthropic称已将从Claude提取内部推理令牌的成功率降低90%至99%，并封禁了数万个账户。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    },
+    {
+      "text": "在内部自动测试中，能提取受保护推理的提示在GPT-6.2 Astra上成功率为0.2%，低于GPT-6 Astra的54%。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据谷歌发言人称，DeepMind会积极监测蒸馏尝试，一旦发现证据，连企业账户也会封锁。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "is_primary": false,
+      "published_at": "2026-12-06T00:07:52+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T00:07:52+08:00",
+  "updated_at": "2026-12-06T00:07:52+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "报道称中国开发者在封锁后转向蒸馏谷歌Gemini 4",
+  "lead_zh": "有报道称，两家实验室加强防护后，中国开发者更多尝试蒸馏谷歌新模型；谷歌已封锁可疑账户，知情人士称目前收效有限。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder援引《信息报》报道称，中国开发者正越来越多地尝试通过蒸馏，复制谷歌新推出的Gemini 4 Carbon和Gemini 4 Neon的能力。蒸馏是指用一个模型的输出去训练另一个模型。知情人士称，在Anthropic与OpenAI加强对Claude和GPT-6 Astra的蒸馏防护后，开发者转向了谷歌。",
+        "两名熟悉谷歌内部讨论的人士称，Google DeepMind近来发现异常访问模式，正在封锁可疑账户，包括企业账户，并准备追加防护。Anthropic称，已将从Claude提取内部推理令牌的行为降低**90%**至**99%**，并封禁了数万个账户。",
+        "OpenAI收紧GPT-6.2 Astra和GPT-6.2 Sol的防护后，内部自动测试中，先前有效的提示在GPT-6.2 Astra上成功率降至**0.2%**，低于GPT-6 Astra的**54%**；公司称每周还会封禁数千到数万个与协同活动相关的账户。谷歌威胁情报部门在9月的报告中曾说，部分针对Gemini的协同活动每次超过**1亿**条提示。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据谷歌发言人称，DeepMind会积极监测蒸馏尝试，一旦发现此类活动，连企业账户也会封锁。中国人工智能公司的员工则对《信息报》表示，他们蒸馏Gemini的努力目前收效甚微。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/0675c898bc937a2ed26d045f5aa69bec7a2bb78e.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

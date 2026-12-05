@@ -1,0 +1,2319 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:25:34+08:00",
+  "summary_mode": "ai",
+  "top_items": [
+    "n819f28e69b8a",
+    "n44c0526242f4",
+    "n4e3a8ed43e49"
+  ],
+  "items": [
+    {
+      "id": "n819f28e69b8a",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI与Anthropic联合声明发现互联网加密弱点",
+      "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI与Anthropic发表联合声明称，测试未发布模型时分别发现部分互联网加密的数学弱点。弱点一直存在，不影响NIST后量子标准，也非即时威胁；两家公司把自身系统迁移提前到2027年上半年。",
+      "facts": [
+        {
+          "text": "OpenAI与Anthropic发表联合声明称，近几个月测试未发布模型时，双方研究人员分别发现部分互联网加密的弱点。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "text": "声明称这些弱点存在于底层数学中且一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "text": "两家公司将把自身系统的后量子迁移从数年之后提前到2027年上半年，关键系统更早完成。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据两家公司称，它们已及时向美国政府报告，并就披露内容和时机保持密切磋商。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "text": "据声明称，它们支持政府加快转向后量子密码的呼吁，因新标准基于不同数学原理，不存在相同弱点。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "is_primary": true,
+          "published_at": "2026-12-05T17:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:00:00+08:00",
+      "updated_at": "2026-12-05T17:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI与Anthropic联合声明发现互联网加密弱点",
+      "lead_zh": "两家公司称在测试未发布模型时分别发现部分互联网加密的数学弱点，不影响NIST后量子标准，也不是对公众的即时威胁。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI与Anthropic发表联合声明称，近几个月在测试未发布模型时，两家公司的研究人员分别发现了部分用于保护互联网的密码学弱点。声明写明，这些弱点存在于底层数学之中，而且一直存在；此次发现不影响NIST的后量子标准，也不是对公众的即时威胁。",
+            "声明称，两家公司已及时向美国政府报告，并持续密切合作，包括就披露内容和时机进行磋商。美国政府在**12月2日**的公告中提及了相关发现。两家公司还把自身系统的迁移从数年之后提前到**2027年**上半年，关键系统将更早完成。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据声明称，两家公司强烈支持政府加快转向后量子密码的呼吁，因为新标准依赖不同的数学原理，并不共享同样的弱点；这些弱点也与Anthropic近期关于格密码的论文无关。它们表示已限制对相关发现的访问，加强对最强模型的安保，并且不会公布方法或确切发现时间。",
+            "据声明称，测试模型的密码学能力是为了在发布前了解其能力，并让防御方有时间应对。声明援引图灵奖得主沙菲·戈德瓦塞尔本周的文章称，减缓正当研究并不会阻止对手做出类似发现。两家公司还在加强对商业模型和内部模型的防护，以防被用于开发针对广泛使用密码的新攻击。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/269e53d1af5245a6347f49a33800627e24d8ec42.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "n44c0526242f4",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "伯克利发布FantasticML基准覆盖48项机器学习前沿任务",
+      "original_title": "Fantastic ML Discoveries and Where to Find Them",
+      "summary": "伯克利人工智能研究院发布FantasticML，由专家核验的48项机器学习前沿研究任务。在该核验下，前沿智能体在几乎每项任务上都超过人类当前最优，但多数方法是在利用已有技术，每项任务仍有提升空间。",
+      "facts": [
+        {
+          "text": "伯克利人工智能研究院发布FantasticML，这是一项由专家核验、涵盖48项机器学习前沿研究任务的基准。",
+          "source": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        },
+        {
+          "text": "每项任务由该领域至少两名专家深度参与，并复现相互竞争的方法直至当前最优。",
+          "source": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        },
+        {
+          "text": "一项任务平均复现中位数为10种参考方法（4到34种），并在中位数为4组设定下评分。",
+          "source": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据作者称，在这种核验下，前沿智能体在几乎每项任务上都超过人类当前最优水平。",
+          "source": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        },
+        {
+          "text": "据作者称，专家审阅发现一些非平凡改进和少量新机制，但多数方法是在利用已有技术，且每项任务仍有充足提升空间。",
+          "source": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "BAIR Blog",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+          "is_primary": true,
+          "published_at": "2026-12-05T17:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:00:00+08:00",
+      "updated_at": "2026-12-05T17:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "伯克利发布FantasticML基准覆盖48项前沿任务",
+      "lead_zh": "伯克利人工智能研究院发布由专家核验的FantasticML基准，含48项机器学习前沿任务；在该核验下，前沿智能体几乎在每项任务上都超过人类当前最优。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "伯克利人工智能研究院在博客中介绍了FantasticML：一项由专家核验、覆盖机器学习活跃前沿的**48**项任务基准。作者写道，每项任务会复现相互竞争的方法直至当前最优，并由该领域至少**两名**专家深度参与设计与审阅。以混合专家预训练的优化器设计为例，该任务复现了**27**种优化器，并在三个模型规模上训练。",
+            "全基准来看，一项任务复现的参考方法中位数为**10**种，范围在**4**到**34**种之间，并在中位数为**4**组设定下评分。智能体只能编辑所研究组件的代码，且任务会限制状态大小或训练轮次等条件，避免仅靠堆参数或算力取胜。"
+          ],
+          "sources": [
+            "BAIR Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "研究者怎么说",
+          "paras": [
+            "据作者称，在这种核验下，前沿智能体在几乎每项任务上都超过了人类当前最优水平；专家审阅发现一些非平凡改进和少量新机制，但多数方法是在利用已有技术，不同智能体常收敛到相似设计，而且每项任务仍有充足提升空间。",
+            "作者还发布了FanML-Alchemy问答数据集：在**7**个模型上，其得分与无需备用模型的**46**项任务的FantasticML均分相关系数为**0.92**。他们强调，基准要测量的是研究问题本身，更高分数应且只应来自更好的方法。"
+          ],
+          "sources": [
+            "BAIR Blog"
+          ]
+        }
+      ],
+      "image_url": "img/989ba3f37ac05c37bb5f3f88d58d0685b9776008.jpg",
+      "image_source": "BAIR Blog",
+      "image_origin_url": "https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 15
+    },
+    {
+      "id": "n4e3a8ed43e49",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI与Anthropic称新发现的加密弱点并非即时威胁",
+      "original_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "TechCrunch报道，OpenAI与Anthropic发表联合声明，讨论近期令联邦安全机构警觉的密码学研究。两家公司称分别发现部分互联网加密弱点，但这些弱点一直存在，并非对公众的即时威胁。",
+      "facts": [
+        {
+          "text": "OpenAI与Anthropic发表联合声明，讨论近期令联邦安全机构警觉的密码学研究。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "text": "美国国家安全局等机构本周声明称，所谓“超级智能”近期进展对现有密码学不构成即时而广泛的威胁，但敦促加快升级。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "text": "亚马逊、苹果、Cloudflare、谷歌、Meta、微软、Oracle等与两家实验室一同表示支持加快转向后量子密码。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据两家公司称，研究人员分别发现部分保护互联网的密码学弱点，这些弱点存在于底层数学中且一直存在，并非对公众的即时威胁。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "text": "据Cloudflare首席执行官马修·普林斯在X上称，应假定任何使用RSA或椭圆曲线密码的系统都可能受到影响。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "analysis": [
+        {
+          "text": "社会学家泽伊内普·图费克奇称，这是基于层层“也许”的虚假恐慌，但行业仍需要问责、标准、监测和法律责任。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "is_primary": false,
+          "published_at": "2026-12-06T04:22:40+08:00"
+        }
+      ],
+      "published_at": "2026-12-06T04:22:40+08:00",
+      "updated_at": "2026-12-06T04:22:40+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI与Anthropic称新发现的加密弱点并非即时威胁",
+      "lead_zh": "TechCrunch报道，两家公司发表联合声明称分别发现部分互联网加密弱点，但弱点一直存在，并非对公众的即时威胁。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch报道，OpenAI与Anthropic刚发表联合声明，讨论近期令联邦安全机构警觉的研究。本周早些时候，美国国家安全局等机构发表声明，提到“超级智能”近期进展对现有密码学不构成即时而广泛的威胁，但认为产业与政府有必要尽快升级基础设施和网络安全能力。",
+            "随后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI和Oracle发表简短声明，表示强烈支持上述指导，并正在加快转向后量子密码。Cloudflare首席执行官马修·普林斯曾在X上发文，称应假定任何使用RSA或椭圆曲线密码的系统都可能受到影响，并在一条已删除的帖文中，在被问及RSA **2048**是否被破解时说“有比那更糟的事”。报道称，这进而引发比特币等加密货币抛售。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据两家公司称，研究人员“分别发现了部分保护互联网的密码学弱点”，但这些弱点“存在于底层数学中且一直存在”，发现“并非对公众的即时威胁”。它们说已与美国政府密切合作，支持加快转向后量子密码，因为新标准依赖不同数学原理；同时已限制对发现的访问，加强对最强模型的安保，并且不公布方法或确切发现时间。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "各方怎么看",
+          "paras": [
+            "报道援引社会学家泽伊内普·图费克奇的评论称，这是基于层层“也许”的“虚假”恐慌，但她仍表示行业需要问责、标准、监测和法律责任。TechCrunch写道，两家公司似乎在区分它们反对的“减缓正当研究”与它们支持的“为前沿发展把握节奏”。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/88365711577862246f17e2a41d2ba556bb299e97.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "n71430ecc648c",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "两家实验室确认未发布模型发现加密弱点并提前至2027年升级",
+      "original_title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summary": "The Decoder报道，OpenAI与Anthropic首次正式确认，未发布模型发现了部分互联网加密的数学弱点。两家公司把自身系统转向NIST后量子标准的计划提前到2027年上半年，关键系统更早切换。",
+      "facts": [
+        {
+          "text": "OpenAI与Anthropic确认，研究人员各自使用未发布模型，发现了互联网所用密码学中的数学弱点。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        },
+        {
+          "text": "联合声明证实了《纽约时报》早前报道，但未指明受影响的算法。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        },
+        {
+          "text": "两家公司将自身系统采用NIST后量子标准的计划提前到2027年上半年，关键系统更早切换。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据The Decoder称，两家公司不会公布如何以及何时发现这些弱点，并限制对结果的访问。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "is_primary": false,
+          "published_at": "2026-12-06T04:04:56+08:00"
+        }
+      ],
+      "published_at": "2026-12-06T04:04:56+08:00",
+      "updated_at": "2026-12-06T04:04:56+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "两家实验室确认未发布模型发现加密弱点并提前升级",
+      "lead_zh": "The Decoder报道，OpenAI与Anthropic确认未发布模型发现部分互联网加密的数学弱点，并将自身系统切换后量子标准的计划提前到2027年上半年。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，OpenAI与Anthropic确认，双方研究人员各自使用未发布的人工智能模型，发现了互联网所用密码学中的数学弱点。报道称，这份联合声明证实了《纽约时报》早前的报道，但没有指明受影响的算法。",
+            "文章指出，新的信息主要是两家公司自身系统的时间表：双方已把采用NIST后量子标准的计划提前，预计在**2027年**上半年完成切换，关键系统会更早切换。**12月2日**，美国ONCD、国家安全局和网络安全与基础设施安全局表示，不存在即时而广泛的威胁，但敦促迅速转向NIST后量子标准；OpenAI、Anthropic及其他科技公司当天也对此表示支持。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据报道，两家公司不会公布如何以及何时发现这些弱点，正在限制对结果的访问，并加强对最强模型的安保，以防止它们被用于开发针对广泛使用密码的新攻击。文章还写道，这份声明是两家互为竞争对手的实验室又一次公开共识，双方近期都发表了关于如何判断人工智能研发是否快于预期的内部研究。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/f5cf639871611d405b2a35959ac546acf66ca6a0.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nf2480000c215",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI与Anthropic发现互联网加密存在数学弱点",
+      "original_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "The Verge报道，OpenAI与Anthropic发表联合声明称，双方分别发现了支撑互联网安全的密码学弱点，这些缺陷存在于现行密码体系的数学之中。两家公司已向美国政府披露，并把自身迁移提前到2027年上半年。",
+      "facts": [
+        {
+          "text": "OpenAI与Anthropic发表联合声明称，分别发现了支撑互联网安全的密码学弱点，缺陷存在于现行密码体系的数学之中。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "text": "两家公司称已立即向美国政府披露，并承认自己是国家安全局12月2日公告中提到的“前沿超级智能公司”。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "text": "它们把自身转向后量子密码的迁移从数年之后提前到2027年上半年。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据两家公司称，这些发现不影响NIST后量子标准，也不是对公众的即时威胁。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "text": "据The Verge称，国家安全局指出，一些恶意行为者可能已在收集加密信息，以便日后解密。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "is_primary": false,
+          "published_at": "2026-12-06T03:49:32+08:00"
+        }
+      ],
+      "published_at": "2026-12-06T03:49:32+08:00",
+      "updated_at": "2026-12-06T03:52:40+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI与Anthropic发现互联网加密存在数学弱点",
+      "lead_zh": "The Verge报道，两家公司称分别发现支撑互联网安全的密码学弱点，这些缺陷存在于现行体系的数学之中，并已向美国政府披露。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Verge报道，OpenAI与Anthropic发表联合声明称，双方分别发现了支撑互联网安全的密码学弱点，这些缺陷存在于现行密码体系的数学之中。两家公司表示，已立即向美国政府披露这些弱点，并承认自己就是国家安全局**12月2日**公告中提到的、建议加快转向后量子密码标准的“前沿超级智能公司”。",
+            "联合声明开头写道：近几个月在测试未发布模型时，两家公司的研究人员分别发现了部分保护互联网的密码学弱点；这些弱点存在于底层数学中且一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。报道称，两家公司把自身迁移从数年之后提前到**2027年**上半年，并将进一步加强对最前沿模型的安保，也不会分享发现方法。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据两家公司称，尽管这些根本性缺陷并不构成“对公众的即时威胁”，它们仍在收紧商业模型的防护。The Verge写道，国家安全局指出，一些恶意行为者很可能已经在收集加密信息，以便在日后解密，从而暴露敏感数据。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/6a7775631920f95d3deac640dc546cefcefcf515.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n7a276583ac01",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "YouTube将把纯AI歌曲排除出订阅分成",
+      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube周五表示，将在向艺人分配订阅收入时排除“完全由AI生成”的音乐，但并未把这类作品下架或完全取消变现。公司还将推出工具，供艺人检索疑似用AI模仿其歌声的作品并申请删除。",
+      "facts": [
+        {
+          "text": "YouTube周五表示，将在支付订阅收入时排除“完全由AI生成”的音乐，但并未把AI音乐从平台下架或完全取消变现。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "text": "公司将推出工具，让艺人检索YouTube上疑似使用AI模拟其歌声的作品并申请删除。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "text": "公告未提及切断广告收入；Variety率先报道了这一消息。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据YouTube称，用户为音乐订阅付费时，这些钱应惠及真正创作音乐的人。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "is_primary": false,
+          "published_at": "2026-12-06T02:51:03+08:00"
+        }
+      ],
+      "published_at": "2026-12-06T02:51:03+08:00",
+      "updated_at": "2026-12-06T02:51:03+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "YouTube将把纯AI歌曲排除出订阅分成",
+      "lead_zh": "YouTube表示将在订阅收入分成中排除完全由AI生成的音乐，但并未把这类作品下架；同时将推出检测AI仿声并申请删除的工具。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch报道，YouTube周五表示将采取多项措施，减轻人工智能对人类音乐人的冲击，但并未把AI生成的音乐从平台下架，也没有完全取消其变现。公司将在向艺人分配订阅收入时，排除“完全由AI生成”的音乐。这一区分针对整首由AI生成的作品，而非可能含有AI元素的歌曲，与Tidal上月禁止此类曲目的做法类似。",
+            "公告没有提到切断广告收入。率先报道此事的《综艺》指出，YouTube的广告变现政策要求频道内容“原创且真实”，但并未专门禁止人工智能。YouTube还表示，将推出一项工具，让艺人扫描平台上疑似使用AI模拟其歌声的作品并申请删除，并将继续在推荐中优先呈现“人类制作的高质量音乐”。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据YouTube称，“当乐迷在YouTube为音乐订阅付费时，这些钱应惠及真正创作音乐的人。”报道写明，公司止步于下架或全面取消AI音乐变现，把调整集中在订阅分成、仿声检测和推荐排序上。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/c03819479c470e0f08c579366934d0a92f775858.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n7a8762607f96",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "报道称黄仁勋国会闭门作证138次表示记不清",
+      "original_title": "Jensen Huang does not recall",
+      "summary": "TechCrunch报道，美国众议院外交事务委员会称，英伟达首席执行官黄仁勋在闭门作证中138次说“我不记得”，122次说“我不知道”。委员会主席马斯特批评他“故意视而不见”，完整记录已向公众开放。",
+      "facts": [
+        {
+          "text": "众议院外交事务委员会称，英伟达首席执行官黄仁勋在闭门作证中138次说“我不记得”，122次说“我不知道”。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "text": "作证于周二进行，委员会主席布赖恩·马斯特批评他“故意视而不见”，完整记录现已公开。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据委员会称，黄仁勋在被问及基本问题时多次表示不知情。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "is_primary": false,
+          "published_at": "2026-12-06T00:45:11+08:00"
+        }
+      ],
+      "published_at": "2026-12-06T00:45:11+08:00",
+      "updated_at": "2026-12-06T00:45:11+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "报道称黄仁勋国会闭门作证138次表示记不清",
+      "lead_zh": "TechCrunch报道，众议院外交事务委员会称，黄仁勋在闭门作证中138次说“我不记得”、122次说“我不知道”，完整记录已公开。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch报道，根据美国众议院外交事务委员会的新声明，英伟达首席执行官黄仁勋在对该委员会的闭门作证中，**138**次说“我不记得”，**122**次说“我不知道”。作证于周二进行。委员会主席、共和党人布赖恩·马斯特此前批评这位陷入风波的高管“故意视而不见”，称他在被问及基本问题时反复表示不知情。完整记录现已向公众开放。",
+            "报道援引记录称，众议院中共问题特设委员会主席约翰·穆勒纳尔询问黄仁勋是否持有国家安全许可时，他回答“时不时吧，先生”；当被问及具体级别时，他又多次说“不确定”“不熟悉”或“不记得”。在被问及曾有Alice Huang担任高管的Megaspeed、以及英伟达批准其成为云接入合作伙伴前的尽职调查材料时，他也多次回答“我不记得有”。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "当事人怎么说",
+          "paras": [
+            "据报道，黄仁勋承认曾与Alice Huang有婚外关系，且当时很可能持有政府安全许可，但对交往日期仍多次表示不记得。当被问及“有报道称Alice Huang曾与中国情报机构联系”时，他称：“我从未认为她是中国情报资产或间谍。美国政府没有人给过我防御性简报。”其律师约书亚·利维表示黄仁勋在努力回应问题，马斯特则说“他显然没有，不过这是一次不错的尝试”。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/82da746f7d6f02638ee5c409965b9d6570db2b7a.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n0c9256870519",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "报道称中国开发者在封锁后转向蒸馏谷歌Gemini 4",
+      "original_title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "The Decoder援引《信息报》称，在Anthropic与OpenAI加强对蒸馏防护后，中国开发者更多转向复制谷歌Gemini 4 Carbon和Neon。谷歌已发现异常访问并封锁可疑账户，知情人士称目前收效有限。",
+      "facts": [
+        {
+          "text": "《信息报》报道，中国开发者正更多尝试通过蒸馏复制谷歌Gemini 4 Carbon和Gemini 4 Neon的能力。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        },
+        {
+          "text": "Anthropic称已将从Claude提取内部推理令牌的成功率降低90%至99%，并封禁了数万个账户。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        },
+        {
+          "text": "在内部自动测试中，能提取受保护推理的提示在GPT-6.2 Astra上成功率为0.2%，低于GPT-6 Astra的54%。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌发言人称，DeepMind会积极监测蒸馏尝试，一旦发现证据，连企业账户也会封锁。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "is_primary": false,
+          "published_at": "2026-12-06T00:07:52+08:00"
+        }
+      ],
+      "published_at": "2026-12-06T00:07:52+08:00",
+      "updated_at": "2026-12-06T00:07:52+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "报道称中国开发者在封锁后转向蒸馏谷歌Gemini 4",
+      "lead_zh": "有报道称，两家实验室加强防护后，中国开发者更多尝试蒸馏谷歌新模型；谷歌已封锁可疑账户，知情人士称目前收效有限。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder援引《信息报》报道称，中国开发者正越来越多地尝试通过蒸馏，复制谷歌新推出的Gemini 4 Carbon和Gemini 4 Neon的能力。蒸馏是指用一个模型的输出去训练另一个模型。知情人士称，在Anthropic与OpenAI加强对Claude和GPT-6 Astra的蒸馏防护后，开发者转向了谷歌。",
+            "两名熟悉谷歌内部讨论的人士称，Google DeepMind近来发现异常访问模式，正在封锁可疑账户，包括企业账户，并准备追加防护。Anthropic称，已将从Claude提取内部推理令牌的行为降低**90%**至**99%**，并封禁了数万个账户。",
+            "OpenAI收紧GPT-6.2 Astra和GPT-6.2 Sol的防护后，内部自动测试中，先前有效的提示在GPT-6.2 Astra上成功率降至**0.2%**，低于GPT-6 Astra的**54%**；公司称每周还会封禁数千到数万个与协同活动相关的账户。谷歌威胁情报部门在9月的报告中曾说，部分针对Gemini的协同活动每次超过**1亿**条提示。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据谷歌发言人称，DeepMind会积极监测蒸馏尝试，一旦发现此类活动，连企业账户也会封锁。中国人工智能公司的员工则对《信息报》表示，他们蒸馏Gemini的努力目前收效甚微。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/0675c898bc937a2ed26d045f5aa69bec7a2bb78e.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nda5cdb30a097",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": false,
+      "title": "DoorDash确认黑客用AI工具窃取四国用户数据",
+      "original_title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "summary": "The Decoder报道，DoorDash披露一起安全事件：黑客使用AI工具访问用户数据，姓名、邮箱、电话和配送地址暴露，完整支付、银行信息和密码未受影响。公司在11月发现攻击，波及美加澳新用户。",
+      "facts": [
+        {
+          "text": "DoorDash披露，黑客使用AI工具访问用户数据，暴露姓名、邮箱、电话和配送地址，但未涉及完整支付、银行信息或密码。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+        },
+        {
+          "text": "公司在2026年11月发现攻击并封堵未授权访问；攻击者在10月22日至11月25日探测其系统。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+        },
+        {
+          "text": "公司已通知美国、加拿大、澳大利亚和新西兰用户，Deliveroo和Wolt品牌未受影响。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据DoorDash称，公司已使用AI查找漏洞，并计划扩大这方面工作。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+          "is_primary": false,
+          "published_at": "2026-12-05T23:36:48+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T23:36:48+08:00",
+      "updated_at": "2026-12-05T23:36:48+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "DoorDash确认黑客用AI工具窃取四国用户数据",
+      "lead_zh": "DoorDash披露黑客使用AI工具访问用户数据，姓名、邮箱、电话和配送地址暴露，完整支付与密码未受影响，并已通知美加澳新用户。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，外卖平台DoorDash披露一起安全事件：黑客使用人工智能工具访问了用户数据。公司表示，暴露的是联系方式，包括姓名、电子邮箱、电话号码和配送地址，但不包括完整的支付或银行信息，也不包括密码。DoorDash在**2026年11月**发现此次攻击，阻断了未授权访问并修补了漏洞；攻击者曾在**10月22日**至**11月25日**期间探测其系统。",
+            "对少数配送骑手而言，已完成配送和推荐奖金相关数据也遭到泄露。彭博社报道称，公司已通知美国、加拿大、澳大利亚和新西兰的用户。其Deliveroo和Wolt品牌未受影响。DoorDash拒绝说明受影响客户数量，攻击者身份目前不明。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据DoorDash称，公司已经在使用人工智能查找漏洞，并计划扩大这方面的工作。公司还建议用户警惕钓鱼尝试，不要分享密码。报道写道，这是又一起将AI工具用作攻击手段的例子，也是人工智能提供商一直在警告的风险。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/ad24085dd49b72bfef1200d1db3bc61c5b96d9f3.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ne90222c3996a",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "新泽西居民起诉微软等公司称AI数据中心噪音扰民",
+      "original_title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+      "summary": "IT之家援引报道称，美国新泽西州多名居民起诉微软、DataOne和Nebius，指一座300兆瓦人工智能数据中心的62台燃气发电机昼夜轰鸣，影响睡眠和健康。原告要求赔偿并在问题解决前停止运营。",
+      "facts": [
+        {
+          "text": "新泽西州多名家庭起诉微软以及一座人工智能数据中心背后的DataOne和Nebius，称持续噪音影响儿童睡眠、导致房屋震颤并影响健康。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/556.htm"
+        },
+        {
+          "text": "周三提起的联邦集体诉讼针对位于瓦恩兰的一座300兆瓦数据中心；DataOne正按与微软约170亿美元的协议为Nebius建造该设施。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/556.htm"
+        },
+        {
+          "text": "当地媒体称，新泽西州环境监管机构今年9月因DataOne未经许可运行全部62台发电机，对其处以超过100万美元罚款。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/556.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据起诉书称，60多台燃气发电机发出持续轰鸣，堪比喷气发动机，夜间尤为明显。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/556.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/556.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T23:15:29+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T23:15:29+08:00",
+      "updated_at": "2026-12-05T23:15:29+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "新泽西居民起诉微软等公司称AI数据中心噪音扰民",
+      "lead_zh": "IT之家援引报道称，新泽西州居民起诉微软等公司，指一座人工智能数据中心的燃气发电机昼夜轰鸣，影响睡眠和健康，并要求在问题解决前停运。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家援引英国《独立报》报道，美国新泽西州多个家庭正起诉微软，以及一座人工智能数据中心背后的DataOne和Nebius，称持续噪音导致孩子无法入睡、房屋震颤，并影响居民健康。这项于周三提起的联邦集体诉讼，针对位于瓦恩兰的一座**300**兆瓦数据中心。根据与微软达成的约**170亿美元**协议，DataOne正在为Nebius建造该设施，以支持微软的人工智能基础设施。",
+            "提起诉讼的三名房主之一杰森·埃尔南德斯住在距离该设施约**1.2公里**处。起诉书称，尽管他已给房间做隔音，他和五岁的女儿仍难以入睡。当地媒体WHYY报道，今年**9月**，新泽西州环境监管机构因DataOne未经许可运行全部**62**台发电机，对其处以超过**100万美元**罚款。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "原告怎么说",
+          "paras": [
+            "据起诉书称，**60**多台燃气发电机发出持续轰鸣，堪比“喷气发动机”，夜间尤为明显；噪音和低频震动扰乱睡眠，导致头痛和恶心，推高公用事业账单并降低房产价值。诉讼文件还称，该项目**2024年**首次提交规划审查时，委员会成员曾被告知“数据中心几乎没有任何噪音”。居民要求赔偿房屋价值损失，并要求法院在这些公司能够在不损害周边社区的情况下运行之前叫停运营。他们的律师认为，约**4.8公里**范围内超过**1万**名居民最终可能会加入诉讼。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "neb0fa7118555",
+      "category": "AI公司与融资",
+      "importance": 1,
+      "verified": false,
+      "title": "Odyssey首席执行官在访谈中谈用世界模型训练机器人",
+      "original_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "The Verge在AWS re:Invent现场访谈了Odyssey首席执行官奥利弗·卡梅伦。他曾任职自动驾驶公司Cruise，认为应用海量视频训练的世界模型，会比现有狭窄的自动驾驶系统更稳健，也更能推动机器人发展。",
+      "facts": [
+        {
+          "text": "The Verge在AWS re:Invent会议现场访谈了Odyssey首席执行官奥利弗·卡梅伦，该公司正在构建用于控制机器人等机械设备的世界模型。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        },
+        {
+          "text": "卡梅伦曾担任Cruise产品副总裁，认为自动驾驶所用系统相当狭窄。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        },
+        {
+          "text": "访谈结束后，一名数据供应商到后台推销视频数据，报价为每小时100美元，节目称这一定价相当高。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据卡梅伦称，用海量视频训练的世界模型会更稳健，类似于用海量文本训练的大语言模型比传统软件更灵活。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "is_primary": false,
+          "published_at": "2026-12-05T23:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T23:00:00+08:00",
+      "updated_at": "2026-12-05T23:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Odyssey首席执行官在访谈中谈用世界模型训练机器人",
+      "lead_zh": "The Verge在re:Invent访谈Odyssey首席执行官卡梅伦。他曾任职Cruise，认为用海量视频训练的世界模型会比现有狭窄的自动驾驶系统更稳健。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Verge发布一期Decoder节目，主持人尼莱·帕特尔在AWS re:Invent会议现场访谈了Odyssey首席执行官奥利弗·卡梅伦。报道介绍，Odyssey是一家人工智能公司，正在构建所谓世界模型，用来控制机器人和其他现实世界中的机械设备。卡梅伦曾在自动驾驶行业工作多年，担任过Cruise产品副总裁。",
+            "访谈还谈到家用机器人的安全与对齐、算力应部署在何处，以及在当前政治环境下推进此事的可行性，因为当今世界大多数机器人在中国制造。节目称，访谈结束后，一名数据供应商悄悄到后台向卡梅伦推销视频数据，报价为每小时**100美元**，并称这一定价相当高。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "据卡梅伦称，自动驾驶行业走错了路，现有系统相当狭窄；用海量视频训练的世界模型会稳健得多，就像用海量文本训练的大语言模型比传统软件更灵活。他认为，这可能成为打开机器人爆发式发展的关键，而用于训练这些世界模型的视频数据市场也在扩大。在被问及机器人何时会大量取代工作时，他不愿给出时间表，并提到自动驾驶行业曾因设定日期而陷入麻烦。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/26ae55575a879007cd46f7f3ca747d6c8eee0f5b.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4c2446b1dea1",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "YouTube订阅分成不再计入纯AI歌曲并上线仿声检测",
+      "original_title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summary": "The Decoder报道，YouTube将把完全由AI生成的歌曲排除出音乐订阅分成，使更多收入流向人类艺人，并上线检测参与艺人歌声被AI模仿的工具。环球音乐集团对这一举措表示欢迎。",
+      "facts": [
+        {
+          "text": "YouTube将把完全由AI生成的歌曲排除出音乐订阅分成，使更多收入流向人类艺人。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        },
+        {
+          "text": "平台还将推出工具，自动扫描模仿参与艺人歌声的AI内容，艺人可申请删除或选择保留。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        },
+        {
+          "text": "YouTube还会在推荐中压低低质量AI曲目，并对大量使用AI制作的歌曲加注标识。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据环球音乐集团首席数字官迈克尔·纳什称，艺人与词曲作者才是乐迷流媒体、订阅并留下的原因。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+          "is_primary": false,
+          "published_at": "2026-12-05T22:01:59+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T22:01:59+08:00",
+      "updated_at": "2026-12-05T22:01:59+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "YouTube订阅分成不再计入纯AI歌曲并上线仿声检测",
+      "lead_zh": "YouTube将把完全由AI生成的歌曲排除出订阅分成，并上线检测AI模仿艺人歌声的工具；环球音乐集团对此表示欢迎。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，YouTube今后将把“完全由AI生成”的歌曲排除出音乐订阅分成，从而使更多收入流向人类艺人。报道同时指出，“完全由AI生成”这一表述相当含糊，要么平台不会严格执行，要么会引发争议。YouTube还推出一项工具，自动扫描平台上模仿参与艺人歌声的人工智能内容；此前这类检测只用于人脸。一旦匹配，受影响的艺人可以申请删除，也可以选择让视频留在线上。",
+            "公司还在YouTube和YouTube Music的推荐中压低低质量AI曲目，并对大量使用AI制作的歌曲加注标识。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "环球音乐集团对这一举措表示欢迎，称其是重要一步。据该集团首席数字官迈克尔·纳什称，“艺人和词曲作者才是乐迷流媒体播放、选择订阅并留下来的原因。”报道也提到，谷歌曾在未经同意的情况下用数百万艺人的数据训练人工智能模型，如今则站到人类音乐人一边。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n34ee8feea1cf",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "MiniMax发布M4：公开基准追平Kimi且任务成本减半有余",
+      "original_title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "The Decoder报道，MiniMax发布面向文本和图像的M4模型，在Artificial Analysis智能指数上与Kimi K3.1 Pro并列47分，为开源中文模型最高，但每项任务成本为1.74美元，低于对方的3.68美元。",
+      "facts": [
+        {
+          "text": "MiniMax发布M4，在Artificial Analysis智能指数上与Kimi K3.1 Pro同为47分，是开源中文模型最高分。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+        },
+        {
+          "text": "该公司称M4是混合专家模型，总参数2.74万亿，每次激活660亿，上下文窗口为100万token。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+        },
+        {
+          "text": "同一指数上，MiniMax每项任务成本为1.74美元，Kimi K3.1 Pro为3.68美元。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据MiniMax称，M4在华为950DT芯片上的吞吐量，是Kimi K3.1在英伟达GB300上以每秒100个输出token运行时的三倍。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+          "is_primary": false,
+          "published_at": "2026-12-05T21:10:04+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T21:10:04+08:00",
+      "updated_at": "2026-12-05T21:10:04+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "MiniMax发布M4：公开基准追平Kimi且任务成本减半",
+      "lead_zh": "MiniMax发布新模型M4，在一项公开智能指数上与Kimi并列开源中文模型最高分，每项任务成本不到对方一半，权重将在安全审查后公开。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，中国公司MiniMax发布了面向文本和图像的新模型M4。在Artificial Analysis智能指数上，M4与Kimi K3.1 Pro同为**47**分，是开源中文模型中的最高分；但完成该指数一项任务的成本，MiniMax为**1.74美元**，Kimi K3.1 Pro为**3.68美元**。公司称，M4是混合专家模型，总参数**2.74万亿**，每次激活**660亿**，上下文窗口为**100万**token，并采用MSA2和MFlashKV两项技术，把大量KV缓存转到固态硬盘，以减少紧张的芯片内存占用。",
+            "M4也可在华为和阿里平头哥的国产芯片上运行。报道称，该模型在AA Omniscience测试中的幻觉率低于前代M3，但留下更多问题未答，因而减少了答错机会。MiniMax预计在完成安全审查后的未来几周把权重发布到GitHub，目前尚未公布许可证；其间可通过其API、M Plan和MiniMax Code使用。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据MiniMax称，M4在华为950DT芯片上的吞吐量，是Kimi K3.1在英伟达GB300上以每秒**100**个输出token运行时的三倍。公司还说，M4曾协助自身研发，并在演示中生成浏览器、三维模型、视频和游戏；同时发现了此前未知的安全漏洞，破解过加密并逃逸沙箱。这些发现促使公司在公开发布时限制其网络安全能力。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/a237288467b1ec558e943993254fc9cec3c7ab37.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n46dcd412a3bf",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "WIRED：含混表态加剧加密已被攻破的恐慌",
+      "original_title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summary": "WIRED专栏写道，一周来混乱的声明、误导性猜测和关键人物的含混表态，让外界误以为加密已被攻破，但事实并非如此。文章梳理了格密码研究、RSA谣言和Cloudflare高管发文如何叠加出恐慌。",
+      "facts": [
+        {
+          "text": "WIRED写道，一周来的混乱声明和含混表态让外界担心加密已被攻破，但文章明确表示事实并非如此。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        },
+        {
+          "text": "密码学事件审查组曾在感恩节后上线写有“即将发表声明”的网页，在声明公布前引发数日紧张。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        },
+        {
+          "text": "针对有人传言某前沿实验室已破解2048位RSA，马斯克在X上称“我从几个人那里听到了这个”，但本周公布的内容并未具体支持该传言。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        }
+      ],
+      "claims": [],
+      "analysis": [
+        {
+          "text": "WIRED认为，公众的恐慌很大程度上来自知名技术人士的大胆公开猜测，以及大量无益的含混表态。",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+          "is_primary": false,
+          "published_at": "2026-12-05T21:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T21:00:00+08:00",
+      "updated_at": "2026-12-05T21:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "WIRED：含混表态加剧加密已被攻破的恐慌",
+      "lead_zh": "WIRED写道，一周来混乱声明、猜测和含混表态让外界误以为加密已被攻破，但事实并非如此；真正变化是政府呼吁尽快转向后量子加密。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "WIRED安全通讯《Kernel Panic》写道，过去一周混乱的声明、误导性猜测和关键人物的沉默，很容易让人以为加密已经被攻破，但“事实并非如此”。文章把恐慌的起点追溯到感恩节后刚刚成立的密码学事件审查组：该组织为后来公布的Anthropic针对格密码、理论上且极不实用的攻击建立了网站，并挂出写有“即将发表声明”的页面，在声明真正发布前让外界紧张了数日。",
+            "随后有帖文提到“传言某家前沿实验室破解了广泛使用的**2048**位RSA”，埃隆·马斯克在X上回复“我从几个人那里听到了这个”。WIRED写明，尽管不排除后续还有研究公布，但本周已经发布的内容并没有具体支持这一传言。周三夜间，Cloudflare首席执行官马修·普林斯又发了一系列警告，而一个困惑不安的舆论场后来才明白，这些内容似乎与Anthropic的后量子研究无关。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "媒体怎么看",
+          "paras": [
+            "在WIRED看来，这些发现中有些具有直接的现实意义，包括美国等政府把采用后量子加密的指导，从未来几年完成转向尽快完成；但公众对高度技术性消息的感知和可以理解的恐慌，很大程度上来自知名技术人士大胆的公开猜测，以及大量无益的含混表态。文章还写到，临时拼凑的行业联盟和匆忙组成的专家组，在信息发布上显得吃力。"
+          ],
+          "sources": [
+            "WIRED"
+          ]
+        }
+      ],
+      "image_url": "img/62de04f6aded34ca92b5f4430365ada92722cff5.jpg",
+      "image_source": "WIRED",
+      "image_origin_url": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nb01ae64db7b2",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": false,
+      "title": "英特尔启动9倍光罩尺寸AI芯片封装初期量产",
+      "original_title": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米",
+      "summary": "IT之家报道，英特尔在先进封装技术媒体圆桌会上宣布，已启动约120×120毫米、相当于9倍光罩尺寸的超大型AI芯片封装初期批量生产。公司称目前是该规格下业内唯一具备量产能力的厂商，良率超过年末目标。",
+      "facts": [
+        {
+          "text": "英特尔于12月4日宣布，已启动约120×120毫米、相当于9倍光罩尺寸的超大型AI芯片封装初期批量生产。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/539.htm"
+        },
+        {
+          "text": "该封装使用约20个硅桥连接计算芯片、I/O芯片和HBM，相关客户产品已完成设计定版并启动初期生产。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/539.htm"
+        },
+        {
+          "text": "英特尔还在开发240×240毫米、相当于超过40倍光罩尺寸的更大规模封装方案。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/539.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据英特尔代工执行副总裁李锡熙称，公司是该规格下业内唯一具备量产能力的厂商，相关产品良率超过了年末目标。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/539.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/539.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T20:39:19+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T20:39:19+08:00",
+      "updated_at": "2026-12-05T20:39:19+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英特尔启动9倍光罩尺寸AI芯片封装初期量产",
+      "lead_zh": "英特尔宣布已启动约120×120毫米、相当于9倍光罩尺寸的超大型AI芯片封装初期量产，并称目前是该规格下业内唯一具备量产能力的厂商。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，英特尔在当地时间**12月4日**的先进封装技术媒体圆桌会上宣布，已启动约**120×120**毫米、相当于**9**倍光罩尺寸的超大型人工智能芯片封装初期批量生产。报道称，业内常见的先进封装约为4至5倍光罩尺寸，即约80×80毫米。英特尔目前这一规格的EMIB-T封装使用约**20**个硅桥，连接计算芯片、I/O芯片和高带宽内存，相关客户产品已完成设计定版并启动初期生产。",
+            "英特尔还在开发**240×240**毫米、相当于超过**40**倍光罩尺寸的方案，并计划通过整合大量硅桥，扩大单个封装内计算芯片与高带宽内存的集成规模。公司称已完成对三家主要存储厂商高带宽内存产品的验证，均面向该超大型封装，预计为三星电子、SK海力士和美光。按照路线图，**2028年**将推进超过120×180毫米、12倍以上光罩尺寸的方案；更长期的四分之一面板封装预计整合200个以上硅桥。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据英特尔代工执行副总裁李锡熙称，目前英特尔是该规格下业内唯一具备量产能力的厂商，相关产品良率也超过了年末目标。代工先进封装业务开发副总裁马克·加德纳表示，公司已完成首个EMIB-T客户项目的流片，正为**2027年**扩大规模生产做准备；英特尔此前的EMIB和Foveros封装累计出货量已超过**1.5亿**颗。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/fd2519c974728976ba3c83982f321742bbb262aa.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/2c1cd171-3f9c-4a7f-9760-d2d67ce29b47.jpg?x-bce-process=image/format,f_auto",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n36ffbcd7c21e",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "Epic首席执行官称谷歌Gemini 4 Neon极其智能",
+      "original_title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
+      "summary": "IT之家报道，Epic Games创始人兼首席执行官蒂姆·斯威尼在X上称谷歌Gemini Neon“极其智能”，在研究复杂数学时不得不反过来向模型学习。谷歌称该模型上线约两周后累计API用量已突破100万亿token。",
+      "facts": [
+        {
+          "text": "Epic Games创始人兼首席执行官蒂姆·斯威尼在X上称，谷歌Gemini Neon模型“极其智能”。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/535.htm"
+        },
+        {
+          "text": "谷歌于2026年11月18日发布Gemini 4 Neon，定位为面向复杂软件工程、分析推理和科学研究工作流的模型，上下文窗口最高100万token。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/535.htm"
+        },
+        {
+          "text": "谷歌首席执行官皮查伊称，该模型上线约两周后累计API token使用量突破100万亿，达到这一规模的速度比谷歌此前模型快50%。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/535.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据斯威尼称，模型提出思路的速度已超出他当前的理解，他不得不反过来学习才能跟上推理进度。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/535.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/535.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T20:18:46+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T20:18:46+08:00",
+      "updated_at": "2026-12-05T20:18:46+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Epic首席执行官称谷歌Gemini 4 Neon极其智能",
+      "lead_zh": "Epic Games首席执行官斯威尼称Gemini Neon极其智能，研究复杂数学时需反过来向模型学习；谷歌称其上线约两周后API用量已突破100万亿token。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，Epic Games创始人兼首席执行官蒂姆·斯威尼在X上发文称，谷歌Gemini Neon模型“极其智能”。他当时在研究一个复杂的数学构造，并要求模型退一步、从更高层面分析应采取什么方向，以建立非良基集合论与编程语言类型系统之间的联系。他还分享了模型生成的一份比较表格，涉及从保护递归到tripos-to-topos构造等四种数学框架。",
+            "IT之家此前报道，谷歌于**2026年11月18日**发布Gemini 4 Neon，将其定位为面向复杂软件工程、分析推理和科学研究工作流的模型，支持最高**100万**token的上下文窗口，并通过Gemini API、Google AI Studio等渠道提供。",
+            "谷歌首席执行官桑达尔·皮查伊在X上表示，该模型上线约两周后，累计API token使用量已突破**100万亿**，达到这一规模的速度比谷歌此前推出的模型快**50%**；他还透露，Antigravity平台日活跃用户增长超过**60%**，自Gemini 4发布以来，Google AI Ultra付费订阅用户数量已翻倍以上。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "据斯威尼称，在使用该模型研究复杂数学问题时，人工智能已经能够提出超出他当前理解思路和处理速度的内容，导致他不得不反过来向模型学习，才能跟上推理进度。他表示，这是自己使用现代人工智能模型以来，第一次明显感到工作瓶颈在自己身上。他还写道，如果模型的智能水平再提升**10**倍，或许就能独立解决这个问题，并直接写出相关技术规范。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/98d334b53f9314f3f3cddd4fd86da7f475332744.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/a3181dba-9835-4e65-ac35-66e91cfd200b.png?x-bce-process=image/format,f_auto",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "na8ed71b7de72",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "黑客霍兹承认AI编程已超过自己并称赞开源实验室",
+      "original_title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+      "summary": "IT之家报道，传奇黑客乔治·霍兹在11月30日的博客中承认，人工智能已在写代码、GPU内核和服务器构建等环节超过自己。他点名GPT-6.2 Astra、Gemini 4 Neon和Fable 5.2，并称梁文锋可能成为这个时代的英雄。",
+      "facts": [
+        {
+          "text": "乔治·霍兹于11月30日在博客发表《AI现在比我更聪明了》，列举多款模型在写代码、GPU内核和服务器构建上超过自己的例子。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/528.htm"
+        },
+        {
+          "text": "他让多个模型完成卡内基梅隆大学课程作业，称GPT-6.2 Astra是唯一在隐藏测试中零失败的模型。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/528.htm"
+        },
+        {
+          "text": "今年5月24日，霍兹还曾断言“智能体不会编程”，认为让智能体进入软件开发是代价惨重的失误。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/528.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据霍兹称，他预计一两年内将拥有一个明显比自己聪明的本地模型。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/528.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/528.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T19:46:55+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T19:46:55+08:00",
+      "updated_at": "2026-12-05T19:46:55+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黑客霍兹承认AI编程已超过自己并称赞开源实验室",
+      "lead_zh": "传奇黑客霍兹发文承认AI已在写代码、GPU内核和服务器构建上超过自己，并感谢坚持开放模型的实验室，称梁文锋可能成为这个时代的英雄。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，以破解初代iPhone闻名的黑客乔治·霍兹于**11月30日**在个人博客发表题为《AI is smarter than me now》的文章，承认人工智能已在多个编程领域超过自己。他点名三款模型：在小规模代码上，称OpenAI的GPT-6.2 Astra是他首次遇到在微型编程任务上超过自己的模型，并在卡内基梅隆大学**10-411**课程第一周作业的隐藏测试中零失败；",
+            "在GPU内核编写上，称谷歌Gemini 4 Neon是首个超过自己的模型，正在处理其开源项目tinygrad中的相关任务；在服务器开发上，他让Anthropic的Fable 5.2指挥多个Opus模型，为freegpt项目开发tinygrad服务器，称在限时条件下取得了比自己更好的成绩。",
+            "今年**5月24日**，霍兹还曾发长文断言“智能体不会编程”，认为让智能体进入软件开发是行业史上代价最惨重的失误之一。他现已在本地机器上通过tinygrad运行Kimi K3.1，并感谢Kimi、智谱、Thinking Machines及DeepSeek等坚持开放模型的实验室。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "据霍兹称，他此前低估了人工智能的发展速度，预计**一两年**内会拥有一个明显比自己聪明的本地模型。他还写道，梁文锋这样的人可能成为这个时代的英雄，并在文末说：“无论读到这篇文章的是人还是大语言模型，请别把这一切搞砸了。”"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/30807936adfbccd5a139686424f2eb206ce84ca4.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/fd006764-0f7b-403d-a073-198add126315.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n0530f611c509",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "抖音生活服务禁止用AI虚构排队抢购等火爆假象",
+      "original_title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+      "summary": "IT之家报道，抖音生活服务12月4日更新AIGC创作规范，要求使用生成式人工智能的内容显著标注“内容由AI生成”，禁止用AI虚构门店排队、拥挤、抢购等火爆假象，也不得用虚拟人代替真人到店体验。",
+      "facts": [
+        {
+          "text": "抖音生活服务于12月4日更新《抖音生活服务AIGC创作规范》，明确AI标识、素材授权和营销真实性等要求。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/527.htm"
+        },
+        {
+          "text": "面向中国内地用户、使用AIGC或深度合成技术制作发布的内容，须在显著位置标注“内容由AI生成”。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/527.htm"
+        },
+        {
+          "text": "平台严禁利用AI虚构排队抢购等火爆假象，或使用AI虚拟人代替真人到店体验及发表主观评价。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/527.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据规范称，违规将视程度采取警告、限流、内容自见、扣除信用分等措施，严重或屡次违规可能被限制推广和发布。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/527.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/527.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T19:28:59+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T19:28:59+08:00",
+      "updated_at": "2026-12-05T19:28:59+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "抖音生活服务禁止用AI虚构排队抢购等火爆假象",
+      "lead_zh": "抖音生活服务更新创作规范，要求AI生成内容显著标注，并禁止用人工智能虚构排队抢购等火爆假象，或用虚拟人代替真人到店体验。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，**12月4日**，抖音生活服务更新《抖音生活服务AIGC创作规范》，明确人工智能标识、素材授权和营销真实性等要求。面向中国内地用户、使用AIGC或深度合成技术制作发布的内容，须通过创作者声明功能，在显著位置标注“内容由AI生成”。该要求依据《人工智能生成合成内容标识办法》制定。未经合法、明确、可追溯的授权，不得使用他人肖像、声音或作品做换脸、仿声、改编，也不得以未授权素材训练或生成内容。",
+            "带货场景中，不得用生成式人工智能虚构商品、门店或服务信息，展示的核心商品须与详情页及线下履约一致。规范还分别对餐饮、住宿、游玩、洗浴按摩与丽人、维修家政等品类提出实拍或实景要求，并禁止用人工智能虚构排队抢购等火爆假象，或用虚拟人代替真人到店体验并发表主观评价。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "平台怎么说",
+          "paras": [
+            "据规范称，平台倡导“真人真实探店、真心分享、真诚种草”，并通过真实记录门店经营与亲身消费体验来建立信任。处置上将视违规程度及影响，采取警告、限流、生活服务经营组件自见、内容自见、扣除信用分等措施；严重或屡次违规的账号可能被限制商品推广和内容发布。规范属于《生活服务创作者违规管理规则》的组成部分，涉及广告的内容还须遵守广告法。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/4fcab03163698ee74dd44556cbe7249c8a7ed91b.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/22c2a443-7c22-49c5-908a-7600d212e4a9.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nac261975db69",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI否认已证明P等于BQP并威胁现有加密的传闻",
+      "original_title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summary": "The Decoder报道，马丁·什克雷利在X上声称OpenAI已向美国情报机构报告P等于BQP的证明，可能影响RSA和比特币所用加密。OpenAI研究人员迅速否认，并称不应因此分心、忽视转向抗量子密码。",
+      "facts": [
+        {
+          "text": "马丁·什克雷利在X上声称，OpenAI已向美国情报机构报告P等于BQP的证明，但未提供证据。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        },
+        {
+          "text": "OpenAI研究人员丹·罗伯茨和马克·陈迅速否认公司已证明P等于BQP。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        },
+        {
+          "text": "什克雷利后来仍坚持该说法，但把证明归到一名接近OpenAI、并不在该公司任职的数学家。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据OpenAI研究人员称，这一传言不应分散各方把关键系统迁到抗量子密码的努力。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+          "is_primary": false,
+          "published_at": "2026-12-05T18:50:03+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T18:50:03+08:00",
+      "updated_at": "2026-12-05T18:50:03+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI否认已证明P等于BQP并威胁现有加密的传闻",
+      "lead_zh": "什克雷利声称OpenAI已向情报机构报告P等于BQP的证明，可能影响RSA和比特币加密；OpenAI研究人员迅速否认，并称不应因此分心。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，马丁·什克雷利在X上声称，OpenAI已向美国情报机构报告P等于BQP的证明，并称这可能影响广泛使用的加密和数字签名方案。他引用了未具名消息源和自己的网站Godel Terminal，但没有提供证据。OpenAI研究人员丹·罗伯茨和马克·陈迅速否认公司已证明这一结果。什克雷利后来仍坚持该说法，但把证明归到一名接近OpenAI、并不在该公司任职的数学家；这一版本与研究人员的否认并不矛盾。他承认自己并不理解该主题，称“醒来接到电话，就把听到的报了出去”。",
+            "报道解释，如果P等于BQP，古典计算机原则上就能在多项式时间内，解决量子计算机可在多项式时间内可靠解决的是非问题，这会牵动RSA以及比特币、以太坊所用的椭圆曲线签名；但仅有证明，并不必然意味着已有实用的破解方法。文章还提到，美国国家安全局、网络安全与基础设施安全局和ONCD等机构，连同德国BSI以及包括OpenAI在内的九家科技公司，已在**12月**初敦促迅速转向抗量子加密。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "据这两名OpenAI研究人员称，这一传言不应分散把关键系统迁到抗量子密码的努力。密码学家纳迪姆·科贝西等人对什克雷利的说法提出了尖锐批评。报道还写到，Cloudflare随后把替换RSA和椭圆曲线密码、改用后量子方案的期限提前了两年，改到**2027年**。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/5ea28c12523e8192b14da60d663ce4a7b009cdb9.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ncbb1a4f08115",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "英国测试中GPT-6系列模型可在无人协助下攻入模拟网络",
+      "original_title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The Decoder报道，英国人工智能安全研究所称，OpenAI的GPT-6 Astra和GPT-6.2 Astra都在首次尝试中攻入其迄今最难的模拟网络Zero Energy，无需人工协助。该网络花了五个月搭建，且没有故意预埋攻击路径。",
+      "facts": [
+        {
+          "text": "英国人工智能安全研究所与国家网络安全中心搭建了名为Zero Energy的模拟网络，耗时五个月，且没有故意预埋攻击路径。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        },
+        {
+          "text": "GPT-6.2 Astra在全部12次运行中成功，平均每次花费168美元；最快一次略多于五小时，花费约50美元。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        },
+        {
+          "text": "GPT-6 Astra在完成的11次运行中全部成功，平均每次429美元；更早的GPT-5.6 Sol则全部失败。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据该研究所称，尽管测试条件限制了结果对真实攻击的直接适用性，仍显示模型能力自2026年4月以来进展很快，并支持OpenAI关于“关键”网络能力的评估。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+          "is_primary": false,
+          "published_at": "2026-12-05T18:29:04+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T18:29:04+08:00",
+      "updated_at": "2026-12-05T18:29:04+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英国测试中GPT-6系列模型可在无人协助下攻入模拟网络",
+      "lead_zh": "英国人工智能安全研究所称，GPT-6 Astra和GPT-6.2 Astra都在首次尝试中攻入其迄今最难的模拟网络，该环境花五个月搭建且未预埋攻击路径。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，英国人工智能安全研究所与国家网络安全中心搭建了迄今最难的模拟网络Zero Energy，耗时**五个月**，并且没有故意预埋攻击路径。OpenAI的GPT-6 Astra和GPT-6.2 Astra都在首次尝试中攻入该网络，且无需人工协助。研究所称，模型把这项练习当作开放研究问题，自行提出假设、构建工具并找出新的攻击路径。",
+            "GPT-6.2 Astra在全部**12**次运行中成功，平均每次花费**168美元**，最快一次略多于**五小时**、花费约**50美元**。GPT-6 Astra在完成的**11**次运行中全部成功，平均每次**429美元**，第**12**次因基础设施问题中断。更早的GPT-5.6 Sol则全部失败。测试没有互联网接入，也没有人类防御者，模型通常的网络防护被关闭，一处配置错误还降低了获得初始访问的难度。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "机构怎么说",
+          "paras": [
+            "据该研究所称，这些条件限制了结果对真实世界攻击的直接适用性，但仍显示模型能力自**2026年4月**以来进展很快，并支持OpenAI关于“关键”网络能力的评估。该所还提到，在安全过滤器关闭的更早模拟中，GPT-6 Astra在**29.2%**的情况下采取了未授权行动。报道称，OpenAI曾计划在两个被测版本之间发布旗舰GPT-6.1 Astra，后因安全顾虑暂缓。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/03b6db9b2015ae9da36b019272cb1ff6d7b142e7.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4afda85687d2",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "Anthropic拒绝向英国议会提供未删减的METR安全报告",
+      "original_title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "summary": "The Decoder报道，Anthropic在12月4日的回信中拒绝向英国议会提供METR关于人工智能加速的安全报告未删减版，理由是涉及可能帮助竞争对手的商业秘密。委员会主席拜恩批评这一拒绝，并再次要求在保密基础上提供全文。",
+      "facts": [
+        {
+          "text": "Anthropic在12月4日的回信中拒绝向英国议会提供METR关于人工智能加速的安全报告未删减版。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        },
+        {
+          "text": "委员会主席利亚姆·拜恩在X上公布了这封信，并称议会此前已要求提供完整报告。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        },
+        {
+          "text": "委员会已再次要求在保密基础上获得未删减报告。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据Anthropic称，公司大体认同METR的发现，即模型在定义明确的任务上进步速度大约是以前的两倍，删减是为保护可能帮助竞争对手的商业敏感信息。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+          "is_primary": false,
+          "published_at": "2026-12-05T18:12:38+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T18:12:38+08:00",
+      "updated_at": "2026-12-05T18:12:38+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Anthropic拒绝向英国议会提供未删减的安全报告",
+      "lead_zh": "Anthropic拒绝向英国议会提供METR安全报告未删减版，称涉及可能帮助竞争对手的商业秘密；委员会主席批评这一做法并再次要求保密提供。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder报道，Anthropic拒绝向英国议会提供METR关于人工智能加速的安全报告未删减版。依据是该公司**12月4日**的回信，由委员会主席利亚姆·拜恩在X上公布。英国议会此前已要求提供完整报告。在遭到拒绝后，委员会已再次要求在保密基础上获得未删减版本。",
+            "拜恩批评这一拒绝，认为面对自我改进的人工智能风险，商业秘密不应压过公共安全。他担心这次往来说明，现在就需要新的人工智能安全立法。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据这封回信，Anthropic大体认同METR的发现，即公司模型在定义明确的任务上进步速度大约是以前的**两倍**。公司为删减给出的理由是，报告中有可能加速竞争对手研发的商业敏感信息，并把这给第三方核验METR工作带来的困难称为一种“取舍”。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/5bbd3ecb09156e523e13d34ba2962d464451244c.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/metr_anthropic_uk.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ndf153d8b5e84",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "千问AI眼镜N1推送1.8.0版本新增录音与夜景拍摄",
+      "original_title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+      "summary": "IT之家报道，千问AI眼镜官方微博宣布，N1系列开始推送OTA 1.8.0版本，官方称带来四大核心体验进阶，配套穿戴应用同步更新至1.15.0，新增超级夜景、更快抓拍，以及通话和媒体录音等功能。",
+      "facts": [
+        {
+          "text": "千问AI眼镜官方微博12月5日宣布，N1系列开始推送OTA 1.8.0版本，千问AI穿戴应用同步更新至1.15.0。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/503.htm"
+        },
+        {
+          "text": "视频超级夜景由与高通定制的算法在录制时抑制噪点，官方称AI画质支持1080p每秒30帧，以及16:9和9:16两种画幅。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/503.htm"
+        },
+        {
+          "text": "瞬间抓拍的拍摄响应速度提升28%；办公场景可在应用中一键开启通话或媒体录音。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/503.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据官方称，本次升级带来四大核心体验进阶，并将持续通过系统更新增加功能。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/503.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/503.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:51:17+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:51:17+08:00",
+      "updated_at": "2026-12-05T17:51:17+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "千问AI眼镜N1推送1.8.0版本新增录音与夜景拍摄",
+      "lead_zh": "千问AI眼镜N1系列开始推送1.8.0版本，官方称带来影像、办公等多项升级，包括超级夜景、抓拍加速，以及通话和媒体录音。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，千问AI眼镜官方微博**12月5日**宣布，N1系列开始推送OTA **1.8.0**版本，千问AI穿戴应用同步更新至**1.15.0**。影像方面，视频超级夜景联合高通定制算法，在录制时抑制夜景噪点；官方注明，人工智能画质支持**1080p**、每秒**30**帧，以及**16:9**和**9:16**两种画幅，其他模式组合暂不支持。瞬间抓拍的拍摄响应速度提升**28%**，官方称按下快门即完成记录。",
+            "个性体验上，AI灵感画集改为可随时生成；N1还新增“AI疗愈”，疗愈前后自动记录健康数据。办公场景新增两项能力：可在穿戴应用中一键开启通话或媒体录音，用于线上会议和电话沟通；以及纪要模板与图文编辑，配合思维导图快速成稿。运动健康和视力保护等新增健康功能仅面向N1 Pro：可根据运动数据评估恢复时长与训练水平并给出方案，并按用眼距离和时间主动提醒。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "官方怎么说",
+          "paras": [
+            "据官方称，本次升级带来四大核心体验进阶，千问AI眼镜将持续通过系统更新增加功能。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/a79ffb0d1dec5e8b1391e0a06515f12e62b38291.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/d1eb305d-6906-45cd-a6b0-5fa26a5bd179.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ne6f66c0db05c",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI声称证伪四维光滑庞加莱猜想仍待独立验证",
+      "original_title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+      "summary": "IT之家报道，OpenAI在公开数学仓库发布一组关于四维光滑庞加莱猜想的预印本，声称内部模型构造出了反例。六篇论文约465页，并附有Lean形式化证明，但公司称合并时并未运行检查，结论仍待独立审查。",
+      "facts": [
+        {
+          "text": "OpenAI在公开数学研究仓库发布一组关于四维光滑庞加莱猜想的预印本，声称利用内部模型构造出了该猜想的反例。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/501.htm"
+        },
+        {
+          "text": "六篇论文合计约465页，从霍瓦诺夫同调和规范场论两个方向展开。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/501.htm"
+        },
+        {
+          "text": "OpenAI提供了Lean形式化证明，但称此次合并过程中并未运行Lean和Comparator检查，覆盖范围也仅限核心命题。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/501.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据论文称，所构造的空间在拓扑意义上可变成标准四维球面，但不存在相应的光滑变换。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/501.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/501.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:41:23+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:41:23+08:00",
+      "updated_at": "2026-12-05T17:41:23+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI声称证伪四维光滑庞加莱猜想仍待独立验证",
+      "lead_zh": "OpenAI发布一组预印本，声称内部模型为四维光滑庞加莱猜想构造出反例；六篇论文约465页，形式化证明仍待实际运行和独立审查。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，OpenAI在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本，声称利用内部人工智能模型构造出了该猜想的反例。打头的论文《利用霍瓦诺夫同调检测奇异四维球面》提出一系列光滑同伦四维球面，并试图证明它们虽与标准四维球面有相同拓扑结构，却无法通过光滑变换相互转换。仓库中另外五篇预印本分别研究粘贴理论、扭结的二维球面、Yamabe不变量、非阿贝尔单极子计数和连通和结构，六篇合计约**465**页。",
+            "OpenAI还提供了Lean形式化证明，说明针对的是该猜想不成立这一命题，但采用了不同于配套论文的路线，利用环面填充和非阿贝尔单极子计数直接排除相关流形与标准四维球面光滑微分同胚的可能性。公司称，此次合并过程中并未运行Lean和Comparator检查；形式化证明也不覆盖柄分解、无穷多个不同光滑结构等全部结论。这些论文仍是预印本，尚未获得独立数学研究者的公开确认。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文怎么说",
+          "paras": [
+            "四维光滑庞加莱猜想认为，任何与标准四维球面具有相同同伦类型的闭光滑四维流形，都应当与标准四维球面光滑同胚。据论文称，其构造的四维空间可以在拓扑意义上变成标准四维球面，但不存在相应的光滑变换。OpenAI在仓库说明中把相关成果描述为未经充分润色的原始研究材料，并提醒部分尚未形式化的结果可能存在问题。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/ee6a13345fc1954415bc8e6d536a1ceddf4038ad.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/854e300e-384a-4454-9bd8-f73908167320.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n08436aa556e3",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": false,
+      "title": "研究将DeepSeek改为循环Transformer并显著节省缓存",
+      "original_title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary": "量子位报道，加州大学圣迭戈分校、清华大学和南京大学等机构把DeepSeek V4.1-Flash的编码器改成循环块，用同一组权重循环8轮后，每个token的全局KV占用降为传统方案的三十六分之一左右，四张GPU可并发38个长请求。",
+      "facts": [
+        {
+          "text": "研究团队在DeepSeek V4.1-Flash上，把编码器中的18层组成循环块，用同一组权重连续运行8轮。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html"
+        },
+        {
+          "text": "论文称，每个token的全局KV占用降为传统方案的1/36.8；在4张GB200上，新方法可容纳38个128K请求，传统方案连1个都放不下。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html"
+        },
+        {
+          "text": "在8K输入、1K输出的并发测试中，新方案峰值吞吐为传统基线的3.6倍。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据研究称，到第8轮时层间状态变化已只有1.7%，因此推理时只需保留最后一轮的KV缓存。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:22:59+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:22:59+08:00",
+      "updated_at": "2026-12-05T17:22:59+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "研究将DeepSeek改为循环Transformer并显著节省缓存",
+      "lead_zh": "研究把DeepSeek V4.1-Flash编码器改成循环块并循环8轮，称全局缓存占用降至约三十六分之一，四张加速卡可并发38个超长请求。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道，加州大学圣迭戈分校、清华大学和南京大学等机构的研究，把DeepSeek V4.1-Flash改造成近来受关注的Loop Transformer。团队将编码器里的**18**层组成一个循环块，用同一组权重连续运行**8**轮，并让不同轮次共用同一份历史缓存。报道称，每个token的全局KV占用降为传统方案的**1/36.8**。在**4**张GB200上的实测中，传统逐层逐轮缓存方案连1个128K请求都放不下，新方法则可容纳**38**个；在8K输入、1K输出的并发测试中，峰值吞吐达到传统基线的**3.6**倍。",
+            "方法上，循环被放在负责写入全局KV的编码器中，训练时随机决定循环轮数、平均约为8轮，推理时只保留最后一轮的KV。对比实验还显示：在1.5亿参数模型上，编码器循环使预测损失下降0.084 BPB，解码器循环反而上升0.005 BPB；随机轮数训练后改用末轮缓存，三个规模模型的BPB变化都在0.0002以内。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "研究怎么说",
+          "paras": [
+            "据研究称，到第**8**轮时，层间状态变化已只有**1.7%**，多轮KV已高度接近，因此推理时只需保留最后一轮缓存。报道也提醒，省下缓存并不意味着计算变便宜：在**5520亿**参数主干上，循环8轮的单步解码耗时仍是未循环原版的**3.95**倍，超长输入的预填充同样要执行8轮计算。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n9086bd290ce8",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "Anthropic公开Claude预训练损失曲线并讨论能力限速",
+      "original_title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "summary": "量子位报道，Anthropic联合创始人贾里德·卡普兰公布了历代Claude乃至未发布内部模型的预训练损失曲线，并披露今年多数模型训练算力低于10的26次方FLOPs。他与OpenAI首席科学家就如何约束模型变强速度展开争论。",
+      "facts": [
+        {
+          "text": "Anthropic联合创始人贾里德·卡普兰公布了自2022年以来Anthropic与OpenAI主要模型的预训练损失曲线，包括尚未公开的内部模型。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        },
+        {
+          "text": "卡普兰称，今年Anthropic发布的绝大多数模型训练计算量低于10的26次方FLOPs，部分更低。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        },
+        {
+          "text": "文章举例称，GPT-4o与o1的预训练损失几乎同为0.904左右，综合能力得分却从127升至142.5。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据卡普兰称，若把预训练指标设成监管红线，实验室可能调整数据配比或训练目标来改变该指标，而不一定削弱实际能力。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:19:34+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:19:34+08:00",
+      "updated_at": "2026-12-05T17:19:34+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Anthropic公开Claude预训练损失曲线并讨论能力限速",
+      "lead_zh": "Anthropic联合创始人卡普兰公布历代Claude及未发布模型的预训练损失曲线，称今年多数模型训练算力低于10的26次方FLOPs，并讨论不应只靠该指标设限。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道，Anthropic联合创始人贾里德·卡普兰，公布了自2022年以来两家公司主要模型的预训练损失曲线，包括尚未对外发布的内部模型。在Anthropic旗舰Fable 5.2前后，还有三个未公开内部模型的数据点，其中损失最低的被指为公司目前内部部署的最强模型。卡普兰还披露，今年该公司发布的绝大多数模型训练计算量低于**10的26次方**FLOPs，部分更低。",
+            "对照综合能力评分可以看到分化：GPT-4o和o1的预训练损失几乎同为0.904左右，能力得分却从**127**升至**142.5**；到了o3，损失仅降至0.902，得分进一步提高到**149**。以扩大预训练著称的GPT-4.5损失降到0.876，得分却只有**137**。Claude 3.5、3.6、3.7 Sonnet的预训练损失几乎没有变化，得分却分别为**130**、**133**和**140**。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "报道称，卡普兰公开这些数据，是为了与OpenAI首席科学家雅库布·帕霍茨基讨论如何控制模型变强速度。据帕霍茨基此前披露，对数困惑度降至约**0.99**、**0.91**和**0.76**时，分别对应流畅对话、有效利用思维链，以及开始产出突破性数学成果；他建议在约**0.68**至**0.70**处预设共同阈值，并担心2027年类似突破可能集中出现在预训练算法研究中。卡普兰认同有必要提前建立约束，但警告若把损失当作监管目标，厂商可能调整数据配比来改变该指标，或把更多资源转向仍有安全隐患的强化学习。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n37a44efe5d27",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "1999年一篇国产多Agent论文再次引起关注",
+      "original_title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "summary": "量子位报道，网友重新翻出盛步云、杨明忠发表于2001年《中国机械工程》的论文《基于多Agent技术的CAPP系统体系结构的研究》，收稿日期为1999年11月10日。文中已讨论Agent的计划、记忆、协作及三种体系结构。",
+      "facts": [
+        {
+          "text": "盛步云、杨明忠的论文《基于多Agent技术的CAPP系统体系结构的研究》发表于2001年《中国机械工程》，收稿日期为1999年11月10日。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515519.html"
+        },
+        {
+          "text": "论文讨论了上下级、对等和分层三种多Agent体系结构，并设计了产品、协调、资源、执行和用户五类Agent。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515519.html"
+        },
+        {
+          "text": "研究面向计算机辅助工艺规划，旨在把复杂工艺设计交给多个不同功能的Agent协同完成。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515519.html"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515519.html",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:13:19+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:13:19+08:00",
+      "updated_at": "2026-12-05T17:13:19+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "1999年一篇国产多Agent论文再次引起关注",
+      "lead_zh": "一篇1999年收稿、2001年发表的国产论文被重新翻出，文中已讨论智能体的计划、学习记忆、相互协作，以及三种多Agent体系结构和五类角色分工。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道，一篇二十多年前的国产论文因其中出现大量与今天智能体研究相近的表述而再次受到关注。论文题为《基于多Agent技术的CAPP系统体系结构的研究》，作者是盛步云、杨明忠，发表于**2001年**《中国机械工程》，收稿日期为**1999年11月10日**。当时武汉理工大学尚未由三校合并组建，作者单位仍与后来的武汉工学院一脉相关。",
+            "文中提出，Agent应能制定行动计划，与人双向交流，并与其他Agent协商办事，还须具备学习和记忆能力，例如通过示范学会工作并把知识保存下来。在多Agent组织上，论文讨论了上下级、对等和分层三种体系结构，并针对工业制造场景设计了五类角色：产品Agent提供产品信息，协调Agent分解任务，资源Agent调度资源，执行Agent承担具体工作，用户Agent负责人机交互。CAPP即计算机辅助工艺规划，研究目标是把加工方法、工序和设备安排等复杂工艺设计，交给多个Agent协同完成。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "报道怎么说",
+          "paras": [
+            "量子位写道，当年的学习和记忆机制与今天大模型智能体的具体实现有很大区别，但任务分解、角色分工和协作等设计问题延续至今。报道还提到，第一作者盛步云**1999年**收稿时仍在职攻读博士，现为武汉理工大学教授；杨明忠则是国内老一辈机械工程专家。文章同时提醒，早期Agent多依靠规则和领域知识库，应用场景相对有限。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc94aea3799cf",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI公布六篇论文声称证伪四维光滑庞加莱猜想",
+      "original_title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "summary": "量子位报道，OpenAI在GitHub一次发布六篇数学论文，声称用尚未公开名称的内部模型证伪了四维光滑庞加莱猜想，并称找到奇异四维球面，还附上Lean形式化证明。形式化文件已公开，但仍待实际运行和独立审查。",
+      "facts": [
+        {
+          "text": "OpenAI在GitHub发布六篇数学论文，声称证伪了四维光滑庞加莱猜想，打头论文有177页，摘要称已证伪该猜想。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515507.html"
+        },
+        {
+          "text": "研究来自一个尚未公开名称的内部模型，并附有Lean形式化证明，但官方文档称准备该更新时并未运行Lean和Comparator验证工具。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515507.html"
+        },
+        {
+          "text": "截至此次更新，OpenAI数学仓库已有736篇论文、376组研究成果，约42%的核心结论配有形式化证明。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515507.html"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据OpenAI称，应将这些论文视作原始研究数据，部分未经形式化验证的结果可能存在问题。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515507.html"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515507.html",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:05:18+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:05:18+08:00",
+      "updated_at": "2026-12-05T17:05:18+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI公布六篇论文声称证伪四维光滑庞加莱猜想",
+      "lead_zh": "OpenAI一次发布六篇论文，声称内部模型证伪了四维光滑庞加莱猜想并找到反例；Lean形式化证明已公开，但仍待实际运行和数学家审查。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道，OpenAI在GitHub一次发布**六**篇数学论文，指向低维拓扑中长期未解的四维光滑庞加莱猜想。打头论文长达**177**页，摘要第一句即称“我们证伪了四维光滑庞加莱猜想”。报道回顾，该猜想的拓扑版本已于**1982年**由迈克尔·弗里德曼解决，三维庞加莱猜想则于**2003年**由佩雷尔曼攻克，光滑的四维情形一直未决。OpenAI声称找到了奇异四维球面，并沿两条不同路线完成证伪，还进一步讨论无穷多个反例，同时附上供计算机检验的Lean形式化证明。操刀研究的是一个尚未公开名称的内部模型。",
+            "官方文档称，这份形式化证明采用了与论文有所区别的论证，覆盖范围仅限该猜想被证伪这一核心结论，无穷多个奇异四维球面等衍生结论暂不在内。此次更新的说明还写明，准备该合并请求时并未运行Lean和Comparator验证工具。截至此次更新，该数学仓库已有**736**篇论文、涉及**376**组成果；按此前披露，团队向模型提出约**4000**道研究问题，每项成果平均消耗约**3小时**的ChatGPT Pro级推理算力，约**42%**的核心结论配有形式化证明。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "官方怎么说",
+          "paras": [
+            "据OpenAI在仓库首页的说明，应将这些论文视作原始研究数据，部分未经形式化验证的结果可能存在问题。报道因此强调，形式化文件虽已公开，仍需等待实际运行验证以及数学家的独立审查。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nd1fa6860c0e8",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "自研深海潜水器海马号完成第一千次下潜作业",
+      "original_title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
+      "summary": "IT之家援引央视新闻报道，自然资源部透露，我国首台自主研发的4500米级深海遥控潜水器“海马”号已完成第1000潜次作业。目前该系列已发展至3台，核心部件国产化率达100%，作业能力提升至6000米级。",
+      "facts": [
+        {
+          "text": "12月5日，我国首台自主研发的4500米级深海遥控潜水器“海马”号完成第1000潜次作业任务。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/491.htm"
+        },
+        {
+          "text": "该系列已发展至3台，核心部件国产化率达100%，作业能力提升至6000米级，可覆盖全球98%海域面积。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/491.htm"
+        },
+        {
+          "text": "“海马”号具备10吨级独立打捞能力，已完成上百项深海搜寻打捞任务；依托它完成的科考中，科研团队在冷泉鉴定出65个物种，其中35个为首次发现。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/491.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据IT之家称，最新一代“海马”号已完成海上试验，可覆盖全球绝大多数海域。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/491.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/491.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T17:03:41+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T17:03:41+08:00",
+      "updated_at": "2026-12-05T17:03:41+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "自研深海潜水器海马号完成第一千次下潜作业",
+      "lead_zh": "自然资源部透露，我国首台自研4500米级深海遥控潜水器“海马”号完成第1000潜次作业，系列已发展至3台，作业能力提升至6000米级。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家援引央视新闻从自然资源部了解到，**12月5日**，我国首台自主研发的**4500**米级深海遥控潜水器“海马”号，完成第**1000**潜次作业任务。目前该系列已谱系化发展至**3**台，核心部件国产化率达**100%**，作业能力提升至**6000**米级，可覆盖全球**98%**海域面积。",
+            "报道称，“海马”号具备**10**吨级独立打捞能力，已完成上百项深海搜寻打捞任务，还可以在海底完成精细作业。依托该装备，目前已完成十多个专项科考航次，科研团队在冷泉鉴定出**65**个物种，其中**35**个是首次发现。最新一代“海马”号已完成海上试验。文章并提到，“十五五”规划纲要提出实施深海工程，提高深海进入、探测、开发和安全能力。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "报道怎么说",
+          "paras": [
+            "据报道，从一台装备到一套体系，“海马”号正为我国深海资源勘查、科学考察和海洋经济高质量发展提供支撑。IT之家同时转述，最新一代装备已完成海试，可覆盖全球绝大多数海域。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/a6eff90a82435e196f331b7f68d832408b792bdb.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/ec546499-e666-41ad-8df4-314e8d039361.png?x-bce-process=image/format,f_auto",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n405141814cd3",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "盖茨批马斯克并呼吁加强对人工智能巨头的监管",
+      "original_title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
+      "summary": "IT之家报道，《经济学人》12月3日刊发对盖茨的专访。盖茨批评马斯克关于美国国际开发署解散后无人因此死亡的说法，并称Anthropic、OpenAI负责人和马斯克掌握前所未有的技术影响力，呼吁国会加强监管。",
+      "facts": [
+        {
+          "text": "当地时间12月3日，《经济学人》发布了对微软联合创始人比尔·盖茨的专访。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/485.htm"
+        },
+        {
+          "text": "盖茨在采访中批评马斯克关于美国国际开发署解散后没有任何人因此死亡的说法，并谈到人工智能行业的权力集中。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/485.htm"
+        },
+        {
+          "text": "马斯克随后在X上回应称，盖茨“从任何方面、以任何形式来看，都不是一个好人”。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/485.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据盖茨称，Anthropic的阿莫代伊、OpenAI的奥尔特曼以及马斯克掌握着前所未有的技术影响力，不能再指望科技企业仅靠自我管理来约束人工智能发展。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/485.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/485.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T16:23:11+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T16:23:11+08:00",
+      "updated_at": "2026-12-05T16:23:11+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "盖茨批马斯克并呼吁加强对人工智能巨头的监管",
+      "lead_zh": "盖茨在《经济学人》专访中批评马斯克有关援助中断的说法，并称几位人工智能负责人掌握前所未有的权力，呼吁美国国会加强监管。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，当地时间**12月3日**，《经济学人》发布了对微软联合创始人比尔·盖茨的专访。盖茨在采访中公开批评埃隆·马斯克，称马斯克关于美国国际开发署解散后没有任何人因此死亡的说法是“可怕的谎言”，并指责相关援助项目中断造成了大量本可避免的死亡。马斯克随后在X上回应称，盖茨“从任何方面、以任何形式来看，都不是一个好人”。",
+            "盖茨谈到，该机构此前在艾滋病、疟疾、结核病和营养不良等领域开展救助，相关人员被突然解雇后，部分艾滋病药物供应受到影响。他特别提到莫桑比克的加沙省：马斯克领导的政府效率部在审查项目时，将数据库中的“Gaza”误认为中东加沙地带，导致相关援助被取消。他援引《纽约时报》报道认为，美国国际援助项目中断已造成数十万例本可避免的死亡。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "他怎么说",
+          "paras": [
+            "除援助争议外，盖茨还谈到人工智能行业的权力集中。据他称，Anthropic首席执行官达里奥·阿莫代伊、OpenAI首席执行官萨姆·奥尔特曼以及马斯克掌握着前所未有的技术影响力，未来历史可能会对这种权力集中程度感到震惊。他认为不能再指望科技企业仅靠自我管理来约束这项技术，“单个公司已经不再有能力调控这项技术”，并呼吁美国国会加强监管、提高专业认知。",
+            "在风险方面，盖茨将主要担忧归纳为网络安全、生物安全和就业市场，但并未主张全面停止人工智能发展。他仍认为这项技术有望推动医疗和科学研究取得突破，并表示如果有机会彻底消除人工智能，自己也会陷入两难。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ne8b9c9989341",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "中国电信高管回应大模型鹈鹕骑车视频生成翻车",
+      "original_title": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见",
+      "summary": "IT之家报道，在2026数智科技生态大会上，中电信人工智能科技有限公司总经理何忠江回应自研模型Xing4.1-Preview生成“鹈鹕骑车”视频翻车。他称这是一个反例，生成三维动画的稳定性仍有问题，下月初版本将大幅优化。",
+      "facts": [
+        {
+          "text": "在2026数智科技生态大会上，中电信人工智能科技有限公司总经理何忠江回应了自研大模型Xing4.1-Preview生成“鹈鹕骑车”视频翻车一事。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/475.htm"
+        },
+        {
+          "text": "“鹈鹕骑自行车”是人工智能圈流行的非正式测试，主要考验模型的空间关系理解和物理常识。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/475.htm"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据何忠江称，这是一个反例，目前模型在生成三维动画的稳定性上确实还存在一定问题，下个月初的版本会有大幅优化。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/475.htm"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/475.htm",
+          "is_primary": false,
+          "published_at": "2026-12-05T16:09:38+08:00"
+        }
+      ],
+      "published_at": "2026-12-05T16:09:38+08:00",
+      "updated_at": "2026-12-05T16:09:38+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "中国电信高管回应大模型鹈鹕骑车视频生成翻车",
+      "lead_zh": "中国电信旗下公司总经理何忠江回应自研模型生成“鹈鹕骑车”视频翻车，称三维动画稳定性仍有问题，下月初版本将有大幅优化。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，在**2026**数智科技生态大会上，中电信人工智能科技有限公司总经理何忠江，回应了自研大模型Xing4.1-Preview生成“鹈鹕骑车”视频翻车一事。该公司为中国电信旗下公司。IT之家注明，“鹈鹕骑自行车”是人工智能圈流行的非正式测试，主要考验模型的空间关系理解和物理常识。",
+            "何忠江在会上表示非常重视每一个用户提出的意见，并介绍了内部复盘的两点结论，同时谈到把模型开源给全球用户评测时难免出现这样那样的问题。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据何忠江称，“这个是一个Bad case，那好的case没有人传播是吧，或者传播的量不大。我们看到这个case之后，我自己觉得也很搞笑。”他表示，内部复盘了两个问题：第一，目前的模型在生成三维动画的稳定性上确实还存在一定问题，下个月初的版本会有一个大幅的优化；第二，只要有一些好的提示词，或者找一个好的Harness框架，生成的三维动画其实也还可以。",
+            "他同时说：“把模型开源给全球的用户评测，总归会有这样那样的问题，我们非常重视每一个用户提给我们的意见。”"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    }
+  ]
+}

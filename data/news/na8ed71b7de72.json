@@ -1,0 +1,78 @@
+{
+  "id": "na8ed71b7de72",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "黑客霍兹承认AI编程已超过自己并称赞开源实验室",
+  "original_title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+  "summary": "IT之家报道，传奇黑客乔治·霍兹在11月30日的博客中承认，人工智能已在写代码、GPU内核和服务器构建等环节超过自己。他点名GPT-6.2 Astra、Gemini 4 Neon和Fable 5.2，并称梁文锋可能成为这个时代的英雄。",
+  "facts": [
+    {
+      "text": "乔治·霍兹于11月30日在博客发表《AI现在比我更聪明了》，列举多款模型在写代码、GPU内核和服务器构建上超过自己的例子。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/528.htm"
+    },
+    {
+      "text": "他让多个模型完成卡内基梅隆大学课程作业，称GPT-6.2 Astra是唯一在隐藏测试中零失败的模型。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/528.htm"
+    },
+    {
+      "text": "今年5月24日，霍兹还曾断言“智能体不会编程”，认为让智能体进入软件开发是代价惨重的失误。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/528.htm"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据霍兹称，他预计一两年内将拥有一个明显比自己聪明的本地模型。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/528.htm"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/037/528.htm",
+      "is_primary": false,
+      "published_at": "2026-12-05T19:46:55+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T19:46:55+08:00",
+  "updated_at": "2026-12-05T19:46:55+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "黑客霍兹承认AI编程已超过自己并称赞开源实验室",
+  "lead_zh": "传奇黑客霍兹发文承认AI已在写代码、GPU内核和服务器构建上超过自己，并感谢坚持开放模型的实验室，称梁文锋可能成为这个时代的英雄。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家报道，以破解初代iPhone闻名的黑客乔治·霍兹于**11月30日**在个人博客发表题为《AI is smarter than me now》的文章，承认人工智能已在多个编程领域超过自己。他点名三款模型：在小规模代码上，称OpenAI的GPT-6.2 Astra是他首次遇到在微型编程任务上超过自己的模型，并在卡内基梅隆大学**10-411**课程第一周作业的隐藏测试中零失败；",
+        "在GPU内核编写上，称谷歌Gemini 4 Neon是首个超过自己的模型，正在处理其开源项目tinygrad中的相关任务；在服务器开发上，他让Anthropic的Fable 5.2指挥多个Opus模型，为freegpt项目开发tinygrad服务器，称在限时条件下取得了比自己更好的成绩。",
+        "今年**5月24日**，霍兹还曾发长文断言“智能体不会编程”，认为让智能体进入软件开发是行业史上代价最惨重的失误之一。他现已在本地机器上通过tinygrad运行Kimi K3.1，并感谢Kimi、智谱、Thinking Machines及DeepSeek等坚持开放模型的实验室。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "他怎么说",
+      "paras": [
+        "据霍兹称，他此前低估了人工智能的发展速度，预计**一两年**内会拥有一个明显比自己聪明的本地模型。他还写道，梁文锋这样的人可能成为这个时代的英雄，并在文末说：“无论读到这篇文章的是人还是大语言模型，请别把这一切搞砸了。”"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "img/30807936adfbccd5a139686424f2eb206ce84ca4.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/fd006764-0f7b-403d-a073-198add126315.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

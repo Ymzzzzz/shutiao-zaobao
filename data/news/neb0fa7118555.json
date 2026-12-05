@@ -1,0 +1,77 @@
+{
+  "id": "neb0fa7118555",
+  "category": "AI公司与融资",
+  "importance": 1,
+  "verified": false,
+  "title": "Odyssey首席执行官在访谈中谈用世界模型训练机器人",
+  "original_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "summary": "The Verge在AWS re:Invent现场访谈了Odyssey首席执行官奥利弗·卡梅伦。他曾任职自动驾驶公司Cruise，认为应用海量视频训练的世界模型，会比现有狭窄的自动驾驶系统更稳健，也更能推动机器人发展。",
+  "facts": [
+    {
+      "text": "The Verge在AWS re:Invent会议现场访谈了Odyssey首席执行官奥利弗·卡梅伦，该公司正在构建用于控制机器人等机械设备的世界模型。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "text": "卡梅伦曾担任Cruise产品副总裁，认为自动驾驶所用系统相当狭窄。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "text": "访谈结束后，一名数据供应商到后台推销视频数据，报价为每小时100美元，节目称这一定价相当高。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据卡梅伦称，用海量视频训练的世界模型会更稳健，类似于用海量文本训练的大语言模型比传统软件更灵活。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "is_primary": false,
+      "published_at": "2026-12-05T23:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T23:00:00+08:00",
+  "updated_at": "2026-12-05T23:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Odyssey首席执行官在访谈中谈用世界模型训练机器人",
+  "lead_zh": "The Verge在re:Invent访谈Odyssey首席执行官卡梅伦。他曾任职Cruise，认为用海量视频训练的世界模型会比现有狭窄的自动驾驶系统更稳健。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Verge发布一期Decoder节目，主持人尼莱·帕特尔在AWS re:Invent会议现场访谈了Odyssey首席执行官奥利弗·卡梅伦。报道介绍，Odyssey是一家人工智能公司，正在构建所谓世界模型，用来控制机器人和其他现实世界中的机械设备。卡梅伦曾在自动驾驶行业工作多年，担任过Cruise产品副总裁。",
+        "访谈还谈到家用机器人的安全与对齐、算力应部署在何处，以及在当前政治环境下推进此事的可行性，因为当今世界大多数机器人在中国制造。节目称，访谈结束后，一名数据供应商悄悄到后台向卡梅伦推销视频数据，报价为每小时**100美元**，并称这一定价相当高。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "他怎么说",
+      "paras": [
+        "据卡梅伦称，自动驾驶行业走错了路，现有系统相当狭窄；用海量视频训练的世界模型会稳健得多，就像用海量文本训练的大语言模型比传统软件更灵活。他认为，这可能成为打开机器人爆发式发展的关键，而用于训练这些世界模型的视频数据市场也在扩大。在被问及机器人何时会大量取代工作时，他不愿给出时间表，并提到自动驾驶行业曾因设定日期而陷入麻烦。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/26ae55575a879007cd46f7f3ca747d6c8eee0f5b.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "n08436aa556e3",
+  "category": "芯片与算力",
+  "importance": 1,
+  "verified": false,
+  "title": "研究将DeepSeek改为循环Transformer并显著节省缓存",
+  "original_title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+  "summary": "量子位报道，加州大学圣迭戈分校、清华大学和南京大学等机构把DeepSeek V4.1-Flash的编码器改成循环块，用同一组权重循环8轮后，每个token的全局KV占用降为传统方案的三十六分之一左右，四张GPU可并发38个长请求。",
+  "facts": [
+    {
+      "text": "研究团队在DeepSeek V4.1-Flash上，把编码器中的18层组成循环块，用同一组权重连续运行8轮。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515552.html"
+    },
+    {
+      "text": "论文称，每个token的全局KV占用降为传统方案的1/36.8；在4张GB200上，新方法可容纳38个128K请求，传统方案连1个都放不下。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515552.html"
+    },
+    {
+      "text": "在8K输入、1K输出的并发测试中，新方案峰值吞吐为传统基线的3.6倍。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515552.html"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据研究称，到第8轮时层间状态变化已只有1.7%，因此推理时只需保留最后一轮的KV缓存。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515552.html"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "is_primary": false,
+      "published_at": "2026-12-05T17:22:59+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T17:22:59+08:00",
+  "updated_at": "2026-12-05T17:22:59+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "研究将DeepSeek改为循环Transformer并显著节省缓存",
+  "lead_zh": "研究把DeepSeek V4.1-Flash编码器改成循环块并循环8轮，称全局缓存占用降至约三十六分之一，四张加速卡可并发38个超长请求。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，加州大学圣迭戈分校、清华大学和南京大学等机构的研究，把DeepSeek V4.1-Flash改造成近来受关注的Loop Transformer。团队将编码器里的**18**层组成一个循环块，用同一组权重连续运行**8**轮，并让不同轮次共用同一份历史缓存。报道称，每个token的全局KV占用降为传统方案的**1/36.8**。在**4**张GB200上的实测中，传统逐层逐轮缓存方案连1个128K请求都放不下，新方法则可容纳**38**个；在8K输入、1K输出的并发测试中，峰值吞吐达到传统基线的**3.6**倍。",
+        "方法上，循环被放在负责写入全局KV的编码器中，训练时随机决定循环轮数、平均约为8轮，推理时只保留最后一轮的KV。对比实验还显示：在1.5亿参数模型上，编码器循环使预测损失下降0.084 BPB，解码器循环反而上升0.005 BPB；随机轮数训练后改用末轮缓存，三个规模模型的BPB变化都在0.0002以内。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究怎么说",
+      "paras": [
+        "据研究称，到第**8**轮时，层间状态变化已只有**1.7%**，多轮KV已高度接近，因此推理时只需保留最后一轮缓存。报道也提醒，省下缓存并不意味着计算变便宜：在**5520亿**参数主干上，循环8轮的单步解码耗时仍是未循环原版的**3.95**倍，超长输入的预填充同样要执行8轮计算。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

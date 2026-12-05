@@ -1,0 +1,77 @@
+{
+  "id": "nda5cdb30a097",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": false,
+  "title": "DoorDash确认黑客用AI工具窃取四国用户数据",
+  "original_title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+  "summary": "The Decoder报道，DoorDash披露一起安全事件：黑客使用AI工具访问用户数据，姓名、邮箱、电话和配送地址暴露，完整支付、银行信息和密码未受影响。公司在11月发现攻击，波及美加澳新用户。",
+  "facts": [
+    {
+      "text": "DoorDash披露，黑客使用AI工具访问用户数据，暴露姓名、邮箱、电话和配送地址，但未涉及完整支付、银行信息或密码。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    },
+    {
+      "text": "公司在2026年11月发现攻击并封堵未授权访问；攻击者在10月22日至11月25日探测其系统。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    },
+    {
+      "text": "公司已通知美国、加拿大、澳大利亚和新西兰用户，Deliveroo和Wolt品牌未受影响。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据DoorDash称，公司已使用AI查找漏洞，并计划扩大这方面工作。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "is_primary": false,
+      "published_at": "2026-12-05T23:36:48+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T23:36:48+08:00",
+  "updated_at": "2026-12-05T23:36:48+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "DoorDash确认黑客用AI工具窃取四国用户数据",
+  "lead_zh": "DoorDash披露黑客使用AI工具访问用户数据，姓名、邮箱、电话和配送地址暴露，完整支付与密码未受影响，并已通知美加澳新用户。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，外卖平台DoorDash披露一起安全事件：黑客使用人工智能工具访问了用户数据。公司表示，暴露的是联系方式，包括姓名、电子邮箱、电话号码和配送地址，但不包括完整的支付或银行信息，也不包括密码。DoorDash在**2026年11月**发现此次攻击，阻断了未授权访问并修补了漏洞；攻击者曾在**10月22日**至**11月25日**期间探测其系统。",
+        "对少数配送骑手而言，已完成配送和推荐奖金相关数据也遭到泄露。彭博社报道称，公司已通知美国、加拿大、澳大利亚和新西兰的用户。其Deliveroo和Wolt品牌未受影响。DoorDash拒绝说明受影响客户数量，攻击者身份目前不明。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据DoorDash称，公司已经在使用人工智能查找漏洞，并计划扩大这方面的工作。公司还建议用户警惕钓鱼尝试，不要分享密码。报道写道，这是又一起将AI工具用作攻击手段的例子，也是人工智能提供商一直在警告的风险。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/ad24085dd49b72bfef1200d1db3bc61c5b96d9f3.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

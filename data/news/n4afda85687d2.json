@@ -1,0 +1,77 @@
+{
+  "id": "n4afda85687d2",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "Anthropic拒绝向英国议会提供未删减的METR安全报告",
+  "original_title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+  "summary": "The Decoder报道，Anthropic在12月4日的回信中拒绝向英国议会提供METR关于人工智能加速的安全报告未删减版，理由是涉及可能帮助竞争对手的商业秘密。委员会主席拜恩批评这一拒绝，并再次要求在保密基础上提供全文。",
+  "facts": [
+    {
+      "text": "Anthropic在12月4日的回信中拒绝向英国议会提供METR关于人工智能加速的安全报告未删减版。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    },
+    {
+      "text": "委员会主席利亚姆·拜恩在X上公布了这封信，并称议会此前已要求提供完整报告。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    },
+    {
+      "text": "委员会已再次要求在保密基础上获得未删减报告。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Anthropic称，公司大体认同METR的发现，即模型在定义明确的任务上进步速度大约是以前的两倍，删减是为保护可能帮助竞争对手的商业敏感信息。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "is_primary": false,
+      "published_at": "2026-12-05T18:12:38+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T18:12:38+08:00",
+  "updated_at": "2026-12-05T18:12:38+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic拒绝向英国议会提供未删减的安全报告",
+  "lead_zh": "Anthropic拒绝向英国议会提供METR安全报告未删减版，称涉及可能帮助竞争对手的商业秘密；委员会主席批评这一做法并再次要求保密提供。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，Anthropic拒绝向英国议会提供METR关于人工智能加速的安全报告未删减版。依据是该公司**12月4日**的回信，由委员会主席利亚姆·拜恩在X上公布。英国议会此前已要求提供完整报告。在遭到拒绝后，委员会已再次要求在保密基础上获得未删减版本。",
+        "拜恩批评这一拒绝，认为面对自我改进的人工智能风险，商业秘密不应压过公共安全。他担心这次往来说明，现在就需要新的人工智能安全立法。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据这封回信，Anthropic大体认同METR的发现，即公司模型在定义明确的任务上进步速度大约是以前的**两倍**。公司为删减给出的理由是，报告中有可能加速竞争对手研发的商业敏感信息，并把这给第三方核验METR工作带来的困难称为一种“取舍”。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/5bbd3ecb09156e523e13d34ba2962d464451244c.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/metr_anthropic_uk.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

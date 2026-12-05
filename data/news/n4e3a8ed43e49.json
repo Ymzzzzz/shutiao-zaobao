@@ -1,0 +1,179 @@
+{
+  "id": "n4e3a8ed43e49",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI与Anthropic称新发现的加密弱点并非即时威胁",
+  "original_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "summary": "TechCrunch报道，OpenAI与Anthropic发表联合声明，讨论近期令联邦安全机构警觉的密码学研究。两家公司称分别发现部分互联网加密弱点，但这些弱点一直存在，并非对公众的即时威胁。",
+  "facts": [
+    {
+      "text": "OpenAI与Anthropic发表联合声明，讨论近期令联邦安全机构警觉的密码学研究。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "text": "美国国家安全局等机构本周声明称，所谓“超级智能”近期进展对现有密码学不构成即时而广泛的威胁，但敦促加快升级。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "text": "亚马逊、苹果、Cloudflare、谷歌、Meta、微软、Oracle等与两家实验室一同表示支持加快转向后量子密码。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据两家公司称，研究人员分别发现部分保护互联网的密码学弱点，这些弱点存在于底层数学中且一直存在，并非对公众的即时威胁。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "text": "据Cloudflare首席执行官马修·普林斯在X上称，应假定任何使用RSA或椭圆曲线密码的系统都可能受到影响。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "analysis": [
+    {
+      "text": "社会学家泽伊内普·图费克奇称，这是基于层层“也许”的虚假恐慌，但行业仍需要问责、标准、监测和法律责任。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "is_primary": false,
+      "published_at": "2026-12-06T04:22:40+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T04:22:40+08:00",
+  "updated_at": "2026-12-06T04:22:40+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI与Anthropic称新发现的加密弱点并非即时威胁",
+  "lead_zh": "TechCrunch报道，两家公司发表联合声明称分别发现部分互联网加密弱点，但弱点一直存在，并非对公众的即时威胁。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch报道，OpenAI与Anthropic刚发表联合声明，讨论近期令联邦安全机构警觉的研究。本周早些时候，美国国家安全局等机构发表声明，提到“超级智能”近期进展对现有密码学不构成即时而广泛的威胁，但认为产业与政府有必要尽快升级基础设施和网络安全能力。",
+        "随后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI和Oracle发表简短声明，表示强烈支持上述指导，并正在加快转向后量子密码。Cloudflare首席执行官马修·普林斯曾在X上发文，称应假定任何使用RSA或椭圆曲线密码的系统都可能受到影响，并在一条已删除的帖文中，在被问及RSA **2048**是否被破解时说“有比那更糟的事”。报道称，这进而引发比特币等加密货币抛售。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据两家公司称，研究人员“分别发现了部分保护互联网的密码学弱点”，但这些弱点“存在于底层数学中且一直存在”，发现“并非对公众的即时威胁”。它们说已与美国政府密切合作，支持加快转向后量子密码，因为新标准依赖不同数学原理；同时已限制对发现的访问，加强对最强模型的安保，并且不公布方法或确切发现时间。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "各方怎么看",
+      "paras": [
+        "报道援引社会学家泽伊内普·图费克奇的评论称，这是基于层层“也许”的“虚假”恐慌，但她仍表示行业需要问责、标准、监测和法律责任。TechCrunch写道，两家公司似乎在区分它们反对的“减缓正当研究”与它们支持的“为前沿发展把握节奏”。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/88365711577862246f17e2a41d2ba556bb299e97.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Anthony Ha",
+    "author_title_zh": "",
+    "published_at": "2026-12-05",
+    "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "title_zh": "OpenAI 与 Anthropic 称新发现的密码学弱点「不是即时威胁」",
+    "dek_en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "dek_zh": "OpenAI 与 Anthropic 发布联合声明，讨论近期显然令联邦安全机构警觉的研究。",
+    "word_count_zh": 897,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "OpenAI 和 Anthropic 刚刚发布一份联合声明，讨论近期显然令联邦安全机构警觉的密码学研究。",
+        "en": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies."
+      },
+      {
+        "t": "p",
+        "zh": "本周早些时候，美国国家安全局与其他安全机构发布声明，提及「超级智能（Super Intelligence）的近期进展」（这是特朗普政府偏爱的人工智能用语），并称这些进展「不会对现有密码学构成即时且广泛的威胁」。",
+        "en": "Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and widespread threat” to existing cryptography."
+      },
+      {
+        "t": "p",
+        "zh": "但尽管没有即时威胁，各方似乎仍担心加密的长期有效性，这些机构表示，「产业界和政府有责任共同迅速升级我们的数字基础设施和网络安全能力。」",
+        "en": "But despite the lack of immediate threat, it seemed that there were concerns about the long-term effectiveness of encryption, with the agencies saying it’s become “incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities.”"
+      },
+      {
+        "t": "p",
+        "zh": "随后，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 也发布了一份简短声明，宣称它们「强烈支持」特朗普政府的指导意见，并表示正在努力「加速过渡」到后量子密码。",
+        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then released a brief statement of their own, declaring that they “strongly support” the Trump administration’s guidance and saying they are working to “accelerate the transition” to post-quantum cryptography."
+      },
+      {
+        "t": "p",
+        "zh": "究竟什么是脆弱的？Cloudflare 首席执行官 Matthew Prince 在 X 上发帖称，人们应当假设「任何使用 RSA 或椭圆曲线密码的东西」都可能受到影响，从而加剧了猜测。在一条现已删除的帖子中，Prince 在回答 RSA 2048 是否已被破解时还说：「有比那更糟的事情。」",
+        "en": "What, exactly, is vulnerable? Cloudflare CEO Matthew Prince fueled speculation when he posted on X that people should assume “anything that uses RSA or Elliptic Curve cryptography” could be affected. In a since-deleted post, Prince also responded to a question about whether RSA 2048 had been cracked by saying, “There are things worse than that.”"
+      },
+      {
+        "t": "p",
+        "zh": "这进而引发了比特币和其他加密货币的大规模抛售，交易者担心它们可能刚刚变得容易受到人工智能网络攻击。",
+        "en": "This, in turn, prompted a widespread sell off of Bitcoin and other cryptocurrencies as traders worried that they might be newly vulnerable to AI cyberattacks."
+      },
+      {
+        "t": "p",
+        "zh": "此事的余波重新点燃了关于最新人工智能模型所带来危险的争论。尽管社会学家 Zeynep Tufecki 将此描述为建立在「可能性的可能性的可能性的平方」之上的「虚假」恐慌，她仍然表示，这个行业需要「问责、标准、监测和责任。」",
+        "en": "The fallout has reignited debate about the dangers posed by the latest AI models. Although sociologist Zeynep Tufecki described this as a “fake” freakout based on “a maybe of a maybe of a maybe squared,” she still said the industry needs “accountability, standards, monitoring and liability.”"
+      },
+      {
+        "t": "p",
+        "zh": "Anthropic 和 OpenAI 显然试图在新声明中回应这些担忧。它们表示，两家公司的研究人员「分别发现了部分用于保护互联网的密码学弱点」。不过，它们说这些弱点「存在于底层数学之中，而且一直存在」，并且它们的发现「不是对公众的即时威胁」。",
+        "en": "Anthropic and OpenAI apparently sought to address these concerns in their new statement. They said researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.” However, they said these weaknesses “are in the underlying mathematics and have always existed,” and that their discoveries “aren’t an immediate threat to the public.”"
+      },
+      {
+        "t": "p",
+        "zh": "两家公司还表示，它们一直在「与美国政府密切合作」，这显然是在暗示本周那份声明中提到的研究。",
+        "en": "The companies also said they’ve been “working closely with the US government,” which was apparently alluding to their research in this week’s statement."
+      },
+      {
+        "t": "p",
+        "zh": "OpenAI 和 Anthropic 表示：「我们强烈支持政府发出的呼吁，加快转向后量子密码——新标准基于不同的数学原理，不存在相同的弱点。」",
+        "en": "“We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography — the new standards rely on different math principles that do not share the same weaknesses,” OpenAI and Anthropic said."
+      },
+      {
+        "t": "p",
+        "zh": "它们还表示，已经「限制了对这些发现的访问，加强了最强模型的安全措施，并且不会公布我们的方法或确切的发现时间线。」",
+        "en": "And they said they have “restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.”"
+      },
+      {
+        "t": "p",
+        "zh": "它们补充说：「这是密码学中的最佳实践：系统通过经受反复的破解尝试来赢得信任。」「正如图灵奖得主、密码学家 Shafi Goldwasser 本周所写，放缓正当研究并不会阻止对手做出类似的发现。」",
+        "en": "“This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them,” they added. “As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week⁠, slowing legitimate research will not prevent adversaries from making similar discoveries.”"
+      },
+      {
+        "t": "p",
+        "zh": "因此，两家公司似乎是在区分「放缓正当研究」（它们反对）和「为前沿把节奏」（它们支持）。",
+        "en": "So it seems the companies are making a distinction between “slowing legitimate research” (which they’re against) and “pacing the frontier” (which they support)."
+      }
+    ]
+  }
+}

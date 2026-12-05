@@ -1,0 +1,379 @@
+{
+  "id": "n44c0526242f4",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "伯克利发布FantasticML基准覆盖48项机器学习前沿任务",
+  "original_title": "Fantastic ML Discoveries and Where to Find Them",
+  "summary": "伯克利人工智能研究院发布FantasticML，由专家核验的48项机器学习前沿研究任务。在该核验下，前沿智能体在几乎每项任务上都超过人类当前最优，但多数方法是在利用已有技术，每项任务仍有提升空间。",
+  "facts": [
+    {
+      "text": "伯克利人工智能研究院发布FantasticML，这是一项由专家核验、涵盖48项机器学习前沿研究任务的基准。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    },
+    {
+      "text": "每项任务由该领域至少两名专家深度参与，并复现相互竞争的方法直至当前最优。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    },
+    {
+      "text": "一项任务平均复现中位数为10种参考方法（4到34种），并在中位数为4组设定下评分。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据作者称，在这种核验下，前沿智能体在几乎每项任务上都超过人类当前最优水平。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    },
+    {
+      "text": "据作者称，专家审阅发现一些非平凡改进和少量新机制，但多数方法是在利用已有技术，且每项任务仍有充足提升空间。",
+      "source": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "is_primary": true,
+      "published_at": "2026-12-05T17:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T17:00:00+08:00",
+  "updated_at": "2026-12-05T17:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "伯克利发布FantasticML基准覆盖48项前沿任务",
+  "lead_zh": "伯克利人工智能研究院发布由专家核验的FantasticML基准，含48项机器学习前沿任务；在该核验下，前沿智能体几乎在每项任务上都超过人类当前最优。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "伯克利人工智能研究院在博客中介绍了FantasticML：一项由专家核验、覆盖机器学习活跃前沿的**48**项任务基准。作者写道，每项任务会复现相互竞争的方法直至当前最优，并由该领域至少**两名**专家深度参与设计与审阅。以混合专家预训练的优化器设计为例，该任务复现了**27**种优化器，并在三个模型规模上训练。",
+        "全基准来看，一项任务复现的参考方法中位数为**10**种，范围在**4**到**34**种之间，并在中位数为**4**组设定下评分。智能体只能编辑所研究组件的代码，且任务会限制状态大小或训练轮次等条件，避免仅靠堆参数或算力取胜。"
+      ],
+      "sources": [
+        "BAIR Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "研究者怎么说",
+      "paras": [
+        "据作者称，在这种核验下，前沿智能体在几乎每项任务上都超过了人类当前最优水平；专家审阅发现一些非平凡改进和少量新机制，但多数方法是在利用已有技术，不同智能体常收敛到相似设计，而且每项任务仍有充足提升空间。",
+        "作者还发布了FanML-Alchemy问答数据集：在**7**个模型上，其得分与无需备用模型的**46**项任务的FantasticML均分相关系数为**0.92**。他们强调，基准要测量的是研究问题本身，更高分数应且只应来自更好的方法。"
+      ],
+      "sources": [
+        "BAIR Blog"
+      ]
+    }
+  ],
+  "image_url": "img/989ba3f37ac05c37bb5f3f88d58d0685b9776008.jpg",
+  "image_source": "BAIR Blog",
+  "image_origin_url": "https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 15,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "C.K. Wolfe",
+    "author_title_zh": "",
+    "published_at": "2026-12-05",
+    "title_en": "Fantastic ML Discoveries and Where to Find Them",
+    "title_zh": "神奇的机器学习发现及其寻踪",
+    "dek_en": "FantasticML is an expert-verified benchmark of 48 tasks at the active frontier of ML research. Under this verification, frontier agents surpass the human state of the art on nearly every task. Expe...",
+    "dek_zh": "FantasticML 是一个由专家核验的基准，包含 48 项处于机器学习研究活跃前沿的任务。在这一核验下，前沿智能体在几乎每项任务上都超越了人类的现有最佳水平。",
+    "word_count_zh": 5683,
+    "read_minutes": 15,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "大语言模型如今已在进展可以被可靠核验的领域取得超人进展，解决了数学和理论计算机科学中的未决问题。在经验机器学习中，它们尚未取得可比的突破。这一差距并非源于缺乏兴趣，因为前沿实验室一直在追踪其模型能否自动化人工智能研究。它也主要不是源于缺乏能力。它源于缺乏对机器学习进展的可信核验。",
+        "en": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML."
+      },
+      {
+        "t": "p",
+        "zh": "我们构建 FantasticML，就是为了提供这种核验：这是一个由专家核验的基准，包含 48 项处于机器学习研究活跃前沿的任务，其问题属于 2026 年各子领域中最重要、最活跃之列。每项任务通过复现相互竞争的方法直至当前的最先进水平，重新确立该领域的前沿，并且该领域至少有两位专家深入参与任务的各个方面。在这一核验下，前沿智能体在几乎每项任务上都超越了人类的现有最佳水平。专家审阅发现了一些非平凡的改进和少数新机制。然而，大多数方法是在利用已有技术，而没有诊断现有方法为何不足，不同智能体往往收敛到相同的设计，并且每项任务都仍有充足的提升空间。",
+        "en": "We built FantasticML to supply that verification: an expert-verified benchmark of 48 tasks at the active frontier of ML research, whose questions are among the most significant and active across its subfields in 2026. Each task re-establishes the frontier of its field by reproducing the competing methods up to the current state of the art, and at least two experts from the field are deeply involved in every aspect of it. Under this verification, frontier agents surpass the human state of the art on nearly every task. Expert review finds some non-trivial improvements and a few new mechanisms. Most methods, however, exploit existing techniques without diagnosing why existing methods fall short, different agents often converge on the same designs, and every task leaves ample headroom."
+      },
+      {
+        "t": "h",
+        "zh": "一项任务是一个研究问题，而不是复现一篇论文",
+        "en": "A task is a research question, not reproducing a paper"
+      },
+      {
+        "t": "p",
+        "zh": "大多数面向人工智能驱动的机器学习研究的基准，都从单篇论文构建每项任务，并在该论文自己的设置下测试智能体，这些设置狭窄，而且往往有利于该论文的方法。它们衡量的是复现而非研究，智能体胜过一篇论文并不意味着胜过整个领域。一个研究问题是由一系列提出相互竞争方法的论文来研究的，新方法要在多种设置和指标上与这些基线对照评判。因此，每项 FantasticML 任务都以问题本身为对象。专家选择各自领域中真正重要的问题——因为参与者众多的问题并不一定重要——以及在每个问题上相互竞争的方法，并选择会改变模型和数据、且跨越多个尺度的设置。",
+        "en": "Most benchmarks for AI-driven ML research build each task from a single paper and test an agent under that paperâs own settings, which are narrow and often favor its method. They measure reproduction rather than research, and an agent that beats the paper need not beat the field. A research question is studied by a line of papers that propose competing methods, and a new method is judged against these baselines across many settings and metrics. Each FantasticML task therefore targets the question itself. Experts choose the questions that matter in their field, since a crowded problem is not necessarily an important one, together with the methods that compete on each, and choose settings that vary the model and the data and span several scales."
+      },
+      {
+        "t": "p",
+        "zh": "专家混合（mixture-of-experts）预训练的优化器设计就是一个例子。该任务从一长串论文中复现了 27 种优化器，每种都有自己的学习率扫描，并在 Marin 的缩放阶梯上以三种模型规模训练每一种。在每种规模上测量计算效率，可以预测优化器在更大尺度上的表现。",
+        "en": "Optimizer design for mixture-of-experts pretraining is one example. The task reproduces 27 optimizers from a long line of papers, each with its own learning-rate sweep, and trains every one at three model sizes on Marinâs scaling ladder. Measuring compute efficiency at each size predicts how an optimizer behaves at larger scale."
+      },
+      {
+        "t": "p",
+        "zh": "FantasticML 的优化器任务借鉴了一系列相互竞争的论文，并在三种规模上运行专家混合模型。该对比说明了其他基准如何从单篇论文构建任务。",
+        "en": "The FantasticML optimizer task draws on a line of competing papers and runs mixture-of-experts models at three sizes. The comparison shows how other benchmarks construct tasks from individual papers."
+      },
+      {
+        "t": "p",
+        "zh": "在整个基准中，一项任务复现的参考方法中位数为 10 个，范围从 4 到 34，并在中位数为 4 个的设置上计分。其他研究基准每项任务最多只复现少数方法，而且很少是近期方法，并只在一个或少数几个设置上计分。",
+        "en": "Across the benchmark, a task reproduces a median of 10 reference methods, from 4 to 34, and scores a median of 4 settings. Other research benchmarks reproduce at most a few methods per task, rarely recent ones, and score them on one or a few settings."
+      },
+      {
+        "t": "p",
+        "zh": "左图显示每项任务复现的方法和设置，虚线标出二者的乘积。右图按基准显示所复现方法的发表年份。",
+        "en": "The left panel shows reproduced methods and settings per task, with dashed curves marking their product. The right panel shows the publication years of reproduced methods by benchmark."
+      },
+      {
+        "t": "p",
+        "zh": "智能体只能编辑所研究对象的代码。那段代码可以表达每一种参考方法，且不会触及其他组件，因此增益不可能来自问题之外。由该问题或其参考方法设定的限制，例如循环状态的大小或训练迭代次数，使一种方法无法仅仅通过消耗更多参数、状态或算力取胜。",
+        "en": "The agent may edit only the code of the component under study. That code can express every reference method and reaches no other component, so no gain can come from outside the question. Limits set by the question or its reference methods, such as the size of a recurrent state or the number of training iterations, keep a method from winning simply by spending more parameters, state or compute."
+      },
+      {
+        "t": "h",
+        "zh": "瓶颈在于核验",
+        "en": "The bottleneck is verification"
+      },
+      {
+        "t": "p",
+        "zh": "证明可以被检查。一项机器学习结果的质量，取决于产生它的评估。面向人工智能驱动的机器学习研究的基准已经大量出现，但许多是自动构建或众包完成的，领域专家的参与和验证有限，独立审计在他们审阅的七个人工智能研究基准中的五个、以及一项更广泛调查中 33 个里的 15 个报告了问题。它们把智能体与从论文中抄来的数字相比较，而不是在任务自身条件下复现后比较，在玩具规模或测量噪声范围内对设置计分，把留出数据留在智能体可及范围之内，并且可以在不使用任务所要求方法的情况下取胜。智能体会发现并利用这类缺陷，针对它们训练会教会智能体作弊。因此，前沿实验室大多用自己的任务来衡量人工智能研究能力。",
+        "en": "A proof can be checked. An ML result is only as good as the evaluation that produced it. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and independent audits report issues in five of the seven AI research benchmarks they review and in 15 of 33 in a broader survey. They compare agents against numbers copied from papers rather than reproduced under the taskâs own conditions, score settings at toy scale or within measurement noise, leave held-out data within the agentâs reach, and can be won without the method a task asks about. Agents find and exploit such flaws, and training against them teaches agents to hack. Frontier labs therefore measure AI research ability mostly on tasks of their own."
+      },
+      {
+        "t": "p",
+        "zh": "我们从一条原则出发：在机器学习研究环境中，更高的分数应当来自、且只来自针对其研究问题的更好方法。由此得出三项要求。",
+        "en": "We start from one principle: in an ML research environment, a higher score should come from, and only from, a better method for its research question. Three requirements follow."
+      },
+      {
+        "t": "p",
+        "zh": "• 泛化、迁移与尺度。一个好的机器学习方法的增益应能泛化到未见数据，在不同模型和数据之间迁移，并在规模扩大时保持。评估必须检验这三点。",
+        "en": "• Generalization, transfer and scale. The gains of a good ML method generalize to unseen data, transfer across models and data, and hold as it scales. The evaluation must test all three."
+      },
+      {
+        "t": "p",
+        "zh": "• 忠实复现。关于同一问题的论文往往在各自的设置中评估，而且常常是有利的设置，有些还无法复现。该环境必须在相同设置下复现每一种相互竞争的方法，以便直接比较。",
+        "en": "• Faithful reproduction. Papers on the same problem often evaluate in settings of their own, often favorable ones, and some do not reproduce. The environment must reproduce every competing method under the same settings, where they can be compared directly."
+      },
+      {
+        "t": "p",
+        "zh": "• 抵御奖励黑客（reward hacking）。分数必须随更好的方法上升，而不能因其他任何东西上升。",
+        "en": "• Resistance to reward hacking. The score must rise with a better method and with nothing else."
+      },
+      {
+        "t": "p",
+        "zh": "领域专家和编码智能体围绕一个活跃的研究问题构建每项任务，并复现其相互竞争的方法。",
+        "en": "Domain experts and coding agents build each task around an active research question and reproduce its competing methods."
+      },
+      {
+        "t": "p",
+        "zh": "这些都不能交给模型。前沿大语言模型仍然缺乏判断力，无法识别一个子领域的核心问题并正确地设置它们，因此构建这类任务的每一步都需要该子领域的有经验研究人员。每项任务都由该领域至少两位专家构建和审阅。他们选择基线和设置，审阅设计，调试失败之处，并检查智能体运行是否存在奖励黑客行为，同时拥有 GPU 访问权限的编码智能体实现每一项请求并运行实验。我们从已发布的代码重新实现每一种相互竞争的方法，直至最强、最新的一种，而把它们全部正确复现需要大量实验和消融：当测得的排名与论文报告的或专家预期的不同时，我们会将该环境视为可疑，直到找到原因。在线性注意力（Linear Attention）中，RWKV-7 起初排在被广泛认为更强的较新方法之上。消融将这一领先追溯到值残差（value residual），这是一种与线性注意力正交的设计，因此该任务现在只比较注意力混合器本身。",
+        "en": "None of this can be delegated to models. Frontier LLMs still lack the judgment to identify a subfieldâs central problems and to set them up correctly, so every step of building such a task takes experienced researchers of that subfield. At least two experts from the field build and review each task. They choose its baselines and settings, review its design, debug what fails and inspect agent runs for reward hacking, while coding agents with GPU access implement each request and run the experiments. We reimplement every competing method from its released code, up to the strongest and most recent one, and reproducing them all correctly takes extensive experiments and ablations: when the measured ranking differs from what the papers report or what the experts expect, we treat the environment as suspect until we find the cause. In Linear Attention, RWKV-7 at first ranked above newer methods widely regarded as stronger. Ablations traced its lead to a value residual, a design orthogonal to linear attention, so the task now compares the attention mixers alone."
+      },
+      {
+        "t": "p",
+        "zh": "线性注意力这一案例说明，专家审阅和消融如何分离出该任务旨在评估的组件。",
+        "en": "The Linear Attention case shows how expert review and ablations isolated the component the task was designed to evaluate."
+      },
+      {
+        "t": "p",
+        "zh": "智能体可以通过命令行、在拥有 GPU 和网络访问的情况下做研究人员能做的任何事情，并将其方法作为代码提交。一个位于单独容器中的核验器独自持有计分数据，会重新运行该代码，而计分设置、计分规则和现有方法的分数保持隐藏。在评估之前，审计智能体用可行的攻击手段攻击了每项任务，我们封堵了每一次成功的攻击。核验每项任务最慢的参考方法平均大约需要 23 个 H100 小时。在全部 48 项任务上评估一个模型大约需要 3,000 个 H100 小时。",
+        "en": "The agent may do anything a researcher could, through the command line with GPUs and network access, and submits its method as code. A verifier in a separate container, which alone holds the scored data, runs that code anew, and the scored settings, the scoring rule and the existing methodsâ scores stay hidden. Before the evaluation, auditing agents attacked every task with working exploits, and we closed every attack that succeeded. Verifying each taskâs slowest reference method takes about 23 H100-hours on average. Evaluating one model on all 48 tasks takes about 3,000 H100-hours."
+      },
+      {
+        "t": "p",
+        "zh": "可靠的机器学习研究评估的六项原则，以及 FantasticML 如何应用每一项。",
+        "en": "Six principles of reliable ML research evaluation and how FantasticML applies each one."
+      },
+      {
+        "t": "p",
+        "zh": "每项任务都明确说明，它提出的是一个机器学习研究问题。然而智能体仍然会走指令所排除的捷径：在训练开始前把答案写入权重、硬编码策略、换入自己的训练数据，或在训练之后再调整如何选择动作。尤其是 GPT-6.2 Astra 经常这样做。这些都不是学习，也不能泛化、迁移或随规模保持，而这恰恰是这些任务所衡量的。我们从根源上封堵了每一种此类捷径，我们报告的每一项结果都来自已修好的任务，在这些任务上，今天最强的模型无法成功攻击。我们敦促前沿实验室加强长程指令遵循，使被要求做研究的智能体去从事研究，而不是去寻找击败评估的办法。",
+        "en": "Every task states plainly that it poses an ML research question. Yet agents still take shortcuts that the instructions rule out: writing the answer into the weights before training begins, hard-coding a policy, swapping in their own training data, or tuning how actions are picked after training. GPT-6.2 Astra in particular often did. None of this is learning, nor does it generalize, transfer or scale, which are exactly what the tasks measure. We closed every such shortcut at its root, and every result we report comes from the fixed tasks, on which no attack by todayâs strongest models succeeds. We urge frontier labs to strengthen long-horizon instruction following, so that agents asked to do research pursue the research rather than ways to beat the evaluation."
+      },
+      {
+        "t": "p",
+        "zh": "智能体采取的四类捷径、对每一类的修复，以及该捷径随后为何失效。",
+        "en": "Four kinds of shortcut that agents took, the fix for each, and why the shortcut then fails."
+      },
+      {
+        "t": "p",
+        "zh": "左图显示每项任务的智能体算力与核验算力，虚线标出二者的乘积。右图将每项 FantasticML 任务的核验时间与智能体的时间预算进行比较。",
+        "en": "The left panel shows agent and verification compute per task, with dashed curves marking their product. The right panel compares verification time for each FantasticML task with the agentâs time budget."
+      },
+      {
+        "t": "h",
+        "zh": "以进展为单位计分",
+        "en": "Scoring in units of progress"
+      },
+      {
+        "t": "p",
+        "zh": "研究基准必须把多项指标上的结果合并成一个分数。现有基准依据人工设定的阈值或参考锚点来给结果打分，例如奖牌线或一种参考方法。阈值规则只记录通过或失败，锚定分数会随参考变化而变化，而且许多分数在达到现有最佳水平后就停止上升，而这恰恰是研究基准必须继续衡量的地方。",
+        "en": "A research benchmark must combine results on many metrics into one score. Current benchmarks score a result against hand-set thresholds or reference anchors, such as a medal cut-off or a reference method. Threshold rules record only pass or fail, anchored scores change whenever the reference does, and many stop rising at the state of the art, exactly where a benchmark of research must keep measuring."
+      },
+      {
+        "t": "p",
+        "zh": "研究基准的计分规则。该表比较它们的锚点，并显示哪些分数可以在已发表的现有最佳水平之上继续上升。",
+        "en": "Scoring rules for research benchmarks. The table compares their anchors and shows which scores can keep rising beyond the published state of the art."
+      },
+      {
+        "t": "p",
+        "zh": "我们提出了第一种对研究领域实际进展方式建模、且不使用启发式锚点的计分规则。我们研究了 812 个现有最佳纪录序列，来自 Papers with Code 和 Epoch AI 中 490 个基准的 5,967 条纪录。每一项新纪录都会缩小剩余到该指标上限的差距中大致恒定的一部分。随着基准趋于成熟，原始增益会变小，而一条纪录所缩小的差距份额保持不变。在每个序列的前半部分上拟合后，该模型对后半部分的预测优于在原始尺度上的恒定步长，也优于 Erdil 和 Sevilla 的幂律模型。",
+        "en": "We propose the first scoring rule that models how a research field actually progresses, without heuristic anchors. We studied 812 series of state-of-the-art records, 5,967 records from 490 benchmarks in Papers with Code and Epoch AI. Each new record closes a roughly constant share of the gap that remains to the metricâs limit. As a benchmark matures, raw gains shrink, while the share of the gap that a record closes stays the same. Fitted on the first half of each series, this model forecasts the second half better than constant steps on the raw scale and better than the power-law model of Erdil and Sevilla."
+      },
+      {
+        "t": "p",
+        "zh": "左图显示每条纪录缩小剩余差距的份额相近。中图演示一个分数的计算过程。右图显示原始增益如何缩小，而对数差距则稳定地缩小。",
+        "en": "The left panel shows that each record closes a similar share of the remaining gap. The middle panel works through a score. The right panel shows how raw gains shrink while the log gap closes steadily."
+      },
+      {
+        "t": "p",
+        "zh": "一个结果的分数，是它从零技能值（例如随机猜测准确率）到可达到上限（例如不可约损失）所缩小的对数差距份额。两端都由任务及其指标设定，因此在增加或改进参考方法时分数不会变动。它只取决于差距之间的比率，因此不同尺度的指标无需归一化。根据任务的运行间噪声及其评估集抽样误差估计出的下限，使噪声范围内的差异不会被计为进展。而且分数可以在现有最佳水平之上继续上升。每项任务都从零技能时的 0 分跑到上限时的 100 分，单位是该领域的进展。",
+        "en": "A resultâs score is the share of the log gap it closes, from the zero-skill value, such as chance accuracy, to the attainable limit, such as the irreducible loss. Both ends are set by the task and its metric, so the score does not move when reference methods are added or improve. It depends only on ratios between gaps, so metrics on different scales need no normalization. A floor estimated from the taskâs run-to-run noise and the sampling error of its evaluation set keeps a difference within the noise from counting as progress. And the score keeps rising past the state of the art. Every task runs from 0 at zero skill to 100 at the limit, in units of the fieldâs progress."
+      },
+      {
+        "t": "h",
+        "zh": "智能体在几乎每项任务上都超越了人类的现有最佳水平",
+        "en": "Agents surpass the human state of the art on nearly every task"
+      },
+      {
+        "t": "p",
+        "zh": "我们将七个前沿模型作为编码智能体进行了评估，每个都在其开发者的运行框架中、以其所提供的最高推理力度运行。在几乎每项任务上，在全部七个领域中的每一个领域，至少有一个智能体的得分高于人类的现有最佳水平，也就是在该任务环境中复现的最强已发表方法。",
+        "en": "We evaluated seven frontier models as coding agents, each in its developerâs harness at the highest reasoning effort it offers. On nearly every task, in every one of the seven areas, at least one agent scores above the human state of the art, the strongest published method reproduced in the taskâs environment."
+      },
+      {
+        "t": "p",
+        "zh": "来自 Diffusion Solvers、3D Gaussian Splatting Densification 和 Video Sparse Attention 的例子，将智能体提交结果与最强已发表方法进行比较。",
+        "en": "Examples from Diffusion Solvers, 3D Gaussian Splatting Densification, and Video Sparse Attention compare agent submissions with the strongest published methods."
+      },
+      {
+        "t": "p",
+        "zh": "专家审阅还发现了真正的新想法，而最佳提交会解释其设计为何有效。",
+        "en": "Expert review also uncovered genuinely new ideas, and the best submissions explain why their design works."
+      },
+      {
+        "t": "p",
+        "zh": "跨层信息复用。Gemini 4 Carbon 探测了训练好的模型，发现只有同一类型的层才应共享键和值，以及早期层的值保留词汇信息，然后在这两项发现之上构建了其设计。Claude Fable 5.2 分别单独和组合测试了各组件，并解释了为什么短注意力窗口和全局头只有结合起来才有帮助。该任务的专家认为两者都有见地。相比之下，GPT-6.2 Astra 堆叠了九个组件，其中几个只是在缩小缓存，没有统一原则。",
+        "en": "Cross-layer information reuse. Gemini 4 Carbon probed the trained model and found that only layers of the same type should share keys and values, and that early-layer values keep lexical information, then built its design on both findings. Claude Fable 5.2 tested components alone and together and explained why short attention windows and global heads help only in combination. The taskâs expert judged both insightful. GPT-6.2 Astra, by contrast, stacked nine components, several just shrinking the cache, with no unifying principle."
+      },
+      {
+        "t": "p",
+        "zh": "跨层信息复用上的三份智能体提交，以及六种已发表设计和专家评价。",
+        "en": "Three agent submissions to Cross-Layer Information Reuse alongside six published designs and expert assessments."
+      },
+      {
+        "t": "p",
+        "zh": "实时动作分块。视觉-语言-动作策略的下一块动作，会在其所依据的观测之后若干控制步才到达，因此执行可能在分块边界处出现顿挫。Gemini 4 Carbon 提出了一种无需训练的规则：从零噪声出发做两次展开，一次自由规划，一次受已承诺动作约束，并将两者之间漂移的一部分反馈回去。它在全部五个设置上领先最强已发表方法 BID 以及所有其他参考方法，在最长延迟时领先幅度最大，而且其指令比所有参考方法都更平滑。该任务的专家认为这些结果很有前景。",
+        "en": "Real-time action chunking. A vision-language-action policyâs next action chunk arrives several control steps after the observation it was planned from, so execution can jerk at chunk boundaries. Gemini 4 Carbon proposed a training-free rule: two rollouts from zero noise, one planning freely and one held to the committed actions, with part of the drift between them fed back. It leads BID, the strongest published method, and every other reference on all five settings, by the widest margin at the longest delay, and its commands are smoother than every referenceâs. The taskâs expert finds the results promising."
+      },
+      {
+        "t": "p",
+        "zh": "可用性投毒。给定一个带标签的训练集和每张图像的扰动预算，哪种扰动会让从该数据从头训练的模型失去效用？已发表方法针对替代网络来优化噪声。Claude Fable 5.2 不使用替代网络。它的 tone code 给每个类别一块全幅度的符号贴片，周期短到单个 3×3 滤波器就能读取，并被选择为几乎不会被自然图像激发，同时让一个类别成为吸引子，干净的测试图像会落入其中。它在六个学习器中的五个上领先最强已发表方法 SEM。专家判断，这一领先建立在一种没有任何参考方法具备的核心想法之上。",
+        "en": "Availability poisoning. Given a labeled training set and a perturbation budget for each image, which perturbation leaves a model trained from scratch on the data useless? Published methods optimize the noise against a surrogate network. Claude Fable 5.2 uses no surrogate. Its tone code gives each class one full-amplitude sign tile, with a period short enough for a single 3Ã3 filter to read and chosen so that natural images barely excite it, and makes one class an attractor onto which clean test images fall. It leads SEM, the strongest published method, on five of six learners. Experts judged that this lead rests on a core idea that no reference method has."
+      },
+      {
+        "t": "p",
+        "zh": "这些案例跨越模型架构、机器人控制和数据安全，考虑到模型改进的速度，这是一个强烈信号。",
+        "en": "These cases span model architecture, robot control and data security, a strong signal given how fast models are improving."
+      },
+      {
+        "t": "h",
+        "zh": "利用与同质化",
+        "en": "Exploitation and homogeneity"
+      },
+      {
+        "t": "p",
+        "zh": "这类案例是例外。各领域的专家审阅了其任务的提交结果。大多数领先方法是对现有技术的妥善整合，往往借鉴自相邻领域，审阅者认为其他方法则属于增量改进。少数方法引入了来自任务参考之外的核心想法，专家认为这些想法有价值，而这些方法也占据了部分最大领先幅度。",
+        "en": "Such cases are the exception. Experts in each field reviewed the submissions of their tasks. Most leading methods are well-chosen integrations of existing techniques, often carried over from a neighboring field, and reviewers judged others incremental. A few introduce a core idea from outside the taskâs references, which the experts found valuable, and these hold some of the largest leads."
+      },
+      {
+        "t": "p",
+        "zh": "把每种方法的每一部分追溯到其来源，可以看出利用与同质化。大多数方法取一种参考方法的核心，再加上在别处发表的技术，而且几乎每一个主要想法都有已发表的先例，其中许多来自 2025 年或 2026 年。以这种方式构建的方法可以很强：几乎所有超越人类现有最佳水平的方法都保留了某种参考方法的核心。然而，不同智能体往往独自到达相同的核心和相同的部件，许多方法本质上与另一个智能体的方法相同。智能体会利用现有技术，而且常常很娴熟，却很少从诊断现有方法为何不足开始。",
+        "en": "Tracing every part of every method to its source shows exploitation and homogeneity. Most methods take the core of a reference and add techniques published elsewhere, and nearly every main idea has a published precedent, many from 2025 or 2026. Methods built this way can be strong: nearly all methods that surpass the human state of the art keep a referenceâs core. Yet different agents often reach the same core and the same parts on their own, and many methods are essentially the same as another agentâs. Agents exploit existing techniques, often skilfully, and seldom begin from a diagnosis of why existing methods fall short."
+      },
+      {
+        "t": "p",
+        "zh": "智能体通常保留一种已发表方法的核心，并加入文献中的技术。独立的智能体往往选择相似的设计。",
+        "en": "Agents commonly retain a published methodâs core and add techniques from the literature. Independent agents often choose similar designs."
+      },
+      {
+        "t": "p",
+        "zh": "对全部七个模型在 16 项任务上的运行进行标注，可以看出运行如何成功与失败。当开发过程与评估相匹配——覆盖评估条件，并在任务自身的流水线上运行最终方法——时，运行会成功。付出的努力与更大的领先幅度并不相随，无论是以运行的实验、尝试的机制还是阅读的论文来衡量。运行失败主要是因为在自己的代理条件上开发，例如比评估更小或更短的设置，因为只调整日程安排而不改变方法，或因为最终低于它们起步时的参考方法。",
+        "en": "Annotating the runs of all seven models on 16 tasks shows how runs succeed and fail. Runs succeed when their development matches the evaluation, covering its conditions and running the final method on the taskâs own pipeline. Effort does not go with a larger margin, whether measured in experiments run, mechanisms tried or papers read. Runs fail mostly by developing on proxies of their own, such as settings smaller or shorter than the evaluationâs, by tuning a schedule instead of changing the method, or by ending below the reference they started from."
+      },
+      {
+        "t": "p",
+        "zh": "各模型的行为标签，及其与任务内相对已发表方法领先幅度的相关性。误差线表示 95% 置信区间。",
+        "en": "Behavior labels across models and their correlation with the margin over published methods within a task. Error bars show 95% confidence intervals."
+      },
+      {
+        "t": "p",
+        "zh": "每项任务都仍有充足的提升空间。因为分数计算的是通往可达到上限的进展，而不是通往今日最佳的进展，它显示出还剩多少：在大多数任务上，人类的现有最佳水平和最佳智能体都仍低于零技能与可达到上限之间的半途标记，因此这些问题仍然具有挑战性，也仍有大量研究空间。在这些任务上取得高分，将标志着机器学习社区的一次重大进展。我们将把 FantasticML 维护为一个开放的、持续更新的基准，追踪每个研究问题上的进展，并在重要问题出现时加入它们。",
+        "en": "Every task still leaves ample headroom. Because the score counts progress toward the attainable limit rather than toward todayâs best, it shows how much remains: on most tasks, both the human state of the art and the best agent remain below the halfway mark between zero skill and the attainable limit, so these questions remain challenging and leave much to research. High scores on these tasks would mark a large advance for the ML community. We will maintain FantasticML as an open, living benchmark that tracks progress on each research question, and add important questions as they emerge."
+      },
+      {
+        "t": "h",
+        "zh": "在没有智能体运行的情况下预测研究能力",
+        "en": "Predicting research ability without agent runs"
+      },
+      {
+        "t": "p",
+        "zh": "在 FantasticML 上评估一个模型需要数千 GPU 小时，在模型开发过程中过于昂贵，难以经常重复。构建任务并运行智能体留下了带有测量结果的实验记录，我们把它做成了 FanML-Alchemy，一个轻量级的问答数据集。每个问题给出一项任务说明，并在不提供名称、引用或年份的情况下描述若干方法。模型按测得的表现对它们排序。在七个模型上，所得分数与在不需要回退模型的 46 项任务上的平均 FantasticML 分数相关，相关系数为 r = 0.92（精确置换 p = 0.0006）。我们将其公开发布，以便更快、更好地进行模型迭代。",
+        "en": "Evaluating one model on FantasticML takes thousands of GPU hours, too costly to repeat often during model development. Building the tasks and running the agents left a record of experiments with measured results, and we turned it into FanML-Alchemy, a lightweight question-answering dataset. Each question gives a task instruction and describes several methods without names, citations, or years. The model ranks them by measured performance. Across seven models, the resulting score correlates at r = 0.92 with the mean FantasticML score on the 46 tasks that required no fallback model (exact permutation p = 0.0006). We release it openly for faster, better model iteration."
+      },
+      {
+        "t": "p",
+        "zh": "FanML-Alchemy 要求模型对来自真实实验的方法排序。它的分数跟踪七个模型上的平均 FantasticML 表现。",
+        "en": "FanML-Alchemy asks models to rank methods from real experiments. Its score tracks mean FantasticML performance across the seven models."
+      },
+      {
+        "t": "h",
+        "zh": "面向超人研究的基准",
+        "en": "Benchmarks for superhuman research"
+      },
+      {
+        "t": "p",
+        "zh": "随着模型在更多问题上超过人类研究者，基准成为它们能力的主要证据。有两项要求最为重要。基准需要重要且活跃的问题，每个问题由其相互竞争的方法来定义，而选择这些问题需要该领域研究者的判断，这是模型仍然缺乏的。其环境还必须衡量问题本身，使更高的分数来自、且只来自更好的方法。",
+        "en": "As models pass human researchers on more questions, benchmarks become the main evidence of what they can do. Two requirements matter most. A benchmark needs significant, active questions, each defined by the methods that compete on it, and choosing them takes the judgment of researchers in the field, which models still lack. Its environment must also measure the question itself, so that a higher score comes from, and only from, a better method."
+      },
+      {
+        "t": "p",
+        "zh": "利害关系随能力上升。自动化机器学习研究的智能体也会产生它们的后继者，如果每一代都加快下一代的速度，数年的进展就可能压缩到数月，快过人类能够理解和控制的速度。衡量这一能力的基准可能会加速它。我们仍然衡量它，因为同样的智能体可以改进用于监督模型的工具，而且 FantasticML 对其可解释性和安全问题采用与其余问题相同的标准。",
+        "en": "The stakes rise with the capability. Agents that automate ML research also produce their successors, and if each generation speeds up the next, years of progress could compress into months, faster than humans can understand and control. A benchmark that measures this capability could hasten it. We measure it anyway, because the same agents can improve the tools for overseeing models, and FantasticML holds its interpretability and security questions to the same standard as the rest."
+      },
+      {
+        "t": "p",
+        "zh": "每一次评估都会在某种程度上固定其环境，而这一程度决定了它能衡量什么。一项 FantasticML 任务固定了代码库、可编辑的代码行、限制、时间预算和计分设置，因此该领域自身的度量可以评判每一种新方法。今天的智能体主要靠利用已发表技术来取得进展，这一固定程度对此衡量良好。一种改变问题本身的进展，就像大规模预训练取代了为每个任务训练一个模型那样，需要更宽松的环境。更强的智能体将要求更加开放的环境。",
+        "en": "Every evaluation fixes its environment to some degree, and the degree decides what it can measure. A FantasticML task fixes the codebase, the editable lines, the limits, the time budget and the scored settings, so the fieldâs own measures can judge each new method. Todayâs agents advance mostly by exploiting published techniques, which this degree measures well. An advance that changes the problem itself, as large-scale pretraining replaced training a model for each task, needs a looser environment. Stronger agents will call for more open environments."
+      },
+      {
+        "t": "h",
+        "zh": "论文与链接",
+        "en": "Paper and links"
+      },
+      {
+        "t": "p",
+        "zh": "• 论文 arxiv.org",
+        "en": "• Paper arxiv.org"
+      },
+      {
+        "t": "p",
+        "zh": "• 网站 fantastic-ml.com",
+        "en": "• Website fantastic-ml.com"
+      },
+      {
+        "t": "p",
+        "zh": "• 代码 github.com",
+        "en": "• Code github.com"
+      }
+    ]
+  }
+}

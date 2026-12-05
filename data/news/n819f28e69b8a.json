@@ -1,0 +1,124 @@
+{
+  "id": "n819f28e69b8a",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI与Anthropic联合声明发现互联网加密弱点",
+  "original_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "summary": "OpenAI与Anthropic发表联合声明称，测试未发布模型时分别发现部分互联网加密的数学弱点。弱点一直存在，不影响NIST后量子标准，也非即时威胁；两家公司把自身系统迁移提前到2027年上半年。",
+  "facts": [
+    {
+      "text": "OpenAI与Anthropic发表联合声明称，近几个月测试未发布模型时，双方研究人员分别发现部分互联网加密的弱点。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "声明称这些弱点存在于底层数学中且一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "两家公司将把自身系统的后量子迁移从数年之后提前到2027年上半年，关键系统更早完成。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据两家公司称，它们已及时向美国政府报告，并就披露内容和时机保持密切磋商。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "text": "据声明称，它们支持政府加快转向后量子密码的呼吁，因新标准基于不同数学原理，不存在相同弱点。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "is_primary": true,
+      "published_at": "2026-12-05T17:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T17:00:00+08:00",
+  "updated_at": "2026-12-05T17:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI与Anthropic联合声明发现互联网加密弱点",
+  "lead_zh": "两家公司称在测试未发布模型时分别发现部分互联网加密的数学弱点，不影响NIST后量子标准，也不是对公众的即时威胁。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI与Anthropic发表联合声明称，近几个月在测试未发布模型时，两家公司的研究人员分别发现了部分用于保护互联网的密码学弱点。声明写明，这些弱点存在于底层数学之中，而且一直存在；此次发现不影响NIST的后量子标准，也不是对公众的即时威胁。",
+        "声明称，两家公司已及时向美国政府报告，并持续密切合作，包括就披露内容和时机进行磋商。美国政府在**12月2日**的公告中提及了相关发现。两家公司还把自身系统的迁移从数年之后提前到**2027年**上半年，关键系统将更早完成。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据声明称，两家公司强烈支持政府加快转向后量子密码的呼吁，因为新标准依赖不同的数学原理，并不共享同样的弱点；这些弱点也与Anthropic近期关于格密码的论文无关。它们表示已限制对相关发现的访问，加强对最强模型的安保，并且不会公布方法或确切发现时间。",
+        "据声明称，测试模型的密码学能力是为了在发布前了解其能力，并让防御方有时间应对。声明援引图灵奖得主沙菲·戈德瓦塞尔本周的文章称，减缓正当研究并不会阻止对手做出类似发现。两家公司还在加强对商业模型和内部模型的防护，以防被用于开发针对广泛使用密码的新攻击。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/269e53d1af5245a6347f49a33800627e24d8ec42.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 2,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-02",
+    "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "title_zh": "OpenAI 与 Anthropic 就近期密码学进展发表联合声明",
+    "dek_en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "dek_zh": "OpenAI 与 Anthropic 报告部分互联网所用密码学存在弱点，并支持更快采用不受影响的 NIST 后量子标准。",
+    "word_count_zh": 557,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "近几个月，在测试未发布模型时，OpenAI 和 Anthropic 的研究人员分别发现，部分用于保护互联网的密码学存在弱点。这些弱点存在于底层数学之中，而且一直存在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。",
+        "en": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+      },
+      {
+        "t": "p",
+        "zh": "我们已及时向美国政府报告这些弱点，此后一直与其密切合作，包括就披露内容和时机进行密切磋商，同时强调需要负责任且迅速地采取行动。美国政府在 12 月 2 日的公告中提及了这些发现。",
+        "en": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement⁠(opens in a new window)."
+      },
+      {
+        "t": "p",
+        "zh": "我们强烈支持政府发出的呼吁，加快转向后量子密码——新标准基于不同的数学原理，不存在相同的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。",
+        "en": "We strongly support the government’s call⁠(opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠(opens in a new window)."
+      },
+      {
+        "t": "p",
+        "zh": "人工智能进展迅速，美国实验室也不是唯一的研究实验室。我们和其他所有人都可以按照 NSA 已经制定的步骤来应对这些挑战。OpenAI 和 Anthropic 正在积极把自身系统的迁移从数年之后提前到 2027 年上半年，关键系统将更早完成迁移。",
+        "en": "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
+      },
+      {
+        "t": "p",
+        "zh": "我们会测试模型的密码学能力，以便在发布前了解它们能做什么，也因为尽早发现弱点能给防御方留出行动时间。这是密码学中的最佳实践：系统通过经受反复的破解尝试来赢得信任。正如图灵奖得主、密码学家 Shafi Goldwasser 本周所写，放缓正当研究并不会阻止对手做出类似的发现。我们已限制对这些发现的访问，加强了最强模型的安全措施，并且不会公布我们的方法或确切的发现时间线。两家公司也在加强对商业模型和内部模型的防护，以防止它们被用来开发针对广泛使用的密码学的新攻击。",
+        "en": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week⁠(opens in a new window), slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+      }
+    ]
+  }
+}

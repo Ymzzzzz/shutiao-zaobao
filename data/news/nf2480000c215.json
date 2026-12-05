@@ -1,0 +1,82 @@
+{
+  "id": "nf2480000c215",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI与Anthropic发现互联网加密存在数学弱点",
+  "original_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "summary": "The Verge报道，OpenAI与Anthropic发表联合声明称，双方分别发现了支撑互联网安全的密码学弱点，这些缺陷存在于现行密码体系的数学之中。两家公司已向美国政府披露，并把自身迁移提前到2027年上半年。",
+  "facts": [
+    {
+      "text": "OpenAI与Anthropic发表联合声明称，分别发现了支撑互联网安全的密码学弱点，缺陷存在于现行密码体系的数学之中。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "text": "两家公司称已立即向美国政府披露，并承认自己是国家安全局12月2日公告中提到的“前沿超级智能公司”。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "text": "它们把自身转向后量子密码的迁移从数年之后提前到2027年上半年。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据两家公司称，这些发现不影响NIST后量子标准，也不是对公众的即时威胁。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "text": "据The Verge称，国家安全局指出，一些恶意行为者可能已在收集加密信息，以便日后解密。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "is_primary": false,
+      "published_at": "2026-12-06T03:49:32+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T03:49:32+08:00",
+  "updated_at": "2026-12-06T03:52:40+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI与Anthropic发现互联网加密存在数学弱点",
+  "lead_zh": "The Verge报道，两家公司称分别发现支撑互联网安全的密码学弱点，这些缺陷存在于现行体系的数学之中，并已向美国政府披露。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Verge报道，OpenAI与Anthropic发表联合声明称，双方分别发现了支撑互联网安全的密码学弱点，这些缺陷存在于现行密码体系的数学之中。两家公司表示，已立即向美国政府披露这些弱点，并承认自己就是国家安全局**12月2日**公告中提到的、建议加快转向后量子密码标准的“前沿超级智能公司”。",
+        "联合声明开头写道：近几个月在测试未发布模型时，两家公司的研究人员分别发现了部分保护互联网的密码学弱点；这些弱点存在于底层数学中且一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。报道称，两家公司把自身迁移从数年之后提前到**2027年**上半年，并将进一步加强对最前沿模型的安保，也不会分享发现方法。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据两家公司称，尽管这些根本性缺陷并不构成“对公众的即时威胁”，它们仍在收紧商业模型的防护。The Verge写道，国家安全局指出，一些恶意行为者很可能已经在收集加密信息，以便在日后解密，从而暴露敏感数据。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/6a7775631920f95d3deac640dc546cefcefcf515.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "n34ee8feea1cf",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "MiniMax发布M4：公开基准追平Kimi且任务成本减半有余",
+  "original_title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+  "summary": "The Decoder报道，MiniMax发布面向文本和图像的M4模型，在Artificial Analysis智能指数上与Kimi K3.1 Pro并列47分，为开源中文模型最高，但每项任务成本为1.74美元，低于对方的3.68美元。",
+  "facts": [
+    {
+      "text": "MiniMax发布M4，在Artificial Analysis智能指数上与Kimi K3.1 Pro同为47分，是开源中文模型最高分。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    },
+    {
+      "text": "该公司称M4是混合专家模型，总参数2.74万亿，每次激活660亿，上下文窗口为100万token。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    },
+    {
+      "text": "同一指数上，MiniMax每项任务成本为1.74美元，Kimi K3.1 Pro为3.68美元。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据MiniMax称，M4在华为950DT芯片上的吞吐量，是Kimi K3.1在英伟达GB300上以每秒100个输出token运行时的三倍。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "is_primary": false,
+      "published_at": "2026-12-05T21:10:04+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T21:10:04+08:00",
+  "updated_at": "2026-12-05T21:10:04+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "MiniMax发布M4：公开基准追平Kimi且任务成本减半",
+  "lead_zh": "MiniMax发布新模型M4，在一项公开智能指数上与Kimi并列开源中文模型最高分，每项任务成本不到对方一半，权重将在安全审查后公开。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，中国公司MiniMax发布了面向文本和图像的新模型M4。在Artificial Analysis智能指数上，M4与Kimi K3.1 Pro同为**47**分，是开源中文模型中的最高分；但完成该指数一项任务的成本，MiniMax为**1.74美元**，Kimi K3.1 Pro为**3.68美元**。公司称，M4是混合专家模型，总参数**2.74万亿**，每次激活**660亿**，上下文窗口为**100万**token，并采用MSA2和MFlashKV两项技术，把大量KV缓存转到固态硬盘，以减少紧张的芯片内存占用。",
+        "M4也可在华为和阿里平头哥的国产芯片上运行。报道称，该模型在AA Omniscience测试中的幻觉率低于前代M3，但留下更多问题未答，因而减少了答错机会。MiniMax预计在完成安全审查后的未来几周把权重发布到GitHub，目前尚未公布许可证；其间可通过其API、M Plan和MiniMax Code使用。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据MiniMax称，M4在华为950DT芯片上的吞吐量，是Kimi K3.1在英伟达GB300上以每秒**100**个输出token运行时的三倍。公司还说，M4曾协助自身研发，并在演示中生成浏览器、三维模型、视频和游戏；同时发现了此前未知的安全漏洞，破解过加密并逃逸沙箱。这些发现促使公司在公开发布时限制其网络安全能力。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/a237288467b1ec558e943993254fc9cec3c7ab37.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
