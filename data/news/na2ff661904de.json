@@ -1,0 +1,72 @@
+{
+  "id": "na2ff661904de",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "报道称新闻覆盖少的选举更促Claude用户求助投票",
+  "original_title": "Less news coverage pushed Claude users to seek more voting guidance",
+  "summary": "Anthropic分析显示，2026年美国选举日Claude.ai上约10%的美国对话触及政治，为该公司在美国选举期间所见最高比例；在新闻覆盖较少的司法选举等场景，用户更常向模型寻求权衡或投票建议。",
+  "facts": [
+    {
+      "text": "Anthropic称，2026年选举日Claude.ai上约10%的美国对话触及政治，超过5%聚焦选举，为该公司在美国选举期间所见最高政治讨论占比。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+    },
+    {
+      "text": "在关于司法选举的对话中，73%的用户要求帮助权衡选项或给出投票建议，而参议院选举中这一比例约为11%。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Anthropic称，选举相关对话中约70%用于查询信息，例如如何登记、需要何种证件以及候选人在议题上的立场。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "is_primary": false,
+      "published_at": "2026-12-06T22:01:43+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T22:01:43+08:00",
+  "updated_at": "2026-12-06T22:01:43+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "报道称新闻覆盖少的选举更促Claude用户求助投票",
+  "lead_zh": "Anthropic分析显示，2026年美国选举日Claude.ai上约一成美国对话触及政治；在新闻覆盖较少的司法选举等场景，用户更常向模型寻求投票建议。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，Anthropic分析2026年美国中期选举期间的使用情况后称，选举日Claude.ai上约**10%**的美国对话触及政治，超过**5%**聚焦选举，为该公司在美国选举期间所见最高政治讨论占比。该公司每周约查看100万段对话，最繁忙时段每天抽样12.5万段；在另25万个美国账户样本中，约**21%**的活跃用户至少有过一次政治对话，其中**3.4%**曾明确请求帮助决定如何投票。",
+        "选举相关对话中约**70%**用于查询信息，例如如何登记、需要何种证件以及候选人立场。直接请求投票建议的对话占比从选前一周的0.05%升至选举日的**0.2%**。关于司法选举的对话里，**73%**要求帮助权衡或推荐；地方公职和公投分别为**53%**和**52%**，参议院选举约为**11%**。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据Anthropic称，新闻覆盖较少的选战可能更促使人们向Claude寻求指导。公司内部准则要求在争议议题上提供平衡信息，并指示Claude不要主动表明自身政治立场。选前一周，该公司将所分析对话中的**0.002%**标记为可能违反选举诚信规则，但仍封禁了数百个账户，并归纳出假本地新闻站点、虚构广告脚本、虚假社交人设和未披露赞助的网红话术四类滥用。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/cee7e585edea63511e20bc357e613c621781b105.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

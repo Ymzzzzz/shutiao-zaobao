@@ -1,0 +1,72 @@
+{
+  "id": "n11b350b570b3",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "微软亚洲研究院开源极简Agent框架Freehand",
+  "original_title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+  "summary": "微软亚洲研究院联合西交、浙大、复旦推出开源Agent框架Freehand，只给模型约200词说明、一个bash工具和可自行编辑的记忆文件。评测称其平均得分高出各家官方框架5.1%，单任务平均成本下降49%，项目已按MIT协议开源。",
+  "facts": [
+    {
+      "text": "微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent框架Freehand，已在GitHub以MIT协议开源并上线PyPI。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
+    },
+    {
+      "text": "该框架去掉冗长系统提示和大量专用工具，只保留约200词运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮显示开销的资源仪表盘。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据评测称，在五大领域基准和三款前沿模型上，Freehand平均得分高出各家官方Harness 5.1%，单任务平均成本下降49%，同机复测中平均速度也更快。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "is_primary": false,
+      "published_at": "2026-12-06T12:13:24+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T12:13:24+08:00",
+  "updated_at": "2026-12-06T12:13:24+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "微软亚洲研究院开源极简Agent框架Freehand",
+  "lead_zh": "微软亚洲研究院等团队推出开源框架Freehand，只给模型约200词说明和一个bash工具；评测称其平均得分高出各家官方框架5.1%，单任务成本下降49%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent框架Freehand。它去掉动辄数千词的系统提示、数十个专用工具和固定阈值的自动上下文压缩，只给大模型约**200**词运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行显示开销的资源仪表盘。项目已按MIT协议在GitHub开源并上线PyPI。",
+        "面向模型一侧，初始静态前缀被砍到约**0.35K** token，系统提示只说明循环如何运转、有哪些工具以及如何修改记忆，不规定具体工作流。bash接口默认超时**120**秒，可在**1到86400**秒之间选择。量子位提醒，Freehand目前没有内置沙箱和执行审批弹窗，命令以本地用户权限运行，建议在容器或虚拟机中隔离测试。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "效果怎么说",
+      "paras": [
+        "据报道，团队在Terminal-Bench 4、Terminal-Bench Science、Agents' Last Exam、OSWorld 2.1和AutomationBench等五大领域基准上，对GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon三款前沿模型做了评测。结果显示，Freehand平均得分高出Codex、Claude Code、Gemini CLI等官方Harness **5.1%**，还将单任务平均成本砍掉**49%**，同机同步复测中平均速度也最快。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

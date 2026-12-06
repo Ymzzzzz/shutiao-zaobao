@@ -1,0 +1,72 @@
+{
+  "id": "n2f16e512c7df",
+  "category": "AI公司与融资",
+  "importance": 1,
+  "verified": false,
+  "title": "报道称Pangram检测器在人机混写文本上准确率偏低",
+  "original_title": "Pangram's own CEO says people trust the AI detector more than they should",
+  "summary": "The Decoder报道，Pangram首席执行官马克斯·斯佩罗承认其人工智能检测器并非完全准确。公司自测显示，在人机混合文本上正确识别为混合的比例仅为65.17%，而这正是日常使用中最常见的情况。",
+  "facts": [
+    {
+      "text": "Pangram首席执行官马克斯·斯佩罗在X上提醒，不要把该检测器的结果当成表面看来那样可靠。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+    },
+    {
+      "text": "在公司自测中，该检测器仅正确将65.17%的人机混合文本分类为混合，另有近28%被标为人类撰写，约7%被标为完全由AI生成。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据斯佩罗称，对完全由人类撰写的文本，假阳性率约为万分之一；对完全由AI生成的文本，在以首次提示结果为基准时错误率低于2%。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "is_primary": false,
+      "published_at": "2026-12-06T19:44:43+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T19:44:43+08:00",
+  "updated_at": "2026-12-06T19:44:43+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "报道称Pangram检测器在人机混写文本上准确率偏低",
+  "lead_zh": "The Decoder报道，Pangram首席执行官承认检测器并非完全准确，公司自测显示其在人机混合文本上正确识别为混合的比例仅为65.17%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder报道，Pangram首席执行官马克斯·斯佩罗在X上提醒，不要把该人工智能检测器的结果当成表面看来那样可靠。公司自测显示，在人与AI共同修改同一篇文本的「混合文本」上，检测器仅正确将**65.17%**分类为混合，近**28%**被标为人类撰写，约**7%**被标为完全由AI生成；当人写句子与AI句子交替出现时，单个token的正确分类率只有**75%**。",
+        "程序员埃里克·雷蒙德周末严厉批评该检测器，称LessWrong在自动检测后拒绝了他的投稿。雷蒙德说文章由自己写成，人工智能只用于研究并被他松散参考。他认为，若工具名副其实，应只标出类似AI对话的段落，结果却几乎相反。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "据斯佩罗称，即便在识别完全人类文本这一「旗舰」场景，检测器也并非完美，他把假阳性率定为**万分之一**；对完全由AI生成的文本，在以首次提示结果为基准时，错误率低于**2%**，但更详细的提示或多轮反馈可能拉低分数。据雷蒙德称，「Pangram完全、彻底没有用，它投射出并不拥有的权威，不要依赖它。」"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/31798b5b5029873fc7aaa84891572b6b148cc255.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_mixed_results.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

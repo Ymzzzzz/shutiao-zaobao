@@ -1,0 +1,72 @@
+{
+  "id": "nfb3623615be2",
+  "category": "AI公司与融资",
+  "importance": 1,
+  "verified": false,
+  "title": "Pangram首席执行官称不要把检测器当成绝对准确",
+  "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "summary": "Pangram首席执行官马克斯·斯佩罗在社交平台发文称，不要把该公司的人工智能检测工具当成绝对准确，并承认在人机混合文本上仍有较大改进空间。该公司近日还宣布获得新一轮融资。",
+  "facts": [
+    {
+      "text": "Pangram首席执行官马克斯·斯佩罗在X上发文，提醒外界不要将该公司的人工智能检测工具视为绝对准确。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "text": "Pangram近日宣布获得由Andreessen Horowitz领投的5000万美元新一轮融资，Substack今年夏天已与其整合。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据斯佩罗称，若文本完全不借助人工智能写成，公司有高度信心会将其判定为100%人类撰写，但纯AI文本不一定总能得到100%的AI分数，混合文本则是当前最大短板。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "is_primary": false,
+      "published_at": "2026-12-07T00:32:36+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T00:32:36+08:00",
+  "updated_at": "2026-12-07T00:32:36+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Pangram首席执行官称不要把检测器当成绝对准确",
+  "lead_zh": "Pangram首席执行官马克斯·斯佩罗发文称，不要把该公司的人工智能检测工具当成绝对准确，并承认人机混合文本仍是主要短板。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "人工智能检测创业公司Pangram的首席执行官马克斯·斯佩罗在X上发文称，很多人也许认为Pangram「完全准确」，但最好还是看数据，不要假装该工具不会出错。此言是对程序员、《大教堂与集市》作者埃里克·雷蒙德批评的回应：雷蒙德向LessWrong投稿时被Pangram提示文中部分内容可能由人工智能撰写，他因此称该工具「是一场骗局」。",
+        "报道称，围绕Pangram准确度的争议正随着其被更广泛用作默认检测而升温，例如Substack今年夏天已与其整合。Pangram近日还宣布获得由Andreessen Horowitz领投的**5000万美元**新一轮融资。凯恩奖得主作品曾几乎全文被Pangram标为AI生成，奖项委员会审查后认定作者未使用人工智能。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据斯佩罗称，若有人完全不借助人工智能写作，公司「有高度信心」会将其判定为**100%**人类撰写，但由AI完整生成的文本不一定总能得到100%的AI分数；在先由AI起草再经人工修改等「混合文本」上，公司「仍有很大改进空间」。据他称，雷蒙德一文可能属于系统在条目中看到若干AI信号后，高估了全文中人工智能的比重。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/039d8d49d8f772ac55aae29b9452a100de2961c9.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
