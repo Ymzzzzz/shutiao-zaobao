@@ -1,0 +1,68 @@
+{
+  "id": "n6295300764c0",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "Cohere发布两款开源权重语音识别模型Transcribe 2",
+  "original_title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+  "summary": "Cohere发布了两款开源权重自动语音识别模型Transcribe 2和Transcribe 2 Nano。据Cohere称，20亿参数的Transcribe 2在Hugging Face开放语音识别排行榜的英文和多语言赛道均位居开源模型第一，英文数据集上的词错误率为4.39%。",
+  "facts": [
+    {
+      "text": "Cohere发布了两款开源权重自动语音识别模型Transcribe 2和Transcribe 2 Nano。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据Cohere称，20亿参数的Transcribe 2在Hugging Face开放语音识别排行榜的英文和多语言赛道均位居开源模型第一。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "is_primary": false,
+      "published_at": "2026-12-08T02:34:50+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T02:34:50+08:00",
+  "updated_at": "2026-12-08T02:34:50+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Cohere发布两款开源权重语音识别模型Transcribe 2",
+  "lead_zh": "Cohere发布两款开源权重语音识别模型Transcribe 2和Transcribe 2 Nano，据称前者在Hugging Face开放语音识别排行榜英文和多语言赛道均居开源模型第一。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Cohere发布了Transcribe 2和Transcribe 2 Nano，两款用于自动语音识别（ASR）的开源权重模型。据Cohere称，**20亿**参数的Transcribe 2在Hugging Face开放语音识别排行榜的英文和多语言赛道中，均位居开源模型第一，在英文数据集上的词错误率为**4.39%**。**4.5亿**参数的Nano体积只有原版Transcribe的四分之一，但准确率与之相当。",
+        "两款模型现在都能生成词级时间戳、自动检测所说的语言，并可以返回逐字稿或整理后的文本。它们支持来自欧洲、亚洲和中东的**14种**语言。模型权重以Apache 2.0许可证在Hugging Face上提供，也可以通过Cohere API、Cohere的Model Vault以及Superwhisper、Handy等听写应用使用。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Cohere怎么说",
+      "paras": [
+        "据Cohere称，Nano在英文上的表现也优于ElevenLabs Scribe v3和Mistral的Voxtral Mini Transcribe 3等商业服务。",
+        "竞争对手一直在稳定地推出新的语音识别模型，其中许多面向语音智能体。微软10月初发布了MAI-Transcribe-2-Streaming，Mistral随后在当月晚些时候推出Voxtral 3；一周后，英伟达的Nemotron 3.5 Transcribe以**5.33%**的平均错误率登上英文排行榜开源模型榜首。如今领先模型在基准上的差距只有几个百分点。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

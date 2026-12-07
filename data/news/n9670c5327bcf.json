@@ -1,0 +1,62 @@
+{
+  "id": "n9670c5327bcf",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS分享降低图像摘要成本的提示词工程策略",
+  "original_title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+  "summary": "AWS分享了在生产级视觉语言摘要流水线中降低图像摘要推理成本、同时提升质量的提示词工程策略，包括任务分解、防止编造的约束规则和针对推理层级的提示词调优，并介绍了用于验证质量改进的多评审评估框架。",
+  "facts": [
+    {
+      "text": "AWS分享了降低图像摘要推理成本并提升质量的提示词工程策略：任务分解、防止编造的约束规则和针对推理层级的提示词调优。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "is_primary": true,
+      "published_at": "2026-12-08T00:20:50+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T00:20:50+08:00",
+  "updated_at": "2026-12-08T00:20:50+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS分享降低图像摘要成本的提示词工程策略",
+  "lead_zh": "AWS分享了降低图像摘要推理成本、同时提升质量的提示词工程策略，包括任务分解、防止编造的约束规则和针对推理层级的提示词调优。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "背景与评估方法",
+      "paras": [
+        "在企业规模下，如何在不损失质量的前提下经济地运行图像摘要，是生产级AI团队的重要工程决策之一。AWS这篇博客介绍的策略来自一条每天处理大量异构内容的视觉语言摘要流水线，服务于文档理解、搜索索引和无障碍等流程。流水线最初每张图片只做一次推理调用；团队尝试用现有生产提示词搭配成本优化的推理层级，结果质量下降，于是开始研究限制因素是不是提示词本身。",
+        "评估使用了来自三个公开数据集的**843张**图片，按分层抽样分为开发集和留出测试集。评分由三个评审组成的小组独立完成，每个评审按三项指标打分；博客的主要结果采用直接对照图片的评分模式，因为对照参考摘要的评估会漏掉一些质量差异。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "三项策略与结果",
+      "paras": [
+        "第一项策略是任务分解：把感知与写作分开。单次调用的基线要求一步同时完成看图和写出精炼摘要，这两个目标相互竞争；在测试集上，基线全面但冗长，简洁度是其最弱的维度，为**62.7%**，低于召回率**78.2%**。两次调用的设计中，第一次调用只看图片并返回密集的观察结果，第二次调用再生成经过核验的精简摘要。",
+        "博客称，两次调用架构比生产基线高出**2.4个百分点**；结合提示词调优和推理后，基于图片的准确率达到**79.67%**，比生产基线高**4.5个百分点**。第二项策略是加入防止编造的约束规则，不增加推理调用；第三项是针对成本优化的推理层级调优提示词，博客称成本节省可能达到**3至3.5倍**。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/56e7c7b3a15d83ff03a69e95d6e381d5d73d8fe4.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

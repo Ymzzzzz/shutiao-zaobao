@@ -1,0 +1,62 @@
+{
+  "id": "n4e05c7e476cd",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "澳洲联邦银行用智能体做数据血缘分析",
+  "original_title": "How Commonwealth Bank of Australia built agentic data lineage",
+  "summary": "澳大利亚联邦银行与AWS生成式AI创新中心合作，基于Amazon Bedrock AgentCore和Amazon Neptune Analytics构建了智能体数据血缘应用CommDataIQ。用户可用自然语言询问银行的数据资产，并在数秒内模拟下游影响，影响分析时间缩短50%以上。",
+  "facts": [
+    {
+      "text": "澳大利亚联邦银行与AWS生成式AI创新中心合作，构建了基于Amazon Bedrock AgentCore和Amazon Neptune Analytics的智能体数据血缘应用CommDataIQ。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "is_primary": true,
+      "published_at": "2026-12-08T00:45:13+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T00:45:13+08:00",
+  "updated_at": "2026-12-08T00:45:13+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "澳洲联邦银行用智能体做数据血缘分析",
+  "lead_zh": "澳大利亚联邦银行与AWS生成式AI创新中心合作构建智能体数据血缘应用CommDataIQ，用户可用自然语言询问数据资产，影响分析时间缩短50%以上。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "背景与挑战",
+      "paras": [
+        "大型企业的数据血缘很少集中在一处，而是分散在ETL代码、调度配置、查询日志以及搭建流水线的工程师的经验中，底层代码一变就会过时。澳大利亚联邦银行（CBA）为超过**1800万**客户提供零售、企业和机构银行服务，其混合数据架构横跨从遗留系统到现代数据应用的本地和云环境。作为受澳大利亚审慎监管局和澳大利亚交易报告与分析中心监管的银行，报告延迟或不准确可能增加合规、运营和声誉风险。",
+        "CBA与AWS生成式AI创新中心合作，构建了对话式数据智能应用CommDataIQ，把知识图谱与生成式AI结合起来。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "方案与效果",
+      "paras": [
+        "方案由两部分组成：一个表示整个数据资产的属性图，以及一个在其上推理的AI智能体。血缘以属性图形式存储在Amazon Neptune Analytics中，表、列、转换和流水线关系作为节点和边；用Strands Agents SDK构建的单个智能体运行在Amazon Bedrock AgentCore中，通过限定于特定操作的图查询工具访问数据，以减少幻觉。",
+        "博客称，智能体现在可以即时模拟影响，找出受影响的下游使用者、报告和团队，并为每项影响评定严重程度；在机器学习方面，模型开发周期缩短了**40%**。结论部分称，影响分析时间缩短了**50%**以上。该系统目前已投入生产，CBA员工正在使用它从银行的遗留数据资产中获取洞察。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/51790291a6c59aac41962c8dff6e485ba043602a.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21792-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

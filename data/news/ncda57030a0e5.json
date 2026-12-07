@@ -1,0 +1,247 @@
+{
+  "id": "ncda57030a0e5",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "英伟达在NeurIPS展示开放模型，助力科研人员攻克难题",
+  "original_title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "summary": "英伟达在悉尼举行的NeurIPS大会上展示面向科研人员的开放模型与工具，包括获最佳论文奖的Nemotron-Cascade、按块生成文本的Nemotron-Labs-Sigma，以及气候模拟模型STRATA。",
+  "facts": [
+    {
+      "text": "英伟达在悉尼举行的NeurIPS大会上展示面向科研人员的开放模型与工具，包括首次公开演示的Nemotron-Labs-Sigma和获最佳论文奖的Nemotron-Cascade。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    },
+    {
+      "text": "STRATA是与劳伦斯伯克利国家实验室、太平洋西北国家实验室合作开发的开放模型，能以约5公里分辨率生成稳定的24小时全球大气模拟，能耗约降低50倍。",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "is_primary": true,
+      "published_at": "2026-12-08T06:09:17+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T06:09:17+08:00",
+  "updated_at": "2026-12-08T06:09:17+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达在NeurIPS展示开放模型，助力科研人员攻克难题",
+  "lead_zh": "英伟达在悉尼举行的NeurIPS大会上展示面向科研人员的开放模型与工具，包括获最佳论文奖的Nemotron-Cascade和气候模拟模型STRATA。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "在机器学习大会NeurIPS期间，英伟达向科研人员提供可自行拥有和改造的开放模型。本届会议在悉尼举行，持续到**12月12日**周六，亚特兰大和巴黎设有卫星活动。英伟达展示了首次公开演示的Nemotron-Labs-Sigma，一种按块生成文本以提升智能体速度的新方法；英伟达研究人员的Nemotron-Cascade开放推理模型系列获得NeurIPS最佳论文奖。",
+        "Nemotron-Cascade采用逐个领域训练的方式，而不是把所有领域混在一次训练中。研究显示，模型很少丢失早期阶段学到的技能。这个**140亿**参数模型在编程基准上超过其教师模型DeepSeek-R1-0528，并在**2025年**国际信息学奥林匹克中达到银牌水平。Nemotron-Labs-Sigma则一次写出一块文本，类似图像生成模型作画；在数学推理和编程任务中，它每次可写出超过**16个**token。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "物理AI与气候模拟",
+      "paras": [
+        "在物理AI方面，会上至少有**288篇**物理AI论文报告使用了英伟达技术。PhyProbe用于检验生成的视频是否符合物理规律；WorldTrace帮助视频世界模型记住已经生成过的场景。STRATA是与劳伦斯伯克利国家实验室和太平洋西北国家实验室合作开发的开放模型，能以约**5公里**分辨率生成稳定的**24小时**全球大气模拟，能耗约降低**50倍**。英伟达研究人员在本届大会上共有超过**150篇**论文、演讲和研讨会。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/79609ef02a092e76781e0a9084149bd032a52d90.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 6,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Ming-Yu Liu",
+    "author_title_zh": "",
+    "published_at": "2026-12-07",
+    "title_en": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "title_zh": "英伟达开放模型助力研究人员在各领域开创新局面",
+    "dek_en": "At NeurIPS, NVIDIA is spotlighting new research and open models for faster agents, smarter robots and advances in climate science.",
+    "dek_zh": "在 NeurIPS 上，英伟达重点展示面向更快智能体、更聪明机器人和气候科学进展的新研究与开放模型。",
+    "word_count_zh": 2229,
+    "read_minutes": 6,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "研究人员最有能力解决长期以来困扰各自领域的问题。",
+        "en": "Researchers are best equipped to solve the problems that have long stumped their fields."
+      },
+      {
+        "t": "p",
+        "zh": "在全球顶级机器学习会议之一 NeurIPS 上，英伟达正在为研究人员提供他们可以拥有并改造的开放模型，以应对这些挑战。大会在悉尼举行，持续到 12 月 12 日周六，并在亚特兰大和巴黎设有卫星活动。",
+        "en": "At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris."
+      },
+      {
+        "t": "p",
+        "zh": "英伟达正在举办展示面向智能体的新模型和新工具的活动。NVIDIA Nemotron-Labs-Sigma 的首次现场演示揭示了一种新的文本生成方法，为智能体释放速度；一场关于 NeMo User Sim 的研讨会则介绍了测试智能体的新方法。英伟达研究人员还凭借开放推理模型系列 Nemotron-Cascade 获得了 NeurIPS 最佳论文奖。",
+        "en": "NVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of NVIDIA Nemotron-Labs-Sigma reveals a new approach to text generation that unlocks speed for agents, while a workshop on NeMo User Sim features new ways to test them. And NVIDIA researchers won an award for best paper at NeurIPS for Nemotron-Cascade, a family of open reasoning models."
+      },
+      {
+        "t": "p",
+        "zh": "在物理 AI 方面，英伟达正在展示应对该领域最顽固问题之一——真实世界训练数据短缺——的工具和数据集。与此同时，开放模型为研究人员推进导航、操作和安全测试提供了基础。",
+        "en": "In physical AI, NVIDIA is presenting tools and datasets that tackle one of the field’s most stubborn problems: a shortage of real-world training data. At the same time, open models give researchers a foundation to advance navigation, manipulation and safety testing."
+      },
+      {
+        "t": "p",
+        "zh": "研究人员还将展示 STRATA，这是一个开放模型，让科学家能以前所未有的能效模拟地球大气。",
+        "en": "Researchers will also present STRATA, an open model that lets scientists simulate the planet’s atmosphere with unprecedented energy efficiency."
+      },
+      {
+        "t": "p",
+        "zh": "除了这些亮点，英伟达研究人员还在大会上展示超过 150 篇论文、演讲和研讨会，项目涵盖医学研究、高效推理、3D 视觉和世界模型。",
+        "en": "Beyond these highlights, NVIDIA researchers are presenting more than 150 papers, talks and workshops at the conference, featuring projects that span medical research, efficient reasoning, 3D vision and world models."
+      },
+      {
+        "t": "h",
+        "zh": "更快、更安全的智能体",
+        "en": "Faster, Safer Agents"
+      },
+      {
+        "t": "p",
+        "zh": "获奖的 Nemotron-Cascade 论文展示了一种新的训练方式：一次只训练一个领域，而不是把所有领域混在一次训练中，后者会让调优更难。",
+        "en": "The award-winning Nemotron-Cascade paper demonstrates a new way of training models one domain at a time, rather than blending all domains together in a single run, which make tuning harder."
+      },
+      {
+        "t": "p",
+        "zh": "研究表明，采用级联方式时，模型很少丢失早期阶段的技能，甚至还能在这些技能上有所提升。这个 14-billion（140 亿）参数的模型在编程基准上超过了它的教师模型 DeepSeek-R1-0528，并在 2025 年国际信息学奥林匹克竞赛中达到银牌水平。",
+        "en": "The research showed models rarely lost skills from earlier stages and could even improve on them using a cascading approach. The 14-billion-parameter model outperforms its teacher, DeepSeek-R1-0528, on coding benchmarks and reached silver-medal performance at the 2025 International Olympiad in Informatics."
+      },
+      {
+        "t": "p",
+        "zh": "这些模型和训练数据已在 Hugging Face 上公开提供。",
+        "en": "The models and training data are openly available on Hugging Face."
+      },
+      {
+        "t": "p",
+        "zh": "现有的语言模型一次只写一个词，而每个词都必须等待前一个词。Nemotron-Labs-Sigma 采取了不同的方法。",
+        "en": "Existing language models write one word at a time, and each word has to wait for the one before it. Nemotron-Labs-Sigma takes a different approach."
+      },
+      {
+        "t": "p",
+        "zh": "它一次写出一块文本，从噪声开始，逐步把它锐化成文本，就像图像生成器作画一样。它是 8-billion（80 亿）参数量级中首个基于 Nemotron 模型、数据集和工具构建、并在 Hugging Face 上公开发布的模型。",
+        "en": "It writes a block of text at once, starting from noise and sharpening it into text, the way image generators make a picture. It’s the first model in the 8-billion-parameter range built on Nemotron models, datasets and tools and openly released on Hugging Face."
+      },
+      {
+        "t": "p",
+        "zh": "按块书写带来了实实在在的速度。在数学推理和编程任务中，Sigma 每次可写出超过 16 个 token（即词片）。这种速度改变了智能体助手的局面：它们会运行长时间的思考、编程和工具调用循环，而每一步都要等待模型。更快的生成缩短了每一步，使智能体能够更快完成任务、探索更多解决方案以解决更难的问题，并在相同硬件上服务更多用户或处理更长的任务。",
+        "en": "Writing in blocks translates into real speed. Sigma writes more than 16 tokens, or word pieces, per pass on math reasoning and coding. This pace changes the game for agentic assistants, which run long loops of thinking, coding and tool calls, with every step waiting on the model. Faster generation shortens every step, allowing agents to finish tasks sooner, explore more solutions to solve harder problems and serve more users or longer tasks on the same hardware."
+      },
+      {
+        "t": "p",
+        "zh": "自发布以来的两周内，研究人员已下载该模型系列超过 40,000 次。",
+        "en": "Researchers have downloaded the model family more than 40,000 times in the two weeks since its release."
+      },
+      {
+        "t": "p",
+        "zh": "无论智能体有多快，它们的好坏只取决于测试。英伟达还在 NeurIPS 巴黎会场举办一场关于 NeMo User Sim 的研讨会。这是一个基于开放的 Nemotron-Personas 集合构建的开源框架，通过模拟用户来测试智能体，在真实用户之前发现错误，从而提升安全性和效率。",
+        "en": "Agents, however fast, are only as good as their testing. NVIDIA is also hosting a workshop at NeurIPS Paris on NeMo User Sim, an open source framework built on the open Nemotron-Personas collection that tests agents on simulated users to improve safety and efficiency by catching mistakes before real users do."
+      },
+      {
+        "t": "h",
+        "zh": "英伟达的模型与工具把自主能力带入现实世界",
+        "en": "NVIDIA Models and Tools Bring Autonomy to the Real World"
+      },
+      {
+        "t": "p",
+        "zh": "机器学习研究的一个关键部分是物理 AI，NeurIPS 的研究人员正在探索教机器人、机器和车辆自主感知、推理和行动的前沿。英伟达也在那里与他们会合：大会上至少有 288 篇物理 AI 论文报告使用了英伟达技术，包括 GPU。",
+        "en": "A critical part of machine learning research is physical AI, and researchers at NeurIPS are probing the cutting edge of teaching robots, machines and vehicles to see, reason and act on their own. NVIDIA is meeting them there: At least 288 physical AI papers at the conference report using NVIDIA technologies, including GPUs."
+      },
+      {
+        "t": "p",
+        "zh": "但关键障碍依然存在。推进物理 AI 需要构建能够理解周围环境、预测合理结果，并在真实世界部署前安全运行的系统，然而收集足够的真实世界训练数据是一项挑战。",
+        "en": "But key hurdles remain. Advancing physical AI requires building systems that understand their surroundings, predict plausible outcomes and operate safely before real-world deployment, yet gathering enough real-world training data is a challenge."
+      },
+      {
+        "t": "p",
+        "zh": "为帮助解决这些挑战，研究人员正在英伟达 Cosmos 之上开展工作。Cosmos 是一个模拟物理世界的开放世界基础模型平台；PhyProbe 则检验生成的视频是否遵循物理定律，并对每个片段给出与人类判断高度一致的评分。",
+        "en": "To help solve these challenges, researchers are building on NVIDIA Cosmos, a platform of open world foundation models that simulate the physical world, with PhyProbe, which tests whether generated videos obey the laws of physics and scores each clip in close agreement with human judgment."
+      },
+      {
+        "t": "p",
+        "zh": "Cosmos 基础模型通过大规模合成数据生成来应对物理 AI 的数据挑战，而这项研究则帮助识别哪些生成的视频描绘了值得学习的物理规律。",
+        "en": "While Cosmos foundation models tackle physical AI data challenges with large-scale synthetic data generation, this research helps identify which generated videos depict physics worth learning from."
+      },
+      {
+        "t": "p",
+        "zh": "长时间模拟给物理 AI 训练带来了另一个挑战：视频世界模型在某个地方离开视野后，可能会忘记它原来的样子，因此当镜头返回时，同一个房间或街道看起来可能不一样。WorldTrace 是一个无需训练的记忆框架，帮助视频世界模型记住它们已经生成过的场景，使镜头返回时那个地方看起来保持一致。",
+        "en": "Long simulations pose another challenge for physical AI training: Video world models can forget what a place looked like after it’s been out of view, so the same room or street may look different when the camera returns. WorldTrace, a training-free memory framework, helps video world models remember scenes they’ve already generated, so a place looks the same when the camera returns to it."
+      },
+      {
+        "t": "p",
+        "zh": "关于 Physical AI Smart Spaces 的海报，以及关于 TAR 和 TAR-Bench 的海报，凸显了 Cosmos 如何支持合成数据增强和对物理世界推理的评估。Physical AI Smart Spaces 是一个在仓库和医院中跨摄像头进行 3D 物体跟踪的基准；TAR 和 TAR-Bench 是用于训练模型解释交通事故的数据集。",
+        "en": "Posters on Physical AI Smart Spaces, a benchmark for tracking objects in 3D across cameras in warehouses and hospitals, and TAR and TAR-Bench, a dataset for training models to explain traffic incidents, highlight how Cosmos supports synthetic data augmentation and evaluation of physical-world reasoning."
+      },
+      {
+        "t": "p",
+        "zh": "英伟达还通过开放世界基础模型和用于开发与评估的工具支持研究人员，同时提供面向导航和操作的专用模型：",
+        "en": "NVIDIA also supports researchers with open world foundation models and tools for development and evaluation, alongside specialized models for navigation and manipulation:"
+      },
+      {
+        "t": "p",
+        "zh": "• 面向机器人的 NVIDIA Alpamayo 2 Edge：一个 2-billion（20 亿）参数的视觉-语言-动作模型，为工业车辆、人形机器人、移动机器人和四足机器人带来基于推理的导航。它在视觉推理基准 INSIGHT-Bench、视觉空间推理基准 VSI-Bench，以及使用语言指令进行导航的 VLNVerse 上排名第一。",
+        "en": "• NVIDIA Alpamayo 2 Edge for robotics: A 2-billion-parameter vision language action model that brings reasoning-based navigation to industrial vehicles, humanoids, mobile robots and quadrupeds. It ranks first on INSIGHT-Bench for visual reasoning, VSI-Bench for visual spatial reasoning and VLNVerse for navigation using language instructions."
+      },
+      {
+        "t": "p",
+        "zh": "• NVIDIA GR00T 2：一个开放世界动作模型，推进多步骤人形机器人操作，并能适应不同的机器人本体。它目前在灵巧性基准 RoboDojo、家庭任务成功基准 RoboCasa365 和工厂作业成功基准 G1 Factory 上排名第一。",
+        "en": "• NVIDIA GR00T 2: An open world action model that advances multistep humanoid manipulation and adapts across different robot bodies. It currently ranks first on RoboDojo for dexterity, RoboCasa365 for household task success and G1 Factory for factory work success."
+      },
+      {
+        "t": "p",
+        "zh": "• NVIDIA Halos SAFE 自动驾驶安全评估工具：Halos Scenario Transfer 重现险些发生的事故，Halos Safety Reasoner 解释不安全的驾驶操作，Halos Data Science 估计驾驶风险。",
+        "en": "• NVIDIA Halos SAFE autonomous vehicle safety evaluation tools: Halos Scenario Transfer recreates near misses, Halos Safety Reasoner explains unsafe maneuvers and Halos Data Science estimates driving risk."
+      },
+      {
+        "t": "p",
+        "zh": "Alpamayo、Halos SAFE 和 Cosmos 已在 Hugging Face 上公开提供，相关配方和训练工具在 GitHub 上。GR00T 2 不久也将加入。",
+        "en": "Alpamayo, Halos SAFE and Cosmos are openly available on Hugging Face, with recipes and training tools on GitHub. GR00T 2 will join them soon."
+      },
+      {
+        "t": "h",
+        "zh": "STRATA 以更少能耗推进风暴模拟",
+        "en": "STRATA Advances Storm Simulation Using Less Energy"
+      },
+      {
+        "t": "p",
+        "zh": "在 NeurIPS 上展示的 STRATA 是一个开放模型，旨在模仿超级计算机对整个地球大气直至单个风暴的模拟。作为同类首创，该模型是与劳伦斯伯克利国家实验室和太平洋西北国家实验室合作开发的。",
+        "en": "STRATA, presented at NeurIPS, is an open model built to imitate a supercomputer simulation of the entire planet’s atmosphere down to individual storms. The first of its kind, the model was developed in collaboration with Lawrence Berkeley National Laboratory and Pacific Northwest National Laboratory."
+      },
+      {
+        "t": "p",
+        "zh": "风暴塑造极端降雨、热带天气模式和云的行为。随着地球变暖，这些要素如何变化，是气候科学中最大的未解问题之一。科学家已经使用物理模型运行了跨度数十年的单次全球模拟来探究这个问题，但通过多次运行迭代开发这类模型的成本仍然高得令人望而却步。",
+        "en": "Storms shape extreme rainfall, tropical weather patterns and cloud behavior. How these elements change as the planet warms is one of the biggest open questions in climate science. Scientists have run individual global simulations that span decades using physics models to probe this question, but the cost of iteratively developing such models over multiple runs remains prohibitive."
+      },
+      {
+        "t": "p",
+        "zh": "STRATA 以约 5 公里的分辨率生成稳定的 24 小时全球模拟，能耗约降低 50 倍。它从地球的小块区域中学习，再把它们融合成一幅全球图景。STRATA 也是迈向公里尺度高效气候模拟的一步，因为它能够生成大量气候运行的集合，以考虑气候预测中的不确定性。",
+        "en": "STRATA produces stable 24-hour global simulations at about 5-kilometer resolution using about 50x less energy. It learns from small tiles of the planet and blends them into a global picture. STRATA is also a step toward efficient climate simulation at kilometer scale as it can generate large ensembles of climate runs that account for uncertainty in climate projections."
+      },
+      {
+        "t": "p",
+        "zh": "代码、模型权重和三个训练数据集——sdecadal、sdy1 和 sdy2——均已公开提供。",
+        "en": "The code, model weights and three training datasets — sdecadal, sdy1 and sdy2 — are publicly available."
+      },
+      {
+        "t": "p",
+        "zh": "欢迎加入英伟达在 NeurIPS 的活动，了解更多信息。",
+        "en": "Learn more by joining NVIDIA at NeurIPS."
+      }
+    ]
+  }
+}

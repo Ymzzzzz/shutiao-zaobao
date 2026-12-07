@@ -1,0 +1,62 @@
+{
+  "id": "n3512e873a6fb",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS把仪表板、数据集和智能体接入同一个Quick对话",
+  "original_title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+  "summary": "AWS介绍一种架构，借助MCP和Amazon Bedrock AgentCore，把仪表板、数据集和智能体接入同一个AWS Quick对话。用户提出问题后，由合适的数据源作答，用户无需事先知道该去哪里找答案。",
+  "facts": [
+    {
+      "text": "AWS介绍如何借助MCP和Amazon Bedrock AgentCore，把仪表板、数据集和智能体接入同一个AWS Quick对话。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "is_primary": true,
+      "published_at": "2026-12-08T00:24:34+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T00:24:34+08:00",
+  "updated_at": "2026-12-08T00:24:34+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS把仪表板、数据集和智能体接入同一个Quick对话",
+  "lead_zh": "AWS介绍一种架构，借助MCP和AgentCore把仪表板、数据集和智能体接入同一个AWS Quick对话，由合适的数据源回答每个问题，用户无需指明来源。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "要解决的问题",
+      "paras": [
+        "大多数组织把需要的数字存放在经过审核的仪表板和受治理的数据集中，但用户要得到答案，仍需知道哪个仪表板里有这个答案以及如何解读。对话式AI助手补充了仪表板缺少的能力，但每一个都以独立入口上线，原有工具并没有被淘汰，要查找的地方反而越来越多。",
+        "AWS销售、营销和全球服务部门在过去一年里构建了三个对话分析智能体：业绩洞察、客户洞察和文本转SQL，每个都能正常工作，旁边还有数百个仪表板和受治理的数据集。博客称，能力是足够的，发现问题出在“找到答案”上。早期采用各自为政的做法后，几个月内团队运行着**14个**工具和连接器，同一个问题可能得到三个不同的数字，用户因此不再信任任何一个。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "方案与经验",
+      "paras": [
+        "这套架构由三部分组成：AWS Quick是用户提问的地方，集成了托管编排、界面、登录和仪表板工具；MCP是客户端发现和调用多种工具的开放标准；Amazon Bedrock AgentCore Gateway是单一端点，在保留用户身份的前提下把调用安全地路由到多个后端。团队评估过用一个包办一切的大智能体，最终选择了多个独立数据源。",
+        "博客总结的经验包括：把分发当作有自己架构和负责人的产品来对待；把正确性规则放在能保证送达的位置，检索只用于发现；从第一天就选择安全的认证模型，因为基于请求头的认证允许任何能设置该请求头的人冒充用户。示例中，一位负责人在一次对话里问了四个问题，由四个不同后端作答，整个过程只用了几分钟，而过去需要半小时。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/158c0c98be2313eeeb510a08576e1247b72f3872.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

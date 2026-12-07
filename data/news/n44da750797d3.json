@@ -1,0 +1,62 @@
+{
+  "id": "n44da750797d3",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS介绍如何把微软Copilot智能体迁移到AWS Quick",
+  "original_title": "Migrate your Microsoft Copilot agents to AWS Quick",
+  "summary": "AWS介绍如何使用Agent To Quick Skill工作流，把在微软Copilot中构建的智能体改造为AWS Quick中的技能或智能体，包括选择目标形态、采集源配置、重新映射知识源和工具，以及用代表性任务评估结果。这是引导式迁移，不会一键转移连接和权限。",
+  "facts": [
+    {
+      "text": "AWS介绍如何使用Agent To Quick Skill工作流，把微软Copilot智能体改造为AWS Quick中的技能或智能体。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "is_primary": true,
+      "published_at": "2026-12-08T00:24:27+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T00:24:27+08:00",
+  "updated_at": "2026-12-08T00:24:27+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS介绍如何把微软Copilot智能体迁移到AWS Quick",
+  "lead_zh": "AWS介绍如何用Agent To Quick Skill工作流，把微软Copilot智能体改造为AWS Quick中的技能或智能体，并说明如何采集源配置、重新映射知识源和评估结果。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "如果组织已经在微软Copilot中构建了智能体，迁移到新平台时这些投入可能显得被搁置，因为花了数周调优的指令文本留在了即将离开的工具里。AWS这篇博客指出，Copilot智能体与AWS Quick的技能或智能体由相似的部分构成：名称、描述、指令、知识依据和工具，因此指令可以直接迁移；但知识源、连接器和工具访问需要在AWS Quick中单独设置，因为这些连接及其权限不会从源平台转移过来。",
+        "Agent To Quick Skill可从AWS Quick技能目录安装。工作流支持两种方式：如果有描述智能体的文件，例如配置导出或Markdown定义，可以交给该技能并通过引导式对话进行改造；如果没有文件，技能会引导用户在旁边打开源智能体，逐项采集配置。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "迁移步骤与评估",
+      "paras": [
+        "博客列出的高层步骤是：收集智能体配置；在AWS Quick中设置知识源和连接器；运行Agent To Quick Skill，生成指令和配置；对照测试集评估。工作流把两个独立问题分开处理：结果应该是技能还是智能体，以及结果是一个有序流程还是由准则构成的人设。",
+        "源配置中的每个字段最终会被标记为已迁移、已重新映射或已丢弃，被丢弃的项目会列在最终报告中。评估时，在源智能体和AWS Quick中的结果上运行同样的**3至5个**代表性测试提示，从准确性与完整性、知识依据、格式、工具与审批、访问权限与边界情况等方面评价回答。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/7c6fc77fe3062df80c8e75cedd38cbaf58637af5.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21932-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

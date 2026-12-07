@@ -1,0 +1,388 @@
+{
+  "id": "nd081aecc0d0f",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "SageMaker Studio支持HyperPod训练、部署与观测",
+  "original_title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+  "summary": "亚马逊SageMaker HyperPod新增开发者体验功能，把训练任务提交、模型部署和可观测性直接带入SageMaker Studio。数据科学家可通过单页表单提交PyTorch和Ray训练任务并部署模型，无需再编写Kubernetes清单或运行kubectl命令。",
+  "facts": [
+    {
+      "text": "SageMaker HyperPod新增功能，把训练任务提交、模型部署和可观测性直接带入SageMaker Studio。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+    },
+    {
+      "text": "此前在采用EKS编排的HyperPod集群上提交训练任务和部署模型，需要编写Kubernetes清单并运行kubectl命令。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "is_primary": true,
+      "published_at": "2026-12-08T05:20:42+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T05:20:42+08:00",
+  "updated_at": "2026-12-08T05:20:42+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊为SageMaker HyperPod新增训练提交、模型部署与观测功能",
+  "lead_zh": "亚马逊为其机器学习基础设施SageMaker HyperPod新增功能，把训练任务提交、模型部署和可观测性直接带入集成开发环境SageMaker Studio，用户可用表单完成操作。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "AWS宣布为Amazon SageMaker HyperPod推出一组新的开发者体验功能，把训练任务提交、模型部署和可观测性直接带入Amazon SageMaker Studio。此前，在采用Amazon EKS编排的HyperPod集群上，提交训练任务和部署模型需要编写Kubernetes清单并运行kubectl命令；排查故障则要在两个监控控制台之间切换。",
+        "现在，数据科学家可以通过带实时YAML预览的单页表单，在Studio中提交PyTorch和Ray训练任务并部署模型。模型来源包括SageMaker JumpStart、Amazon S3和Amazon FSx。拥有额外权限的数据科学家还可以把可复用的计算配置定义为经过验证的预设，供整个集群使用。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "观测与任务优先级",
+      "paras": [
+        "可观测性附加组件会把指标和日志直接显示在工作负载详情页中，Kubernetes状态、事件和CloudWatch日志也一并呈现，数据科学家无需离开自己的工作环境即可诊断问题。详情页分为Pods、Metrics、Activity、Settings和Details五个标签页。",
+        "在共享集群上，多个用户的任务会争抢同一批GPU容量。任务治理通过由Kueue驱动的优先级队列管理资源分配，Studio现在直接展示这个队列，用户可以查看待处理的工作负载并调整其优先级类别。这些功能适用于支持HyperPod的AWS区域中采用EKS编排的集群。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/a09ffbbf6e01ceab2c5ae7e352d338870d85e57d.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-featured-image.png",
+  "fulltext_status": "ok",
+  "read_minutes": 9,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-07",
+    "title_en": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "title_zh": "在 SageMaker Studio 中为 SageMaker HyperPod EKS 引入训练、模型部署和可观测性功能",
+    "dek_en": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+    "dek_zh": "Amazon SageMaker HyperPod 现在把训练作业提交、模型部署和可观测性引入 Amazon SageMaker Studio。数据科学家可以通过单页表单以及内嵌的指标和日志，提交 PyTorch 和 Ray 训练作业、部署模型并诊断工作负载，而无需编写 Kubernetes 清单或运行 kubectl 命令。",
+    "word_count_zh": 3249,
+    "read_minutes": 9,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "我们宣布为 Amazon SageMaker HyperPod 推出一组新的开发者体验功能，把训练作业提交、模型部署和可观测性直接带入 Amazon SageMaker Studio。",
+        "en": "We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker Studio."
+      },
+      {
+        "t": "p",
+        "zh": "Amazon SageMaker Studio 是一个基于网页的集成开发环境（IDE），面向机器学习（ML）工作流，为数据准备、模型开发、训练和部署提供统一界面。Amazon SageMaker HyperPod 是专为扩展生成式 AI 模型开发而构建的基础设施，包括训练、微调和推理，可扩展到数千个 AI 加速器。它支持 Amazon Elastic Kubernetes Service（Amazon EKS）和 Slurm 编排，并持续监控集群健康状况，自动替换故障节点，使工作负载无需人工干预即可恢复。对于采用 EKS 编排的 HyperPod 集群，以前提交训练作业和部署模型需要编写 Kubernetes 清单并运行 kubectl 命令。诊断故障则需要在 Amazon Managed Grafana 和 Amazon CloudWatch 控制台之间切换。",
+        "en": "Amazon SageMaker Studio is a web-based integrated development environment (IDE) for machine learning (ML) workflows, providing a unified interface for data preparation, model development, training, and deployment. Amazon SageMaker HyperPod is purpose-built infrastructure for scaling generative AI model development, including training, fine-tuning, and inference, across thousands of AI accelerators. It supports Amazon Elastic Kubernetes Service (Amazon EKS) and Slurm orchestration, and it continuously monitors cluster health and automatically replaces faulty nodes so workloads recover without manual intervention. For HyperPod clusters with EKS orchestration, training job submission and model deployment previously required writing Kubernetes manifests and running kubectl commands. Diagnosing failures meant switching between the Amazon Managed Grafana and Amazon CloudWatch consoles."
+      },
+      {
+        "t": "p",
+        "zh": "现在，数据科学家可以在 SageMaker Studio 中通过带有实时 YAML 预览的单页表单，提交 PyTorch 和 Ray 训练作业并部署模型。模型来源包括 Amazon SageMaker JumpStart、Amazon Simple Storage Service（Amazon S3）和 Amazon FSx。SageMaker HyperPod Observability 附加组件会直接在详情页中展示指标和日志。Kubernetes 条件、Kubernetes 事件和 CloudWatch 日志也会一并显示，因此数据科学家无需离开自己的环境就能诊断工作负载。拥有额外权限的数据科学家可以把可复用的计算配置定义为经过验证的预设，供整个 HyperPod 集群使用。他们还可以通过统一的任务队列视图，使用 SageMaker HyperPod 任务治理来管理工作负载优先级。",
+        "en": "Now data scientists can submit PyTorch and Ray training jobs and deploy models through single-page forms with a live YAML preview in SageMaker Studio. Model sources include Amazon SageMaker JumpStart, Amazon Simple Storage Service (Amazon S3), and Amazon FSx. The SageMaker HyperPod Observability add-on surfaces metrics and logs directly in the detail pages. Kubernetes conditions, Kubernetes events, and CloudWatch logs appear alongside, so data scientists can diagnose workloads without leaving their environment. Data scientists with additional permissions can define reusable compute configurations as validated presets for use across their HyperPod cluster. They can also manage workload priority with SageMaker HyperPod task governance through a unified task queue view."
+      },
+      {
+        "t": "p",
+        "zh": "本文将介绍如何使用这些功能。",
+        "en": "This post covers how to use each of these features."
+      },
+      {
+        "t": "h",
+        "zh": "在 SageMaker Studio 中开始使用 HyperPod",
+        "en": "Get started with HyperPod in SageMaker Studio"
+      },
+      {
+        "t": "p",
+        "zh": "以下各节介绍前提条件，然后演示提交训练作业和部署模型的过程。",
+        "en": "The following sections cover the prerequisites, then walk through submitting a training job and deploying a model."
+      },
+      {
+        "t": "h",
+        "zh": "前提条件",
+        "en": "Prerequisites"
+      },
+      {
+        "t": "p",
+        "zh": "开始之前，请确认你的 SageMaker HyperPod 集群使用 Amazon EKS 编排，并已安装以下 Operator 和附加组件：",
+        "en": "Before starting, confirm your SageMaker HyperPod cluster uses Amazon EKS orchestration and has the following operators and add-ons installed:"
+      },
+      {
+        "t": "p",
+        "zh": "• HyperPod Training Operator – 以 Kubernetes 自定义资源的形式管理分布式 PyTorch 训练作业，内置故障恢复和挂起检测。",
+        "en": "• HyperPod Training Operator – Manages distributed PyTorch training jobs as Kubernetes custom resources with built-in fault recovery and hang detection."
+      },
+      {
+        "t": "p",
+        "zh": "• HyperPod Inference Operator – 管理 HyperPod 集群上的模型部署和推理服务。",
+        "en": "• HyperPod Inference Operator – Manages model deployment and inference services on your HyperPod cluster."
+      },
+      {
+        "t": "p",
+        "zh": "• KubeRay Operator – 支持 HyperPod 集群上基于 Ray 的分布式工作负载，包括 RayCluster、RayJob、RayCronJob 和 RayService 资源。安装步骤请参阅 Setting up Studio for Ray。",
+        "en": "• KubeRay Operator – Supports Ray-based distributed workloads on your HyperPod cluster, including RayCluster, RayJob, RayCronJob, and RayService resources. For installation steps, see Setting up Studio for Ray."
+      },
+      {
+        "t": "p",
+        "zh": "• HyperPod Ray Endpoint Operator（Helm chart）– 生成经过身份验证的公共端点，用于访问 Ray Dashboard 和远程提交作业。",
+        "en": "• HyperPod Ray Endpoint Operator (Helm chart) – Generates authenticated public endpoints for Ray Dashboard access and remote job submission."
+      },
+      {
+        "t": "p",
+        "zh": "• HyperPod Task Governance 附加组件 – 使用 Kueue 管理用户之间的资源配额和作业优先级，从而支持多租户。",
+        "en": "• HyperPod Task Governance add-on – Supports multi-tenancy by managing resource quotas and job prioritization across users using Kueue."
+      },
+      {
+        "t": "p",
+        "zh": "• HyperPod Observability 附加组件 – 从工作负载收集指标并发布到 Amazon Managed Service for Prometheus，并支持 CloudWatch 日志收集。",
+        "en": "• HyperPod Observability add-on – Collects metrics from workloads and publishes them to Amazon Managed Service for Prometheus and supports CloudWatch log collection."
+      },
+      {
+        "t": "p",
+        "zh": "• Amazon CloudWatch Observability EKS 附加组件 – 从 EKS 节点和 Pod 收集指标和日志，并发布到 Amazon CloudWatch Container Insights。",
+        "en": "• Amazon CloudWatch Observability EKS add-on – Collects metrics and logs from EKS nodes and pods and publishes them to Amazon CloudWatch Container Insights."
+      },
+      {
+        "t": "p",
+        "zh": "• 与你的 HyperPod EKS 集群关联、并具有 Studio 访问权限的 Amazon SageMaker AI 域。完整的设置说明见 HyperPod in Studio 文档。",
+        "en": "• Amazon SageMaker AI domain with Studio access associated to your HyperPod EKS cluster. Complete setup instructions are available in the HyperPod in Studio documentation."
+      },
+      {
+        "t": "h",
+        "zh": "提交分布式训练作业",
+        "en": "Submit a distributed training job"
+      },
+      {
+        "t": "p",
+        "zh": "SageMaker Studio 现在提供基于表单的界面，用于在 HyperPod 上提交分布式 PyTorch 和 Ray 训练作业。本演练使用 PyTorch。对于 Ray 作业，设置要求请参阅 Ray on HyperPod。",
+        "en": "SageMaker Studio now provides a form-based interface for submitting distributed PyTorch and Ray training jobs on HyperPod. This walkthrough uses PyTorch. For Ray jobs, see Ray on HyperPod for setup requirements."
+      },
+      {
+        "t": "p",
+        "zh": "打开 SageMaker Studio，在左侧导航面板的 Compute 部分选择 HyperPod。选择你的集群，然后选择 Workloads 选项卡。在 Training 表格的任务类型菜单中，选择 PyTorch – HyperPod training operator，然后选择 Create 打开作业创建表单。",
+        "en": "Open SageMaker Studio and select HyperPod from the Compute section in the left navigation panel. Select your cluster and choose the Workloads tab. From the task type menu in the Training table, select PyTorch – HyperPod training operator, then choose Create to open the job creation form."
+      },
+      {
+        "t": "p",
+        "zh": "图 1：SageMaker Studio 中 SageMaker HyperPod Workloads 选项卡上的训练作业表格",
+        "en": "Figure 1: Training job table on the SageMaker HyperPod Workloads tab in SageMaker Studio"
+      },
+      {
+        "t": "p",
+        "zh": "表单分为几个部分：详细信息、命名空间、计算、环境和存储。在 Namespace 字段中，选择作业运行所在的 Kubernetes 命名空间，它决定资源隔离和配额。",
+        "en": "The form is organized into sections: details, namespace, compute, environment, and storage. In the Namespace field, select the Kubernetes namespace your job runs in, which determines resource isolation and quota."
+      },
+      {
+        "t": "p",
+        "zh": "在 Compute 部分，选择一个计算配置，或手动指定计算值。计算配置是资源预设，涵盖实例类型、GPU 数量、CPU、内存和 Elastic Fabric Adapter（EFA）设置等字段。使用配置有助于让作业以经过验证的设置运行，并减少每个作业的配置工作。拥有额外权限的数据科学家可以直接在集群页面的 Settings 选项卡上创建计算配置。保存后，这些配置会作为可选项，供集群上的训练作业和模型部署使用。更多信息请参阅 Studio 中的 HyperPod 计算配置文档。",
+        "en": "In the Compute section, select a compute configuration or specify compute values manually. Compute configurations are resource presets covering fields such as instance type, GPU count, CPU, memory, and Elastic Fabric Adapter (EFA) settings. Using a configuration helps your job run with validated settings and reduces per-job configuration. Data scientists with additional permissions can create compute configurations directly from the Settings tab on the cluster page. Once saved, configurations are available as selectable options across training jobs and model deployments on the cluster. For more information, see the HyperPod compute configurations in Studio documentation."
+      },
+      {
+        "t": "p",
+        "zh": "图 2：SageMaker Studio 中 Settings 选项卡上的计算配置表格",
+        "en": "Figure 2: Compute Configurations table on the Settings tab in SageMaker Studio"
+      },
+      {
+        "t": "p",
+        "zh": "在 Environment 部分，输入容器镜像、入口命令和环境变量。默认选中 SageMaker Distribution 镜像，它由 AWS 管理，并预装了常见的 ML 框架。对于有自定义依赖的工作负载，请提供你自己的容器镜像。在 Storage 部分，挂载 Amazon FSx 文件系统和 S3 存储桶，用于训练数据和检查点。",
+        "en": "In the Environment section, enter a container image, entry command, and environment variables. The SageMaker Distribution image is selected by default, which is managed by AWS and has common ML frameworks pre-installed. For workloads with custom dependencies, provide your own container image. In the Storage section, mount Amazon FSx file systems and S3 buckets for training data and checkpoints."
+      },
+      {
+        "t": "p",
+        "zh": "表单还包括一个 Ownership 字段。可以将其设为 Public（命名空间中的任何人都可以停止、编辑或删除该工作负载）或 OwnerOnly（仅限创建者和集群管理员）。",
+        "en": "The form also includes an Ownership field. Set it to Public (anyone in the namespace can stop, edit, or delete the workload) or OwnerOnly (restricted to the creator and cluster administrators)."
+      },
+      {
+        "t": "p",
+        "zh": "此外，实时 YAML 预览会随着你填写每个字段而更新，这对偏好直接使用 Kubernetes 清单的用户很有用。",
+        "en": "Additionally, a live YAML preview updates as you fill in each field, useful for users who prefer working directly with Kubernetes manifests."
+      },
+      {
+        "t": "p",
+        "zh": "图 3：SageMaker Studio 中带有实时 YAML 预览的训练作业创建表单",
+        "en": "Figure 3: Training job creation form with live YAML preview in SageMaker Studio"
+      },
+      {
+        "t": "p",
+        "zh": "作业创建后，会出现在训练列表中，并显示实时状态。生命周期操作（刷新、停止、克隆和删除）可直接在列表视图中使用。",
+        "en": "After it’s created, the job appears in the training list with real-time status. Lifecycle actions (refresh, stop, clone, and delete) are available directly from the list view."
+      },
+      {
+        "t": "p",
+        "zh": "图 4：训练列表中显示的已提交训练作业及其实时状态",
+        "en": "Figure 4: Submitted training job displayed in the Training list with real-time status"
+      },
+      {
+        "t": "h",
+        "zh": "部署模型",
+        "en": "Deploy a model"
+      },
+      {
+        "t": "p",
+        "zh": "SageMaker Studio 还提供基于表单的界面，用于在 HyperPod 上部署模型，无需构建推理清单或运行 kubectl 命令。",
+        "en": "SageMaker Studio also provides a form-based interface for deploying models on HyperPod, without constructing inference manifests or running kubectl commands."
+      },
+      {
+        "t": "p",
+        "zh": "进入集群的 Workloads 选项卡。在 Inference 表格的类型菜单中选择 HyperPod Inference，然后选择 Create。",
+        "en": "Navigate to the Workloads tab on your cluster. From the Inference table, select HyperPod Inference from the type menu and choose Create."
+      },
+      {
+        "t": "p",
+        "zh": "图 5：SageMaker Studio 中 SageMaker HyperPod Workloads 选项卡上的推理表格",
+        "en": "Figure 5: Inference table on the SageMaker HyperPod Workloads tab in SageMaker Studio"
+      },
+      {
+        "t": "p",
+        "zh": "模型部署表单的结构与训练表单相同，只多了一项：模型来源选择器。可以从 SageMaker JumpStart 模型、已注册模型、可部署模型、S3 路径或 Amazon FSx 路径中选择。JumpStart 模型会加载经过预验证的配置，因此你无需手动提供容器镜像或入口命令。对于自定义模型，请指定服务框架镜像和启动命令。在 Compute 部分，选择一个计算配置，或手动指定计算值。在 Endpoint 部分配置 SageMaker 端点，用于请求路由。表单还包括一个 Ownership 字段。",
+        "en": "The model deployment form follows the same structure as the training form, with one addition: a model source selector. Choose from a SageMaker JumpStart model, a registered model, a deployable model, an S3 path, or an Amazon FSx path. JumpStart models load pre-validated configurations so you do not need to supply a container image or entry command manually. For custom models, specify the serving framework image and startup command. In the Compute section, select a compute configuration or specify compute values manually. Configure a SageMaker endpoint in the Endpoint section for request routing. The form also includes an Ownership field."
+      },
+      {
+        "t": "p",
+        "zh": "与训练一样，实时 YAML 预览会随着你填写每个字段而更新。",
+        "en": "As with training, a live YAML preview updates as you fill in each field."
+      },
+      {
+        "t": "p",
+        "zh": "图 6：SageMaker Studio 中带有实时 YAML 预览的模型部署表单",
+        "en": "Figure 6: Model deployment form with live YAML preview in SageMaker Studio"
+      },
+      {
+        "t": "p",
+        "zh": "模型来源选择器在表单顶部提供五个选项。选择 JumpStart 会自动填充容器和配置字段。选择已注册模型、可部署模型、S3 路径或 FSx 路径，则会激活相应的输入字段，供手动配置。",
+        "en": "The model source selector surfaces five options at the top of the form. Selecting JumpStart automatically populates container and configuration fields. Selecting a registered model, deployable model, S3 path, or FSx path activates the corresponding input fields for manual configuration."
+      },
+      {
+        "t": "p",
+        "zh": "图 7：部署表单中的模型来源选择器",
+        "en": "Figure 7: Model source selector in the deployment form"
+      },
+      {
+        "t": "p",
+        "zh": "部署后，推理服务会出现在推理列表中，并显示实时状态，生命周期操作（扩缩容、停止和删除）可在列表视图中使用。",
+        "en": "After it’s deployed, the inference service appears in the inference list with real-time status, and lifecycle actions (scale, stop, and delete) are available from the list view."
+      },
+      {
+        "t": "p",
+        "zh": "图 8：推理列表中显示的已部署推理服务及其实时状态",
+        "en": "Figure 8: Deployed inference service displayed in the Inference list with real-time status"
+      },
+      {
+        "t": "h",
+        "zh": "无需离开 Studio 即可诊断工作负载健康状况",
+        "en": "Diagnose workload health without leaving Studio"
+      },
+      {
+        "t": "p",
+        "zh": "以前，诊断失败的训练作业或推理部署意味着要分别在 Amazon Managed Grafana 中查看指标、在 Amazon CloudWatch 中查看日志。",
+        "en": "Diagnosing a failed training job or inference deployment previously meant viewing metrics in Amazon Managed Grafana and logs in Amazon CloudWatch separately."
+      },
+      {
+        "t": "p",
+        "zh": "现在，Studio 中的每个工作负载详情页都把这些内容整合到一个视图中。要查看工作负载详情，请从 Training 或 Inference 列表中选择任意作业，然后选择工作负载名称以打开其详情页。该页面分为五个选项卡。",
+        "en": "Each workload detail page in Studio now brings these together in a single view. To view workload details, select any job from the Training or Inference list and choose the workload name to open its detail page. The page is organized across five tabs."
+      },
+      {
+        "t": "p",
+        "zh": "Pods 选项卡显示每个 Pod 的状态，并可深入查看 Pod 级别的指标、活动和详细信息，这在分布式作业在单个节点上失败时很有用。Metrics 选项卡展示由 HyperPod Observability 附加组件收集、并由 Amazon Managed Service for Prometheus 提供支持的指标，直接在 Studio 中呈现，无需打开 Grafana。Activity 选项卡把 Kubernetes 条件、Kubernetes 事件和 CloudWatch 日志汇集在一处。你可以用它追踪 Pod 究竟何时从 Pending 转为 Running，或者卡在了哪里。Settings 选项卡显示提交时的完整运行时配置（命名空间、计算、环境和存储）。Details 选项卡显示工作负载的标识信息，包括名称、类型、创建日期和创建者。",
+        "en": "The Pods tab shows the status of each individual pod, with drill-down into pod-level metrics, activity, and details, useful when a distributed job fails on a single node. The Metrics tab surfaces metrics collected by the HyperPod Observability add-on and powered by Amazon Managed Service for Prometheus, rendered directly in Studio without needing to open Grafana. The Activity tab brings together Kubernetes conditions, Kubernetes events, and CloudWatch logs in one place. You can use it to trace exactly when a pod transitioned from Pending to Running, or where it got stuck. The Settings tab shows the full runtime configuration (namespace, compute, environment, and storage) as submitted. The Details tab shows workload identity including name, type, creation date, and creator."
+      },
+      {
+        "t": "p",
+        "zh": "把可观测性整合到一个工作负载详情页中，使 Grafana 指标和 CloudWatch 日志出现在同一视图里，缩短了从发现故障到解决故障之间的时间。数据科学家可以留在提交作业时所用的同一环境中，获得诊断所需的完整上下文。",
+        "en": "Consolidating observability into a single workload detail page brings Grafana metrics and CloudWatch logs into the same view, reducing the time between identifying a failure and resolving it. Data scientists stay in the same environment they used to submit the job, with the full context needed to diagnose it."
+      },
+      {
+        "t": "p",
+        "zh": "图 9：SageMaker Studio 中整合了 Pod、指标、活动、设置和详细信息的工作负载详情页",
+        "en": "Figure 9: Workload detail page consolidating pods, metrics, activity, settings, and details in SageMaker Studio"
+      },
+      {
+        "t": "h",
+        "zh": "使用 HyperPod 任务治理管理工作负载优先级",
+        "en": "Manage workload priority with HyperPod task governance"
+      },
+      {
+        "t": "p",
+        "zh": "在共享的 HyperPod 集群上，来自多个用户的训练作业和推理部署会竞争同一份 GPU 容量。HyperPod 任务治理通过由 Kueue 驱动的优先级队列来管理资源分配。Studio 现在直接展示该队列，因此你可以查看待处理的工作负载并调整其优先级类别，而无需运行 kubectl 命令。",
+        "en": "On shared HyperPod clusters, training jobs and inference deployments from multiple users compete for the same GPU capacity. HyperPod task governance manages resource allocation through a priority queue powered by Kueue. Studio now surfaces that queue directly, so you can view pending workloads and adjust their priority class without running kubectl commands."
+      },
+      {
+        "t": "p",
+        "zh": "要查看任务队列，请选择你的集群，然后在 Studio 的 HyperPod 部分选择 Queue 选项卡。该视图列出集群中所有待处理的训练作业和推理部署，显示工作负载名称、类型、创建者和当前优先级类别。如果你有任务治理权限，可以直接在此视图中调整任务的优先级类别，把关键工作负载排到优先级较低的批处理任务之前。更多信息请参阅 Studio 中的 HyperPod 任务治理文档。",
+        "en": "To view the task queue, select your cluster and choose the Queue tab in the HyperPod section of Studio. The view lists all pending training jobs and inference deployments across the cluster, showing the workload name, type, creator, and current priority class. If you have task governance permissions, you can adjust a task’s priority class directly from this view, moving critical workloads ahead of lower-priority batch runs. For more information, see the HyperPod task governance in Studio documentation."
+      },
+      {
+        "t": "p",
+        "zh": "图 10：显示优先级类别更改前待处理工作负载的 HyperPod 任务队列",
+        "en": "Figure 10: HyperPod task queue showing pending workloads before a priority class change"
+      },
+      {
+        "t": "p",
+        "zh": "要更改工作负载的优先级类别，请选择该工作负载，然后在要更改的优先级类别上选择 Edit。一个模态框会显示可用的优先级类别。选择目标类别并确认，即可立即应用更改。",
+        "en": "To change a workload’s priority class, select the workload and choose Edit on the priority class you want to change. A modal displays the available priority classes. Select the target class and confirm to apply the change immediately."
+      },
+      {
+        "t": "p",
+        "zh": "图 11：任务队列中待处理工作负载的优先级类别调整模态框",
+        "en": "Figure 11: Priority class adjustment modal for a pending workload in the task queue"
+      },
+      {
+        "t": "p",
+        "zh": "确认后，队列视图会刷新，以反映被调整工作负载更新后的优先级类别。",
+        "en": "After confirming, the queue view refreshes to reflect the updated priority class for the adjusted workload."
+      },
+      {
+        "t": "p",
+        "zh": "图 12：工作负载优先级类别更改后的 HyperPod 任务队列",
+        "en": "Figure 12: HyperPod task queue after a workload priority class change"
+      },
+      {
+        "t": "h",
+        "zh": "清理",
+        "en": "Clean up"
+      },
+      {
+        "t": "p",
+        "zh": "要释放计算容量，请在 Studio 的 Workloads 选项卡中停止或删除本演练期间创建的任何训练作业和推理部署。选择一个工作负载，然后从操作菜单中选择 Stop 或 Delete。",
+        "en": "To release compute capacity, stop or delete any training jobs and inference deployments created during this walkthrough from the Workloads tab in Studio. Select a workload and choose Stop or Delete from the actions menu."
+      },
+      {
+        "t": "p",
+        "zh": "要停止集群本身产生的费用，请从 SageMaker AI 控制台删除该集群。专门为本演练安装的任何附加组件都可以从 Amazon EKS 控制台移除。",
+        "en": "To stop charges for the cluster itself, delete it from the SageMaker AI console. Any add-ons installed specifically for this walkthrough can be removed from the Amazon EKS console."
+      },
+      {
+        "t": "h",
+        "zh": "结论",
+        "en": "Conclusion"
+      },
+      {
+        "t": "p",
+        "zh": "本文介绍了 SageMaker Studio 中新的 HyperPod 开发者体验功能：提交训练作业、部署模型、定义计算配置、使用任务治理管理工作负载优先级，以及通过内嵌的指标和日志诊断工作负载。",
+        "en": "This post covered the new HyperPod developer experience capabilities in SageMaker Studio: submitting training jobs, deploying models, defining compute configurations, managing workload priority with task governance, and diagnosing workloads through embedded metrics and logs."
+      },
+      {
+        "t": "p",
+        "zh": "这些功能在支持 SageMaker HyperPod 的 AWS 区域中，面向采用 Amazon EKS 编排的 HyperPod 集群提供。请访问 SageMaker HyperPod in Studio 文档开始使用，或进一步了解 SageMaker HyperPod 以及你可以用它构建的内容。",
+        "en": "These capabilities are available in AWS Regions where SageMaker HyperPod is supported for HyperPod clusters with Amazon EKS orchestration. Visit the SageMaker HyperPod in Studio documentation to get started, or learn more about SageMaker HyperPod and what you can build."
+      },
+      {
+        "t": "h",
+        "zh": "关于作者",
+        "en": "About the authors"
+      }
+    ]
+  }
+}

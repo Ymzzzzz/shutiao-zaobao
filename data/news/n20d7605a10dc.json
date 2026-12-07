@@ -1,0 +1,62 @@
+{
+  "id": "n20d7605a10dc",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "O-JAT：以物体为中心的视频理解智能体训练方法",
+  "original_title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+  "summary": "论文提出O-JAT，一个由轻量级编排模型和以物体为中心的视觉定位工具操作空间组成的视频理解智能体系统，并采用三阶段智能体训练策略。该方法在物理异常检测Phys-AD和人-物交互HandyVQA两项任务上达到前沿水平，使用的是更高效的Qwen3-VL-8B模型。",
+  "facts": [
+    {
+      "text": "论文提出O-JAT视频理解智能体系统，在Phys-AD和HandyVQA两项任务上达到前沿水平，超过GPT-4o等昂贵的前沿模型。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06478"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06478",
+      "is_primary": true,
+      "published_at": "2026-12-07T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T08:00:00+08:00",
+  "updated_at": "2026-12-07T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "O-JAT：以物体为中心的视频理解智能体训练方法",
+  "lead_zh": "论文提出视频理解智能体系统O-JAT，结合轻量级编排模型和以物体为中心的视觉定位工具，在两项复杂视频理解任务上达到前沿水平，超过GPT-4o等模型。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "研究问题",
+      "paras": [
+        "现有的智能体视频理解方案要么缺乏深入的视觉定位能力，要么缺乏高速的编排能力，这限制了它们的效果和效率。论文发现，以物体为中心的分析对于获得最强能力至关重要，而推理、动作与观察的联合智能体训练能在复杂领域带来出色的表现。",
+        "论文提出O-JAT，一个由轻量级编排模型和以物体为中心的视觉定位工具操作空间组成的智能体系统，用于实现精细而快速的系统协调；随后采用三阶段智能体训练策略，增强编排器的推理与动作能力，以及对跟踪工具观察结果的领域专业能力。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "实验结果",
+      "paras": [
+        "论文称，该方法在两项复杂的视频理解任务上达到前沿水平：基于物理的异常检测任务Phys-AD和人-物交互任务HandyVQA，并且使用的是效率高得多的集中式模型Qwen3-VL-8B。",
+        "在这两项任务上，O-JAT超过了包括GPT-4o在内的昂贵前沿模型，也超过了最新的智能体系统。论文认为，以物体为中心的分析对于获得最强能力至关重要，推理、动作与观察的联合智能体训练能在复杂领域带来出色的表现。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/d33a99e314adf8aff7181426a3705ece13df628c.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06478.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

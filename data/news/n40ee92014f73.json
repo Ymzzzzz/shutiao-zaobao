@@ -1,0 +1,62 @@
+{
+  "id": "n40ee92014f73",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "PAT：在分层架构中训练自身VLA的本地物理智能体",
+  "original_title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+  "summary": "论文提出PAT，一种在分层架构内部训练自身视觉-语言-动作（VLA）模型的本地物理智能体。通过执行器自举和编排器蒸馏，智能体无需云端API，在三个模拟器的八个基准上比单独使用VLA最多高出21.5个百分点。",
+  "facts": [
+    {
+      "text": "论文提出PAT，一种在分层架构内部训练自身VLA模型的本地物理智能体，在三个模拟器的八个基准上比单独使用VLA最多高出21.5个百分点。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04896"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04896",
+      "is_primary": true,
+      "published_at": "2026-12-07T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T08:00:00+08:00",
+  "updated_at": "2026-12-07T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "PAT：在分层架构中训练自身VLA的本地物理智能体",
+  "lead_zh": "论文提出PAT，一种在分层架构内部训练自身视觉-语言-动作模型的本地物理智能体，无需云端API，在八个基准上比单独使用VLA最多高出21.5个百分点。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "研究问题",
+      "paras": [
+        "视觉-语言-动作（VLA）模型能够在多种场景中执行语言指令，但面对模糊或需要知识的指令、多步骤任务以及出错后的恢复时表现不佳。一种做法是由视觉-语言编排器每次向VLA下达一个子目标，从而执行这类指令；但VLA在训练时并没有这个编排器，直接对VLA进行微调往往会降低整个系统的成功率。",
+        "论文提出PAT，一种在这种分层结构内部训练自身VLA的本地物理智能体。具体来说，“执行器自举”让VLA学会执行编排器给出的子目标；“编排器蒸馏”则训练一个本地视觉-语言模型充当编排器，使智能体不需要调用云端API。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "实验结果",
+      "paras": [
+        "在三个模拟器的八个基准上，PAT明显优于单独使用的VLA，最多高出**21.5个百分点**。在使用同一个蒸馏编排器的情况下，自举使智能体在新生成的任务上比其冻结的VLA高出**8.0至13.1个百分点**；在没有模拟器成功信号的情况下，也高出**7.8个百分点**。",
+        "论文据此认为，分层智能体可以从自身的成功经验中改进其VLA，而无需新的专家示范。摘要末尾附有项目网站链接。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/f5b74b17f5f69f951a7f9cd6483b5210209ce114.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04896.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

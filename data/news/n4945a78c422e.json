@@ -1,0 +1,62 @@
+{
+  "id": "n4945a78c422e",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "天然气生产商CNX在亚马逊云上构建受治理的AI助手",
+  "original_title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+  "summary": "美国天然气生产商CNX Resources与AWS合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI。首个工作负载是名为Dwight的助手，可在约76TB文档和Snowflake数据湖中回答自然语言问题并附上来源引用，目前有160名活跃用户。",
+  "facts": [
+    {
+      "text": "CNX Resources与AWS合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI，首个工作负载是名为Dwight的助手。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "is_primary": true,
+      "published_at": "2026-12-08T00:20:15+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T00:20:15+08:00",
+  "updated_at": "2026-12-08T00:20:15+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "天然气生产商CNX在亚马逊云上构建受治理的AI助手",
+  "lead_zh": "美国天然气生产商CNX与AWS合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI，首个助手Dwight可在约76TB文档和数据湖中回答问题并附来源。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "背景与挑战",
+      "paras": [
+        "总部位于宾夕法尼亚州卡农斯堡的天然气生产商CNX Resources，与AWS顶级服务合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI。在此之前，约**800名**员工和顾问需要在一个多TB级的Snowflake数据湖和约**76TB**的文档中工作，却没有受治理的方式把AI用在这两类数据上。这些文档涵盖**100多种**类型，分布在约**15个**部门的数百个文档管理站点中。",
+        "挑战分两层：一层是数据问题，资料库包括钻井报告、土地协议、合作方记录、监管文件和操作规程；更难的一层是工具组合问题，员工已经在把公司内容粘贴到消费级AI工具中，而各自拥有独立数据路径和安全审查的零散工具并不可接受。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "上线与效果",
+      "paras": [
+        "**2026年8月**，CNX把一套共享的AI基础平台投入生产。助手Dwight可以在上述资料库、数据湖以及每位用户的邮件、聊天和文件内容中回答自然语言问题，并附上来源引用。CNX的内容保留在其控制的环境中，博客另外说明了两处例外。",
+        "经过生产环境中的专家试点后，Dwight正分阶段向约**800名**员工和顾问推广。截至撰文时，有**160人**在**76个**使用场景中使用它，是试点人数的四倍，单次知识库搜索的中位返回时间约为**800毫秒**。CNX估计，**40人**的试点小组每年节省约**3955小时**，即每人约**99小时**，约合**35.6万美元**的员工时间。第二个工作负载压缩机站异常检测，正在同一平台上走向生产。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/1ff576aa99543f6e5466541243ec52e46d373a55.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21941-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

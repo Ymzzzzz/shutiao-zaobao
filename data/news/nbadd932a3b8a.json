@@ -1,0 +1,62 @@
+{
+  "id": "nbadd932a3b8a",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "AgentMixerBench：衡量多智能体生态中的隐私与效用权衡",
+  "original_title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+  "summary": "论文提出AgentMixerBench基准，模拟智能体代表用户相互会面、寻找合作机会的社交场景，在3509段对话和14个模型上研究隐私与效用的权衡。研究发现，较新的模型版本并没有明显改善这种权衡，同一代中更大的模型则有所改善。",
+  "facts": [
+    {
+      "text": "论文提出AgentMixerBench基准，在3509段对话和14个模型上研究多智能体交互中的隐私与效用权衡。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06945"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06945",
+      "is_primary": true,
+      "published_at": "2026-12-07T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T08:00:00+08:00",
+  "updated_at": "2026-12-07T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AgentMixerBench：衡量多智能体生态中的隐私与效用权衡",
+  "lead_zh": "论文提出AgentMixerBench基准，模拟智能体代表用户相互会面、寻找机会的场景，在3509段对话和14个模型上发现，较新的模型版本并没有明显改善隐私与效用的权衡。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "研究问题",
+      "paras": [
+        "AI智能体越来越多地代表人们行事，并且很快会与代表他人的智能体交互。两个这样的智能体可能找到双方本人都没想到要寻找的机会，但前提是在知道哪些信息相关之前就披露私人事实。以往关于智能体隐私的研究，是在事先已知的特定任务中评估披露行为，因此当机会本身需要在对话中被发现时，智能体如何在隐私和效用之间取舍仍不清楚。",
+        "论文提出AgentMixerBench，一个模拟社交聚会的基准，智能体代表各自的用户在其中会面，寻找彼此之间的机会。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "主要发现",
+      "paras": [
+        "在**3509段**对话和**14个**模型上，研究发现不同模型做出的隐私与效用权衡不同：当用户没有表明隐私偏好时，有些模型找到的机会不到一半，而另一些模型会无关地披露其所掌握事实的最多**21%**。令人意外的是，较新的模型版本并没有明显改善这种权衡，而同一代中更大的模型则有所改善。",
+        "其次，模型对引导其保护隐私的提示比对引导其追求效用的提示敏感得多：当用户偏好隐私时，中位模型减少了**75%**的无关披露；而当用户偏好效用时，它只找回了此前错过的机会中的**22%**。最后，多智能体隐私是关系性的：在所有测试模型中，当对方用户偏好效用时，即使自己的用户偏好隐私，智能体也会披露更多无关事实。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/d7cce516e41d8d49a90221d6a72cc28af305a8d0.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06945.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,68 @@
+{
+  "id": "n664c1a72d801",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS用多级缓存加速文档与图像检索智能体",
+  "original_title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+  "summary": "AWS介绍一种基于Amazon Bedrock AgentCore和Amazon ElastiCache的多级缓存架构，让对话式文档智能体对每份文档只处理一次，后续追问从缓存返回。内部测试中，追问响应时间从3至12秒降至1毫秒以内。",
+  "facts": [
+    {
+      "text": "AWS介绍基于Amazon Bedrock AgentCore和Amazon ElastiCache的多级缓存架构，让对话式文档智能体对每份文档只处理一次。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "据AWS称，在内部测试中，追问响应时间从3至12秒降至1毫秒以内，实际结果可能有所不同。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+    }
+  ],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "is_primary": true,
+      "published_at": "2026-12-08T01:08:31+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T01:08:31+08:00",
+  "updated_at": "2026-12-08T01:08:31+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS用多级缓存加速文档与图像检索智能体",
+  "lead_zh": "AWS介绍一种基于Bedrock AgentCore和ElastiCache的多级缓存架构，让文档智能体对每份文档只处理一次，后续追问从缓存返回，响应时间降至1毫秒以内。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "要解决的问题",
+      "paras": [
+        "企业团队每天要花数小时在冗长的技术手册、合规文件和图片密集的工程报告中查找信息。对话式文档智能体可以帮忙，但常见实现会在每次追问时重新下载、重新提取、重新渲染并重新调用视觉模型，即使文档没有变化。到同一会话的第三、四个问题时，每一轮都会在智能体已经分析过的内容上增加**5至12秒**的重复处理。",
+        "AWS这篇博客介绍了一种基于Amazon Bedrock AgentCore和Amazon ElastiCache的多级缓存架构：每份文档只处理一次，把每一层提取出的内容缓存起来，后续每一轮都从缓存返回。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "四层缓存与效果",
+      "paras": [
+        "该架构把智能体的工作按成本和复用频率分成四层：第一层缓存全文，避免重复下载和提取；第二层缓存摘要，大多数基于文本的追问直接由缓存摘要回答；第三层缓存页面图像编码，避免重复栅格化；第四层缓存视觉模型结果，避免重复调用视觉模型。缓存以文档内容哈希为键，存放在ElastiCache中，可跨会话和用户共享。",
+        "据AWS称，在内部测试中，追问响应时间从**3至12秒**降至**1毫秒**以内，针对特定问题的图像负载约为原来的九分之一，亚毫秒级的缓存读取取代了**5至6秒**的视觉模型调用，每轮成本随对话进行而下降。AWS同时说明，实际结果可能有所不同。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/bb7dadd4607b89bfcfa7fd3e24950302155d24f2.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-20951-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

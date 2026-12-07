@@ -1,0 +1,62 @@
+{
+  "id": "n40bcf391c440",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Hugging Face发布面向各类工具框架的适配器训练方案",
+  "original_title": "Harness Adapters for All, Now!",
+  "summary": "Hugging Face介绍了为开源权重模型训练“工具框架适配器”的方法，即为特定智能体框架训练一小组额外权重，帮助模型更高效地使用该框架的工具。在Terminal-Bench 2.1上，Inkling 2 Mini的Pi适配器在89个任务中解决了70.8%，基础模型为56.2%。",
+  "facts": [
+    {
+      "text": "Hugging Face介绍了为开源权重模型训练工具框架适配器的方法，并分享了为六个框架训练Inkling 2 Mini适配器的经验。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "is_primary": true,
+      "published_at": "2026-12-07T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T08:00:00+08:00",
+  "updated_at": "2026-12-07T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Hugging Face发布面向各类工具框架的适配器训练方案",
+  "lead_zh": "Hugging Face介绍了为开源权重模型训练工具框架适配器的方法，帮助模型更高效地使用特定智能体框架的工具，并公开了训练配方供社区使用。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "什么是框架适配器",
+      "paras": [
+        "社区正在训练“工具框架适配器”，让开源权重模型在人们已经使用的工具中表现更好。这类适配器是添加到语言模型上的一小组权重，帮助模型使用某个特定的智能体框架（harness），可以提升特定领域的表现，并让模型更高效地使用该框架的工具。当开源权重模型对某个框架练习不足时，它可能要花更多时间通过试错来摸索如何使用其中的工具。",
+        "Hugging Face这篇博客分享了为六个框架训练Inkling 2 Mini适配器的经验、如何选择任务和评估结果，以及如何用同样的配方训练自己的适配器。实验中，框架的运行循环保持不变，只训练一小组额外权重（LoRA），基础权重保持冻结。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "评估结果",
+      "paras": [
+        "在Terminal-Bench 2.1上，Inkling 2 Mini的Pi适配器在**89个**任务中，至少在三次尝试之一解决了**70.8%**，基础模型为**56.2%**；两者都在Pi中以高推理强度运行，每次尝试限时一小时。时限放宽到四小时后，基础模型的通过率追平到相近水平，但适配器解决相同任务时输出token少**38%**，工具调用少**22%**。",
+        "Hermes Agent适配器在SWE-bench Pro上的准确率提升最明显：在对比中的**50个**SWE-bench Pro难题上，适配器至少在三次尝试之一解决了**42个**任务，基础模型为**36个**。训练配方已经公开，社区成员也在构建自己的适配器；在Hub上带有harness-adapter标签的已发布训练记录约有**200个**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/87d81bbcb7cb1e616743d1163a2ce4e8213b77af.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

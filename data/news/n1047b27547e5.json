@@ -1,0 +1,62 @@
+{
+  "id": "n1047b27547e5",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "编程智能体自动改进训练数据，机器人策略成功率升至98%",
+  "original_title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+  "summary": "论文提出“智能体数据整理”方法，让编程智能体自主迭代编写生成示范的代码、训练策略、分析失败并改进代码，以缩小机器人模仿学习中教师代码与学生策略之间的成功率差距。在九个基准的25个任务中，11个单任务的平均成功率从34.5%升至98.0%。",
+  "facts": [
+    {
+      "text": "论文提出“智能体数据整理”，用编程智能体迭代改进生成示范数据的代码，11个单任务的平均策略成功率从34.5%升至98.0%。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06252"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "is_primary": true,
+      "published_at": "2026-12-07T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T08:00:00+08:00",
+  "updated_at": "2026-12-07T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "编程智能体自动改进训练数据，机器人策略成功率升至98%",
+  "lead_zh": "论文提出“智能体数据整理”方法，让编程智能体自主迭代改进生成示范的代码，在九个基准的11个单任务上把机器人策略平均成功率从34.5%提升到98.0%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "研究问题",
+      "paras": [
+        "许多模仿学习机器人策略是在模拟环境中，用“教师”生成的示范数据训练的，这里的教师是能读取物体真实状态和接触信息的特权代码。然而，这些策略的表现可能不佳，明显低于生成其数据的特权代码。论文把特权代码的成功率与用其数据训练出的策略的成功率之间的差距，称为“师生表现差距”。",
+        "为解决这一问题，论文提出“智能体数据整理”（Agentic Data Curation），一种全新的、完全自主的智能体机器人范式：利用编程智能体迭代地编写生成示范的代码、训练策略、评估并分析策略的失败，再改进代码以最大化策略成功率。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "实验结果",
+      "paras": [
+        "研究发现，智能体能够自主发现并修复一些细微的数据缺陷，例如长时间停顿、策略含糊不清以及容易出错的动作。",
+        "在九个基准的**25个**任务中，策略类型从基于状态的BC-RNN到视觉-语言-动作模型SmolVLA和π0.5，**11个**单任务上的机器人策略平均成功率从使用基准公开数据和训练配方时的**34.5%**，提升到使用智能体数据整理后的**98.0%**。论文还称，一些在模拟中训练的策略可以零样本迁移到真实机器人上。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/73da9f8fb90309909e4d3c9107a7ff8c0f6581bf.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06252.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

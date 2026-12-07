@@ -1,0 +1,62 @@
+{
+  "id": "n9719505c3df3",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "AI引发的密码学恐慌暴露难以解决的沟通问题",
+  "original_title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "summary": "MIT Technology Review报道，Anthropic团队借助Claude发现了一种破解格密码的方法，但需要规模难以想象的量子计算机。相关传闻引发恐慌，马斯克称没人的加密货币是安全的，而OpenAI称这些弱点并非对公众的即时威胁。",
+  "facts": [
+    {
+      "text": "Anthropic团队借助Claude发现了一种破解格密码的方法，但需要规模难以想象的量子计算机。",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "is_primary": false,
+      "published_at": "2026-12-08T02:28:21+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T02:28:21+08:00",
+  "updated_at": "2026-12-08T02:28:21+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AI引发的密码学恐慌暴露难以解决的沟通问题",
+  "lead_zh": "MIT Technology Review报道，Anthropic借助Claude发现的密码学研究结果引发恐慌，暴露出AI行业和美国政府在危机中向公众沟通的难题。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "上周，密码学似乎成了AI圈人人都在谈论的话题。事情始于MIT计算机科学教授Vinod Vaikuntanathan**11月**在MIT主持的一场闭门会议，会上讨论了Anthropic发来的新研究：Anthropic团队借助Claude发现了一种破解最先进密码学形式——格密码——的方法，但这需要一台规模超乎想象的量子计算机。",
+        "结果公开之前，Anthropic研究员Steve Weis在X上发帖提到有一群人将聚在一起为密码学韧性做规划，引发了Anthropic已经破解某些密码学形式的传闻。第二天，Anthropic发布了论文及其并不令人振奋的结果。上周四，包括NSA在内的三个政府机构重申警告，建议企业立即过渡到更强的加密方式。"
+      ],
+      "sources": [
+        "MIT Technology Review"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "媒体分析",
+      "paras": [
+        "随后，马斯克发帖称没人的加密货币是安全的，而这并不属实；Cloudflare CEO马修·普林斯则发帖称这不再是演习。Vaikuntanathan说：“看到人们在没有一丝证据的情况下到处制造恐慌，我相当生气。”",
+        "周末，OpenAI和Anthropic发布联合博客文章，称发现了保护互联网的部分密码学中的弱点，但OpenAI补充说，这些弱点不是对公众的即时威胁。这些公司和Cloudflare仍宣布，将把转向更强加密的目标时间提前到最早**2027年**初。路透社周日报道，NSA正在考虑限制Anthropic、OpenAI和谷歌开展密码学研究的方式。"
+      ],
+      "sources": [
+        "MIT Technology Review"
+      ]
+    }
+  ],
+  "image_url": "img/930ea61dcc1d1e1a3abd93882182114d0a24ddbb.jpg",
+  "image_source": "MIT Technology Review",
+  "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

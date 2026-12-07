@@ -1,0 +1,62 @@
+{
+  "id": "nefa09eb4f9bb",
+  "category": "政策与安全",
+  "importance": 1,
+  "verified": false,
+  "title": "英伟达与北京监管部门的非公开协议引出口管制审查",
+  "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "summary": "TechCrunch报道，英伟达2019年收购迈络思时与中国反垄断监管部门达成的非公开协议，因可能涉及美国芯片设计商违反出口管制而受到新的关注。DeepSeek在其V3技术报告中描述，用InfiniBand网络弥补H800芯片GPU间带宽的不足。",
+  "facts": [
+    {
+      "text": "英伟达2019年收购迈络思时与中国反垄断监管部门达成的非公开协议，因可能涉及出口管制违规而受到新的关注。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "is_primary": false,
+      "published_at": "2026-12-08T05:23:35+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T05:23:35+08:00",
+  "updated_at": "2026-12-08T05:23:35+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达与北京监管部门的非公开协议引出口管制审查",
+  "lead_zh": "TechCrunch报道，英伟达收购迈络思时与中国监管部门达成的非公开协议，因与DeepSeek使用InfiniBand网络训练V3有关，正受到新的关注。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "上周在国会接受质询时，英伟达CEO黄仁勋解释说，公司与中国政府之间的一项隐秘协议不是秘密，而是一份非公开协议。如今，这份非公开协议因可能涉及这家美国芯片设计商违反出口管制而受到新的关注。",
+        "**2019年**，英伟达希望收购以色列公司迈络思（Mellanox），后者生产用于连接GPU服务器的超高速网络设备，采用的标准名为InfiniBand。英伟达最终以**69亿美元**的交易收购了迈络思。中国反垄断监管部门要求英伟达同意若干非公开条款才批准交易，其中一条特别规定，迈络思的关键技术不会转移到美国。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "与DeepSeek的关联",
+      "paras": [
+        "这份协议至少对DeepSeek有影响。DeepSeek V3发布时，Andrej Karpathy称它是用少得可怜的预算训练出的前沿级大模型，训练成本略低于**600万美元**。DeepSeek使用的是英伟达H800芯片，这是H100的出口合规版本，GPU间通信链路更慢，而且这些性能较低的芯片自**2023年**起也被限制出口到中国。",
+        "DeepSeek在介绍V3构建过程的报告中写道：“为了弥补这一点，每个节点配备了八块400G InfiniBand（IB）CX7网卡，增强横向扩展能力，以弥补带宽不足。”TechCrunch称，不受限制的迈络思技术似乎让中国实验室得以绕开对英伟达芯片销售的限制；CBS新闻首先报道了这一关联。英伟达没有回应TechCrunch的置评请求。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/aa13c54b8e16c693fbb886dcefeb4e7457b1ff57.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "n3d83872a1c8d",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "开局理论失效时，模型预测人类棋步的能力下降",
+  "original_title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+  "summary": "论文在随机化初始布局的Chess960中研究人类棋步预测模型的泛化能力。同一批Lichess棋手在两种变体中，Maia-3预测Chess960棋步的困惑度是标准国际象棋的1.6至1.9倍；更大的模型在标准棋上预测更好，在Chess960上却更差，但微调后适应得更好。",
+  "facts": [
+    {
+      "text": "论文发现，Maia-3预测Chess960棋步的困惑度是标准国际象棋的1.6至1.9倍，更大的模型在标准棋上更好、在Chess960上更差。",
+      "source": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.07598"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.07598",
+      "is_primary": true,
+      "published_at": "2026-12-07T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-07T08:00:00+08:00",
+  "updated_at": "2026-12-07T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "开局理论失效时，模型预测人类棋步的能力下降",
+  "lead_zh": "论文在随机化初始布局的Chess960中发现，人类棋步预测模型Maia-3的困惑度是标准国际象棋的1.6至1.9倍，且模型越大，在Chess960上的零样本表现反而越差。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "研究问题",
+      "paras": [
+        "在数百万局在线棋局上训练的模型，可以预测某一等级的人类棋手会选择哪一步。但标准国际象棋奖励对开局理论的记忆，因此难以判断这些模型在熟悉的开局之外泛化得如何。",
+        "论文在Chess960中研究这一问题。这种变体随机排列兵后面棋子的初始位置，降低了记忆开局套路的作用，从而可以检验分布内预测更好是否能转化为更好的零样本迁移和适应能力。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "主要发现",
+      "paras": [
+        "比较同一批Lichess棋手在两种变体中的表现，研究发现Maia-3预测Chess960棋步的效果明显更差，困惑度是标准国际象棋的**1.6至1.9倍**。更大版本的模型在标准国际象棋上预测更好，在Chess960上却更差。这种反转集中在前**10个**半回合（双方各走五步），而标准评估通常会排除这一阶段。",
+        "尽管零样本迁移更差，更大的模型适应能力更好：最大的模型只用**256局**Chess960训练棋局微调，就超过了用**65536局**微调的最小模型。这种改进也延伸到新棋手和此前未见过的初始位置，同时在标准国际象棋上的预测几乎没有损失。论文还引入了留出测试集，作为评估熟悉开局之外人类棋步预测的基准。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/8b64c7fcc47290c82041fe2fab6e78f70fb2b90b.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07598.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

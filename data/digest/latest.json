@@ -1,721 +1,1448 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:20:25+08:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:24:20+08:00",
   "summary_mode": "ai",
   "top_items": [
-    "n7e6dd98f875f",
-    "n57f715b73365",
-    "n2a38e38936a2"
+    "ncda57030a0e5",
+    "n84c676fec84a",
+    "nd081aecc0d0f"
   ],
   "items": [
     {
-      "id": "n7e6dd98f875f",
+      "id": "ncda57030a0e5",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "英伟达在NeurIPS展示开放模型，助力科研人员攻克难题",
+      "original_title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "英伟达在悉尼举行的NeurIPS大会上展示面向科研人员的开放模型与工具，包括获最佳论文奖的Nemotron-Cascade、按块生成文本的Nemotron-Labs-Sigma，以及气候模拟模型STRATA。",
+      "facts": [
+        {
+          "text": "英伟达在悉尼举行的NeurIPS大会上展示面向科研人员的开放模型与工具，包括首次公开演示的Nemotron-Labs-Sigma和获最佳论文奖的Nemotron-Cascade。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+        },
+        {
+          "text": "STRATA是与劳伦斯伯克利国家实验室、太平洋西北国家实验室合作开发的开放模型，能以约5公里分辨率生成稳定的24小时全球大气模拟，能耗约降低50倍。",
+          "source": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "is_primary": true,
+          "published_at": "2026-12-08T06:09:17+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T06:09:17+08:00",
+      "updated_at": "2026-12-08T06:09:17+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达在NeurIPS展示开放模型，助力科研人员攻克难题",
+      "lead_zh": "英伟达在悉尼举行的NeurIPS大会上展示面向科研人员的开放模型与工具，包括获最佳论文奖的Nemotron-Cascade和气候模拟模型STRATA。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "在机器学习大会NeurIPS期间，英伟达向科研人员提供可自行拥有和改造的开放模型。本届会议在悉尼举行，持续到**12月12日**周六，亚特兰大和巴黎设有卫星活动。英伟达展示了首次公开演示的Nemotron-Labs-Sigma，一种按块生成文本以提升智能体速度的新方法；英伟达研究人员的Nemotron-Cascade开放推理模型系列获得NeurIPS最佳论文奖。",
+            "Nemotron-Cascade采用逐个领域训练的方式，而不是把所有领域混在一次训练中。研究显示，模型很少丢失早期阶段学到的技能。这个**140亿**参数模型在编程基准上超过其教师模型DeepSeek-R1-0528，并在**2025年**国际信息学奥林匹克中达到银牌水平。Nemotron-Labs-Sigma则一次写出一块文本，类似图像生成模型作画；在数学推理和编程任务中，它每次可写出超过**16个**token。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "物理AI与气候模拟",
+          "paras": [
+            "在物理AI方面，会上至少有**288篇**物理AI论文报告使用了英伟达技术。PhyProbe用于检验生成的视频是否符合物理规律；WorldTrace帮助视频世界模型记住已经生成过的场景。STRATA是与劳伦斯伯克利国家实验室和太平洋西北国家实验室合作开发的开放模型，能以约**5公里**分辨率生成稳定的**24小时**全球大气模拟，能耗约降低**50倍**。英伟达研究人员在本届大会上共有超过**150篇**论文、演讲和研讨会。"
+          ],
+          "sources": [
+            "NVIDIA Blog"
+          ]
+        }
+      ],
+      "image_url": "img/79609ef02a092e76781e0a9084149bd032a52d90.jpg",
+      "image_source": "NVIDIA Blog",
+      "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 6
+    },
+    {
+      "id": "n84c676fec84a",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌与Kaggle推出免费的五日AI评估强化课程",
+      "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "谷歌与Kaggle合作推出免费的“五日AI评估强化课程”，2027年1月25日至29日举行，帮助开发者和AI工程师为已部署的AI智能体建立严谨、可重复的评估，每天配有白皮书、播客、编程练习、案例和直播。",
+      "facts": [
+        {
+          "text": "谷歌与Kaggle合作推出免费的“五日AI评估强化课程”，于2027年1月25日至29日举行。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        },
+        {
+          "text": "课程每天配有白皮书、配套播客、编程练习、真实Kaggle基准案例和互动直播。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据谷歌称，超过200万名学习者参加过其与Kaggle合办的五日AI强化课程。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "is_primary": true,
+          "published_at": "2026-12-08T02:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T02:00:00+08:00",
+      "updated_at": "2026-12-08T02:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌与Kaggle推出免费的五日AI评估强化课程",
+      "lead_zh": "谷歌与Kaggle合作推出免费的“五日AI评估强化课程”，2027年1月25日至29日举行，帮助开发者为已部署的AI智能体建立严谨、可重复的评估。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌宣布与Kaggle合作推出“五日AI评估强化课程”，课程免费，于**2027年1月25日至29日**举行。课程面向已经上线智能体、希望从凭感觉判断转向严谨、可重复评估的开发者和AI工程师，目标是帮助他们衡量真实表现，在别人发现之前找出错误。",
+            "课程由谷歌研究人员和工程师与负责公开Kaggle基准的团队合作设计，并且与平台无关，所学内容可迁移到任何模型、框架或技术栈。课程每天配有一篇白皮书、配套播客和编程练习，以及一个真实Kaggle基准的案例研究和一场直播。学完后，学员应能为自己的智能体构建评估，衡量真正重要的指标，并在用户遇到问题之前发现故障。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，已有超过**200万名**学习者参加过其与Kaggle合办的五日AI强化课程。谷歌把这门新课定位为回应智能体上线后每个团队都会问的问题：“它真的有效吗？”谷歌表示，课程帮助创作者学习如何测试自己的人工智能工具，现在即可在其网站上报名。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/b7e2ae3af753df4044da9dacbe30c1633f40e3bb.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "n89b592d2572d",
       "category": "AI公司与融资",
       "importance": 2,
       "verified": false,
-      "title": "估值1亿美元的Anything关停AI应用构建器",
-      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "旧金山氛围编程创业公司Anything在估值达1亿美元一年多后关停AI应用构建器，将于12月11日关闭编辑器、2027年1月4日停止托管，并建议用户将应用迁至竞争对手Replit。",
+      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "original_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "特斯拉周一表示，与马斯克旗下SpaceX的合并谈判因包括估值在内的条款未能达成一致而终止，特斯拉为此成立的特别委员会已解散，其顾问的聘用也已终止。消息公布后，特斯拉股价盘前看来将低开约9%。",
       "facts": [
         {
-          "text": "总部位于旧金山的氛围编程创业公司Anything宣布关停其AI应用构建器，距离其以1亿美元估值完成融资仅一年多。",
+          "text": "特斯拉周一表示，与SpaceX的合并谈判因估值等条款存在分歧而告吹，特斯拉10月成立的特别委员会已解散。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
         },
         {
-          "text": "该公司在官网通知称，将于12月11日停用应用编辑器，并于2027年1月4日停止托管服务。",
+          "text": "消息公布后，SpaceX股价盘前小幅上涨，特斯拉股价盘前看来将低开约9%。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
         }
       ],
-      "claims": [
-        {
-          "text": "据Anything在发给用户的邮件中称，公司已决定为Anything选择新方向，它将不再是一款AI应用构建器。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-        }
-      ],
+      "claims": [],
       "analysis": [],
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
           "is_primary": false,
-          "published_at": "2026-12-07T05:42:49+08:00"
+          "published_at": "2026-12-07T22:09:15+08:00"
         }
       ],
-      "published_at": "2026-12-07T05:42:49+08:00",
-      "updated_at": "2026-12-07T05:42:49+08:00",
+      "published_at": "2026-12-07T22:09:15+08:00",
+      "updated_at": "2026-12-07T22:09:15+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "估值1亿美元的Anything关停AI应用构建器",
-      "lead_zh": "旧金山创业公司Anything在估值达到1亿美元一年多后关停AI应用构建器，建议用户迁至竞争对手Replit，并将于12月11日关闭编辑器。",
+      "title_zh": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "lead_zh": "特斯拉周一表示，与马斯克旗下SpaceX的合并谈判因包括估值在内的条款未能达成一致而终止，特斯拉为此成立的特别委员会已解散。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "总部位于旧金山的氛围编程创业公司Anything宣布关停其AI应用构建器，距离其以**1亿美元**估值完成融资仅一年多。该公司由Dhruv Amin与Marcus Lowe创办，去年从Footwork、Uncork Capital、Bessemer Venture Partners和M13等机构募得**1100万美元**。",
-            "官网通知称，应用编辑器将于**12月11日**停用，托管服务将于**2027年1月4日**停止，平台上的应用将随之离线。用户须在**3月4日**前导出或迁移项目，否则代码、数据库等资产将被永久删除。公司建议迁至竞争对手Replit，也可打包导出并转移域名。"
+            "特斯拉周一表示，与马斯克旗下另一家公司SpaceX的合并谈判因估值分歧而告吹。特斯拉在监管文件中称，正在解散**10月**为处理合并而成立的特别委员会；当时马斯克表示，设立这些委员会是为了让他本人不参与两家公司董事会之间的讨论。",
+            "文件写道：“两家公司的特别委员会一直在就潜在业务合并的条款进行谈判，但未能就包括估值在内的条款达成一致。因此，两家公司已终止关于潜在业务合并的讨论，特斯拉特别委员会已解散，特斯拉特别委员会顾问的聘用也已终止。”",
+            "两家公司合并的传闻今年早些时候开始流传，并在xAI于**2月**并入SpaceX后升温；合并后的这家集航天、AI和社交媒体于一体的公司于**6月**上市。这笔交易的规模本将达到数万亿美元。报道称，由于SpaceX与美国政府签有国防合同，这样的合并可能会迫使特斯拉出售其中国业务。上周在奥斯汀举行的特斯拉股东大会上，董事长罗宾·德诺姆表示，两家公司合并并无保证。"
           ],
           "sources": [
             "TechCrunch"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "市场反应",
+          "paras": [
+            "消息公布后，SpaceX股价盘前小幅上涨，而特斯拉股价盘前看来将低开约**9%**。两家公司目前已在一个名为Terafab的芯片制造项目上合作；马斯克**10月**曾表示，他认为合并两家公司“很有价值”。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/7f998d8ad0e619e3491038dd1f6421ad2c1ccbbd.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "n6e9b5456609a",
+      "category": "AI公司与融资",
+      "importance": 2,
+      "verified": false,
+      "title": "蓝色起源首次引入外部资本，估值约1400亿美元",
+      "original_title": "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元",
+      "summary": "据CNBC报道，贝索斯旗下蓝色起源近日完成超100亿美元融资，这是该公司首次从外部投资者筹集资金，投后估值约1400亿美元。本轮由Coatue和贝索斯共同领投，OpenAI、英伟达、亚马逊等参投。",
+      "facts": [
+        {
+          "text": "据CNBC报道，蓝色起源近日完成超100亿美元融资，为首次从外部投资者筹资，投后估值约1400亿美元。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/249.htm"
+        },
+        {
+          "text": "本轮融资由Coatue和贝索斯共同领投，参投方包括OpenAI、英伟达、亚马逊、摩根大通、高盛和富达。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/249.htm"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/249.htm",
+          "is_primary": false,
+          "published_at": "2026-12-07T19:07:08+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T19:07:08+08:00",
+      "updated_at": "2026-12-07T19:07:08+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "蓝色起源首次引入外部资本，估值约1400亿美元",
+      "lead_zh": "据CNBC报道，贝索斯旗下蓝色起源近日完成超100亿美元融资，这是该公司首次从外部投资者筹集资金，投后估值约1400亿美元。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家**12月7日**消息，据外媒CNBC当天报道，杰夫·贝索斯旗下蓝色起源近日完成超**100亿美元**融资（IT之家注：现汇率约合**667.4亿元**人民币）。这是该公司首次从外部投资者筹集资金，投后估值约**1400亿美元**（现汇率约合**9343.6亿元**人民币）。",
+            "蓝色起源透露，本次融资由Coatue和贝索斯共同领投。参与投资的机构包括OpenAI、英伟达以及亚马逊，摩根大通、高盛和富达也参与了本轮融资。"
+          ],
+          "sources": [
+            "IT之家"
           ]
         },
         {
           "kind": "claims",
           "heading": "公司怎么说",
           "paras": [
-            "据Anything在周末邮件中称，公司已决定为Anything选择新方向，「它将不再是一款AI应用构建器」。该公司还于8月推出智能体平台Skydive，但上周另宣布将调整方向，并于**1月4日**关停现有平台，未使用预付积分将退款，数据最迟于**4月4日**删除。"
+            "蓝色起源CEO戴夫·林普表示：“这轮融资对蓝色起源而言是一个重要里程碑，也体现了投资者对我们的使命和团队充满信心。这是迈出的重要一步，但并非终点。”",
+            "蓝色起源表示，此次新融资将进一步推动公司实现高频次新格伦火箭发射的目标。此外，资金还将用于制造和部署计划中的TeraWave卫星互联网服务，以及Project Sunrise的轨道数据中心系统。"
           ],
           "sources": [
-            "TechCrunch"
+            "IT之家"
           ]
         }
       ],
-      "image_url": "img/d2d7e91686e209b5aec9bb03fce0526bcef758f3.jpg",
-      "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "image_url": "img/1ff54321a14e27d78444ce5645a996236911d48f.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/45b4e4ee-2835-4639-92f0-0e46a5038b71.png",
       "fulltext_status": "ok",
-      "read_minutes": 3
+      "read_minutes": 1
     },
     {
-      "id": "n57f715b73365",
+      "id": "nd081aecc0d0f",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "SageMaker Studio支持HyperPod训练、部署与观测",
+      "original_title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "summary": "亚马逊SageMaker HyperPod新增开发者体验功能，把训练任务提交、模型部署和可观测性直接带入SageMaker Studio。数据科学家可通过单页表单提交PyTorch和Ray训练任务并部署模型，无需再编写Kubernetes清单或运行kubectl命令。",
+      "facts": [
+        {
+          "text": "SageMaker HyperPod新增功能，把训练任务提交、模型部署和可观测性直接带入SageMaker Studio。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+        },
+        {
+          "text": "此前在采用EKS编排的HyperPod集群上提交训练任务和部署模型，需要编写Kubernetes清单并运行kubectl命令。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "is_primary": true,
+          "published_at": "2026-12-08T05:20:42+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T05:20:42+08:00",
+      "updated_at": "2026-12-08T05:20:42+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊为SageMaker HyperPod新增训练提交、模型部署与观测功能",
+      "lead_zh": "亚马逊为其机器学习基础设施SageMaker HyperPod新增功能，把训练任务提交、模型部署和可观测性直接带入集成开发环境SageMaker Studio，用户可用表单完成操作。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "AWS宣布为Amazon SageMaker HyperPod推出一组新的开发者体验功能，把训练任务提交、模型部署和可观测性直接带入Amazon SageMaker Studio。此前，在采用Amazon EKS编排的HyperPod集群上，提交训练任务和部署模型需要编写Kubernetes清单并运行kubectl命令；排查故障则要在两个监控控制台之间切换。",
+            "现在，数据科学家可以通过带实时YAML预览的单页表单，在Studio中提交PyTorch和Ray训练任务并部署模型。模型来源包括SageMaker JumpStart、Amazon S3和Amazon FSx。拥有额外权限的数据科学家还可以把可复用的计算配置定义为经过验证的预设，供整个集群使用。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "观测与任务优先级",
+          "paras": [
+            "可观测性附加组件会把指标和日志直接显示在工作负载详情页中，Kubernetes状态、事件和CloudWatch日志也一并呈现，数据科学家无需离开自己的工作环境即可诊断问题。详情页分为Pods、Metrics、Activity、Settings和Details五个标签页。",
+            "在共享集群上，多个用户的任务会争抢同一批GPU容量。任务治理通过由Kueue驱动的优先级队列管理资源分配，Studio现在直接展示这个队列，用户可以查看待处理的工作负载并调整其优先级类别。这些功能适用于支持HyperPod的AWS区域中采用EKS编排的集群。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/a09ffbbf6e01ceab2c5ae7e352d338870d85e57d.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-featured-image.png",
+      "fulltext_status": "ok",
+      "read_minutes": 9
+    },
+    {
+      "id": "n664c1a72d801",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "AWS用多级缓存加速文档与图像检索智能体",
+      "original_title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "summary": "AWS介绍一种基于Amazon Bedrock AgentCore和Amazon ElastiCache的多级缓存架构，让对话式文档智能体对每份文档只处理一次，后续追问从缓存返回。内部测试中，追问响应时间从3至12秒降至1毫秒以内。",
+      "facts": [
+        {
+          "text": "AWS介绍基于Amazon Bedrock AgentCore和Amazon ElastiCache的多级缓存架构，让对话式文档智能体对每份文档只处理一次。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+        }
+      ],
+      "claims": [
+        {
+          "text": "据AWS称，在内部测试中，追问响应时间从3至12秒降至1毫秒以内，实际结果可能有所不同。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+        }
+      ],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+          "is_primary": true,
+          "published_at": "2026-12-08T01:08:31+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T01:08:31+08:00",
+      "updated_at": "2026-12-08T01:08:31+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AWS用多级缓存加速文档与图像检索智能体",
+      "lead_zh": "AWS介绍一种基于Bedrock AgentCore和ElastiCache的多级缓存架构，让文档智能体对每份文档只处理一次，后续追问从缓存返回，响应时间降至1毫秒以内。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "要解决的问题",
+          "paras": [
+            "企业团队每天要花数小时在冗长的技术手册、合规文件和图片密集的工程报告中查找信息。对话式文档智能体可以帮忙，但常见实现会在每次追问时重新下载、重新提取、重新渲染并重新调用视觉模型，即使文档没有变化。到同一会话的第三、四个问题时，每一轮都会在智能体已经分析过的内容上增加**5至12秒**的重复处理。",
+            "AWS这篇博客介绍了一种基于Amazon Bedrock AgentCore和Amazon ElastiCache的多级缓存架构：每份文档只处理一次，把每一层提取出的内容缓存起来，后续每一轮都从缓存返回。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "四层缓存与效果",
+          "paras": [
+            "该架构把智能体的工作按成本和复用频率分成四层：第一层缓存全文，避免重复下载和提取；第二层缓存摘要，大多数基于文本的追问直接由缓存摘要回答；第三层缓存页面图像编码，避免重复栅格化；第四层缓存视觉模型结果，避免重复调用视觉模型。缓存以文档内容哈希为键，存放在ElastiCache中，可跨会话和用户共享。",
+            "据AWS称，在内部测试中，追问响应时间从**3至12秒**降至**1毫秒**以内，针对特定问题的图像负载约为原来的九分之一，亚毫秒级的缓存读取取代了**5至6秒**的视觉模型调用，每轮成本随对话进行而下降。AWS同时说明，实际结果可能有所不同。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/bb7dadd4607b89bfcfa7fd3e24950302155d24f2.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-20951-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n0b2eba8cf081",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "AgentCore Gateway统一AI智能体的多服务认证",
+      "original_title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "summary": "AWS介绍如何用Amazon Bedrock AgentCore Gateway把AI智能体访问多个后端服务所需的不同凭证统一到一个MCP端点之后。网关支持用户OAuth、机器间OAuth和IAM角色签名三种出站认证方式，智能体代码无需处理任何凭证。",
+      "facts": [
+        {
+          "text": "Amazon Bedrock AgentCore Gateway把AI智能体访问多个后端所需的凭证统一到一个MCP端点之后，支持三种出站认证方式。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:54:18+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:54:18+08:00",
+      "updated_at": "2026-12-08T00:54:18+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AgentCore Gateway统一AI智能体的多服务认证",
+      "lead_zh": "AWS介绍如何用AgentCore Gateway把AI智能体访问多个后端所需的不同凭证统一到一个MCP端点之后，支持三种出站认证方式，智能体代码无需处理凭证。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "要解决的问题",
+          "paras": [
+            "如果构建的AI智能体需要访问多个后端服务，就要为每个后端管理不同的凭证。例如，AI编程智能体用GitHub App在GitHub上开拉取请求，在自定义的CI/CD系统上触发构建，还要调用内部服务，每个后端都需要自己的凭证，每新增一个后端就多一个需要跟踪有效期的凭证。",
+            "AWS这篇博客介绍，Amazon Bedrock AgentCore Gateway负责认证、存储凭证并自动刷新令牌，代表智能体为每个已注册的后端签署出站请求，智能体本身不接触凭证。开发者面对的是一个Model Context Protocol（MCP）端点。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "三种认证方式",
+          "paras": [
+            "网关支持三种认证模型：用户OAuth（授权码）、机器间OAuth（客户端凭证）和基于AWS IAM角色的签名。示例中，GitHub目标使用授权码流程，因为智能体以开发者身份创建拉取请求、评论议题；CI/CD目标使用客户端凭证，因为该服务只需确认调用方是获批的客户端；内部MCP服务器使用IAM，由网关用自己的服务角色以SigV4签署请求。",
+            "单个网关默认配额为**100个**目标，可调整。博客在结论中指出，选择的认证模型决定了凭证被滥用时能造成多大损害：被滥用的机器间凭证以机器客户端身份运行，被滥用的授权码令牌则以用户身份行事；在资源服务器端定义并执行按操作划分的权限范围，是最能限制损害的一步。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/21c1d06fe6a9b7bb087511745ff369776450cb1c.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21080-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4e05c7e476cd",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "澳洲联邦银行用智能体做数据血缘分析",
+      "original_title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "summary": "澳大利亚联邦银行与AWS生成式AI创新中心合作，基于Amazon Bedrock AgentCore和Amazon Neptune Analytics构建了智能体数据血缘应用CommDataIQ。用户可用自然语言询问银行的数据资产，并在数秒内模拟下游影响，影响分析时间缩短50%以上。",
+      "facts": [
+        {
+          "text": "澳大利亚联邦银行与AWS生成式AI创新中心合作，构建了基于Amazon Bedrock AgentCore和Amazon Neptune Analytics的智能体数据血缘应用CommDataIQ。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:45:13+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:45:13+08:00",
+      "updated_at": "2026-12-08T00:45:13+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "澳洲联邦银行用智能体做数据血缘分析",
+      "lead_zh": "澳大利亚联邦银行与AWS生成式AI创新中心合作构建智能体数据血缘应用CommDataIQ，用户可用自然语言询问数据资产，影响分析时间缩短50%以上。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "背景与挑战",
+          "paras": [
+            "大型企业的数据血缘很少集中在一处，而是分散在ETL代码、调度配置、查询日志以及搭建流水线的工程师的经验中，底层代码一变就会过时。澳大利亚联邦银行（CBA）为超过**1800万**客户提供零售、企业和机构银行服务，其混合数据架构横跨从遗留系统到现代数据应用的本地和云环境。作为受澳大利亚审慎监管局和澳大利亚交易报告与分析中心监管的银行，报告延迟或不准确可能增加合规、运营和声誉风险。",
+            "CBA与AWS生成式AI创新中心合作，构建了对话式数据智能应用CommDataIQ，把知识图谱与生成式AI结合起来。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "方案与效果",
+          "paras": [
+            "方案由两部分组成：一个表示整个数据资产的属性图，以及一个在其上推理的AI智能体。血缘以属性图形式存储在Amazon Neptune Analytics中，表、列、转换和流水线关系作为节点和边；用Strands Agents SDK构建的单个智能体运行在Amazon Bedrock AgentCore中，通过限定于特定操作的图查询工具访问数据，以减少幻觉。",
+            "博客称，智能体现在可以即时模拟影响，找出受影响的下游使用者、报告和团队，并为每项影响评定严重程度；在机器学习方面，模型开发周期缩短了**40%**。结论部分称，影响分析时间缩短了**50%**以上。该系统目前已投入生产，CBA员工正在使用它从银行的遗留数据资产中获取洞察。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/51790291a6c59aac41962c8dff6e485ba043602a.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21792-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n007e03f65aa5",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "凤凰城AWS Quick用户组举办智能体动手工作坊",
+      "original_title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "summary": "凤凰城地区AWS Quick用户组于2026年10月22日在亚利桑那州坦佩的亚马逊PHX12办公室举办线下动手工作坊，16名参会者在AWS解决方案架构师陪同下构建智能体、日程和工作流，并试用了AWS Quick的最新版本。",
+      "facts": [
+        {
+          "text": "凤凰城地区AWS Quick用户组于2026年10月22日在亚利桑那州坦佩举办动手工作坊，16名参会者在现场构建智能体、日程和工作流。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:25:10+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:25:10+08:00",
+      "updated_at": "2026-12-08T00:25:10+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "凤凰城AWS Quick用户组举办智能体动手工作坊",
+      "lead_zh": "凤凰城地区AWS Quick用户组10月22日在亚利桑那州坦佩举办动手工作坊，16名参会者在AWS解决方案架构师陪同下构建智能体、日程和工作流。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "**2026年10月22日**，凤凰城地区AWS Quick用户组在亚利桑那州坦佩的亚马逊PHX12办公室举办了一场线下动手工作坊。**16名**参会者带着笔记本电脑，登录事先准备好的演示账号，下午大部分时间都在AWS解决方案架构师和同伴的陪同下，在AWS Quick中构建智能体、日程和工作流。凤凰城是最早成立AWS Quick用户组的城市之一，此后世界各地的城市也陆续成立了用户组。",
+            "议程包括：Ready Secure Managed Cloud首席信息官Rochelle Manns的欢迎致辞和社区动态；AWS解决方案架构经理Douglas Bergquist关于AWS Quick云运行时统一的演讲；由三位讲师带领的五个模块动手工作坊；以及问答和交流。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "新版本与下次聚会",
+          "paras": [
+            "这次聚会正好在一次新版本发布之后，参会者得以直接试用更新：Quick Desktop已正式可用；移动端界面焕新；在Quick控制台上构建的应用现在可以在Quick Desktop上共享和使用。Bergquist介绍，AWS Quick现在运行在同一个云运行时上，构建的智能体、Spaces和工作流可在浏览器、手机和桌面端使用，桌面端还能处理本机文件和使用浏览器自动化。",
+            "博客援引AWS全球高级专家Mona Saul的话说：“技术发展很快，但推动它前进的是人。”凤凰城下一次聚会定于**2027年2月16日**星期二美国山地时间下午1点在亚马逊PHX12举行，仍将是动手工作坊。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/9eeab56e878bf035690c27b036f645f6402549d5.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-22417-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n3512e873a6fb",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "AWS把仪表板、数据集和智能体接入同一个Quick对话",
+      "original_title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "summary": "AWS介绍一种架构，借助MCP和Amazon Bedrock AgentCore，把仪表板、数据集和智能体接入同一个AWS Quick对话。用户提出问题后，由合适的数据源作答，用户无需事先知道该去哪里找答案。",
+      "facts": [
+        {
+          "text": "AWS介绍如何借助MCP和Amazon Bedrock AgentCore，把仪表板、数据集和智能体接入同一个AWS Quick对话。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:24:34+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:24:34+08:00",
+      "updated_at": "2026-12-08T00:24:34+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AWS把仪表板、数据集和智能体接入同一个Quick对话",
+      "lead_zh": "AWS介绍一种架构，借助MCP和AgentCore把仪表板、数据集和智能体接入同一个AWS Quick对话，由合适的数据源回答每个问题，用户无需指明来源。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "要解决的问题",
+          "paras": [
+            "大多数组织把需要的数字存放在经过审核的仪表板和受治理的数据集中，但用户要得到答案，仍需知道哪个仪表板里有这个答案以及如何解读。对话式AI助手补充了仪表板缺少的能力，但每一个都以独立入口上线，原有工具并没有被淘汰，要查找的地方反而越来越多。",
+            "AWS销售、营销和全球服务部门在过去一年里构建了三个对话分析智能体：业绩洞察、客户洞察和文本转SQL，每个都能正常工作，旁边还有数百个仪表板和受治理的数据集。博客称，能力是足够的，发现问题出在“找到答案”上。早期采用各自为政的做法后，几个月内团队运行着**14个**工具和连接器，同一个问题可能得到三个不同的数字，用户因此不再信任任何一个。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "方案与经验",
+          "paras": [
+            "这套架构由三部分组成：AWS Quick是用户提问的地方，集成了托管编排、界面、登录和仪表板工具；MCP是客户端发现和调用多种工具的开放标准；Amazon Bedrock AgentCore Gateway是单一端点，在保留用户身份的前提下把调用安全地路由到多个后端。团队评估过用一个包办一切的大智能体，最终选择了多个独立数据源。",
+            "博客总结的经验包括：把分发当作有自己架构和负责人的产品来对待；把正确性规则放在能保证送达的位置，检索只用于发现；从第一天就选择安全的认证模型，因为基于请求头的认证允许任何能设置该请求头的人冒充用户。示例中，一位负责人在一次对话里问了四个问题，由四个不同后端作答，整个过程只用了几分钟，而过去需要半小时。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/158c0c98be2313eeeb510a08576e1247b72f3872.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n44da750797d3",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "AWS介绍如何把微软Copilot智能体迁移到AWS Quick",
+      "original_title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "summary": "AWS介绍如何使用Agent To Quick Skill工作流，把在微软Copilot中构建的智能体改造为AWS Quick中的技能或智能体，包括选择目标形态、采集源配置、重新映射知识源和工具，以及用代表性任务评估结果。这是引导式迁移，不会一键转移连接和权限。",
+      "facts": [
+        {
+          "text": "AWS介绍如何使用Agent To Quick Skill工作流，把微软Copilot智能体改造为AWS Quick中的技能或智能体。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:24:27+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:24:27+08:00",
+      "updated_at": "2026-12-08T00:24:27+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AWS介绍如何把微软Copilot智能体迁移到AWS Quick",
+      "lead_zh": "AWS介绍如何用Agent To Quick Skill工作流，把微软Copilot智能体改造为AWS Quick中的技能或智能体，并说明如何采集源配置、重新映射知识源和评估结果。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "如果组织已经在微软Copilot中构建了智能体，迁移到新平台时这些投入可能显得被搁置，因为花了数周调优的指令文本留在了即将离开的工具里。AWS这篇博客指出，Copilot智能体与AWS Quick的技能或智能体由相似的部分构成：名称、描述、指令、知识依据和工具，因此指令可以直接迁移；但知识源、连接器和工具访问需要在AWS Quick中单独设置，因为这些连接及其权限不会从源平台转移过来。",
+            "Agent To Quick Skill可从AWS Quick技能目录安装。工作流支持两种方式：如果有描述智能体的文件，例如配置导出或Markdown定义，可以交给该技能并通过引导式对话进行改造；如果没有文件，技能会引导用户在旁边打开源智能体，逐项采集配置。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "迁移步骤与评估",
+          "paras": [
+            "博客列出的高层步骤是：收集智能体配置；在AWS Quick中设置知识源和连接器；运行Agent To Quick Skill，生成指令和配置；对照测试集评估。工作流把两个独立问题分开处理：结果应该是技能还是智能体，以及结果是一个有序流程还是由准则构成的人设。",
+            "源配置中的每个字段最终会被标记为已迁移、已重新映射或已丢弃，被丢弃的项目会列在最终报告中。评估时，在源智能体和AWS Quick中的结果上运行同样的**3至5个**代表性测试提示，从准确性与完整性、知识依据、格式、工具与审批、访问权限与边界情况等方面评价回答。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/7c6fc77fe3062df80c8e75cedd38cbaf58637af5.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21932-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nedd33ae5f1c4",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": true,
+      "title": "在AgentCore网关边界用护栏策略拦截有害内容",
+      "original_title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "summary": "AWS介绍如何通过AgentCore中的Policy和原生Amazon Bedrock Guardrails，在Amazon Bedrock AgentCore Gateway边界对请求和工具输出进行内容安全评估，在有害内容到达智能体之前将其拦截，且无需修改智能体代码。",
+      "facts": [
+        {
+          "text": "AWS介绍如何在Amazon Bedrock AgentCore Gateway边界，用Policy in AgentCore和原生Bedrock Guardrails评估请求和工具输出，拦截有害内容。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:22:10+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:22:10+08:00",
+      "updated_at": "2026-12-08T00:22:10+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "在AgentCore网关边界用护栏策略拦截有害内容",
+      "lead_zh": "AWS介绍如何通过AgentCore中的Policy和原生Bedrock Guardrails，在网关边界评估请求和工具输出，在有害内容到达智能体之前将其拦截，无需修改智能体代码。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "部署智能体时，内容安全是从模型到工具再到连接它们的网关、每个组件都要共同面对的问题。AWS这篇博客介绍，借助AgentCore中的Policy，可以在网关边界执行护栏，在请求和工具输出到达智能体之前进行评估，而无需在智能体代码中添加逻辑。",
+            "AgentCore中的Policy是一项授权能力，用于控制AI智能体被授权执行哪些操作。用护栏增强策略后，这种控制扩展到了操作的内容，实际上把内容安全变成了一个授权决策。策略引擎会评估对网关目标的每次调用的输入，该目标可以是工具、智能体或模型，也会评估已授权操作的输出。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "工作方式与部署",
+          "paras": [
+            "检测和拦截发生在内容到达智能体或下游系统之前，而且评估在智能体代码之外进行。Policy可附加到已经部署的AgentCore Gateway上，不需要新的基础设施。请求到达网关时，策略引擎确定适用哪些护栏，提取策略中指定的数据字段，并通过Amazon Bedrock调用护栏；如果评估结果超过配置的阈值，策略就拒绝该请求。工具调用产生的结果也按同样流程处理。",
+            "博客使用AWS CDK在用户的AWS账户中部署一个技术栈，其中包括智能体运行时及其代码、带有两个目标的网关、策略引擎、全部七条策略，以及用于检查决策的日志投递。博客称，借助这一机制可以在智能体网关上添加内容过滤、提示词安全过滤和敏感信息检测策略；例如当请求匹配暴力内容规则时，网关会在其到达智能体之前将其拦截。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/09e1806d59a02d24be61fa67c620d4b3d4be4f99.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21763-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n9670c5327bcf",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "AWS分享降低图像摘要成本的提示词工程策略",
+      "original_title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "summary": "AWS分享了在生产级视觉语言摘要流水线中降低图像摘要推理成本、同时提升质量的提示词工程策略，包括任务分解、防止编造的约束规则和针对推理层级的提示词调优，并介绍了用于验证质量改进的多评审评估框架。",
+      "facts": [
+        {
+          "text": "AWS分享了降低图像摘要推理成本并提升质量的提示词工程策略：任务分解、防止编造的约束规则和针对推理层级的提示词调优。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:20:50+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:20:50+08:00",
+      "updated_at": "2026-12-08T00:20:50+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AWS分享降低图像摘要成本的提示词工程策略",
+      "lead_zh": "AWS分享了降低图像摘要推理成本、同时提升质量的提示词工程策略，包括任务分解、防止编造的约束规则和针对推理层级的提示词调优。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "背景与评估方法",
+          "paras": [
+            "在企业规模下，如何在不损失质量的前提下经济地运行图像摘要，是生产级AI团队的重要工程决策之一。AWS这篇博客介绍的策略来自一条每天处理大量异构内容的视觉语言摘要流水线，服务于文档理解、搜索索引和无障碍等流程。流水线最初每张图片只做一次推理调用；团队尝试用现有生产提示词搭配成本优化的推理层级，结果质量下降，于是开始研究限制因素是不是提示词本身。",
+            "评估使用了来自三个公开数据集的**843张**图片，按分层抽样分为开发集和留出测试集。评分由三个评审组成的小组独立完成，每个评审按三项指标打分；博客的主要结果采用直接对照图片的评分模式，因为对照参考摘要的评估会漏掉一些质量差异。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "三项策略与结果",
+          "paras": [
+            "第一项策略是任务分解：把感知与写作分开。单次调用的基线要求一步同时完成看图和写出精炼摘要，这两个目标相互竞争；在测试集上，基线全面但冗长，简洁度是其最弱的维度，为**62.7%**，低于召回率**78.2%**。两次调用的设计中，第一次调用只看图片并返回密集的观察结果，第二次调用再生成经过核验的精简摘要。",
+            "博客称，两次调用架构比生产基线高出**2.4个百分点**；结合提示词调优和推理后，基于图片的准确率达到**79.67%**，比生产基线高**4.5个百分点**。第二项策略是加入防止编造的约束规则，不增加推理调用；第三项是针对成本优化的推理层级调优提示词，博客称成本节省可能达到**3至3.5倍**。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/56e7c7b3a15d83ff03a69e95d6e381d5d73d8fe4.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4945a78c422e",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "天然气生产商CNX在亚马逊云上构建受治理的AI助手",
+      "original_title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "summary": "美国天然气生产商CNX Resources与AWS合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI。首个工作负载是名为Dwight的助手，可在约76TB文档和Snowflake数据湖中回答自然语言问题并附上来源引用，目前有160名活跃用户。",
+      "facts": [
+        {
+          "text": "CNX Resources与AWS合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI，首个工作负载是名为Dwight的助手。",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+          "is_primary": true,
+          "published_at": "2026-12-08T00:20:15+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:20:15+08:00",
+      "updated_at": "2026-12-08T00:20:15+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "天然气生产商CNX在亚马逊云上构建受治理的AI助手",
+      "lead_zh": "美国天然气生产商CNX与AWS合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI，首个助手Dwight可在约76TB文档和数据湖中回答问题并附来源。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "背景与挑战",
+          "paras": [
+            "总部位于宾夕法尼亚州卡农斯堡的天然气生产商CNX Resources，与AWS顶级服务合作伙伴Pariveda合作，在Amazon Bedrock上构建受治理的企业AI。在此之前，约**800名**员工和顾问需要在一个多TB级的Snowflake数据湖和约**76TB**的文档中工作，却没有受治理的方式把AI用在这两类数据上。这些文档涵盖**100多种**类型，分布在约**15个**部门的数百个文档管理站点中。",
+            "挑战分两层：一层是数据问题，资料库包括钻井报告、土地协议、合作方记录、监管文件和操作规程；更难的一层是工具组合问题，员工已经在把公司内容粘贴到消费级AI工具中，而各自拥有独立数据路径和安全审查的零散工具并不可接受。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "上线与效果",
+          "paras": [
+            "**2026年8月**，CNX把一套共享的AI基础平台投入生产。助手Dwight可以在上述资料库、数据湖以及每位用户的邮件、聊天和文件内容中回答自然语言问题，并附上来源引用。CNX的内容保留在其控制的环境中，博客另外说明了两处例外。",
+            "经过生产环境中的专家试点后，Dwight正分阶段向约**800名**员工和顾问推广。截至撰文时，有**160人**在**76个**使用场景中使用它，是试点人数的四倍，单次知识库搜索的中位返回时间约为**800毫秒**。CNX估计，**40人**的试点小组每年节省约**3955小时**，即每人约**99小时**，约合**35.6万美元**的员工时间。第二个工作负载压缩机站异常检测，正在同一平台上走向生产。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/1ff576aa99543f6e5466541243ec52e46d373a55.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21941-featured-image.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n40bcf391c440",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Hugging Face发布面向各类工具框架的适配器训练方案",
+      "original_title": "Harness Adapters for All, Now!",
+      "summary": "Hugging Face介绍了为开源权重模型训练“工具框架适配器”的方法，即为特定智能体框架训练一小组额外权重，帮助模型更高效地使用该框架的工具。在Terminal-Bench 2.1上，Inkling 2 Mini的Pi适配器在89个任务中解决了70.8%，基础模型为56.2%。",
+      "facts": [
+        {
+          "text": "Hugging Face介绍了为开源权重模型训练工具框架适配器的方法，并分享了为六个框架训练Inkling 2 Mini适配器的经验。",
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "is_primary": true,
+          "published_at": "2026-12-07T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "updated_at": "2026-12-07T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Hugging Face发布面向各类工具框架的适配器训练方案",
+      "lead_zh": "Hugging Face介绍了为开源权重模型训练工具框架适配器的方法，帮助模型更高效地使用特定智能体框架的工具，并公开了训练配方供社区使用。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "什么是框架适配器",
+          "paras": [
+            "社区正在训练“工具框架适配器”，让开源权重模型在人们已经使用的工具中表现更好。这类适配器是添加到语言模型上的一小组权重，帮助模型使用某个特定的智能体框架（harness），可以提升特定领域的表现，并让模型更高效地使用该框架的工具。当开源权重模型对某个框架练习不足时，它可能要花更多时间通过试错来摸索如何使用其中的工具。",
+            "Hugging Face这篇博客分享了为六个框架训练Inkling 2 Mini适配器的经验、如何选择任务和评估结果，以及如何用同样的配方训练自己的适配器。实验中，框架的运行循环保持不变，只训练一小组额外权重（LoRA），基础权重保持冻结。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "评估结果",
+          "paras": [
+            "在Terminal-Bench 2.1上，Inkling 2 Mini的Pi适配器在**89个**任务中，至少在三次尝试之一解决了**70.8%**，基础模型为**56.2%**；两者都在Pi中以高推理强度运行，每次尝试限时一小时。时限放宽到四小时后，基础模型的通过率追平到相近水平，但适配器解决相同任务时输出token少**38%**，工具调用少**22%**。",
+            "Hermes Agent适配器在SWE-bench Pro上的准确率提升最明显：在对比中的**50个**SWE-bench Pro难题上，适配器至少在三次尝试之一解决了**42个**任务，基础模型为**36个**。训练配方已经公开，社区成员也在构建自己的适配器；在Hub上带有harness-adapter标签的已发布训练记录约有**200个**。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/87d81bbcb7cb1e616743d1163a2ce4e8213b77af.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n40ee92014f73",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "PAT：在分层架构中训练自身VLA的本地物理智能体",
+      "original_title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "summary": "论文提出PAT，一种在分层架构内部训练自身视觉-语言-动作（VLA）模型的本地物理智能体。通过执行器自举和编排器蒸馏，智能体无需云端API，在三个模拟器的八个基准上比单独使用VLA最多高出21.5个百分点。",
+      "facts": [
+        {
+          "text": "论文提出PAT，一种在分层架构内部训练自身VLA模型的本地物理智能体，在三个模拟器的八个基准上比单独使用VLA最多高出21.5个百分点。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04896"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04896",
+          "is_primary": true,
+          "published_at": "2026-12-07T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "updated_at": "2026-12-07T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "PAT：在分层架构中训练自身VLA的本地物理智能体",
+      "lead_zh": "论文提出PAT，一种在分层架构内部训练自身视觉-语言-动作模型的本地物理智能体，无需云端API，在八个基准上比单独使用VLA最多高出21.5个百分点。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "研究问题",
+          "paras": [
+            "视觉-语言-动作（VLA）模型能够在多种场景中执行语言指令，但面对模糊或需要知识的指令、多步骤任务以及出错后的恢复时表现不佳。一种做法是由视觉-语言编排器每次向VLA下达一个子目标，从而执行这类指令；但VLA在训练时并没有这个编排器，直接对VLA进行微调往往会降低整个系统的成功率。",
+            "论文提出PAT，一种在这种分层结构内部训练自身VLA的本地物理智能体。具体来说，“执行器自举”让VLA学会执行编排器给出的子目标；“编排器蒸馏”则训练一个本地视觉-语言模型充当编排器，使智能体不需要调用云端API。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "实验结果",
+          "paras": [
+            "在三个模拟器的八个基准上，PAT明显优于单独使用的VLA，最多高出**21.5个百分点**。在使用同一个蒸馏编排器的情况下，自举使智能体在新生成的任务上比其冻结的VLA高出**8.0至13.1个百分点**；在没有模拟器成功信号的情况下，也高出**7.8个百分点**。",
+            "论文据此认为，分层智能体可以从自身的成功经验中改进其VLA，而无需新的专家示范。摘要末尾附有项目网站链接。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/f5b74b17f5f69f951a7f9cd6483b5210209ce114.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04896.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n1047b27547e5",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "编程智能体自动改进训练数据，机器人策略成功率升至98%",
+      "original_title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "summary": "论文提出“智能体数据整理”方法，让编程智能体自主迭代编写生成示范的代码、训练策略、分析失败并改进代码，以缩小机器人模仿学习中教师代码与学生策略之间的成功率差距。在九个基准的25个任务中，11个单任务的平均成功率从34.5%升至98.0%。",
+      "facts": [
+        {
+          "text": "论文提出“智能体数据整理”，用编程智能体迭代改进生成示范数据的代码，11个单任务的平均策略成功率从34.5%升至98.0%。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.06252"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.06252",
+          "is_primary": true,
+          "published_at": "2026-12-07T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "updated_at": "2026-12-07T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "编程智能体自动改进训练数据，机器人策略成功率升至98%",
+      "lead_zh": "论文提出“智能体数据整理”方法，让编程智能体自主迭代改进生成示范的代码，在九个基准的11个单任务上把机器人策略平均成功率从34.5%提升到98.0%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "研究问题",
+          "paras": [
+            "许多模仿学习机器人策略是在模拟环境中，用“教师”生成的示范数据训练的，这里的教师是能读取物体真实状态和接触信息的特权代码。然而，这些策略的表现可能不佳，明显低于生成其数据的特权代码。论文把特权代码的成功率与用其数据训练出的策略的成功率之间的差距，称为“师生表现差距”。",
+            "为解决这一问题，论文提出“智能体数据整理”（Agentic Data Curation），一种全新的、完全自主的智能体机器人范式：利用编程智能体迭代地编写生成示范的代码、训练策略、评估并分析策略的失败，再改进代码以最大化策略成功率。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "实验结果",
+          "paras": [
+            "研究发现，智能体能够自主发现并修复一些细微的数据缺陷，例如长时间停顿、策略含糊不清以及容易出错的动作。",
+            "在九个基准的**25个**任务中，策略类型从基于状态的BC-RNN到视觉-语言-动作模型SmolVLA和π0.5，**11个**单任务上的机器人策略平均成功率从使用基准公开数据和训练配方时的**34.5%**，提升到使用智能体数据整理后的**98.0%**。论文还称，一些在模拟中训练的策略可以零样本迁移到真实机器人上。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/73da9f8fb90309909e4d3c9107a7ff8c0f6581bf.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06252.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n3d83872a1c8d",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "开局理论失效时，模型预测人类棋步的能力下降",
+      "original_title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "summary": "论文在随机化初始布局的Chess960中研究人类棋步预测模型的泛化能力。同一批Lichess棋手在两种变体中，Maia-3预测Chess960棋步的困惑度是标准国际象棋的1.6至1.9倍；更大的模型在标准棋上预测更好，在Chess960上却更差，但微调后适应得更好。",
+      "facts": [
+        {
+          "text": "论文发现，Maia-3预测Chess960棋步的困惑度是标准国际象棋的1.6至1.9倍，更大的模型在标准棋上更好、在Chess960上更差。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.07598"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.07598",
+          "is_primary": true,
+          "published_at": "2026-12-07T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "updated_at": "2026-12-07T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "开局理论失效时，模型预测人类棋步的能力下降",
+      "lead_zh": "论文在随机化初始布局的Chess960中发现，人类棋步预测模型Maia-3的困惑度是标准国际象棋的1.6至1.9倍，且模型越大，在Chess960上的零样本表现反而越差。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "研究问题",
+          "paras": [
+            "在数百万局在线棋局上训练的模型，可以预测某一等级的人类棋手会选择哪一步。但标准国际象棋奖励对开局理论的记忆，因此难以判断这些模型在熟悉的开局之外泛化得如何。",
+            "论文在Chess960中研究这一问题。这种变体随机排列兵后面棋子的初始位置，降低了记忆开局套路的作用，从而可以检验分布内预测更好是否能转化为更好的零样本迁移和适应能力。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "主要发现",
+          "paras": [
+            "比较同一批Lichess棋手在两种变体中的表现，研究发现Maia-3预测Chess960棋步的效果明显更差，困惑度是标准国际象棋的**1.6至1.9倍**。更大版本的模型在标准国际象棋上预测更好，在Chess960上却更差。这种反转集中在前**10个**半回合（双方各走五步），而标准评估通常会排除这一阶段。",
+            "尽管零样本迁移更差，更大的模型适应能力更好：最大的模型只用**256局**Chess960训练棋局微调，就超过了用**65536局**微调的最小模型。这种改进也延伸到新棋手和此前未见过的初始位置，同时在标准国际象棋上的预测几乎没有损失。论文还引入了留出测试集，作为评估熟悉开局之外人类棋步预测的基准。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/8b64c7fcc47290c82041fe2fab6e78f70fb2b90b.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07598.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n20d7605a10dc",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "O-JAT：以物体为中心的视频理解智能体训练方法",
+      "original_title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "summary": "论文提出O-JAT，一个由轻量级编排模型和以物体为中心的视觉定位工具操作空间组成的视频理解智能体系统，并采用三阶段智能体训练策略。该方法在物理异常检测Phys-AD和人-物交互HandyVQA两项任务上达到前沿水平，使用的是更高效的Qwen3-VL-8B模型。",
+      "facts": [
+        {
+          "text": "论文提出O-JAT视频理解智能体系统，在Phys-AD和HandyVQA两项任务上达到前沿水平，超过GPT-4o等昂贵的前沿模型。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.06478"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.06478",
+          "is_primary": true,
+          "published_at": "2026-12-07T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "updated_at": "2026-12-07T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "O-JAT：以物体为中心的视频理解智能体训练方法",
+      "lead_zh": "论文提出视频理解智能体系统O-JAT，结合轻量级编排模型和以物体为中心的视觉定位工具，在两项复杂视频理解任务上达到前沿水平，超过GPT-4o等模型。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "研究问题",
+          "paras": [
+            "现有的智能体视频理解方案要么缺乏深入的视觉定位能力，要么缺乏高速的编排能力，这限制了它们的效果和效率。论文发现，以物体为中心的分析对于获得最强能力至关重要，而推理、动作与观察的联合智能体训练能在复杂领域带来出色的表现。",
+            "论文提出O-JAT，一个由轻量级编排模型和以物体为中心的视觉定位工具操作空间组成的智能体系统，用于实现精细而快速的系统协调；随后采用三阶段智能体训练策略，增强编排器的推理与动作能力，以及对跟踪工具观察结果的领域专业能力。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "实验结果",
+          "paras": [
+            "论文称，该方法在两项复杂的视频理解任务上达到前沿水平：基于物理的异常检测任务Phys-AD和人-物交互任务HandyVQA，并且使用的是效率高得多的集中式模型Qwen3-VL-8B。",
+            "在这两项任务上，O-JAT超过了包括GPT-4o在内的昂贵前沿模型，也超过了最新的智能体系统。论文认为，以物体为中心的分析对于获得最强能力至关重要，推理、动作与观察的联合智能体训练能在复杂领域带来出色的表现。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/d33a99e314adf8aff7181426a3705ece13df628c.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06478.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nbadd932a3b8a",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "AgentMixerBench：衡量多智能体生态中的隐私与效用权衡",
+      "original_title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "summary": "论文提出AgentMixerBench基准，模拟智能体代表用户相互会面、寻找合作机会的社交场景，在3509段对话和14个模型上研究隐私与效用的权衡。研究发现，较新的模型版本并没有明显改善这种权衡，同一代中更大的模型则有所改善。",
+      "facts": [
+        {
+          "text": "论文提出AgentMixerBench基准，在3509段对话和14个模型上研究多智能体交互中的隐私与效用权衡。",
+          "source": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.06945"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.06945",
+          "is_primary": true,
+          "published_at": "2026-12-07T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "updated_at": "2026-12-07T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AgentMixerBench：衡量多智能体生态中的隐私与效用权衡",
+      "lead_zh": "论文提出AgentMixerBench基准，模拟智能体代表用户相互会面、寻找机会的场景，在3509段对话和14个模型上发现，较新的模型版本并没有明显改善隐私与效用的权衡。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "研究问题",
+          "paras": [
+            "AI智能体越来越多地代表人们行事，并且很快会与代表他人的智能体交互。两个这样的智能体可能找到双方本人都没想到要寻找的机会，但前提是在知道哪些信息相关之前就披露私人事实。以往关于智能体隐私的研究，是在事先已知的特定任务中评估披露行为，因此当机会本身需要在对话中被发现时，智能体如何在隐私和效用之间取舍仍不清楚。",
+            "论文提出AgentMixerBench，一个模拟社交聚会的基准，智能体代表各自的用户在其中会面，寻找彼此之间的机会。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "主要发现",
+          "paras": [
+            "在**3509段**对话和**14个**模型上，研究发现不同模型做出的隐私与效用权衡不同：当用户没有表明隐私偏好时，有些模型找到的机会不到一半，而另一些模型会无关地披露其所掌握事实的最多**21%**。令人意外的是，较新的模型版本并没有明显改善这种权衡，而同一代中更大的模型则有所改善。",
+            "其次，模型对引导其保护隐私的提示比对引导其追求效用的提示敏感得多：当用户偏好隐私时，中位模型减少了**75%**的无关披露；而当用户偏好效用时，它只找回了此前错过的机会中的**22%**。最后，多智能体隐私是关系性的：在所有测试模型中，当对方用户偏好效用时，即使自己的用户偏好隐私，智能体也会披露更多无关事实。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/d7cce516e41d8d49a90221d6a72cc28af305a8d0.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06945.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nefa09eb4f9bb",
       "category": "政策与安全",
       "importance": 1,
       "verified": false,
-      "title": "《周六夜现场》恶搞黄仁勋国会听证会",
-      "original_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "summary": "本周《周六夜现场》以英伟达首席执行官黄仁勋出席美国参议院听证会为冷开场短剧，前主演鲍文·杨回巢饰演黄仁勋，凯特·麦金农则饰演参议员伊丽莎白·沃伦。该媒体称短剧锋芒不如预期。",
+      "title": "英伟达与北京监管部门的非公开协议引出口管制审查",
+      "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "TechCrunch报道，英伟达2019年收购迈络思时与中国反垄断监管部门达成的非公开协议，因可能涉及美国芯片设计商违反出口管制而受到新的关注。DeepSeek在其V3技术报告中描述，用InfiniBand网络弥补H800芯片GPU间带宽的不足。",
       "facts": [
         {
-          "text": "本周《周六夜现场》以英伟达首席执行官黄仁勋出席美国参议院听证会为开场短剧。",
+          "text": "英伟达2019年收购迈络思时与中国反垄断监管部门达成的非公开协议，因可能涉及出口管制违规而受到新的关注。",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-        },
-        {
-          "text": "前主演鲍文·杨回巢饰演黄仁勋，凯特·麦金农饰演参议员伊丽莎白·沃伦。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
         }
       ],
-      "claims": [
-        {
-          "text": "据短剧中黄仁勋的开场陈述称，他当天证词只有两点：自己是唯一能掌管公司的人，同时完全不清楚这家公司如何运转。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "TechCrunch认为，该短剧锋芒不如预期，可能是因为真实听证会已经足够夸张。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-          "is_primary": false,
-          "published_at": "2026-12-07T05:03:40+08:00"
-        }
-      ],
-      "published_at": "2026-12-07T05:03:40+08:00",
-      "updated_at": "2026-12-07T05:03:40+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "《周六夜现场》恶搞黄仁勋国会听证会",
-      "lead_zh": "本周《周六夜现场》以英伟达首席执行官黄仁勋出席美国参议院听证会为冷开场，鲍文·杨回巢饰演黄仁勋，凯特·麦金农饰演沃伦。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "本周《周六夜现场》以英伟达首席执行官黄仁勋出席美国参议院听证会为开场短剧。该节目本季已多次模仿科技高管，此前出现过达里奥·阿莫代、埃隆·马斯克等形象，还曾把多名科技名人塞进同一支短剧。",
-            "前主演鲍文·杨回巢饰演黄仁勋，随后把焦点交给参议员伊丽莎白·沃伦，该角色由凯特·麦金农扮演。短剧片名为Senate Hearing Cold Open，已在节目中播出。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "短剧里怎么演",
-          "paras": [
-            "据短剧中黄仁勋的开场陈述称，他当天证词只有两点：自己是唯一能掌管公司的人，同时完全不清楚这家公司如何运转。饰演沃伦的麦金农则说「孩子们，我回来了」，并称自己等这一出已经很久，「这是我的《GTA6》」。TechCrunch认为短剧锋芒不如预期，或因真实听证会已经足够夸张。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        }
-      ],
-      "image_url": "img/82d6e34c591de5ba9e04ce52a4eade662f2da1e5.jpg",
-      "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-      "fulltext_status": "ok",
-      "read_minutes": 1
-    },
-    {
-      "id": "n2a38e38936a2",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "美国司法部长称未见英伟达违法证据",
-      "original_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "美国司法部长托德·布兰奇在周日多档新闻节目中表示，未见英伟达触犯刑法的证据，并称该公司是良好企业公民；有关表态发表于黄仁勋刚结束国会听证会之后，众议院相关主席此前曾提出批评。",
-      "facts": [
-        {
-          "text": "美国司法部长托德·布兰奇在周日多档新闻节目中表示，未见英伟达实施犯罪的证据。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        },
-        {
-          "text": "此言发表在英伟达首席执行官黄仁勋本周出席众议院和参议院听证会之后。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据布兰奇在《Meet the Press》上称，我们没有证据表明英伟达违反刑法，并将该公司视为良好企业公民。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        }
-      ],
+      "claims": [],
       "analysis": [],
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
           "is_primary": false,
-          "published_at": "2026-12-07T04:29:22+08:00"
+          "published_at": "2026-12-08T05:23:35+08:00"
         }
       ],
-      "published_at": "2026-12-07T04:29:22+08:00",
-      "updated_at": "2026-12-07T04:29:22+08:00",
+      "published_at": "2026-12-08T05:23:35+08:00",
+      "updated_at": "2026-12-08T05:23:35+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "美国司法部长称未见英伟达违法证据",
-      "lead_zh": "美国司法部长托德·布兰奇在周日多档新闻节目中表示，未见英伟达触犯刑法的证据，并称该公司是良好企业公民。",
+      "title_zh": "英伟达与北京监管部门的非公开协议引出口管制审查",
+      "lead_zh": "TechCrunch报道，英伟达收购迈络思时与中国监管部门达成的非公开协议，因与DeepSeek使用InfiniBand网络训练V3有关，正受到新的关注。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "美国司法部长托德·布兰奇在周日多档新闻节目中表示，未见英伟达实施犯罪的证据。此言发表在英伟达首席执行官黄仁勋本周出席众议院和参议院听证会之后。众议院相关委员会主席曾批评黄仁勋对国家安全角色「故意视而不见」，参议员伊丽莎白·沃伦则暗示他向国会说谎并应被起诉。",
-            "报道还提到，布兰奇曾担任黄仁勋盟友唐纳德·特朗普的辩护律师。在《Face the Nation》谈到与黄仁勋有婚外关系的Megaspeed高管Alice Huang时，布兰奇说自己甚至不确定她是不是间谍。"
+            "上周在国会接受质询时，英伟达CEO黄仁勋解释说，公司与中国政府之间的一项隐秘协议不是秘密，而是一份非公开协议。如今，这份非公开协议因可能涉及这家美国芯片设计商违反出口管制而受到新的关注。",
+            "**2019年**，英伟达希望收购以色列公司迈络思（Mellanox），后者生产用于连接GPU服务器的超高速网络设备，采用的标准名为InfiniBand。英伟达最终以**69亿美元**的交易收购了迈络思。中国反垄断监管部门要求英伟达同意若干非公开条款才批准交易，其中一条特别规定，迈络思的关键技术不会转移到美国。"
           ],
           "sources": [
             "TechCrunch"
           ]
         },
         {
-          "kind": "claims",
-          "heading": "司法部长怎么说",
+          "kind": "facts",
+          "heading": "与DeepSeek的关联",
           "paras": [
-            "据布兰奇在《Meet the Press》上称，「我们没有证据表明英伟达违反我们的刑法，我们确实把他们视为良好企业公民」。他还表示，基于观看听证会，不认为英伟达或黄仁勋触犯法律。据他称，司法部正调查这些服务器如何进入中国，并认为「要做成此事，他们必须对英伟达说谎」。"
+            "这份协议至少对DeepSeek有影响。DeepSeek V3发布时，Andrej Karpathy称它是用少得可怜的预算训练出的前沿级大模型，训练成本略低于**600万美元**。DeepSeek使用的是英伟达H800芯片，这是H100的出口合规版本，GPU间通信链路更慢，而且这些性能较低的芯片自**2023年**起也被限制出口到中国。",
+            "DeepSeek在介绍V3构建过程的报告中写道：“为了弥补这一点，每个节点配备了八块400G InfiniBand（IB）CX7网卡，增强横向扩展能力，以弥补带宽不足。”TechCrunch称，不受限制的迈络思技术似乎让中国实验室得以绕开对英伟达芯片销售的限制；CBS新闻首先报道了这一关联。英伟达没有回应TechCrunch的置评请求。"
           ],
           "sources": [
             "TechCrunch"
           ]
         }
       ],
-      "image_url": "img/62fc6531f23ab9f459203388cbdefb265be68964.jpg",
+      "image_url": "img/aa13c54b8e16c693fbb886dcefeb4e7457b1ff57.jpg",
       "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-      "fulltext_status": "ok",
-      "read_minutes": 1
-    },
-    {
-      "id": "n7f70ff4c5990",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "报道称苹果或为AI智能体打造应用商店",
-      "original_title": "Apple could build an App Store for AI agents",
-      "summary": "《The Verge》援引彭博社记者马克·古尔曼的爆料称，苹果正讨论将应用与其AI智能体捆绑、供Siri调用，以便在不完全放弃App Store模式的前提下适应人工智能时代。",
-      "facts": [
-        {
-          "text": "《The Verge》援引彭博社马克·古尔曼的最新报道称，苹果可能进一步把应用与其自身的AI智能体捆绑，供Siri接入。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据古尔曼称，这或许仍不足以帮助苹果赶上潮流，并称之为一种「遗留的软件思路」。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-          "is_primary": false,
-          "published_at": "2026-12-07T03:11:59+08:00"
-        }
-      ],
-      "published_at": "2026-12-07T03:11:59+08:00",
-      "updated_at": "2026-12-07T03:11:59+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "报道称苹果或为AI智能体打造应用商店",
-      "lead_zh": "《The Verge》援引彭博社古尔曼的爆料称，苹果正讨论将应用与其AI智能体捆绑供Siri调用，以在不完全放弃App Store模式的前提下适应人工智能。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "《The Verge》报道称，苹果正加快把Siri打造成具备完整智能体能力的聊天机器人，并推进与第三方服务的整合。此前有猜测认为，这些第三方扩展可能会在App Store中获得独立分区。",
-            "该媒体援引彭博社记者马克·古尔曼的最新爆料称，苹果可能走得更远：把一款应用与其自身的AI智能体打包，供Siri接入。这样苹果既能进入AI时代，又不必完全放弃长期以来较为成功的App Store模式。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "报道怎么说",
-          "paras": [
-            "据古尔曼称，这或许仍不足以帮助苹果赶上潮流，并称之为一种「遗留的软件思路」。他以HomeView为例认为，若该界面围绕AI智能体来构建、充当能主动提供信息和代办事务的家庭管家会更有意思，但目前其操作系统仍是iOS、tvOS和CarPlay的混合，保留了主屏幕应用网格和类似iPhone的触控界面。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        }
-      ],
-      "image_url": "img/b6d2ae76be5beded278e91d3b1eb4f9940c124f1.jpg",
-      "image_source": "The Verge",
-      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n35c4864b9306",
+      "id": "n3be711fd5084",
       "category": "行业动态",
       "importance": 1,
       "verified": false,
-      "title": "辛顿反思当年「AI将取代放射科医生」预言",
-      "original_title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-      "summary": "人工智能学者杰弗里·辛顿回顾2016年关于人工智能将取代放射科医生的预言，称当时判断只基于一名几乎不与患者交流、主要看扫描影像的前博士生，他近日已承认这一判断有误。",
+      "title": "澳大利亚高校推出让AI爬虫读不懂文字的字体",
+      "original_title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "summary": "澳大利亚皇家墨尔本理工大学（RMIT）开发了Sans AI字体，让网页文字对人仍可正常阅读，但AI爬虫抓取到底层文本时只能得到乱码。学校提供Chrome扩展和PDF转换工具，但文字识别软件仍能从截图中读取文字。",
       "facts": [
         {
-          "text": "杰弗里·辛顿在2016年曾预言人工智能将很快取代放射科医生，该说法一度广泛传播。",
+          "text": "澳大利亚RMIT大学开发了Sans AI字体，把每个字符替换为随机的隐藏编码，只有为该文档创建的字体文件才能把这些编码显示为原本的字母。",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
-        },
-        {
-          "text": "辛顿近日在TED访谈中表示，这一判断只基于一名在阿尔伯塔担任放射科医生、不太与患者交流的前博士生。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
+          "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
         }
       ],
-      "claims": [
-        {
-          "text": "据辛顿称，当初那句话只是在妻子因癌症接受治疗的医院演讲中随口半开玩笑说出，本不打算公开。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "The Decoder认为，即便知名专家也会给出草率预测，对硅谷人工智能圈里彼此强化的预言更应保持怀疑。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-          "is_primary": false,
-          "published_at": "2026-12-07T01:34:57+08:00"
-        }
-      ],
-      "published_at": "2026-12-07T01:34:57+08:00",
-      "updated_at": "2026-12-07T01:34:57+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "辛顿反思当年「AI将取代放射科医生」预言",
-      "lead_zh": "人工智能学者杰弗里·辛顿回顾2016年关于AI将取代放射科医生的预言，称当时判断只基于一名几乎不与患者交流的前博士生。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "人工智能学者杰弗里·辛顿在2016年曾预言，人工智能将很快取代放射科医生，这一说法随后广泛传播。他近日已承认判断有误。The Decoder报道称，辛顿在近期一次TED访谈中解释，当时他对放射科医生的印象，只来自一名取得物理学博士、后在阿尔伯塔做放射科、不太与患者交流、主要看片子的前博士生。",
-            "该媒体还指出，这并非他唯一一次作出类似预言。在2016年多伦多一场机器学习会议上，辛顿曾称人工智能将胜过放射科医生「完全显而易见」，并主张停止培养放射科医生。报道认为，若当时有人听从，今天的放射科医生短缺会更严重。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "他怎么解释",
-          "paras": [
-            "据辛顿在访谈中称，那位医生「其实很有魅力，只是不喜欢病人」，所以他把放射科医生理解成只看扫描影像的人。据他回忆，当初那句话是在妻子因癌症接受治疗的医院演讲中随口半开玩笑说出，本不打算公开。The Decoder提醒，对硅谷人工智能圈里彼此强化、且预言者可能从中获益的判断，更应保持怀疑。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        }
-      ],
-      "image_url": "img/821233a2cd6076b5175ae5a8b78c435015989833.jpg",
-      "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/radiology_beats_AI.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nfb3623615be2",
-      "category": "AI公司与融资",
-      "importance": 1,
-      "verified": false,
-      "title": "Pangram首席执行官称不要把检测器当成绝对准确",
-      "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Pangram首席执行官马克斯·斯佩罗在社交平台发文称，不要把该公司的人工智能检测工具当成绝对准确，并承认在人机混合文本上仍有较大改进空间。该公司近日还宣布获得新一轮融资。",
-      "facts": [
-        {
-          "text": "Pangram首席执行官马克斯·斯佩罗在X上发文，提醒外界不要将该公司的人工智能检测工具视为绝对准确。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        },
-        {
-          "text": "Pangram近日宣布获得由Andreessen Horowitz领投的5000万美元新一轮融资，Substack今年夏天已与其整合。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据斯佩罗称，若文本完全不借助人工智能写成，公司有高度信心会将其判定为100%人类撰写，但纯AI文本不一定总能得到100%的AI分数，混合文本则是当前最大短板。",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-          "is_primary": false,
-          "published_at": "2026-12-07T00:32:36+08:00"
-        }
-      ],
-      "published_at": "2026-12-07T00:32:36+08:00",
-      "updated_at": "2026-12-07T00:32:36+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "Pangram首席执行官称不要把检测器当成绝对准确",
-      "lead_zh": "Pangram首席执行官马克斯·斯佩罗发文称，不要把该公司的人工智能检测工具当成绝对准确，并承认人机混合文本仍是主要短板。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "人工智能检测创业公司Pangram的首席执行官马克斯·斯佩罗在X上发文称，很多人也许认为Pangram「完全准确」，但最好还是看数据，不要假装该工具不会出错。此言是对程序员、《大教堂与集市》作者埃里克·雷蒙德批评的回应：雷蒙德向LessWrong投稿时被Pangram提示文中部分内容可能由人工智能撰写，他因此称该工具「是一场骗局」。",
-            "报道称，围绕Pangram准确度的争议正随着其被更广泛用作默认检测而升温，例如Substack今年夏天已与其整合。Pangram近日还宣布获得由Andreessen Horowitz领投的**5000万美元**新一轮融资。凯恩奖得主作品曾几乎全文被Pangram标为AI生成，奖项委员会审查后认定作者未使用人工智能。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司怎么说",
-          "paras": [
-            "据斯佩罗称，若有人完全不借助人工智能写作，公司「有高度信心」会将其判定为**100%**人类撰写，但由AI完整生成的文本不一定总能得到100%的AI分数；在先由AI起草再经人工修改等「混合文本」上，公司「仍有很大改进空间」。据他称，雷蒙德一文可能属于系统在条目中看到若干AI信号后，高估了全文中人工智能的比重。"
-          ],
-          "sources": [
-            "TechCrunch"
-          ]
-        }
-      ],
-      "image_url": "img/039d8d49d8f772ac55aae29b9452a100de2961c9.jpg",
-      "image_source": "TechCrunch",
-      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n9c24bf945c0b",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "YouTube将把完全AI生成音乐排除出订阅分成",
-      "original_title": "YouTube is demonetizing AI music",
-      "summary": "YouTube宣布将把完全由人工智能生成的音乐排除出订阅收入分成，并推出用于识别模仿艺人歌声的新相似度检测工具。环球音乐集团数字业务负责人称这是有实质意义的一步。",
-      "facts": [
-        {
-          "text": "YouTube宣布在其平台上对完全由人工智能生成的音乐取消货币化，将其排除出订阅收入分成。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        },
-        {
-          "text": "YouTube还将推出新的相似度检测工具，用于标记窃取艺人声音的人工智能模仿内容，覆盖演唱人声。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据环球音乐集团首席数字官迈克尔·纳什称，YouTube把完全AI生成曲目排除出订阅分成是非常有实质意义的一步，新工具也将帮助选择加入的艺人标记对其歌声的欺骗性模仿并要求移除。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-          "is_primary": false,
-          "published_at": "2026-12-07T00:21:15+08:00"
-        }
-      ],
-      "published_at": "2026-12-07T00:21:15+08:00",
-      "updated_at": "2026-12-07T00:21:15+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "YouTube将把完全AI生成音乐排除出订阅分成",
-      "lead_zh": "YouTube宣布将把完全由人工智能生成的音乐排除出订阅收入分成，并推出用于识别模仿艺人歌声的相似度检测工具。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "YouTube宣布，将在其平台上对完全由人工智能生成的音乐取消货币化，把这类曲目排除出订阅收入分成。此举正值Tidal、Deezer等其他流媒体平台已采取措施，把大部分完全由AI生成的音乐移出版税池。",
-            "YouTube还推出新的相似度检测工具，用于标记窃取艺人声音的人工智能模仿内容。该平台此前已有针对视频的相似度检测，现在将覆盖演唱人声。报道称，Tidal今年夏天先对AI音乐取消货币化，数月后已转向直接禁入。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "业界怎么说",
-          "paras": [
-            "据环球音乐集团首席数字官迈克尔·纳什在相关博客文章中称，「YouTube把完全由人工智能生成的曲目排除出订阅分成，迈出了非常有实质意义的一步。新工具也将帮助选择加入的艺人，标记对其歌声的欺骗性模仿并要求移除。」《The Verge》指出，音乐行业、艺人和听众对AI音乐的抵制仍在扩大。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        }
-      ],
-      "image_url": "img/a230ec76e83a3031f2f29ef31e4237a049a003a1.jpg",
-      "image_source": "The Verge",
-      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n95b20ab4a0a9",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "古尔曼：苹果内部讨论为AI助手打造应用商店",
-      "original_title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
-      "summary": "彭博社记者马克·古尔曼在最新一期《Power On》中称，苹果正在内部讨论为人工智能助手打造应用商店，一种设想是用户下载iPhone应用时，相关智能助手会像iMessage扩展一样自动安装。",
-      "facts": [
-        {
-          "text": "IT之家援引彭博社记者马克·古尔曼最新一期《Power On》称，苹果正在内部讨论为人工智能助手打造应用商店。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/793.htm"
-        },
-        {
-          "text": "一种设想是，当用户下载某个iPhone应用时，相关的智能助手也会自动安装到设备上，类似现在的iMessage扩展。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/793.htm"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据古尔曼称，颠覆应用以支持人工智能代理，可能会危及苹果每年超过200亿美元的App Store业务。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/793.htm"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/793.htm",
-          "is_primary": false,
-          "published_at": "2026-12-06T23:44:17+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T23:44:17+08:00",
-      "updated_at": "2026-12-06T23:44:17+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "古尔曼：苹果内部讨论为AI助手打造应用商店",
-      "lead_zh": "彭博社记者马克·古尔曼称，苹果正在内部讨论为人工智能助手打造应用商店，一种设想是下载iPhone应用时相关助手会自动安装。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "IT之家12月6日报道，彭博社记者马克·古尔曼在最新一期《Power On》中称，苹果正在内部讨论为人工智能助手打造应用商店。其中一种设想是，当用户下载某个iPhone应用时，相关的智能助手也会自动安装到设备上，就像现在的iMessage扩展功能一样。",
-            "报道称，这将为苹果提供一种方式，既能保留现有的App Store商业模式，又能初步进入AI代理领域。与2007年苹果为移动计算重新设计软件不同，古尔曼认为公司内部似乎没有动力为这个新时代重新设计iOS，而是在现有基于应用的操作系统上叠加人工智能和Siri功能。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "他怎么看",
-          "paras": [
-            "据古尔曼称，苹果在财务上有理由犹豫：颠覆应用以支持人工智能代理，可能会危及其每年超过**200亿美元**的App Store业务；苹果每年还通过与谷歌的搜索协议赚取约**200亿美元**，若用户从Safari搜索转向用AI查询，这一安排将面临更大压力。他认为，若不能像乔布斯时代那样自我颠覆，长远代价会更大。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        }
-      ],
-      "image_url": "img/d4784055ccf0ea6040070b017bb61f1c8e37ff49.jpg",
-      "image_source": "IT之家",
-      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/c0c3c80a-1b3e-408f-a6b8-5e662b9f0bf1.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "na2ff661904de",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "报道称新闻覆盖少的选举更促Claude用户求助投票",
-      "original_title": "Less news coverage pushed Claude users to seek more voting guidance",
-      "summary": "Anthropic分析显示，2026年美国选举日Claude.ai上约10%的美国对话触及政治，为该公司在美国选举期间所见最高比例；在新闻覆盖较少的司法选举等场景，用户更常向模型寻求权衡或投票建议。",
-      "facts": [
-        {
-          "text": "Anthropic称，2026年选举日Claude.ai上约10%的美国对话触及政治，超过5%聚焦选举，为该公司在美国选举期间所见最高政治讨论占比。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
-        },
-        {
-          "text": "在关于司法选举的对话中，73%的用户要求帮助权衡选项或给出投票建议，而参议院选举中这一比例约为11%。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Anthropic称，选举相关对话中约70%用于查询信息，例如如何登记、需要何种证件以及候选人在议题上的立场。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
-        }
-      ],
+      "claims": [],
       "analysis": [],
       "sources": [
         {
           "name": "The Decoder",
-          "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+          "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
           "is_primary": false,
-          "published_at": "2026-12-06T22:01:43+08:00"
+          "published_at": "2026-12-08T04:39:38+08:00"
         }
       ],
-      "published_at": "2026-12-06T22:01:43+08:00",
-      "updated_at": "2026-12-06T22:01:43+08:00",
+      "published_at": "2026-12-08T04:39:38+08:00",
+      "updated_at": "2026-12-08T04:39:38+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "报道称新闻覆盖少的选举更促Claude用户求助投票",
-      "lead_zh": "Anthropic分析显示，2026年美国选举日Claude.ai上约一成美国对话触及政治；在新闻覆盖较少的司法选举等场景，用户更常向模型寻求投票建议。",
+      "title_zh": "澳大利亚高校推出让AI爬虫读不懂文字的字体",
+      "lead_zh": "澳大利亚RMIT大学开发了Sans AI字体，让网页文字对人仍可正常阅读，但AI爬虫抓取到底层文本时只能得到乱码，不过它无法保护截图中的文字。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "The Decoder报道，Anthropic分析2026年美国中期选举期间的使用情况后称，选举日Claude.ai上约**10%**的美国对话触及政治，超过**5%**聚焦选举，为该公司在美国选举期间所见最高政治讨论占比。该公司每周约查看100万段对话，最繁忙时段每天抽样12.5万段；在另25万个美国账户样本中，约**21%**的活跃用户至少有过一次政治对话，其中**3.4%**曾明确请求帮助决定如何投票。",
-            "选举相关对话中约**70%**用于查询信息，例如如何登记、需要何种证件以及候选人立场。直接请求投票建议的对话占比从选前一周的0.05%升至选举日的**0.2%**。关于司法选举的对话里，**73%**要求帮助权衡或推荐；地方公职和公投分别为**53%**和**52%**，参议院选举约为**11%**。"
+            "澳大利亚皇家墨尔本理工大学（RMIT）设计了Sans AI，目的是让文字对人保持可读，同时让AI爬虫更难提取。据RMIT介绍，Sans AI把每个字符替换为随机的隐藏编码，只有为该文档创建的字体文件才能把这些编码显示为原本的字母；复制或抓取底层文本，得到的就是乱码。",
+            "RMIT为网页提供了一个Chrome扩展，用户可以选中文字，右键将其打乱，再用网页字体发布。任何人都可以使用这个扩展，RMIT的教职工和学生可免费使用。对于PDF格式的剧本、文章和书籍，RMIT还提供一个保留换行和缩进的转换工具。该字体的**395个**字符都与Courier字体中对应字符等宽，并支持多种澳大利亚原住民语言。据RMIT称，Chrome扩展和PDF转换工具都完全在本地电脑上运行。"
           ],
           "sources": [
             "The Decoder"
           ]
         },
         {
-          "kind": "claims",
-          "heading": "公司怎么说",
+          "kind": "facts",
+          "heading": "局限与背景",
           "paras": [
-            "据Anthropic称，新闻覆盖较少的选战可能更促使人们向Claude寻求指导。公司内部准则要求在争议议题上提供平衡信息，并指示Claude不要主动表明自身政治立场。选前一周，该公司将所分析对话中的**0.002%**标记为可能违反选举诚信规则，但仍封禁了数百个账户，并归纳出假本地新闻站点、虚构广告脚本、虚假社交人设和未披露赞助的网红话术四类滥用。"
+            "文字识别软件仍然可以从截图中提取可见的文字。被修改的字符编码也可能干扰对底层文本的正当使用，例如复制、搜索或机器翻译。RMIT表示，其主要目标是阻止机器人大规模被动抓取文本。",
+            "改用Sans AI不会删除机器人已经抓取、下载或存档的副本；但如果机器人尚未抓取某个页面，这种字体旨在保护它免受未来的抓取。这个项目是人类与AI围绕网络内容展开的军备竞赛的又一例证。据Cloudflare称，**2026年**是其观察到的互联网流量中非人类来源首次超过一半的一年。"
           ],
           "sources": [
             "The Decoder"
           ]
         }
       ],
-      "image_url": "img/cee7e585edea63511e20bc357e613c621781b105.jpg",
+      "image_url": "img/e96afe7842dfc2b8638fe691f2ba6018e414d855.jpg",
       "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title.png",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n48fe7d190a78",
+      "id": "n8e8c2c00b599",
       "category": "行业动态",
       "importance": 1,
       "verified": false,
-      "title": "韩国拟明年起为大学生免费提供生成式AI服务",
-      "original_title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
-      "summary": "据韩联社报道，韩国教育部表示将从明年3月起推进「大学生AI共同订阅支持项目」，计划全年向高校提供约200亿韩元资助，让大学生无需个人付费即可在学业和研究中使用生成式人工智能。",
+      "title": "Suno计划推出新标签，区分人工参与程度不同的AI音乐",
+      "original_title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "随着流媒体平台对AI生成音乐采取强硬立场，音乐创作平台Suno周一表示，计划推出一个新标签，标明一首用多种工具制作的曲目中存在一定程度的人工参与。该标签并不表示创作过程中没有或极少使用AI。",
       "facts": [
         {
-          "text": "韩国教育部表示，将从明年3月起推进「大学生AI共同订阅支持项目」，让大学生无需承担个人费用即可使用生成式人工智能。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/778.htm"
-        },
-        {
-          "text": "该部计划明年全年向高校提供约200亿韩元资助，预计以政府财政预算作为启动资金，高校同步分担部分订阅费用。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/778.htm"
+          "text": "Suno周一表示，计划推出一个新标签，显示用多种工具制作的曲目中存在一定程度的人工参与。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
         }
       ],
       "claims": [
         {
-          "text": "据韩国教育部代理部长崔恩玉称，希望通过该项目最大限度减少因大学生之间AI应用差距引发的教育不平等，并借助联合订阅大幅降低订阅成本。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/778.htm"
+          "text": "据Suno联合创始人兼CEO Mikey Shulman称，Suno认同YouTube最近取消完全由AI生成的曲目收益的决定。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
         }
       ],
       "analysis": [],
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/778.htm",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
           "is_primary": false,
-          "published_at": "2026-12-06T21:57:51+08:00"
+          "published_at": "2026-12-08T04:00:00+08:00"
         }
       ],
-      "published_at": "2026-12-06T21:57:51+08:00",
-      "updated_at": "2026-12-06T21:57:51+08:00",
+      "published_at": "2026-12-08T04:00:00+08:00",
+      "updated_at": "2026-12-08T04:00:00+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "韩国拟明年起为大学生免费提供生成式AI服务",
-      "lead_zh": "韩国教育部表示，将从明年3月起推进大学生AI共同订阅支持项目，计划全年向高校提供约200亿韩元资助，使学生无需个人付费即可使用生成式人工智能。",
+      "title_zh": "Suno计划推出新标签，区分人工参与程度不同的AI音乐",
+      "lead_zh": "音乐创作平台Suno周一表示，计划推出一个新标签，标明用多种工具制作的曲目中存在一定程度的人工参与，但该标签并不表示创作中没有或极少使用AI。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "IT之家12月6日援引韩联社报道称，韩国教育部当天表示，将从明年3月起推进「大学生AI共同订阅支持项目」，让大学生无需承担个人费用，即可在学业和研究中使用生成式人工智能。该部计划明年全年向高校提供约**200亿韩元**资助，现汇率约合**1.01亿元人民币**，预计以政府财政预算作为启动资金，高校同步分担部分订阅费用。",
-            "韩国教育部称，11月4日至13日面向全国高校的调查显示，共有**167**所高校有意参与。该部计划对地方小型私立大学等条件更困难的高校提高政府资助比例。有意参与的高校可按本月内发布的项目公告申请；高校联合体组建完毕后，计划于明年1至2月完成谈判与联合签约，并自3月新学期起向学生提供服务。"
+            "随着音乐流媒体平台对AI生成音乐采取强硬立场，音乐创作平台Suno正在推动区分完全由AI生成的歌曲和有一定人工参与创作的歌曲。这家初创公司周一表示，计划推出一个新标签，显示一首用多种工具制作的曲目中存在一定程度的人工参与。",
+            "在Suno的做法下，任何使用多个提示词创作的曲目都会被视为有一定的人工参与，即使音乐本身完全由AI生成。这种做法可能引发疑问：究竟什么算“低投入”？公司表示，平台上超过**80%**的曲目是用自定义模式制作的，用户可以通过不同字段定义歌词、风格和标题。"
           ],
           "sources": [
-            "IT之家"
+            "TechCrunch"
           ]
         },
         {
           "kind": "claims",
-          "heading": "官方怎么说",
+          "heading": "Suno怎么说",
           "paras": [
-            "据韩国教育部就项目背景强调称，大学生的AI应用能力不仅影响学业与研究，还直接关系到就业；受个人经济条件和高校是否提供支持影响，不同群体间的应用水平恐出现差距。据教育部代理部长崔恩玉称，希望通过该项目最大限度减少因此引发的教育不平等，并借助联合订阅大幅降低AI订阅成本。"
+            "据Suno联合创始人兼CEO Mikey Shulman在博客文章中称，Suno认同YouTube最近取消完全由AI生成的曲目收益的决定，并认为用单个提示词创作的歌曲应该被如此标注。他说，艺术家应该能够决定是否以及在多大程度上透露自己的创作过程。",
+            "除了新标签，Suno还计划推出名为“Linear Notes”的功能，提供只读链接，用户可以分享给平台、唱片公司或其他合作方。不过，平台是否会接受这些链接或即将推出的标签，作为歌曲并非完全由AI生成的证据，并无保证。上个月，Block旗下的Tidal表示将删除AI音乐，并称这些曲目中有**94%**来自Suno。"
           ],
           "sources": [
-            "IT之家"
+            "TechCrunch"
           ]
         }
       ],
@@ -726,130 +1453,171 @@
       "read_minutes": 0
     },
     {
-      "id": "n0419131fa8a7",
+      "id": "n82cdf9a3f722",
       "category": "行业动态",
       "importance": 1,
       "verified": false,
-      "title": "小鹏预计2027年1月人形机器人进入硬件量产",
-      "original_title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-      "summary": "小鹏在广州司庆活动上介绍，高阶通用人形机器人IRON已在现场承担迎宾和讲解等任务。按照规划，预计2027年1月进入硬件量产阶段，第一季度先以导购身份进入部分门店实习，并计划于2027年下半年全球上市。",
+      "title": "伊朗称缴获营救F-16飞行员的美军无人艇",
+      "original_title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "summary": "Ars Technica报道，一艘美军无人艇此前在霍尔木兹海峡附近海域成功营救了一名被另一架美军战斗机误击落的F-16飞行员，但伊朗现在声称已缴获这艘参与营救的无人艇，并发布了搁浅的美国Saronic Corsair无人艇的照片和视频。",
       "facts": [
         {
-          "text": "12月5日，小鹏在广州科技园举办成立十二周年司庆活动，高阶通用人形机器人IRON在现场承担迎宾、讲解与交流等任务。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/777.htm"
-        },
-        {
-          "text": "按照规划，预计2027年1月该机器人将进入硬件量产阶段，第一季度先以导购身份进入部分门店实习，目标第二季度正式对外发布，并计划于2027年下半年全球上市。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/777.htm"
+          "text": "一艘美军无人艇在霍尔木兹海峡附近海域营救了被友军误击落的F-16飞行员，伊朗现在声称已缴获这艘无人艇。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
         }
       ],
-      "claims": [
-        {
-          "text": "据官方称，IRON能够自主感知环境、理解人的需求并灵活作出回应，正在更多真实场景中积累工作经验。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/777.htm"
-        },
-        {
-          "text": "据何小鹏称，IRON在2026广州车展主持发布会，可能是历史上第一次由机器人在车展进行新车发布。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/777.htm"
-        }
-      ],
+      "claims": [],
       "analysis": [],
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/777.htm",
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
           "is_primary": false,
-          "published_at": "2026-12-06T21:57:48+08:00"
+          "published_at": "2026-12-08T03:02:43+08:00"
         }
       ],
-      "published_at": "2026-12-06T21:57:48+08:00",
-      "updated_at": "2026-12-06T21:57:48+08:00",
+      "published_at": "2026-12-08T03:02:43+08:00",
+      "updated_at": "2026-12-08T03:02:43+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "小鹏预计2027年1月人形机器人进入硬件量产",
-      "lead_zh": "小鹏介绍，高阶通用人形机器人IRON已在司庆现场承担迎宾和讲解等任务，按照规划预计2027年1月进入硬件量产，并计划于当年下半年全球上市。",
+      "title_zh": "伊朗称缴获营救F-16飞行员的美军无人艇",
+      "lead_zh": "Ars Technica报道，一艘美军无人艇此前在霍尔木兹海峡附近营救了一名被友军误击落的F-16飞行员，伊朗现在声称已缴获这艘参与营救的无人艇。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "IT之家报道，12月5日，小鹏集团董事长兼首席执行官何小鹏在广州小鹏科技园与员工及家属庆祝公司成立十二周年。继广州车展集体上岗后，小鹏高阶通用人形机器人IRON在司庆现场承担迎宾、讲解与交流等任务，并以「小鹏员工」身份登台分享成长经历。",
-            "目前小鹏正推进机器人的岗位能力建设与量产准备。按照规划，预计**2027年1月**高阶通用人形机器人将进入硬件量产阶段，第一季度将率先以导购身份进入部分小鹏门店实习，目标于第二季度正式对外发布，计划于**2027年下半年**全球上市。IT之家还提到，IRON曾在2026广州车展主持发布会并承担接待、导购和导览。"
+            "一艘美军无人艇此前在霍尔木兹海峡附近海域，成功营救了一名美国空军F-16战斗机飞行员，这架飞机是被另一架美军战斗机误击落的。然而，伊朗现在声称已经缴获了这艘参与营救的无人艇。Ars Technica的报道提到，伊朗发布了一艘搁浅的美国Saronic Corsair无人艇的照片和视频。",
+            "据美国中央司令部（CENTCOM）在社交媒体上的帖子，这起F-16事件发生在**12月4日**，当时美军正在应对伊朗向霍尔木兹海峡内及附近的商业航运和美国部队发起的多次空中无人机和导弹威胁。中央司令部称，另一架美国飞机的错误瞄准迫使F-16飞行员紧急弹射，但飞行员已被救回，并且“状况良好”。"
           ],
           "sources": [
-            "IT之家"
+            "Ars Technica"
           ]
         },
         {
           "kind": "claims",
-          "heading": "官方怎么说",
+          "heading": "各方怎么说",
           "paras": [
-            "据官方介绍，面对大型活动中密集的人流和多样化服务需求，IRON能够自主感知环境、理解人的需求并灵活作出回应，正在从车展导购到大型活动服务等更多真实场景中积累经验。据何小鹏称，由机器人在车展进行新车发布，这可能是历史上第一次。"
+            "据美联社报道，一名匿名美国官员证实，这架F-16是在遭到其他美军部队开火后坠毁的。据《华尔街日报》报道，被击落的飞行员是在美国海军操作的一艘Saronic Corsair无人艇的帮助下获救的。",
+            "伊朗方面声称已缴获这艘无人艇。美国中央司令部的帖子则表示，飞行员已被救回，并且“状况良好”。"
           ],
           "sources": [
-            "IT之家"
+            "Ars Technica"
           ]
         }
       ],
-      "image_url": "img/4e94ce3a935a91c69175b3a06a6c4621fff52c98.jpg",
-      "image_source": "IT之家",
-      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/11/c437f932-b7aa-4ae9-97c3-1a2b60e59e38.jpg",
+      "image_url": "img/3e4e38c90dd992d90371c5a1001a6833f84bbf15.jpg",
+      "image_source": "Ars Technica",
+      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
       "fulltext_status": "",
       "read_minutes": 0
     },
     {
-      "id": "n69b3ae69388d",
+      "id": "n1313549e70c2",
+      "category": "AI公司与融资",
+      "importance": 1,
+      "verified": false,
+      "title": "美国企业11月把近2.1万个裁员计划归因于AI",
+      "original_title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "summary": "据Challenger, Gray & Christmas统计，美国雇主2026年11月把20992个计划裁员归因于AI，10月为1265个，AI占11月75321个计划裁员的28%。但一项2025年底的调查显示，59%的人力资源负责人曾故意夸大AI在裁员中的作用。",
+      "facts": [
+        {
+          "text": "据Challenger, Gray & Christmas统计，美国雇主2026年11月把20992个计划裁员归因于AI，10月为1265个。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+          "is_primary": false,
+          "published_at": "2026-12-08T02:36:06+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T02:36:06+08:00",
+      "updated_at": "2026-12-08T02:36:06+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "美国企业11月把近2.1万个裁员计划归因于AI",
+      "lead_zh": "据Challenger统计，美国雇主2026年11月把20992个计划裁员归因于AI，10月为1265个；但一项调查显示，59%的人力资源负责人曾故意夸大AI在裁员中的作用。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "美国企业在2026年11月把AI列为裁员理由的情况远多于10月。据Challenger, Gray & Christmas统计，美国雇主11月把**20992个**计划裁员归因于AI，10月为**1265个**。AI占雇主11月计划裁减的75321个岗位的**28%**。",
+            "Challenger统计，截至2026年11月，雇主归因于AI的裁员累计为**142393个**，比上年同期增加**160%**；自2023年以来累计为214218个。据Andy Challenger称，消费品制造商和保险公司也加入了科技公司的行列，开始把裁员归因于AI。报告把宝洁和好事达的裁员与自动化和AI联系起来。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "facts",
+          "heading": "AI的作用可能被夸大",
+          "paras": [
+            "截至**2026年11月**，美国雇主计划裁员**692510个**，比上年同期减少**41%**。**11月**雇主给出的最常见理由是经济状况，占计划裁员的**33%**。",
+            "**2025年**底Resume.org对**1000名**人力资源负责人的调查显示，部分报告的裁员可能反映了“AI粉饰”：其中**59%**表示曾夸大AI在裁员中的作用，因为利益相关方比财务原因更容易接受这种解释；只有**9%**表示这些裁员确实能取代整个岗位。美国国会研究服务处也在**6月**初指出，雇主可能故意夸大AI对人员配置决策的影响。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/1de08214931b27d583aa978942301a2de8e352c2.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n6295300764c0",
       "category": "研究与论文",
       "importance": 1,
       "verified": false,
-      "title": "克莱研究所称黎曼猜想证明具历史意义但暂不发奖",
-      "original_title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-      "summary": "克莱数学研究所称，Anthropic研究人员勒文特·阿尔珀格已获形式化验证的黎曼猜想证明具有重大历史意义，但仅有形式化验证还不足以颁发百万美元千禧年大奖，还需人类理解并获得广泛接受。",
+      "title": "Cohere发布两款开源权重语音识别模型Transcribe 2",
+      "original_title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+      "summary": "Cohere发布了两款开源权重自动语音识别模型Transcribe 2和Transcribe 2 Nano。据Cohere称，20亿参数的Transcribe 2在Hugging Face开放语音识别排行榜的英文和多语言赛道均位居开源模型第一，英文数据集上的词错误率为4.39%。",
       "facts": [
         {
-          "text": "克莱数学研究所回应Anthropic数学家勒文特·阿尔珀格已获形式化验证的黎曼猜想证明，称这一宣布是「具有巨大历史意义的时刻」。",
+          "text": "Cohere发布了两款开源权重自动语音识别模型Transcribe 2和Transcribe 2 Nano。",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
-        },
-        {
-          "text": "该研究所表示，仅有形式化验证还不足以获得100万美元奖金，数学家还必须理解该证明，并使其获得广泛接受。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
         }
       ],
       "claims": [
         {
-          "text": "据该研究所称，尽管人工智能能力已显著增强，它仍坚持既有原则，并预计理解该证明的工作将十分艰巨，但认为不紧不慢的审阅有其价值。",
+          "text": "据Cohere称，20亿参数的Transcribe 2在Hugging Face开放语音识别排行榜的英文和多语言赛道均位居开源模型第一。",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
         }
       ],
       "analysis": [],
       "sources": [
         {
           "name": "The Decoder",
-          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
           "is_primary": false,
-          "published_at": "2026-12-06T21:00:23+08:00"
+          "published_at": "2026-12-08T02:34:50+08:00"
         }
       ],
-      "published_at": "2026-12-06T21:00:23+08:00",
-      "updated_at": "2026-12-06T21:00:23+08:00",
+      "published_at": "2026-12-08T02:34:50+08:00",
+      "updated_at": "2026-12-08T02:34:50+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "克莱研究所称黎曼猜想证明具历史意义但暂不发奖",
-      "lead_zh": "克莱数学研究所称，Anthropic研究人员已获形式化验证的黎曼猜想证明具有重大历史意义，但在人类理解并广泛接受之前不会发放百万美元奖金。",
+      "title_zh": "Cohere发布两款开源权重语音识别模型Transcribe 2",
+      "lead_zh": "Cohere发布两款开源权重语音识别模型Transcribe 2和Transcribe 2 Nano，据称前者在Hugging Face开放语音识别排行榜英文和多语言赛道均居开源模型第一。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "The Decoder报道，克莱数学研究所对Anthropic数学家勒文特·阿尔珀格已获形式化验证的黎曼猜想证明作出回应，称相关宣布是「具有巨大历史意义的时刻」，但仅有形式化验证还不足以赢得**100万美元**的千禧年大奖。",
-            "该研究所表示，数学家还必须理解这一证明，并使其获得广泛接受。千禧年大奖规则制定时，计算机远没有现在强大，形式化验证也不如今日发达。今年9月，该研究所也曾就纳维－斯托克斯问题的一项被报道解法作出回应，称该证明仍在审阅中。"
+            "Cohere发布了Transcribe 2和Transcribe 2 Nano，两款用于自动语音识别（ASR）的开源权重模型。据Cohere称，**20亿**参数的Transcribe 2在Hugging Face开放语音识别排行榜的英文和多语言赛道中，均位居开源模型第一，在英文数据集上的词错误率为**4.39%**。**4.5亿**参数的Nano体积只有原版Transcribe的四分之一，但准确率与之相当。",
+            "两款模型现在都能生成词级时间戳、自动检测所说的语言，并可以返回逐字稿或整理后的文本。它们支持来自欧洲、亚洲和中东的**14种**语言。模型权重以Apache 2.0许可证在Hugging Face上提供，也可以通过Cohere API、Cohere的Model Vault以及Superwhisper、Handy等听写应用使用。"
           ],
           "sources": [
             "The Decoder"
@@ -857,155 +1625,13 @@
         },
         {
           "kind": "claims",
-          "heading": "研究所怎么说",
+          "heading": "Cohere怎么说",
           "paras": [
-            "据克莱数学研究所称，尽管人工智能能力已显著增强，它仍坚持既有原则。该所预计，理解这一证明的工作将十分艰巨，但认为「不紧不慢的审阅」有其价值，并表示「我们现在期待跟进为黎曼猜想建立起严格人类理解的艰难过程」。"
+            "据Cohere称，Nano在英文上的表现也优于ElevenLabs Scribe v3和Mistral的Voxtral Mini Transcribe 3等商业服务。",
+            "竞争对手一直在稳定地推出新的语音识别模型，其中许多面向语音智能体。微软10月初发布了MAI-Transcribe-2-Streaming，Mistral随后在当月晚些时候推出Voxtral 3；一周后，英伟达的Nemotron 3.5 Transcribe以**5.33%**的平均错误率登上英文排行榜开源模型榜首。如今领先模型在基准上的差距只有几个百分点。"
           ],
           "sources": [
             "The Decoder"
-          ]
-        }
-      ],
-      "image_url": "img/c33a538d450ba1df61b13b85ffa1c17c3f5618a5.jpg",
-      "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n69557e905dee",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "Tidal将下架约2900万首AI生成歌曲并禁止再上传",
-      "original_title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "summary": "Tidal宣布将从12月9日起移除平台认为很可能完全由人工智能生成的歌曲，预计约2900万首曲目将被清理，并禁止后续再上传。公司负责人称，今年夏天只取消货币化并未能挡住这类内容涌入。",
-      "facts": [
-        {
-          "text": "Tidal将从12月9日起移除平台认为很可能百分之百由人工智能生成的歌曲，预计约2900万首曲目将被清理，整个过程需要数周。",
-          "source": "WIRED",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-        },
-        {
-          "text": "在政策调整前的三个月里，约43%的提交曲目被标记为完全由AI生成，相当于每天约8.5万首；其中96%几乎无人收听。",
-          "source": "WIRED",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Tidal负责人罗伯特·安德森称，不承载某些内容使平台目录具备差异性，这里是目前少数不会被AI内容淹没的避风港之一。",
-          "source": "WIRED",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-          "is_primary": false,
-          "published_at": "2026-12-06T20:00:00+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T20:00:00+08:00",
-      "updated_at": "2026-12-06T20:00:00+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "Tidal将下架约2900万首AI生成歌曲并禁止再上传",
-      "lead_zh": "Tidal宣布将从12月9日起移除平台认为很可能完全由人工智能生成的歌曲，预计约2900万首曲目将被清理，并禁止后续再上传。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "《WIRED》报道，Tidal将从**12月9日**起移除平台认为很可能**100%**由人工智能生成的歌曲，预计约**2900万**首曲目将被清理，过程在技术上有难度，预计需要数周。公司还将对后续上传直接拒绝。政策调整的起因之一，是有人用生成式AI冒用平克·弗洛伊德等知名艺人名义上传假专辑。",
-            "在政策调整前的三个月里，约**43%**的提交曲目被标记为完全由AI生成，相当于每天约**8.5万**首；其中**96%**几乎无人收听。Tidal今年夏天已对AI音乐取消货币化，但仍难以挡住内容涌入。公司正与法国音频技术公司Ircam Amplify合作检测已上架和待审曲目，艺人若认为误判可以申诉。"
-          ],
-          "sources": [
-            "WIRED"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司怎么说",
-          "paras": [
-            "据Tidal负责人罗伯特·安德森对《WIRED》称，「不承载某些内容，使我们的目录具备差异性」「这里是目前少数不会被AI淹没的避风港之一」。他还说，完全生成的曲目「懒惰且没有灵魂」，「根本不属于Tidal」。Ircam Amplify声称误报率低于**0.02%**。安德森还提到，Spotify会清理海量垃圾曲目，YouTube Music会给AI音乐贴标，但两者都未像Tidal这样全面禁止。"
-          ],
-          "sources": [
-            "WIRED"
-          ]
-        }
-      ],
-      "image_url": "img/5b582e23cf37abd79bf1cf7492f655a868ff167e.jpg",
-      "image_source": "WIRED",
-      "image_origin_url": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "nd8fab1723d06",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "张朝阳称大模型商业回报仍待验证，核心仍是真人账号",
-      "original_title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
-      "summary": "在2026搜狐视频关注流国风盛典上，搜狐创始人张朝阳表示，人工智能已在自然科学研究中显现价值，但大模型的算力、能耗和数据中心成本较高，商业回报仍需时间证明；面对生成式内容，他强调账号背后仍须是真人。",
-      "facts": [
-        {
-          "text": "2026搜狐视频关注流国风盛典12月6日在北京举办，搜狐创始人、董事局主席兼首席执行官张朝阳谈及大模型投入与回报。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/763.htm"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据张朝阳称，人工智能已在数学、物理等自然科学研究中展现重要价值，但大模型的算力投入、能耗和数据中心建设成本较高，商业回报仍需要时间证明。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/763.htm"
-        },
-        {
-          "text": "据张朝阳称，关注流对文字、图片、实拍或AI生成视频等表达形式保持开放，但最重要的前提仍是账号背后的真人。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/763.htm"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/763.htm",
-          "is_primary": false,
-          "published_at": "2026-12-06T19:58:26+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T19:58:26+08:00",
-      "updated_at": "2026-12-06T19:58:26+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "张朝阳称大模型商业回报仍待验证，核心仍是真人账号",
-      "lead_zh": "搜狐创始人张朝阳表示，人工智能已在自然科学研究中显现价值，但大模型投入成本较高、商业回报仍待验证；面对生成式内容，他强调账号背后仍须是真人。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "IT之家12月6日报道，2026搜狐视频关注流国风盛典当天在北京举办。据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳在活动上谈及人工智能大模型的投入与回报，以及生成式内容进入平台后的规则。",
-            "IT之家还回顾，张朝阳在11月曾表示，2022年大模型取得技术突破后各家企业纷纷进场，他庆幸当时没有下场；事实证明这一方向投入规模太大，必须靠新的创新把算法成本降下来。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "他怎么说",
-          "paras": [
-            "据张朝阳称，从算法战胜国际象棋、围棋，到2022年后大模型能力突破，人工智能已在数学、物理等自然科学研究中展现重要价值，让科研效率大幅提升，但大模型的算力投入、能耗和数据中心建设成本较高，商业回报仍需要时间证明。",
-            "面对AI图片、AI视频等生成式内容进入平台的趋势，据他称，关注流对表达形式保持开放，用户可以使用文字、图片、实拍视频或AI生成视频创作，但最重要的前提仍是账号背后的「真人」。他仍看好AI技术本身，同时用淘金比喻说，最终赚到钱的未必是直接下场的人。"
-          ],
-          "sources": [
-            "IT之家"
           ]
         }
       ],
@@ -1016,54 +1642,226 @@
       "read_minutes": 0
     },
     {
-      "id": "n2f16e512c7df",
-      "category": "AI公司与融资",
+      "id": "n9719505c3df3",
+      "category": "行业动态",
       "importance": 1,
       "verified": false,
-      "title": "报道称Pangram检测器在人机混写文本上准确率偏低",
-      "original_title": "Pangram's own CEO says people trust the AI detector more than they should",
-      "summary": "The Decoder报道，Pangram首席执行官马克斯·斯佩罗承认其人工智能检测器并非完全准确。公司自测显示，在人机混合文本上正确识别为混合的比例仅为65.17%，而这正是日常使用中最常见的情况。",
+      "title": "AI引发的密码学恐慌暴露难以解决的沟通问题",
+      "original_title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "MIT Technology Review报道，Anthropic团队借助Claude发现了一种破解格密码的方法，但需要规模难以想象的量子计算机。相关传闻引发恐慌，马斯克称没人的加密货币是安全的，而OpenAI称这些弱点并非对公众的即时威胁。",
       "facts": [
         {
-          "text": "Pangram首席执行官马克斯·斯佩罗在X上提醒，不要把该检测器的结果当成表面看来那样可靠。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
-        },
-        {
-          "text": "在公司自测中，该检测器仅正确将65.17%的人机混合文本分类为混合，另有近28%被标为人类撰写，约7%被标为完全由AI生成。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+          "text": "Anthropic团队借助Claude发现了一种破解格密码的方法，但需要规模难以想象的量子计算机。",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
         }
       ],
-      "claims": [
-        {
-          "text": "据斯佩罗称，对完全由人类撰写的文本，假阳性率约为万分之一；对完全由AI生成的文本，在以首次提示结果为基准时错误率低于2%。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
-        }
-      ],
+      "claims": [],
       "analysis": [],
       "sources": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
           "is_primary": false,
-          "published_at": "2026-12-06T19:44:43+08:00"
+          "published_at": "2026-12-08T02:28:21+08:00"
         }
       ],
-      "published_at": "2026-12-06T19:44:43+08:00",
-      "updated_at": "2026-12-06T19:44:43+08:00",
+      "published_at": "2026-12-08T02:28:21+08:00",
+      "updated_at": "2026-12-08T02:28:21+08:00",
       "status": "normal",
       "summary_mode": "ai",
-      "title_zh": "报道称Pangram检测器在人机混写文本上准确率偏低",
-      "lead_zh": "The Decoder报道，Pangram首席执行官承认检测器并非完全准确，公司自测显示其在人机混合文本上正确识别为混合的比例仅为65.17%。",
+      "title_zh": "AI引发的密码学恐慌暴露难以解决的沟通问题",
+      "lead_zh": "MIT Technology Review报道，Anthropic借助Claude发现的密码学研究结果引发恐慌，暴露出AI行业和美国政府在危机中向公众沟通的难题。",
       "body_zh": [
         {
           "kind": "facts",
           "heading": "发生了什么",
           "paras": [
-            "The Decoder报道，Pangram首席执行官马克斯·斯佩罗在X上提醒，不要把该人工智能检测器的结果当成表面看来那样可靠。公司自测显示，在人与AI共同修改同一篇文本的「混合文本」上，检测器仅正确将**65.17%**分类为混合，近**28%**被标为人类撰写，约**7%**被标为完全由AI生成；当人写句子与AI句子交替出现时，单个token的正确分类率只有**75%**。",
-            "程序员埃里克·雷蒙德周末严厉批评该检测器，称LessWrong在自动检测后拒绝了他的投稿。雷蒙德说文章由自己写成，人工智能只用于研究并被他松散参考。他认为，若工具名副其实，应只标出类似AI对话的段落，结果却几乎相反。"
+            "上周，密码学似乎成了AI圈人人都在谈论的话题。事情始于MIT计算机科学教授Vinod Vaikuntanathan**11月**在MIT主持的一场闭门会议，会上讨论了Anthropic发来的新研究：Anthropic团队借助Claude发现了一种破解最先进密码学形式——格密码——的方法，但这需要一台规模超乎想象的量子计算机。",
+            "结果公开之前，Anthropic研究员Steve Weis在X上发帖提到有一群人将聚在一起为密码学韧性做规划，引发了Anthropic已经破解某些密码学形式的传闻。第二天，Anthropic发布了论文及其并不令人振奋的结果。上周四，包括NSA在内的三个政府机构重申警告，建议企业立即过渡到更强的加密方式。"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "媒体分析",
+          "paras": [
+            "随后，马斯克发帖称没人的加密货币是安全的，而这并不属实；Cloudflare CEO马修·普林斯则发帖称这不再是演习。Vaikuntanathan说：“看到人们在没有一丝证据的情况下到处制造恐慌，我相当生气。”",
+            "周末，OpenAI和Anthropic发布联合博客文章，称发现了保护互联网的部分密码学中的弱点，但OpenAI补充说，这些弱点不是对公众的即时威胁。这些公司和Cloudflare仍宣布，将把转向更强加密的目标时间提前到最早**2027年**初。路透社周日报道，NSA正在考虑限制Anthropic、OpenAI和谷歌开展密码学研究的方式。"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ]
+        }
+      ],
+      "image_url": "img/930ea61dcc1d1e1a3abd93882182114d0a24ddbb.jpg",
+      "image_source": "MIT Technology Review",
+      "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n342b02683d2c",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI、英伟达、微软和Notion联合推动AI智能体互通",
+      "original_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "summary": "The Verge报道，OpenAI、英伟达、微软和Notion支持一项旨在连接不同平台AI智能体的新计划。这些公司周一宣布，承诺采用新的和现有的“可互操作上下文”标准，以便在不同AI智能体之间共享技能、插件和指令。",
+      "facts": [
+        {
+          "text": "OpenAI、英伟达、微软和Notion支持一项旨在连接不同平台AI智能体的新计划，承诺采用“可互操作上下文”标准。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "is_primary": false,
+          "published_at": "2026-12-08T02:26:12+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T02:26:12+08:00",
+      "updated_at": "2026-12-08T04:41:43+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI、英伟达、微软和Notion联合推动AI智能体互通",
+      "lead_zh": "The Verge报道，OpenAI、英伟达、微软和Notion支持一项连接不同平台AI智能体的新计划，承诺采用“可互操作上下文”标准，在不同智能体之间共享技能、插件和指令。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "据彭博社此前报道，OpenAI、英伟达、微软和Notion正在支持一项旨在连接不同平台AI智能体的新计划。这些公司在周一的一份公告中承诺，采用新的和现有的“可互操作上下文”（Interoperable Context）标准，使它们能够在不同的AI智能体之间共享技能、插件和指令。",
+            "公告写道：“展望未来，我们这些构建智能体和上下文系统的公司，承诺扩大对支持可互操作上下文的标准的支持。凡是已经存在的标准，我们将采用并扩展它们；凡是尚不存在的，我们将随着AI的发展共同制定。”"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "各方怎么说",
+          "paras": [
+            "该团体认为，让智能体的技能和知识可以互操作，能给用户更多选择，同时让个人和企业在采用新的AI智能体时不必重新教它们。",
+            "这些公司承认已有一些互操作性方面的努力，例如Model Context Protocol、AGENTS.md、Agent Skills和Agent Plugins，但表示这些举措只是开始。公告还表示，在标准尚不存在的地方，这些公司将随着AI的发展共同制定新标准。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/51951b4ad2b49ec0de43d254ed5b069c388b5585.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n1a185777888c",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "《十字军之王3》总监承认未披露使用AI导致文本质量下降",
+      "original_title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "summary": "Paradox Interactive旗下《十字军之王3》的粉丝数周来发现新推出的“丝绸与白银”DLC文本有些不对劲。游戏总监Alexander Oltner周五在Paradox论坛上承认，他在写作中一路借助AI帮助构思和提供措辞建议，导致内容不符合他们的质量标准。",
+      "facts": [
+        {
+          "text": "《十字军之王3》游戏总监Alexander Oltner承认，在“丝绸与白银”DLC的写作中使用了AI帮助构思和提供措辞建议， 导致内容不符合质量标准。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+          "is_primary": false,
+          "published_at": "2026-12-08T01:52:54+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T01:52:54+08:00",
+      "updated_at": "2026-12-08T01:52:54+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "《十字军之王3》总监承认未披露使用AI导致文本质量下降",
+      "lead_zh": "《十字军之王3》游戏总监Alexander Oltner承认，在新DLC的写作中使用AI帮助构思和提供措辞建议，导致文本不符合质量标准，此事也凸显Steam的AI披露规则可能不足。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "数周以来，Paradox Interactive旗下《十字军之王3》的粉丝一直注意到，游戏最近发布的“丝绸与白银”（Silk and Silver）DLC的文本有些不对劲。周五，游戏总监Alexander Oltner在Paradox论坛上承认了问题所在：他在写作中一路借助AI帮助构思和提供措辞建议，导致内容不符合他们的质量标准。",
+            "Oltner说，《十字军之王3》的大部分内容由游戏设计团队在他的指导下撰写，然后经过内部审核流程，最后由他最终批准。而在“丝绸与白银”DLC中，Oltner说他亲自负责写作（借助AI辅助），并由他自己签字认可，没有其他人的作品都会经过的第二双眼睛。"
+          ],
+          "sources": [
+            "Ars Technica"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "总监怎么说",
+          "paras": [
+            "Oltner写道，这种情况在这里尤其有害，因为“我个人的写作品味与很多AI文本的听起来非常接近：简洁、‘诙谐’，带有轻度的场景铺陈，并遵循可预测的套路”。",
+            "这种风格上的相似，意味着Oltner放过了比应有更多的AI建议片段，并且所做的修改把文本进一步推向了那个方向，而不是远离它。Ars Technica指出，这一承认凸显了Steam的AI披露规则可能并不充分。"
+          ],
+          "sources": [
+            "Ars Technica"
+          ]
+        }
+      ],
+      "image_url": "img/877f1696a1fb4e89395c3ded895e30b5313fd41c.jpg",
+      "image_source": "Ars Technica",
+      "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n0716557ec858",
+      "category": "AI公司与融资",
+      "importance": 1,
+      "verified": false,
+      "title": "Anthropic CEO称曾有投资人用“黑手党式威胁”施压",
+      "original_title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "summary": "Anthropic CEO达里奥·阿莫迪在X上写道，2024年曾有一名投资人用“黑手党式”威胁，试图迫使公司彻底反对加州SB 1047法案。据他所说，Anthropic仍寻求折中方案，并因此同时受到反对监管者和AI安全倡导者的批评。",
+      "facts": [
+        {
+          "text": "Anthropic CEO达里奥·阿莫迪称，2024年曾有一名投资人用“黑手党式”威胁，试图迫使公司彻底反对加州SB 1047法案。",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
+        }
+      ],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "is_primary": false,
+          "published_at": "2026-12-08T00:09:36+08:00"
+        }
+      ],
+      "published_at": "2026-12-08T00:09:36+08:00",
+      "updated_at": "2026-12-08T00:09:36+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Anthropic CEO称曾有投资人用“黑手党式威胁”施压",
+      "lead_zh": "Anthropic CEO达里奥·阿莫迪称，2024年曾有投资人用“黑手党式”威胁，试图迫使公司彻底反对加州SB 1047法案；他表示Anthropic仍寻求折中方案。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Anthropic CEO达里奥·阿莫迪表示，曾有一名投资人就公司影响AI监管的努力发出“黑手党式”威胁。阿莫迪在X上写道，**2024年**，一名投资人威胁Anthropic，试图迫使公司彻底反对加州的SB 1047法案。在该法案上，Anthropic同时受到反对监管者和AI安全倡导者的批评。",
+            "据阿莫迪所说，Anthropic支持SB 1047背后的许多理念，但由于主要AI公司反对最初的草案，因此寻求折中方案。该法案旨在防止训练成本超过**1亿美元**的大型AI模型造成灾难性危害，要求制定安全与安保规程、在发布前进行风险测试、设置紧急关闭机制，并每年进行独立审计。加州州长加文·纽森否决了该法案。"
           ],
           "sources": [
             "The Decoder"
@@ -1073,661 +1871,17 @@
           "kind": "claims",
           "heading": "各方怎么说",
           "paras": [
-            "据斯佩罗称，即便在识别完全人类文本这一「旗舰」场景，检测器也并非完美，他把假阳性率定为**万分之一**；对完全由AI生成的文本，在以首次提示结果为基准时，错误率低于**2%**，但更详细的提示或多轮反馈可能拉低分数。据雷蒙德称，「Pangram完全、彻底没有用，它投射出并不拥有的权威，不要依赖它。」"
+            "阿莫迪认为，AI安全倡导者推动了一项过于严格的法案，并把社交媒体上的讨论变成了对立阵营之间的斗争。促使阿莫迪作出回应的Charlie Bullock称赞了阿莫迪的最新文章，但认为应该根据行动来评判Anthropic：据他所说，Anthropic迄今只利用其影响力支持过一项联邦法案，而那项法案没有包含文章中的任何提议。",
+            "阿莫迪反驳了这一评价，称Anthropic一直在推动其认为政治上可行的最强监管。在后续帖子中，他写道Anthropic和美国AI行业都不应单方面暂停，但他会支持包括中国在内、可验证的全球暂停，只是认为达成并维持这样的协议机会不大。他认为，全球放缓更为现实。"
           ],
           "sources": [
             "The Decoder"
           ]
         }
       ],
-      "image_url": "img/31798b5b5029873fc7aaa84891572b6b148cc255.jpg",
+      "image_url": "img/b938635e75803b0df5384fec91320dbd38fa6549.jpg",
       "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_mixed_results.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n20de919849e7",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "斯坦福研究：不同语言模型或共享紧凑的知识空间",
-      "original_title": "AI models may be building Plato's vision of one shared factual world",
-      "summary": "The Decoder报道，斯坦福研究人员在不重新训练的情况下，把内部信号在八个系列共12个语言模型之间转移。一次简单的数学变换就能让一个模型使用另一个模型的查找键，甚至重新获得已存储的事实。",
-      "facts": [
-        {
-          "text": "斯坦福研究人员在不重新训练的情况下，把内部信号在八个系列共12个语言模型之间转移，模型规模从15亿到270亿参数不等。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
-        },
-        {
-          "text": "报道称，一次简单的数学变换就能让一个模型使用另一个模型的查找键，甚至重新获得它已存储的事实。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据The Decoder称，这些发现支持一个假设：所有受测模型共享一个紧凑、通用的知识空间。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-          "is_primary": false,
-          "published_at": "2026-12-06T19:10:17+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T19:10:17+08:00",
-      "updated_at": "2026-12-06T19:10:17+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "斯坦福研究：不同语言模型或共享紧凑的知识空间",
-      "lead_zh": "斯坦福研究人员在不重新训练的情况下，把内部信号在八个系列共12个语言模型之间转移，发现简单变换即可让一个模型使用另一个模型的查找键。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "The Decoder报道，斯坦福研究人员在不重新训练任何一方的情况下，把某些内部信号从一个语言模型转移到另一个模型。实验覆盖八个系列共**12**个模型，参数量从**15亿**到**270亿**不等。研究人员想确认，一个语言模型能否使用另一个模型的激活模式。",
-            "该媒体称，一次简单的数学变换就能让一个模型使用另一个模型的查找键，甚至重新获得它已经存储的事实。目前这仍属基础研究。报道还写道，这最终可能让人工智能模型更容易共享知识，或彼此帮助回忆事实。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "研究意味着什么",
-          "paras": [
-            "据The Decoder介绍，这些发现支持一个假设：所有受测模型共享一个紧凑、通用的知识空间。文章标题将此与柏拉图所设想的统一事实世界相类比。由于原文后续部分需订阅才能阅读，目前公开可见的细节主要集中在实验规模、迁移方式以及上述假设，独立复核和更多定量结果仍有待完整论文披露。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        }
-      ],
-      "image_url": "img/b1a3f1ce4b15c469f36eef49ed14530fd8b4ebc0.jpg",
-      "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n87404fefbed4",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "麦肯锡为3.5万名员工发放2026年度AI使用报告",
-      "original_title": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况",
-      "summary": "据《商业内幕》报道，麦肯锡近日向3.5万名员工发送一份个性化报告，总结他们2026年的人工智能使用情况，形式类似Spotify年度总结，并将员工划分为初学者、进阶学习者、熟练用户和高级用户四类。",
-      "facts": [
-        {
-          "text": "据《商业内幕》报道，麦肯锡近日向3.5万名员工发送一份个性化报告，总结他们2026年的人工智能使用情况，形式类似Spotify年度总结。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/753.htm"
-        },
-        {
-          "text": "报告将员工划分为AI初学者、进阶学习者、熟练用户和高级用户，并展示高频工具、Token消耗量、智能体与技能使用情况以及学习进展。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/753.htm"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据IT之家称，这份报告并非只统计使用量，还将帮助员工发现新工具、学习新技能，推荐后续学习方向，并引导其负责任地使用人工智能。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/753.htm"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/753.htm",
-          "is_primary": false,
-          "published_at": "2026-12-06T18:47:46+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T18:47:46+08:00",
-      "updated_at": "2026-12-06T18:47:46+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "麦肯锡为3.5万名员工发放2026年度AI使用报告",
-      "lead_zh": "麦肯锡近日向3.5万名员工发送个性化报告，总结他们2026年的人工智能使用情况，形式类似Spotify年度总结，并按使用水平将员工分为四类。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "IT之家12月6日援引《商业内幕》报道称，全球管理咨询公司麦肯锡近日向**3.5万**名员工发送一份个性化报告，总结他们2026年的人工智能使用情况。这份报告看起来很像Spotify每年发布的年度总结，涵盖员工过去一年如何使用AI、借助AI完成了什么任务。",
-            "报告将员工划分为AI初学者、进阶学习者、熟练用户和高级用户，展示他们使用频率最高的工具和应用场景、Token消耗量、智能体与技能使用情况，以及过去一年的学习进展。报告还会根据每位员工的使用习惯，匹配专属AI人格形象。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "报告怎么定位",
-          "paras": [
-            "这些人格形象取材于麦肯锡历史上的八位重要人物，包括创始人詹姆斯·麦肯锡、前董事总经理马文·鲍尔，以及演示文稿专家芭芭拉·明托。据报道，这份年度报告并非只是统计使用量，而是帮助员工发现新工具、学习新技能的工具，还能推荐后续的人工智能学习方向，并引导员工负责任地使用AI。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        }
-      ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n9831b2eedd42",
-      "category": "研究与论文",
-      "importance": 1,
-      "verified": false,
-      "title": "OpenAI称其模型反证光滑四维庞加莱猜想",
-      "original_title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-      "summary": "OpenAI称其人工智能模型反证了光滑四维庞加莱猜想，并在12月4日的六份手稿中公布论证，其中一份预印本已出现在alphaXiv。汉堡数学家称其中一条论证似乎已在形式化语言Lean中得到验证，独立审阅仍在进行。",
-      "facts": [
-        {
-          "text": "OpenAI称其人工智能模型反证了光滑四维庞加莱猜想，并在注明日期为12月4日的六份手稿中提出论证，其中一份预印本出现在alphaXiv。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
-        },
-        {
-          "text": "原始庞加莱猜想提出于1904年，关注三维空间，是千禧年大奖难题之一，由格里戈里·佩雷尔曼在21世纪初给出解答。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据汉堡数学家保罗·韦德里克对《自然》称，该团队两条论证中的一条似乎已在形式化证明助手Lean中得到验证。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-          "is_primary": false,
-          "published_at": "2026-12-06T17:57:43+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T17:57:43+08:00",
-      "updated_at": "2026-12-06T17:57:43+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "OpenAI称其模型反证光滑四维庞加莱猜想",
-      "lead_zh": "OpenAI称其人工智能模型反证了光滑四维庞加莱猜想，并公布六份手稿；有数学家称其中一条论证似乎已在Lean中得到验证，独立审阅仍在进行。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "The Decoder报道，OpenAI称其人工智能模型反证了光滑四维庞加莱猜想，这是拓扑学中长期未决的问题。公司在注明日期为**12月4日**的六份手稿中提出论证，其中一份预印本出现在alphaXiv。原始庞加莱猜想提出于**1904年**，关注三维空间，是千禧年大奖难题之一，由格里戈里·佩雷尔曼在21世纪初给出解答。",
-            "OpenAI的工作针对的是广义猜想中最后一个未决情形。若结果成立，据《自然》称，这将为拓扑学中跨越一个多世纪的章节画上句号。独立审阅仍在进行。该媒体还提到，OpenAI竞争对手Anthropic的研究人员勒文特·阿尔珀格也有类似结果，但尚未在网上公布；他此前还提出过黎曼猜想的证明。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "数学界怎么看",
-          "paras": [
-            "据汉堡数学家保罗·韦德里克对《自然》称，该团队两条论证中的一条似乎已在形式化证明助手Lean中得到验证。斯坦福数学家奇普里安·马诺列斯库则表示，这项工作部分借鉴了他本人的研究，同时也「包含一些新想法」。在结果得到更广泛确认之前，仍不能视为最终定论。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        }
-      ],
-      "image_url": "img/630a9b9bcab4b12efa23519f2599b555700e5bb6.jpg",
-      "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n082d12743209",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "摩尔线程交付2万张全功能GPU，智算集群已点亮",
-      "original_title": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
-      "summary": "摩尔线程公告称，全功能GPU产品MTT S5000累计2万卡订单已全部完成交付，用于终端客户主导建设的大型智算集群。公司称已收到反馈，相关集群已全部成功上架、点亮，后续将主要用于大模型训练。",
-      "facts": [
-        {
-          "text": "摩尔线程公告称，全功能GPU产品MTT S5000累计2万卡订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/721.htm"
-        },
-        {
-          "text": "公司称近期收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，后续将主要用于大模型训练，也可支持推理等任务。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/721.htm"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据公告称，本次交付是公司智算GPU产品迄今在单体智算集群层面的最大规模批量交付。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/721.htm"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/721.htm",
-          "is_primary": false,
-          "published_at": "2026-12-06T17:48:22+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T17:48:22+08:00",
-      "updated_at": "2026-12-06T17:48:22+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "摩尔线程交付2万张全功能GPU，智算集群已点亮",
-      "lead_zh": "摩尔线程公告称，全功能GPU产品MTT S5000累计2万卡订单已全部交付，用于终端客户主导的大型智算集群，相关集群已全部上架点亮并将主要用于大模型训练。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "IT之家12月6日报道，摩尔线程当天公告称，公司全功能GPU产品MTT S5000累计**2万**卡订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。公司为该项目的GPU产品供应方，终端客户通过OEM及经销渠道向其下达订单，公司主要提供基于MTT S5000的全功能GPU产品。",
-            "IT之家从公告获悉，公司近期收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，后续将主要用于大模型训练，并可支持模型推理等任务，为相关行业客户提供算力支持。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "公司怎么说",
-          "paras": [
-            "据公告称，本次产品交付是公司智算GPU产品迄今在单体智算集群层面的最大规模批量交付，相关集群上架、点亮标志着公司在规模化算力供给和商业化落地上迈上新台阶，也是技术研发、产品工程化、供应链协同及规模化交付能力的集中体现。公司还表示将继续以自主全功能GPU架构和全栈计算生态为核心，推动国产智能算力发展。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        }
-      ],
-      "image_url": "img/7bc2a579733e460fe6d9020f9fd4d1e8d773f702.jpg",
-      "image_source": "IT之家",
-      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/2cc29b62-18f1-4654-9548-1d19325c6b90.png",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n5b0122c6f80f",
-      "category": "研究与论文",
-      "importance": 1,
-      "verified": false,
-      "title": "Ai2用不到20美元模拟搜索环境训练出更强研究智能体",
-      "original_title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-      "summary": "艾伦人工智能研究所发布仅有40亿参数的研究智能体DR Tulu 2，训练所用模拟搜索环境构建成本为17.52美元。该智能体在多数测试中胜过更大的开源对手，且在真实网络上的表现优于直接在活网上训练的同类系统。",
-      "facts": [
-        {
-          "text": "艾伦人工智能研究所发布40亿参数的研究智能体DR Tulu 2，用于训练的模拟搜索环境构建成本为17.52美元。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
-        },
-        {
-          "text": "在10项研究测试中的9项上，它胜过研究所比较的其他开源研究智能体，包括阿里巴巴300亿参数的Tongyi DeepResearch。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据Ai2称，若把同一轮略超900万次的训练查询交给商业搜索接口，费用约为4548美元；此前原版DR Tulu单次训练的接口费用约5000美元。",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-          "is_primary": false,
-          "published_at": "2026-12-06T17:47:05+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T17:47:05+08:00",
-      "updated_at": "2026-12-06T17:47:05+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "Ai2用不到20美元模拟搜索环境训练出更强研究智能体",
-      "lead_zh": "艾伦人工智能研究所发布40亿参数的研究智能体DR Tulu 2，训练所用模拟搜索环境构建成本仅17.52美元，并在多数测试中胜过更大的开源对手。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "The Decoder报道，艾伦人工智能研究所（Ai2）发布仅有**40亿**参数的研究智能体DR Tulu 2。研究所用名为DR-Anything的工具自动生成练习任务，并搭建模拟搜索环境，构建成本为**17.52美元**；环境就绪后，训练不再需要商业搜索接口。在10项研究测试中的9项上，它胜过所比较的其他开源研究智能体，包括阿里巴巴**300亿**参数的Tongyi DeepResearch。参数量接近其**100**倍的Qwen3.5-397B平均分仅高出**0.9**分。",
-            "Ai2还把在模拟环境中训练的智能体与在真实网络上训练的智能体，用同一批训练问题对比，再放到真实网络上测试。在三项基准上，模拟组平均**38.2**分，活网训练组为**35.4**分。模拟中每次练习等待搜索结果平均**0.8**秒，活网则为**186**秒，因此模拟训练可把每项任务的搜索和阅读动作上限提高到**150**步。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "成本怎么算",
-          "paras": [
-            "据报道，研究智能体单次训练大约会产生**1000万**次搜索；原版DR Tulu仅商业搜索接口费用就约**5000美元**一轮。Ai2称，若把DR Tulu 2略超**900万**次的训练查询交给搜索接口，费用约为**4548美元**。DR-Anything还能从文档集合和少量种子词自动生成练习题、评分规则和可供练习的搜索引擎，之后训练全程在本地机器上完成。"
-          ],
-          "sources": [
-            "The Decoder"
-          ]
-        }
-      ],
-      "image_url": "img/08add720125c7cfbfb7c1305d6b2fdf9a6c3fd37.jpg",
-      "image_source": "The Decoder",
-      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-02-accuracy-vs-cost.jpg",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n1b6862b99a16",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "腾讯云12月8日起按三档分辨率调整混元3D积分",
-      "original_title": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
-      "summary": "腾讯云宣布，将从2026年12月8日0点起，对混元3D 3.6及混元3D Texture相关接口的积分计费方式进行优化，改为按标准、高清、8K超清三档分辨率分别计费。官方称此次调整不涉及积分单价，现有折扣和已购资源继续有效。",
-      "facts": [
-        {
-          "text": "腾讯云宣布，将从2026年12月8日0点起，对混元3D 3.6及混元3D Texture相关接口的积分计费方式进行梳理与优化，改为按标准、高清、8K超清三档分辨率分别计费。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/707.htm"
-        },
-        {
-          "text": "混元3D 3.6于2026年11月27日发布，最高模型面数可由150万提升至200万，贴图分辨率最高由4K提升至8K。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/707.htm"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据腾讯云称，本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效。",
-          "source": "IT之家",
-          "url": "https://www.ithome.com/1/037/707.htm"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/037/707.htm",
-          "is_primary": false,
-          "published_at": "2026-12-06T16:27:35+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T16:27:35+08:00",
-      "updated_at": "2026-12-06T16:27:35+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "腾讯云12月8日起按三档分辨率调整混元3D积分",
-      "lead_zh": "腾讯云宣布，将从12月8日0点起对混元3D 3.6及相关纹理接口按标准、高清、8K超清三档分辨率分别计费，并称此次调整不涉及积分单价。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "IT之家12月6日报道，腾讯云当天宣布，将在**2026年12月8日0点**对混元3D 3.6（Hy3D 3.6）及混元3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行梳理与优化。优化后，接口将支持按标准、高清、**8K**超清三档分辨率分别计费，用户可按业务场景选择，计费按所选档位执行，用量与档位一一对应。",
-            "混元3D 3.6于**2026年11月27日**发布，面向专业3D创作，重点优化高模与PBR材质贴图。相比3.1版本，最高模型面数由**150万**提升至**200万**，贴图分辨率最高由**4K**提升至**8K**。该模型通过腾讯云大模型服务平台TokenHub提供API。文中「积分」是按次后付费、按日结算的计费单位，未成功返回可用结果的任务不计费。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "计费怎么变",
-          "paras": [
-            "据腾讯云称，本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效。IT之家还提到，按该公司此前公布的信息，**1**积分等于**0.12**元，Hy3D 3.6每次生成原消耗**25至75**积分，约合**3至9**元；由于单价不变，单次价格将随所选档位所需积分变化。标准与高清档位所需积分也做了相应优化。"
-          ],
-          "sources": [
-            "IT之家"
-          ]
-        }
-      ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n11b350b570b3",
-      "category": "大模型与产品",
-      "importance": 1,
-      "verified": false,
-      "title": "微软亚洲研究院开源极简Agent框架Freehand",
-      "original_title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "summary": "微软亚洲研究院联合西交、浙大、复旦推出开源Agent框架Freehand，只给模型约200词说明、一个bash工具和可自行编辑的记忆文件。评测称其平均得分高出各家官方框架5.1%，单任务平均成本下降49%，项目已按MIT协议开源。",
-      "facts": [
-        {
-          "text": "微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent框架Freehand，已在GitHub以MIT协议开源并上线PyPI。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515599.html"
-        },
-        {
-          "text": "该框架去掉冗长系统提示和大量专用工具，只保留约200词运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮显示开销的资源仪表盘。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515599.html"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据评测称，在五大领域基准和三款前沿模型上，Freehand平均得分高出各家官方Harness 5.1%，单任务平均成本下降49%，同机复测中平均速度也更快。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515599.html"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515599.html",
-          "is_primary": false,
-          "published_at": "2026-12-06T12:13:24+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T12:13:24+08:00",
-      "updated_at": "2026-12-06T12:13:24+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "微软亚洲研究院开源极简Agent框架Freehand",
-      "lead_zh": "微软亚洲研究院等团队推出开源框架Freehand，只给模型约200词说明和一个bash工具；评测称其平均得分高出各家官方框架5.1%，单任务成本下降49%。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "量子位报道，微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent框架Freehand。它去掉动辄数千词的系统提示、数十个专用工具和固定阈值的自动上下文压缩，只给大模型约**200**词运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，以及每轮一行显示开销的资源仪表盘。项目已按MIT协议在GitHub开源并上线PyPI。",
-            "面向模型一侧，初始静态前缀被砍到约**0.35K** token，系统提示只说明循环如何运转、有哪些工具以及如何修改记忆，不规定具体工作流。bash接口默认超时**120**秒，可在**1到86400**秒之间选择。量子位提醒，Freehand目前没有内置沙箱和执行审批弹窗，命令以本地用户权限运行，建议在容器或虚拟机中隔离测试。"
-          ],
-          "sources": [
-            "量子位"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "效果怎么说",
-          "paras": [
-            "据报道，团队在Terminal-Bench 4、Terminal-Bench Science、Agents' Last Exam、OSWorld 2.1和AutomationBench等五大领域基准上，对GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon三款前沿模型做了评测。结果显示，Freehand平均得分高出Codex、Claude Code、Gemini CLI等官方Harness **5.1%**，还将单任务平均成本砍掉**49%**，同机同步复测中平均速度也最快。"
-          ],
-          "sources": [
-            "量子位"
-          ]
-        }
-      ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "n405f9413daa9",
-      "category": "AI公司与融资",
-      "importance": 1,
-      "verified": false,
-      "title": "黄仁勋持股约3.58%，预测市场赌他或再失CEO之位",
-      "original_title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-      "summary": "量子位回顾称，黄仁勋12月3日出席听证会后，英伟达股价大跌7.8%、盘后又跌3.5%；预测市场Polymarket上，他在2027年底前再次失去CEO之位的概率升至50%。文章指出，在约4万亿美元市值的公司里，他持股仅约3.58%。",
-      "facts": [
-        {
-          "text": "量子位报道，黄仁勋12月3日出席直播听证会后，英伟达股价大跌7.8%，盘后又下跌3.5%。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515585.html"
-        },
-        {
-          "text": "预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率升至50%。文章称，在约4万亿美元市值的英伟达，他持股约3.58%。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515585.html"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据黄仁勋在听证会上解释没有二号人物的原因称，技术变化太快，若十年前就指定接班人，这个人恰恰会是今天最不合适的人选。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515585.html"
-        }
-      ],
-      "analysis": [
-        {
-          "text": "量子位认为，黄仁勋经营权威很强，但持股比例低且公司采用一股一票，使其控制权在法律上相对脆弱，听证会议员也提到「关键人物风险」。",
-          "source": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515585.html"
-        }
-      ],
-      "sources": [
-        {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/515585.html",
-          "is_primary": false,
-          "published_at": "2026-12-06T12:01:42+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T12:01:42+08:00",
-      "updated_at": "2026-12-06T12:01:42+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "黄仁勋持股约3.58%，预测市场赌他或再失CEO之位",
-      "lead_zh": "量子位称，黄仁勋出席听证会后英伟达股价大跌，预测市场上他在2027年底前再失CEO之位的概率升至五成；在约4万亿美元市值的公司里，他持股约3.58%。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "量子位报道，12月3日黄仁勋出席直播听证会后，英伟达股价大跌**7.8%**，盘后又下跌**3.5%**。预测市场Polymarket上，他在2027年底前再次失去CEO之位的概率升至**50%**。文章指出，在约**4万亿美元**市值的英伟达，黄仁勋持股约**3.58%**，近十年大致在3.5%至4%之间浮动。",
-            "文章梳理，公司上市采用一股一票。黄仁勋持股从IPO前的**13.1%**降至上市后的**10.8%**，后又因融资、期权激励和员工购股计划持续稀释，2013年一度降至**3.79%**，2014年初因回购回升至**4.20%**。听证会上，议员以其下有**60**名直接汇报、没有传统二号人物为由，提出「关键人物风险」。"
-          ],
-          "sources": [
-            "量子位"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "他怎么回应",
-          "paras": [
-            "据黄仁勋解释没有二号人物的原因称，技术变化实在太快，「如果我在10年前就指定了接班人，那么这个人恰恰会是今天最不合适的人选」。参议员随后问他，是否想过也许几年前他是最合适的CEO、但现在已经不是，以及他认为自己是否不可替代。量子位认为，创始人的经营威望终究无法从法律上完全控制公司，并据此把他与历史上其他创始人出局案例相提并论。"
-          ],
-          "sources": [
-            "量子位"
-          ]
-        }
-      ],
-      "image_url": "",
-      "image_source": "",
-      "image_origin_url": "",
-      "fulltext_status": "",
-      "read_minutes": 0
-    },
-    {
-      "id": "na4b9dcbbca5b",
-      "category": "行业动态",
-      "importance": 1,
-      "verified": false,
-      "title": "布鲁克林艺术空间因承办Palantir年会遭抵制并道歉",
-      "original_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "布鲁克林红钩区非营利艺术空间Pioneer Works因承办Palantir假日派对遭到强烈抵制并公开道歉。多名驻场艺术家发声反对，文学艺术节被迫取消，至少一名员工辞职，场馆承诺在2027年1月15日前公布企业租场审批政策。",
-      "facts": [
-        {
-          "text": "布鲁克林红钩区非营利艺术空间Pioneer Works因承办Palantir假日派对遭到强烈抵制，并被迫公开道歉。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-        },
-        {
-          "text": "其Press Play文学艺术节被取消，一名保安因袭击报道场外抗议的Hell Gate记者而被捕，至少一名员工辞职。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-        }
-      ],
-      "claims": [
-        {
-          "text": "据该场馆声明称，不应接受这家使命与自身不符的公司预订，租赁收入不能成为接受所有客户的理由，并为此道歉。",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-        }
-      ],
-      "analysis": [],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-          "is_primary": false,
-          "published_at": "2026-12-06T06:46:47+08:00"
-        }
-      ],
-      "published_at": "2026-12-06T06:46:47+08:00",
-      "updated_at": "2026-12-06T06:49:05+08:00",
-      "status": "normal",
-      "summary_mode": "ai",
-      "title_zh": "布鲁克林艺术空间因承办Palantir年会遭抵制并道歉",
-      "lead_zh": "布鲁克林非营利艺术空间Pioneer Works因承办Palantir假日派对遭到强烈抵制并公开道歉，多名艺术家取消活动，场馆承诺将制定企业租场审批政策。",
-      "body_zh": [
-        {
-          "kind": "facts",
-          "heading": "发生了什么",
-          "paras": [
-            "《The Verge》报道，布鲁克林红钩区非营利艺术空间Pioneer Works因承办Palantir假日派对遭到强烈抵制，并被迫道歉。包括驻场艺术家DJ Haram在内的数十名艺术家发声反对；场馆取消了Press Play文学艺术节，一名保安因袭击报道场外抗议的Hell Gate记者而被捕。",
-            "报道称，多数员工直到Palantir开始为派对卸货时才知道租场方是谁，至少一名员工因此辞职。艺术家几乎立即取消出演，Finnegan Shannon和LaJuné McMillian还把互动装置提前两周结束。Palantir是政府与军方承包商，据报道已为美国移民及海关执法局工作多年，被许多艺术家视为与该空间使命相悖。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        },
-        {
-          "kind": "claims",
-          "heading": "场馆怎么说",
-          "paras": [
-            "据Pioneer Works声明称，「昨晚我们的空间承接了一场私人租赁，对方公司的使命与我们并不一致。我们本不应接受这次预订。租赁收入支持我们的项目，但这并不能成为接受所有客户的理由……这件事我们做错了，我们很抱歉。」该场馆还表示将制定「评估和批准企业租场的正式政策」，并计划在**2027年1月15日**前公布。"
-          ],
-          "sources": [
-            "The Verge"
-          ]
-        }
-      ],
-      "image_url": "img/520acafc800077685c89e439fe9bdbfd1f7b1c2f.jpg",
-      "image_source": "The Verge",
-      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png",
       "fulltext_status": "",
       "read_minutes": 0
     }

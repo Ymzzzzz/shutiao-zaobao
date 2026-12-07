@@ -1,0 +1,62 @@
+{
+  "id": "n3be711fd5084",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "澳大利亚高校推出让AI爬虫读不懂文字的字体",
+  "original_title": "Sans AI font turns scraped web text into gibberish for AI bots",
+  "summary": "澳大利亚皇家墨尔本理工大学（RMIT）开发了Sans AI字体，让网页文字对人仍可正常阅读，但AI爬虫抓取到底层文本时只能得到乱码。学校提供Chrome扩展和PDF转换工具，但文字识别软件仍能从截图中读取文字。",
+  "facts": [
+    {
+      "text": "澳大利亚RMIT大学开发了Sans AI字体，把每个字符替换为随机的隐藏编码，只有为该文档创建的字体文件才能把这些编码显示为原本的字母。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "is_primary": false,
+      "published_at": "2026-12-08T04:39:38+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T04:39:38+08:00",
+  "updated_at": "2026-12-08T04:39:38+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "澳大利亚高校推出让AI爬虫读不懂文字的字体",
+  "lead_zh": "澳大利亚RMIT大学开发了Sans AI字体，让网页文字对人仍可正常阅读，但AI爬虫抓取到底层文本时只能得到乱码，不过它无法保护截图中的文字。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "澳大利亚皇家墨尔本理工大学（RMIT）设计了Sans AI，目的是让文字对人保持可读，同时让AI爬虫更难提取。据RMIT介绍，Sans AI把每个字符替换为随机的隐藏编码，只有为该文档创建的字体文件才能把这些编码显示为原本的字母；复制或抓取底层文本，得到的就是乱码。",
+        "RMIT为网页提供了一个Chrome扩展，用户可以选中文字，右键将其打乱，再用网页字体发布。任何人都可以使用这个扩展，RMIT的教职工和学生可免费使用。对于PDF格式的剧本、文章和书籍，RMIT还提供一个保留换行和缩进的转换工具。该字体的**395个**字符都与Courier字体中对应字符等宽，并支持多种澳大利亚原住民语言。据RMIT称，Chrome扩展和PDF转换工具都完全在本地电脑上运行。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "局限与背景",
+      "paras": [
+        "文字识别软件仍然可以从截图中提取可见的文字。被修改的字符编码也可能干扰对底层文本的正当使用，例如复制、搜索或机器翻译。RMIT表示，其主要目标是阻止机器人大规模被动抓取文本。",
+        "改用Sans AI不会删除机器人已经抓取、下载或存档的副本；但如果机器人尚未抓取某个页面，这种字体旨在保护它免受未来的抓取。这个项目是人类与AI围绕网络内容展开的军备竞赛的又一例证。据Cloudflare称，**2026年**是其观察到的互联网流量中非人类来源首次超过一半的一年。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/e96afe7842dfc2b8638fe691f2ba6018e414d855.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

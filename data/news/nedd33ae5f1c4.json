@@ -1,0 +1,62 @@
+{
+  "id": "nedd33ae5f1c4",
+  "category": "政策与安全",
+  "importance": 1,
+  "verified": true,
+  "title": "在AgentCore网关边界用护栏策略拦截有害内容",
+  "original_title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+  "summary": "AWS介绍如何通过AgentCore中的Policy和原生Amazon Bedrock Guardrails，在Amazon Bedrock AgentCore Gateway边界对请求和工具输出进行内容安全评估，在有害内容到达智能体之前将其拦截，且无需修改智能体代码。",
+  "facts": [
+    {
+      "text": "AWS介绍如何在Amazon Bedrock AgentCore Gateway边界，用Policy in AgentCore和原生Bedrock Guardrails评估请求和工具输出，拦截有害内容。",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
+    }
+  ],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "is_primary": true,
+      "published_at": "2026-12-08T00:22:10+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T00:22:10+08:00",
+  "updated_at": "2026-12-08T00:22:10+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "在AgentCore网关边界用护栏策略拦截有害内容",
+  "lead_zh": "AWS介绍如何通过AgentCore中的Policy和原生Bedrock Guardrails，在网关边界评估请求和工具输出，在有害内容到达智能体之前将其拦截，无需修改智能体代码。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "部署智能体时，内容安全是从模型到工具再到连接它们的网关、每个组件都要共同面对的问题。AWS这篇博客介绍，借助AgentCore中的Policy，可以在网关边界执行护栏，在请求和工具输出到达智能体之前进行评估，而无需在智能体代码中添加逻辑。",
+        "AgentCore中的Policy是一项授权能力，用于控制AI智能体被授权执行哪些操作。用护栏增强策略后，这种控制扩展到了操作的内容，实际上把内容安全变成了一个授权决策。策略引擎会评估对网关目标的每次调用的输入，该目标可以是工具、智能体或模型，也会评估已授权操作的输出。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "工作方式与部署",
+      "paras": [
+        "检测和拦截发生在内容到达智能体或下游系统之前，而且评估在智能体代码之外进行。Policy可附加到已经部署的AgentCore Gateway上，不需要新的基础设施。请求到达网关时，策略引擎确定适用哪些护栏，提取策略中指定的数据字段，并通过Amazon Bedrock调用护栏；如果评估结果超过配置的阈值，策略就拒绝该请求。工具调用产生的结果也按同样流程处理。",
+        "博客使用AWS CDK在用户的AWS账户中部署一个技术栈，其中包括智能体运行时及其代码、带有两个目标的网关、策略引擎、全部七条策略，以及用于检查决策的日志投递。博客称，借助这一机制可以在智能体网关上添加内容过滤、提示词安全过滤和敏感信息检测策略；例如当请求匹配暴力内容规则时，网关会在其到达智能体之前将其拦截。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/09e1806d59a02d24be61fa67c620d4b3d4be4f99.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21763-featured-image.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
