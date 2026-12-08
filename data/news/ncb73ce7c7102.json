@@ -1,0 +1,56 @@
+{
+  "id": "ncb73ce7c7102",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "新研究提出 wizmos，用可调控件探索文生图的视觉属性",
+  "original_title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+  "summary": "一篇论文提出 wizmos（文字小工具），这是附着在提示词词语上的可复用参数化控件，把有意义的属性参数映射到相应的视觉变化。每个控件提供连续的属性范围，例如色轮或二维空间区域，构建后可跨生成复用并组合。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.35512",
+      "is_primary": true,
+      "published_at": "2026-12-08T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T08:00:00+08:00",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "新研究提出 wizmos，用可调控件探索文生图的视觉属性",
+  "lead_zh": "一篇论文提出可复用的参数化控件 wizmos，附着在提示词的词语上，让用户通过色轮或二维区域等连续范围，探索文生图模型未指定的视觉属性。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "文生图模型的输入提示词会留下许多未指定的视觉选择，而探索这些选择的方法很少。一篇论文提出 wizmos（文字小工具）：附着在提示词词语上的可复用、参数化控件，把有意义的属性参数映射到相应的视觉变化。",
+        "每个控件提供一个针对该属性的连续范围，例如色轮或二维空间区域，用户可以在其中探索该属性的不同取值。控件构建完成后，可以在不同生成之间迁移，也可以在同一物体上或不同物体之间组合，形成一个可复用的工具箱，用来探索生成模型未指定的选择。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "方法与评估",
+      "paras": [
+        "这一通用框架学习从属性参数到上下文相关文本状态偏移的映射，作用在一个冻结的多模态扩散 Transformer 上。研究者拟合这些映射，使视觉效果沿着属性尺度连续变化，这些尺度通过几何测量、参考比较，或预测器和视觉语言模型的评分来定义。",
+        "论文展示了涵盖几何、外观以及语义和感知属性的控件，其中包括以往方法不支持的设定和参数化方式。研究者评估了控件的准确性、渐进性、内容保持、迁移和组合能力，并展示了交互式编辑和探索方面的应用。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/f2fff79bd3ed16b35fdf35c43bf939feae9920cb.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35512.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

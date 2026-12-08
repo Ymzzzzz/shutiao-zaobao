@@ -1,0 +1,81 @@
+{
+  "id": "n04cd69e36341",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌分析推出 Ask Advisor，用对话回顾 2026 年表现",
+  "original_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "summary": "谷歌在 Google Analytics 中推出基于 Gemini 的对话式体验 Ask Advisor，作为年底回顾伙伴，帮助用户弄清 2026 年哪些做法有效及原因，并可继续追问。目前以测试版面向英语属性提供。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "is_primary": true,
+      "published_at": "2026-12-09T01:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T01:00:00+08:00",
+  "updated_at": "2026-12-09T01:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌分析推出 Ask Advisor，用对话回顾 2026 年表现",
+  "lead_zh": "谷歌在 Google Analytics 中推出基于 Gemini 能力的对话式体验 Ask Advisor，帮助用户回顾 2026 年的表现并追问原因，目前以测试版面向英语属性提供。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌在 Google Analytics 中推出 Ask Advisor。谷歌建议，在敲定 **2027** 年计划之前，先弄清 **2026** 年实际哪些做法有效，以及原因。Ask Advisor 是一种基于 Gemini 能力构建的智能体式对话体验，被定位为年底回顾伙伴，帮助用户挖掘清晰的经验和洞察。",
+        "谷歌举例，用户可以问：“按月显示 **2026** 年收入，以及哪些年龄段转化最好。”随后再追问：“为什么我们的全漏斗转化率在 Cyber Week 期间下降，购物者在哪里流失？”谷歌称，Ask Advisor 不只是报告变化，还会诊断变化，用户可以继续追问，了解更多。如果着眼明年，也可以问“如何创建受众？”或“我有多少个数据流？”。目前 Ask Advisor 在 Google Analytics 中以测试版提供，面向英语属性；更多提示词技巧可在帮助中心查看。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/82bf7697953a1ac4b28d5783d9200ae15734f11d.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "By Anant Nawalgaria & Frank Guan",
+    "author_title_zh": "",
+    "published_at": "2026-12-08",
+    "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "title_zh": "在规划 2027 年之前，用 Google Analytics 中的 Ask Advisor 看看 2026 年哪些做法有效。",
+    "dek_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "dek_zh": "用 Google Analytics 中的 Ask Advisor 回顾你的 2026 年业绩。利用对话式的 Gemini 洞察来诊断表现。了解详情。",
+    "word_count_zh": 271,
+    "read_minutes": 1,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "在敲定你的 2027 年计划之前，先弄清 2026 年实际哪些做法有效，以及原因。Google Analytics 中的 Ask Advisor 是一种基于 Gemini 能力构建的智能体式对话体验——一个年底回顾伙伴，帮助挖掘清晰的经验和洞察。",
+        "en": "Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
+      },
+      {
+        "t": "p",
+        "zh": "例如，你可以说：“按月显示 2026 年的收入，以及哪些年龄段的转化最好。”然后再追问原因：“为什么我们的全漏斗转化率在 Cyber Week 期间下降了，购物者是在哪里流失的？”Ask Advisor 不只是报告变化，而是会诊断变化，你可以继续追问，了解越来越多的内容。",
+        "en": "For example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
+      },
+      {
+        "t": "p",
+        "zh": "如果你在展望明年，只需直接问：“我怎样创建受众？”，或者“我有多少个数据流？”。",
+        "en": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
+      },
+      {
+        "t": "p",
+        "zh": "Ask Advisor 目前在 Google Analytics 中以测试版形式提供，面向英语属性。更多提示词技巧可在帮助中心查看。",
+        "en": "Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center."
+      }
+    ]
+  }
+}

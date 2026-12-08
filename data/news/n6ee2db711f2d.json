@@ -1,0 +1,56 @@
+{
+  "id": "n6ee2db711f2d",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": false,
+  "title": "亚马逊在得州重新测试送货机器人，距上次放弃近四年",
+  "original_title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "summary": "亚马逊在放弃首次尝试近四年后，重新在得克萨斯州奥斯汀小规模测试送货机器人。新机器人是带轮子的四足机器人，采用今年收购的瑞士公司 RIVR 的技术，最高时速约 14 公里，测试期间由人工监督。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "is_primary": false,
+      "published_at": "2026-12-09T03:53:50+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T03:53:50+08:00",
+  "updated_at": "2026-12-09T03:53:50+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊在得州重新测试送货机器人，距上次放弃近四年",
+  "lead_zh": "亚马逊在放弃首次尝试近四年后，重新在得州奥斯汀小规模测试带轮子的四足送货机器人，采用今年收购的瑞士公司 RIVR 的技术，测试期间由人工监督。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "在放弃首次尝试近四年后，亚马逊重新开始测试把包裹送到客户家门口的送货机器人。最新的送货机器人是带轮子的四足机器人，具备一定的爬楼梯能力，已经在得克萨斯州奥斯汀亮相。亚马逊设想这类机器人与人类配送员协同工作，以便同时完成更多投递，并表示出于安全考虑，测试期间机器人在人工监督下运行。",
+        "亚马逊在 **12 月 7 日**的博客中说：“我们目前正在奥斯汀通过小规模实验，在真实环境中测试这项技术。”不想让送货机器人出现在家门口的客户，可以联系客服选择退出。亚马逊此前从 **2019** 年起在华盛顿州测试名为 Amazon Scout 的六轮送货机器人，但只限于人行道等平坦路面，后来逐步扩展到加州、佐治亚州和田纳西州，并于 **2022** 年停止该项目。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "机器人与其他布局",
+      "paras": [
+        "奥斯汀测试的机器人采用了亚马逊今年早些时候收购的瑞士物理 AI 和机器人公司 RIVR 的技术。机器人配备摄像头、激光雷达等传感器，最高时速 **8.7 英里**（**14 公里**），是步行速度的两倍多。RIVR 网站称，机器人依靠仿真中的强化学习和基于真实数据的监督学习来学会导航。不过，专注亚马逊卖家的顾问 Will Tjernlund 在社交媒体上分享的视频显示，有人用手柄遥控这样一台送货机器人。",
+        "亚马逊对送货机器人的未来态度较为保留，表示不急于扩大测试。相比之下，亚马逊今年大力扩展 Prime Air 送货无人机业务。**11 月**下旬，亚马逊发言人称 Prime Air 无人机每天飞行近 **6000** 架次，今年已投递“数十万个包裹”。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    }
+  ],
+  "image_url": "img/f141b5a54da23af59d63e2634d3a0f879aa89b1b.jpg",
+  "image_source": "Ars Technica",
+  "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

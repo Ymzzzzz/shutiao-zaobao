@@ -1,0 +1,167 @@
+{
+  "id": "ncc87b25e8611",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "Perplexity 用 Codex 和 Daybreak 构建并保护 AI 搜索",
+  "original_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "summary": "OpenAI 客户案例介绍，Perplexity 的 Computer 可协调 GPT-6 Astra 和 GPT-6 Sol 等模型帮用户完成复杂任务；其工程团队用 Codex 写代码、测试和审查，安全团队则用 Cyber 模型和 Daybreak 做安全审查。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "is_primary": true,
+      "published_at": "2026-12-08T16:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T16:00:00+08:00",
+  "updated_at": "2026-12-08T16:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Perplexity 借助 OpenAI 的编程和安全工具构建并保护 AI 搜索",
+  "lead_zh": "OpenAI 客户案例称，Perplexity 的智能体平台可协调多个 GPT-6 模型完成复杂任务，其团队用 Codex 开发软件，并用 Daybreak 排查安全问题。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 发布客户案例，介绍 Perplexity 如何用 Codex 和 Daybreak 构建并保护 AI 搜索。Perplexity 企业与基础设施工程副总裁 Nate Kupp 说，Perplexity 是一个帮助用户“把事情做完”的工作智能体，他正在参与构建面向知识工作的智能体平台 Computer。",
+        "Computer 协调包括 GPT-6 Astra 和 GPT-6 Sol 在内的多个模型，帮助用户完成从写软件到制作文档的任务。用户可以选择模型，也可以让 Computer 根据任务难度代为选择。Nate 表示欢迎 GPT-6.1 Sol 的推出。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 Nate 称，Perplexity 工程团队在所有软件开发中使用 Codex 和 GPT-6 Astra 等 OpenAI 模型，包括写代码和测试、审查代码，以及检查拉取请求的安全影响。工程师主要在一批远程开发实例上运行 Codex，也可以在手机上或直接在 Slack 里触发工作，让 Codex 生成拉取请求。",
+        "安全方面，Perplexity 一直在用 Cyber 模型和 Daybreak 网络安全平台，对其产品和基础设施做大量安全审查。Nate 称，Cyber 和 Daybreak 对安全团队“价值巨大”，Daybreak 帮助团队“把多个系统之间的线索串起来”：单个系统本身可能看不出安全问题，但把几个系统放在一起看，就可能发现需要处理的问题。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/73a223e9f4cbb5e267db97947d968902901e0e9d.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-04",
+    "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "title_zh": "Perplexity 借助 Codex 和 Daybreak 构建并保护 AI 搜索",
+    "dek_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "dek_zh": "了解 Perplexity 用户如何借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，而其工程师则使用 Codex 和 Daybreak 构建软件。",
+    "word_count_zh": 871,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Perplexity（在新窗口中打开）是一个工作智能体，目标是帮助用户“把事情做到完成”，Perplexity 负责企业和基础设施的工程副总裁 Nate Kupp 说。为了支持这一使命，他正在帮助构建 Perplexity 面向知识工作的智能体平台：Computer。",
+        "en": "Perplexity⁠(opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer."
+      },
+      {
+        "t": "p",
+        "zh": "Computer 协调包括 GPT‑6 Astra 和 GPT‑6 Sol 在内的多个模型，帮助用户完成从编写软件到制作文档的各种任务。Perplexity 的团队使用 Codex 和 GPT‑6 模型来构建自己的软件，而 Daybreak 则帮助发现各个系统中的安全问题。",
+        "en": "Computer coordinates models, including GPT‑6 Astra⁠ and GPT‑6 Sol⁠, to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems."
+      },
+      {
+        "t": "p",
+        "zh": "“我们对 GPT-6 Sol 和 GPT-6 Astra 的表现感到非常兴奋，尤其是在编程和软件任务方面。”",
+        "en": "“We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.”"
+      },
+      {
+        "t": "h",
+        "zh": "用 GPT‑6 完成长周期任务",
+        "en": "Completing long-horizon tasks with GPT‑6"
+      },
+      {
+        "t": "p",
+        "zh": "“我们的目标是帮助用户把事情做到完成，即使是可能需要数小时乃至数天的非常复杂、周期很长的工作，”Nate 说。为了完成这类工作，Computer 让用户可以选择模型，包括 GPT‑6 Astra 和 GPT‑6 Sol。用户也可以让 Computer 替他们选择模型，使智能水平与任务要求相匹配。",
+        "en": "“Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task."
+      },
+      {
+        "t": "p",
+        "zh": "Perplexity 努力让用户用上最新的模型能力，Nate 对 GPT‑6.1 Sol 的发布表示欢迎。“我们一直在努力推动性能和质量的前沿，并降低成本，”他说。",
+        "en": "Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says."
+      },
+      {
+        "t": "p",
+        "zh": "Ultrafast 模式为 Perplexity 提供了另一种改善用户体验的方式，尤其是在金融、法律等 Nate 认为性能特别重要的工作流中。",
+        "en": "Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important."
+      },
+      {
+        "t": "h",
+        "zh": "把软件开发生命周期中更多的工作交给 Codex",
+        "en": "Handing more of the software development lifecycle to Codex"
+      },
+      {
+        "t": "p",
+        "zh": "据 Nate 介绍，Perplexity 的工程团队在所有软件开发工作中都使用 Codex 和 GPT‑6 Astra 等 OpenAI 模型，包括编写代码和测试、审查代码，以及审查拉取请求（pull request）的安全影响。",
+        "en": "Perplexity’s engineering team uses Codex⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate."
+      },
+      {
+        "t": "p",
+        "zh": "他补充说，团队越来越能够“把整个端到端的软件工程生命周期接过来，并把其中越来越多的部分交给编程智能体”。",
+        "en": "He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.”"
+      },
+      {
+        "t": "p",
+        "zh": "工程师主要在一批远程开发实例上运行 Codex。“工程师在外出时只用手机、甚至直接在 Slack 里就能产出代码，触发工作，然后让 Codex 去生成拉取请求，”Nate 说。",
+        "en": "Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate."
+      },
+      {
+        "t": "h",
+        "zh": "借助 Cyber 和 Daybreak 加强平台安全",
+        "en": "Strengthening platform security with Cyber and Daybreak"
+      },
+      {
+        "t": "p",
+        "zh": "Perplexity 一直在对其产品和基础设施进行大量安全审查，期间测试了 Cyber 模型和 Daybreak 网络安全平台。",
+        "en": "Perplexity has been testing Cyber models and the Daybreak⁠ cybersecurity platform in extensive security reviews of its product and infrastructure."
+      },
+      {
+        "t": "p",
+        "zh": "“Cyber 和 Daybreak 给我们的安全团队带来了巨大价值。”",
+        "en": "“Cyber and Daybreak have been a huge value to our security team.”"
+      },
+      {
+        "t": "p",
+        "zh": "Daybreak 帮助安全团队“把许多系统之间的线索串联起来”，Nate 说。单个系统单独看可能并不显得存在安全问题，但把几个系统放在一起看，就可能发现团队需要处理的问题。",
+        "en": "Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address."
+      },
+      {
+        "t": "p",
+        "zh": "从完成复杂任务，到构建和审查支撑这些任务的平台，Perplexity 与 OpenAI 技术的合作，支持着它帮助用户“把事情做到完成”的目标。",
+        "en": "From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’"
+      },
+      {
+        "t": "h",
+        "zh": "OpenAI <3 初创公司",
+        "en": "OpenAI <3 startups"
+      },
+      {
+        "t": "h",
+        "zh": "获取 OpenAI for Business 动态",
+        "en": "Get OpenAI for Business updates"
+      },
+      {
+        "t": "p",
+        "zh": "产品更新、实用指南、即将举办的活动等。",
+        "en": "Product updates, practical guides, upcoming events, and more."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "n9bf174e04405",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS 支持用命令行把 Strands Box 沙箱部署到 AgentCore",
+  "original_title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+  "summary": "AWS 在 re:Invent 2026 宣布，可用 AgentCore 命令行工具把开源沙箱 Strands Box 部署到 Amazon Bedrock AgentCore 运行时。智能体在独立微虚拟机中的 Box 里运行，工具凭证由网关注入，智能体本身不持有密钥。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "is_primary": true,
+      "published_at": "2026-12-09T03:17:05+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T03:17:05+08:00",
+  "updated_at": "2026-12-09T03:17:05+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS 支持用命令行把 Strands Box 沙箱部署到 AgentCore",
+  "lead_zh": "AWS 在年度大会 re:Invent 2026 上宣布，可用命令行工具把开源沙箱 Strands Box 部署到 AgentCore 运行时，形成多层隔离，工具凭证由网关持有。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "AI 智能体可以运行命令、写代码、调用接口，这些能力也让它们难以被信任。**10 月**，AWS 以开发者预览形式推出开源沙箱 Strands Box，把操作系统层面的隔离与细粒度策略结合，策略用开源治理语言 Dogwood 编写。**11 月初**，Strands Box 登陆 Linux，但部署到云端需要自己打包并手动配置 AWS 资源。",
+        "在 re:Invent 2026 上，AWS 宣布可以用 AgentCore 命令行工具把 Strands Box 部署到 Amazon Bedrock AgentCore 运行时。智能体运行在 Box 中，Box 又位于该会话专属的微虚拟机内。出站流量经过 AgentCore 网关，网关在微虚拟机之外注入凭证，智能体不持有工具密钥。还可以把智能体放进没有互联网出口的虚拟私有云。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "各层分别管什么",
+      "paras": [
+        "AgentCore 运行时为每个会话提供独立的 Firecracker 微虚拟机，形成硬件边界。Strands Box 在更高一层工作，用内核约束智能体，其 Dogwood 策略引擎逐一判断文件路径、命令、HTTP 请求和 MCP 工具调用，还能根据智能体已经做过的事决定是否放行，例如读取客户数据后阻止外发邮件。",
+        "请求流程是：Box 的出口代理拦截智能体的请求，策略引擎决定是否允许；允许的请求被转到网关，网关再附上目标的凭证并转发。文章提醒，AgentCore 网关不应用 Dogwood 规则，逃出 Box 的智能体不再受其约束，但仍受网关目标范围和最小权限角色等限制。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

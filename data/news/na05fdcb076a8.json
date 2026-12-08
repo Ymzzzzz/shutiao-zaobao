@@ -1,0 +1,107 @@
+{
+  "id": "na05fdcb076a8",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": false,
+  "title": "Anthropic 禁止用 Claude 研究常用加密算法的漏洞",
+  "original_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "summary": "Anthropic 周二表示，已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中启用新的防护措施，禁止所有用户用 Claude 研究破解广泛使用的加密标准的方法，网络安全验证计划的成员也不例外。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "is_primary": false,
+      "published_at": "2026-12-09T03:45:07+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T03:45:07+08:00",
+  "updated_at": "2026-12-09T03:45:07+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic 禁止用 Claude 研究常用加密算法的漏洞",
+  "lead_zh": "Anthropic 表示已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中启用新防护，禁止所有用户用 Claude 研究破解广泛使用的加密标准，网络安全验证计划成员也不例外。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "在外界对 AI 可能被武器化的担忧中，Anthropic 决定禁止用户用 Claude 研究广泛使用的加密标准中的漏洞。公司周二表示，新的防护措施已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中生效，适用于所有用户。禁令甚至延伸到 Anthropic 的网络安全验证计划，这是一组经过验证的安全专业人员，原本可以较宽松地使用其模型做安全研究。",
+        "Anthropic 在网站更新中说：“这些新防护涵盖旨在寻找破解广泛使用的密码学的新方法的研究，例如针对当今标准算法、其后量子替代方案或安全通信协议设计的攻击。”公司还提醒，这些变化可能拦截“一些并不违规的工作”，包括与密码学重叠的某些数学研究，但会继续努力减少这种情况。新限制并非为了阻止其他不针对破解广泛使用算法的加密相关工作。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "政策背景",
+      "paras": [
+        "这一政策变化发生在过去一周的一系列相关进展之后。**12 月 2 日**，美国国家安全局发出警告，敦促企业采用后量子密码算法；仅一天后，多家科技公司也发表声明，敦促行业遵循政府建议。**12 月 5 日**，Anthropic 和 OpenAI 发表联合声明，称用其模型开展的密码学研究最近引起了联邦机构的警觉。",
+        "《纽约时报》周二报道，两家公司最近都在椭圆曲线密码学中发现了一个漏洞。椭圆曲线密码学是一种广泛使用的公钥加密，支撑着多种服务和应用的防护。该报称，Anthropic 在 **10 月**首先发现这一漏洞，OpenAI 据称在次月复现了它。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/7a4ffd5646d5f3d67508f67804ef0c6098610f93.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+  "fulltext_status": "ok",
+  "read_minutes": 2,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Lucas Ropek",
+    "author_title_zh": "",
+    "published_at": "2026-12-08",
+    "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "title_zh": "Anthropic 禁止使用 Claude 研究广泛使用的加密算法中的漏洞",
+    "dek_en": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "dek_zh": "Anthropic 推出了防护措施，旨在阻止 Claude 用户研究试图破解广泛使用的加密算法的方法。",
+    "word_count_zh": 625,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "随着人们对 AI 可能被武器化的担忧不断蔓延，Anthropic 决定禁止用户使用 Claude 研究广泛使用的加密标准中的漏洞。",
+        "en": "As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards."
+      },
+      {
+        "t": "p",
+        "zh": "该公司周二表示，新的防护措施已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中生效，并将适用于所有用户。这一限制甚至会延伸到 Anthropic 网络验证计划（Cyber Verification Program）的用户——这是一群经过验证的精英安全专业人员，他们被允许出于安全研究目的较为自由地使用 Anthropic 的模型。",
+        "en": "The company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply to all users. The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research."
+      },
+      {
+        "t": "p",
+        "zh": "“这些新的安全防护涵盖旨在寻找破解广泛使用的密码学的新方法的研究，例如针对当今标准算法、它们的后量子替代方案的攻击，或针对安全通信协议设计的攻击，”该公司在其网站的一次更新中说。",
+        "en": "“These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” the company said in an update to its website."
+      },
+      {
+        "t": "p",
+        "zh": "Anthropic 还警告说，这些变化可能会拦截“一些并不违规的工作”——包括某些与密码学有重叠的数学研究——但公司会继续努力，确保这种情况更少发生。新的限制并不是为了拦截其他涉及加密、但并非旨在破解广泛使用的算法的工作。",
+        "en": "Anthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematical research that overlaps with cryptography — but that the company would continue working to make sure that this happened less frequently. The new restrictions are not designed to block other kinds of work involving encryption that is not directed at breaking widely used algorithms."
+      },
+      {
+        "t": "p",
+        "zh": "这项政策变化发生在过去一周出现的一系列相关事态之后。首先是美国国家安全局在 12 月 2 日发出的一个令人警觉但含糊的警告，敦促各公司采用后量子密码算法。随后，仅仅一天之后，一批科技公司发布了它们自己的声明，敦促业界遵循政府的建议。",
+        "en": "The policy change follows a number of related developments that took place over the past week, beginning with an alarming but vague warning from the National Security Agency on December 2, which urged companies to embrace post-quantum cryptographic algorithms. Then, merely a day later, a coterie of tech companies released their own statement, urging industry to follow the government’s advice."
+      },
+      {
+        "t": "p",
+        "zh": "12 月 5 日，Anthropic 和 OpenAI 发布了一份联合声明，解释说使用它们的模型进行的密码学研究最近在联邦机构中敲响了警钟。",
+        "en": "On December 5th, Anthropic and OpenAI released a joint statement in which they explained that cryptography research conducted with their models had recently set off alarm bells at federal agencies."
+      },
+      {
+        "t": "p",
+        "zh": "《纽约时报》现在提供了更多背景，并于周二报道，两家公司最近都在椭圆曲线密码学中发现了一个漏洞。椭圆曲线密码学是一种广泛使用的公钥加密形式，为各种各样的服务和应用提供底层防护。该报指出，Anthropic 最早在 10 月发现了这个漏洞，此后据称 OpenAI 在次月复现了它。",
+        "en": "The New York Times has now provided additional context, reporting Tuesday that both companies had recently identified a vulnerability within elliptic curve cryptography, a widely used form of public-key encryption that undergirds defenses for a broad variety of services and applications. The newspaper notes that Anthropic first discovered the vulnerability in October, after which OpenAI is said to have reproduced it the following month."
+      }
+    ]
+  }
+}

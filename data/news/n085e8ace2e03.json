@@ -1,0 +1,56 @@
+{
+  "id": "n085e8ace2e03",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "亚马逊 Transcribe 推出同步转写接口，几秒返回完整文字稿",
+  "original_title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+  "summary": "亚马逊在 11 月 20 日推出 Amazon Transcribe 同步接口 TranscribeAudio，一次请求发送完整音频文件，几秒内在单个响应中返回完整文字稿，填补批量转写和流式转写之间的空白，价格为每分钟音频 0.0070 美元。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "is_primary": true,
+      "published_at": "2026-12-09T05:31:51+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T05:31:51+08:00",
+  "updated_at": "2026-12-09T05:31:51+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊 Transcribe 推出同步转写接口，几秒返回完整文字稿",
+  "lead_zh": "亚马逊推出 Amazon Transcribe 同步接口 TranscribeAudio，一次请求发送完整音频，几秒内返回完整文字稿，面向语音留言、录音通话等已录好的音频。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "在 **2026 年 11 月 20 日**之前，用 Amazon Transcribe 转写录音只有两种方式：批量转写把音频上传到 Amazon S3，启动任务后轮询或等待通知；流式转写则为实时音频打开持久连接，边录边发送。**11 月 20 日**，亚马逊推出同步接口 TranscribeAudio，不需要启动任务、轮询状态或保持连接，在单个响应中返回文字稿，使用与批量转写相同的转写引擎。",
+        "同步接口适合交互式场景，例如语音助手把录好的一轮用户发言转成文字、坐席辅助工具按需转写通话片段、媒体和协作应用中的片段转写，以及语音留言和语音笔记。如果智能体需要在用户说话时就作出反应，例如打断或全双工对话，则应使用流式转写。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "功能与价格",
+      "paras": [
+        "同步接口在一次请求和响应中支持词级时间戳、智能格式化、语言选择或识别、说话人分离、声道识别、自定义词汇、词汇过滤和个人身份信息脱敏。它接受最长 **1 小时**的音频，更长的音频或批量处理应使用批量转写。",
+        "该接口已在美国东部（弗吉尼亚北部）、美国东部（俄亥俄）、美国西部（俄勒冈）、亚太（孟买、首尔、新加坡、悉尼、东京）、加拿大（中部）、欧洲（法兰克福、爱尔兰、伦敦）和南美洲（圣保罗）等区域提供。价格为每分钟音频 **0.0070 美元**，按秒计费。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "n554819691c69",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "CentralSquare 通过五场 AWS 工作坊引入 AI 驱动开发",
+  "original_title": "How CentralSquare builds and tests software with AI-driven development",
+  "summary": "AWS 与 CentralSquare 在 2026 年 3 月至 6 月举办五场线下实操工作坊，团队用 Kiro 和 Claude Code 把 AI 驱动开发生命周期用于支持请求、测试补全和框架升级等实际工作，并把有效做法沉淀为共享技能库。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "is_primary": true,
+      "published_at": "2026-12-09T03:52:51+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T03:52:51+08:00",
+  "updated_at": "2026-12-09T03:52:51+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "CentralSquare 通过五场 AWS 工作坊引入 AI 驱动开发",
+  "lead_zh": "AWS 与 CentralSquare 举办五场线下工作坊，团队用 Kiro 和 Claude Code 把 AI 驱动开发生命周期用于支持请求、测试补全和框架升级等实际工作。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "CentralSquare Technologies 的开发者收到支持请求时，常常只有一张截图或验收标准不完整的工作项。地方政府依赖这些代码库处理公共安全与公共行政事务。**2026 年 3 月**至 **6 月**，AWS 与 CentralSquare 举办了 **5** 场线下实操工作坊，团队把 AI 驱动开发生命周期用于支持请求、测试覆盖缺口、框架升级、数据迁移和新功能开发。",
+        "第一步是集成，而不是写提示词。团队使用 Kiro 和 Claude Code，其中 Claude Code 在 Amazon Bedrock 上运行 Anthropic Claude 模型，并通过模型上下文协议（MCP）接入存放工单和持续集成流水线的 DevOps 系统。借助与监控系统的 MCP 连接，一名工程师大约 **1 分钟**就定位了一个问题，此前这类问题需要数小时的日志分析。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "CentralSquare 软件开发与 AI 副总裁 Brian Kronengold 说，工作坊给了他们基础和愿景，他们将其转化为自己的基础设施：AI 框架、智能体编排和共享技能库。“我们的开发者没有被 AI 取代，而是站到了 AI 之上，指挥并放大 AI。”",
+        "团队把有效做法放进共享的技能和智能体库，超过 **100** 名工程团队成员可以访问和改进。一位产品负责人建立了预筛环节，在开发者接手前分析缺陷并起草测试用例，上手时间从数小时降到数分钟。文章也提到不适用的情况：一个团队对比后发现，对熟悉代码中的小改动，原有流程效果更好。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

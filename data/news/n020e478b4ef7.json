@@ -1,0 +1,56 @@
+{
+  "id": "n020e478b4ef7",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "157KB 语音模型 Wav2Nano 可在手机上估计声音情绪",
+  "original_title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+  "summary": "研究者蒸馏出 157KB 的语音模型 Wav2Nano，参数量约为其教师模型 WavLM 的万分之一，用于在 iPhone 和安卓设备上估计声音的情绪。处理 10 秒语音需要 0.840 GFLOPs，WavLM 则需要 360.624 GFLOPs。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.00324",
+      "is_primary": true,
+      "published_at": "2026-12-08T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T08:00:00+08:00",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "157KB 语音模型 Wav2Nano 可在手机上估计声音情绪",
+  "lead_zh": "研究者蒸馏出仅 157KB 的语音模型 Wav2Nano，参数量约为教师模型 WavLM 的万分之一，可在 iPhone 和安卓设备上估计说话声音的情绪。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一篇论文介绍了 Wav2Nano，一个 **157KB** 的蒸馏语音模型，参数量比其教师模型 WavLM 少约 **1 万倍**，用于在 iPhone 和安卓设备上估计声音情绪。模型会给声音打分，判断它听起来有多兴奋、多强势，以及偏积极还是偏消极。",
+        "处理 **10 秒**语音时，Wav2Nano 需要 **0.840** GFLOPs（十亿次浮点运算），WavLM 需要 **360.624** GFLOPs，Wav2Small 的复现版本需要 **1.564** GFLOPs。在一个 Apple M3 CPU 线程上，Wav2Nano 对同一段音频打分的中位耗时为 **19.52 毫秒**，Wav2Small 为 **35.15 毫秒**。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "训练调整",
+      "paras": [
+        "作者说，第一个学生模型给出的唤醒度和支配度分数几乎相同，但难以区分开心和愤怒的语音。作者保持模型结构不变，修改了训练目标和损失权重。",
+        "在一个包含 **14** 位说话人的 CREMA-D 子集上，学生模型把开心语音排在愤怒语音之前的 AUC 从 **0.40** 提升到 **0.707**，而推理成本没有变化。论文以第一人称介绍了这次蒸馏和训练调整的过程。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/a911b662eee5919408b0d0650d94c5027f1425ce.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00324.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

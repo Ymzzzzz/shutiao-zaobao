@@ -1,0 +1,114 @@
+{
+  "id": "n858dd5a4cd42",
+  "category": "政策与安全",
+  "importance": 3,
+  "verified": false,
+  "title": "《纽约时报》起诉 SpaceX，指控 Grok 侵犯版权",
+  "original_title": "New York Times sues SpaceX over Grok copyright infringement",
+  "summary": "《纽约时报》在旧金山联邦法院起诉马斯克旗下的 SpaceX，称其未经许可使用该报文章训练和运行 AI 聊天机器人 Grok，并称 Grok 会逐字或近似复述时报内容。这是时报继起诉微软、OpenAI 和 Perplexity 之后的又一起版权诉讼。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "is_primary": false,
+      "published_at": "2026-12-08T19:35:34+08:00"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "is_primary": false,
+      "published_at": "2026-12-08T23:01:22+08:00"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "is_primary": false,
+      "published_at": "2026-12-09T03:22:29+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T19:35:34+08:00",
+  "updated_at": "2026-12-09T03:22:29+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "《纽约时报》起诉 SpaceX，指控 Grok 侵犯版权",
+  "lead_zh": "《纽约时报》在旧金山联邦法院起诉马斯克的 SpaceX，称其未经许可用时报文章训练和运行 Grok，并称 Grok 会逐字或近似复述时报内容。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "《纽约时报》正在起诉埃隆·马斯克旗下的 SpaceX，指控其侵犯版权，称该公司非法使用时报的新闻文章来训练和运行 AI 聊天机器人 Grok。这起诉讼于周一在旧金山一家联邦法院提起。诉状称，SpaceX 把 Grok 宣传为新闻来源，而这个聊天机器人会照搬或“近似改写”时报内容。诉状附有 Grok 逐字输出时报文章片段的例子，并称这会把网站流量从时报引走，降低用户订阅的需求。",
+        "这是《纽约时报》针对 AI 公司使用其版权材料训练和运行模型发起的一系列法律挑战中的最新一起。**2023** 年，时报起诉微软和 OpenAI 侵犯版权；一年前，它又起诉 Perplexity 生成其作品的“逐字”副本。上个月，它还与其他一些出版物一起，起诉了 Brave 浏览器的开发公司，指控其用 AI 抓取内容并绕过付费墙。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "时报怎么说",
+      "paras": [
+        "诉状称，如果个人不必付费或直接访问网站就能获得时报内容，“很多人都会这样做”。时报表示，内容授权已形成“成熟的市场”，每年为这家媒体公司带来数百万美元收入，但 SpaceX 既没有寻求许可，也没有为其使用付费。诉状称，这种“系统性侵权威胁到《纽约时报》和整个新闻出版业”。",
+        "The Verge 指出，这起案件属于版权所有者针对 AI 公司的更大一波挑战，涉及作者、音乐出版商和新闻出版商。多数案件仍在进行中；不过 Anthropic 去年与作者达成一项标志性和解，同意支付 **15 亿美元**，但未承认存在不当行为。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/c5f2976ce3aa596b2d8b69b797177e6b349bc94f.jpg",
+  "image_source": "Ars Technica",
+  "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 2,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Robert Hart",
+    "author_title_zh": "",
+    "published_at": "2026-12-08",
+    "title_en": "New York Times sues SpaceX over Grok copyright infringement",
+    "title_zh": "《纽约时报》起诉 SpaceX，指控 Grok 侵犯版权",
+    "dek_en": "The paper’s latest legal challenge against AI firms follows lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "dek_zh": "这家报纸对 AI 公司的最新法律挑战，发生在它起诉 OpenAI、微软和 Perplexity 之后。",
+    "word_count_zh": 541,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "《纽约时报》正在起诉埃隆·马斯克的 SpaceX，指控其侵犯版权，称该公司非法使用时报的新闻文章来训练和运行其 AI 聊天机器人 Grok。",
+        "en": "The New York Times is suing Elon Musk’s SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok."
+      },
+      {
+        "t": "p",
+        "zh": "这起诉讼于周一在旧金山一家联邦法院提起。诉状称，SpaceX 把 Grok 宣传为新闻来源，并称这个聊天机器人会照搬或“近似改写”时报的内容。诉状附有 Grok 逐字输出时报文章片段的例子，并称这会把网络流量从时报引走，降低用户订阅的需求。",
+        "en": "The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or “closely paraphrase[s]” Times content. It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web traffic from the Times and reduces demand for subscriptions."
+      },
+      {
+        "t": "p",
+        "zh": "如果个人不必付费或直接访问网站就能获得时报的内容，“很多人都会这样做”，诉状称。",
+        "en": "If individuals can access its content without having to pay or visit the website directly, “many will do so,” the lawsuit claims."
+      },
+      {
+        "t": "p",
+        "zh": "时报表示，内容授权已经形成“成熟的市场”，每年为这家媒体公司带来数百万美元的收入，但 SpaceX 既没有寻求许可，也没有为使用其媒体内容向它付费。诉状称，这种“系统性侵权威胁到《纽约时报》和整个新闻出版业”。",
+        "en": "Despite there being a “well-established market” for licensing content that generates millions of dollars of revenue for the media company each year, the Times said SpaceX has neither sought permission nor compensated it for the use of its media. The “systemic infringement threatens The Times and the entire news publishing industry,” the lawsuit says."
+      },
+      {
+        "t": "p",
+        "zh": "这起诉讼是《纽约时报》针对 AI 公司使用其版权材料训练和运行 AI 模型而发起的一系列法律挑战中的最新一起。2023 年，它起诉微软和 OpenAI 侵犯版权；一年前，它又起诉 Perplexity 生成其作品的“逐字”副本。上个月，它还与其他一些出版物一起，起诉了 Brave 浏览器的开发公司，指控其用 AI 抓取内容并绕过付费墙。",
+        "en": "The lawsuit is the latest in a series of legal challenges brought by The New York Times against AI companies over the use of its copyrighted material to train and run AI models. In 2023 it sued Microsoft and OpenAI for copyright infringement and a year ago sued Perplexity for producing “verbatim” copies of its work. Alongside a group of other publications, it sued the company that makes the Brave web browser for AI scraping and bypassing paywalls last month."
+      },
+      {
+        "t": "p",
+        "zh": "这起案件属于版权所有者——包括作者、音乐出版商和新闻出版商——针对使用其材料训练 AI 模型的 AI 公司发起的更大一波挑战。大多数案件仍在进行中，不过 Anthropic 去年在一项具有里程碑意义的和解中同意向作者支付 15 亿美元，但未承认存在不当行为。",
+        "en": "The case fits within a broader wave of challenges from copyright owners, including authors, music publishers, and news publishers, against AI companies using their material to train AI models. Most cases are ongoing, though Anthropic agreed to pay out $1.5 billion to authors in a landmark deal last year, without admitting wrongdoing."
+      }
+    ]
+  }
+}

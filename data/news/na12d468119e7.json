@@ -1,0 +1,56 @@
+{
+  "id": "na12d468119e7",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "Quiver 推出用端侧 AI 按主题整理文章的阅读器",
+  "original_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "summary": "软件工程师 Freddie Carthy 推出原生阅读器 Quiver，把新闻、YouTube 视频、播客以及 Bluesky、Mastodon 帖子汇入一条时间线，并用在设备上运行的小模型按内容主题筛选。免费版最多 12 个订阅源，订阅版每月 1.99 美元。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "is_primary": false,
+      "published_at": "2026-12-09T02:04:02+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T02:04:02+08:00",
+  "updated_at": "2026-12-09T02:04:02+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Quiver 推出用端侧 AI 按主题整理文章的阅读器",
+  "lead_zh": "新阅读器 Quiver 把新闻、视频、播客和社交帖子汇入一条时间线，用在设备上运行的 AI 模型按内容主题筛选，不把信息发送到网上。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "一款名为 Quiver 的新应用旨在更新阅读器体验，把新闻文章、YouTube 视频、播客和社交媒体帖子汇入一条信息流，并借助 AI 整理。和其它阅读器一样，Quiver 可以追踪任何提供 RSS 订阅的在线内容；它还可以关注 YouTube、Vimeo 视频，以及 Mastodon、Bluesky 等社交网络上的帖子。",
+        "Quiver 由软件工程师 Freddie Carthy 设计，与在网页上运行的 Feedly、Inoreader 不同，它是面向 iPhone、iPad 的原生应用，Mac 版即将推出。用户可以连接 FreshRSS、Miniflux 或 Feedbin 等服务，也可以导入 OPML 文件。Carthy 说，他把 Quiver 作为兴趣项目开发了近一年，起因之一是原生 RSS 应用 Reeder 改为订阅制。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "开发者怎么说",
+      "paras": [
+        "Carthy 告诉 TechCrunch：“我把它做成了我想要的阅读器：一条时间线容纳文章、YouTube、播客、Bluesky 和 Mastodon。”应用使用一个由他训练的小型端侧 AI 模型，识别文章讲的是什么。这个 AI 不撰写或总结新闻，也不把任何信息发送到网上，只在设备上运行，让用户为科学、科技、音乐等主题创建筛选条件。",
+        "应用免费起步，最多 **12** 个订阅源，使用同步服务器时不限数量。Quiver+ 订阅可使用通知、离线支持和静音等高级功能，并取消订阅源限制，价格为每月 **1.99 美元**、每年 **14.99 美元**，或一次性购买 **39.99 美元**。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/960a63b5370e4ffa52ae7e7645ae3aeacda00c14.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

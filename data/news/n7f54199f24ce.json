@@ -1,0 +1,56 @@
+{
+  "id": "n7f54199f24ce",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "艾伦人工智能研究所发布 SPECTER3 科学与专利检索嵌入模型",
+  "original_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "summary": "艾伦人工智能研究所发布 SPECTER3 系列嵌入模型和评测集 SPECTER-Bench，面向科学论文和专利检索。SPECTER3 可读取最长 3.2 万 token 的整篇论文，在评测中优于 SPECTER2 和同类通用嵌入模型。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "is_primary": true,
+      "published_at": "2026-12-09T04:06:21+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T04:06:21+08:00",
+  "updated_at": "2026-12-09T04:06:21+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "艾伦人工智能研究所发布 SPECTER3 科学与专利检索嵌入模型",
+  "lead_zh": "艾伦人工智能研究所发布面向科学论文和专利检索的 SPECTER3 系列嵌入模型及评测集 SPECTER-Bench，模型可读取最长 3.2 万 token 的整篇论文。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "艾伦人工智能研究所发布 SPECTER3，一组面向科学论文和专利的嵌入模型，同时发布 SPECTER-Bench，一套用于训练和评测科学搜索与专利检索系统的数据集和任务。SPECTER3 在 SPECTER2 基础上发展而来，SPECTER2 在 Hugging Face 上的下载量超过 **1200 万**次。",
+        "这次共发布 **4** 个不同规模的嵌入模型，参数量从 **2.7 亿**到 **40 亿**。SPECTER2 最多读取文档的 **512** 个 token，SPECTER3 可以读取最长 **3.2 万** token 的整篇论文。训练数据除了引用关系，还加入了 Asta 日志中的真实研究查询，以及新加入 Semantic Scholar 语料的专利。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "评测结果",
+      "paras": [
+        "SPECTER-Bench 包含 11 个训练任务、28 个开发集和 **54** 个测试集，覆盖科学论文和专利。在 **54** 个测试集的排序评测中，SPECTER3-base 的平均 nDCG@10 为 **0.828**，SPECTER2 为 **0.721**，它微调自的 Harrier-0.6B 为 **0.792**。",
+        "在对完整候选池的检索评测中，SPECTER3-base 在 **48** 个测试集上的平均 Recall@100 为 **82.4%**，SPECTER2 为 **67.1%**，Harrier-0.6B 为 **79.6%**。SPECTER3-large 平均为 **83.8%**，是所测嵌入模型中最高的。压缩后，每个 SPECTER3 模型在相同规模下仍高于其微调起点模型。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/e44e55d974cf456ecb6caeefaec582f71fa68793.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

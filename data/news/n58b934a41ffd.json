@@ -1,0 +1,56 @@
+{
+  "id": "n58b934a41ffd",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Hugging Face 将轮换 SSH 主机密钥并加入后量子密钥",
+  "original_title": "Post-quantum SSH on the Hub",
+  "summary": "Hugging Face 宣布在北京时间 12 月 9 日 17:00 轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，新密钥包含后量子主机密钥，并拒绝使用 SHA-1 的 RSA 签名。通过 HTTPS 或令牌访问不受影响。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "is_primary": true,
+      "published_at": "2026-12-08T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T08:00:00+08:00",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Hugging Face 将轮换 SSH 主机密钥并加入后量子密钥",
+  "lead_zh": "Hugging Face 将在北京时间 12 月 9 日 17:00 轮换三个 SSH 端点的主机密钥，新密钥包含后量子主机密钥；通过 SSH 连接的用户需要更新 known_hosts。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Hugging Face 宣布，将在 **2026 年 12 月 9 日 09:00 UTC**（北京时间 **17:00**）轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，每组新密钥都包含一个后量子主机密钥。受影响的是通过 SSH 连接 Hub 的用户；Git 远程地址以 huggingface.co 的 https 地址 开头的不受影响，令牌和 HTTPS 访问也不受影响。",
+        "同一时间起，这三个端点将拒绝使用 SHA-1 的 RSA 签名。任何长度的 RSA 密钥仍可使用，因为自 **2016 年**的 OpenSSH 7.2 起客户端都用 SHA-2 签名。DSA 密钥不再被接受。服务器提供混合后量子密钥交换 mlkem768x25519-sha256，自 **12 月 3 日**起已启用；自 **12 月 7 日**起，用户可添加 ssh-mldsa44-ed25519 密钥。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "用户需要做什么",
+      "paras": [
+        "轮换后，下一次通过 SSH 拉取或推送代码时连接会中止，需先安装官方公布的新密钥。在持续集成中固定了主机密钥的，应在轮换前把新的 known_hosts 行加在旧行旁边，轮换后再删除旧行。仍在使用 DSA 密钥的用户，需要换成 Ed25519 密钥。",
+        "Hugging Face 解释，过去推动后量子密码主要着眼于未来的量子计算机。**12 月 5 日**，Anthropic 和 OpenAI 宣布其研究人员发现了互联网部分加密的弱点，并称 NIST 的后量子标准“依赖不同的数学原理，不存在同样的弱点”。两家公司都把自身迁移提前到 **2027 年**上半年。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/0cbda2e48adc14266644821383fa2c3e4f73dbf6.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

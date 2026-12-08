@@ -1,0 +1,202 @@
+{
+  "id": "n32a73805d662",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI 用 Codex 协调重大软件漏洞的应对",
+  "original_title": "Scaling a coordinated response to critical vulnerabilities",
+  "summary": "OpenAI 介绍如何用 Codex 协调重大漏洞的应对：与 Searchlight Cyber 合作分析 .NET 漏洞 NemesIIS 在 Exchange 和 SharePoint 上的不同风险，共同报告给微软和美国 CISA，并在补丁出来前测试临时防护措施。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "is_primary": true,
+      "published_at": "2026-12-09T02:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T02:00:00+08:00",
+  "updated_at": "2026-12-09T02:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 用 Codex 协调重大软件漏洞的应对",
+  "lead_zh": "OpenAI 介绍用其编程智能体 Codex 协调重大漏洞应对的做法，与安全研究公司一起分析一个 .NET 漏洞对 Exchange 和 SharePoint 的不同影响，并在补丁前测试临时防护。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 发文介绍如何用 Codex 协调应对软件中最严重的一些漏洞。它把安全研究人员、软件开发者和安全服务商聚在一起，在公开披露前共享发现、准备修复，并用 Codex 追踪漏洞在不同产品中的影响范围，在补丁就绪前测试保护方法。",
+        "Searchlight Cyber 的研究人员 Adam Kues 借助 Codex 和 OpenAI 的 Daybreak 模型，在 Windows 上的 .NET 中发现了严重漏洞 NemesIIS，涉及 Exchange Server 和 SharePoint Server 共用软件中的一连串逻辑缺陷。由于两款产品使用这段软件的方式不同，确认其中一个受影响，并不能说明另一个的风险。OpenAI 用 Codex 分析两款产品的二进制文件，并在受控环境中独立核实。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "两类服务器风险不同",
+      "paras": [
+        "在 OpenAI 测试的 Exchange 服务器上，攻击者无需登录就能运行代码，即未经身份验证的远程代码执行；在其测试的 SharePoint 服务器上，则需要一个有权限添加或编辑站点内容的账户。双方共同把发现报告给微软，并通知了美国网络安全和基础设施安全局（CISA）。补丁开发期间，OpenAI 还用 Codex 在实验室里设计和测试临时防护措施。",
+        "OpenAI 回顾，**10 月**研究人员 Calif 用其模型在 PHP 中发现了一个严重漏洞，由 PHP 维护者主导修复。OpenAI 称已扩大面向可信安全研究人员、安全公司、开源维护者和关键服务机构的 Daybreak 访问权限。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/0e073c5cefc4d12da3cbc7a441afdf3e3492841b.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-05",
+    "title_en": "Scaling a coordinated response to critical vulnerabilities",
+    "title_zh": "扩大规模，协同应对重大漏洞",
+    "dek_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "dek_zh": "了解 OpenAI 如何使用 Codex 协调漏洞应对、评估各软件产品面临的风险，并在补丁可用之前测试防护措施。",
+    "word_count_zh": 1581,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "AI 正在帮助安全研究人员发现已经使用了几十年的软件中的漏洞。随着发现速度加快，负责保护客户的人所承受的压力也在加大。",
+        "en": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers."
+      },
+      {
+        "t": "p",
+        "zh": "我们希望 Codex 对收到漏洞报告的工程师，和对提交报告的研究人员一样有用。",
+        "en": "We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it."
+      },
+      {
+        "t": "p",
+        "zh": "网络安全中一些最耗时的工作，正是从这份报告送达时开始的。广泛使用的软件中的一个缺陷，可能影响许多不同的产品；而这些产品在构建或配置方式上即使只有细微差别，也可能改变谁面临风险，以及保护它们需要付出什么。",
+        "en": "Some of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who’s at risk and what it takes to protect them."
+      },
+      {
+        "t": "p",
+        "zh": "我们正在继续协调应对互联网赖以运行的软件中一些最严重的漏洞。我们把安全研究人员、软件开发者和安全服务商聚在一起，在公开披露之前共享发现、准备修复。我们共同使用 Codex 和我们的前沿模型，追踪漏洞在不同产品中的影响，判断客户在哪些地方面临风险，并在补丁就绪之前测试保护客户的方法。",
+        "en": "We’re continuing to coordinate⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready."
+      },
+      {
+        "t": "h",
+        "zh": "了解一个漏洞的影响范围有多大",
+        "en": "Understanding how far a vulnerability reaches"
+      },
+      {
+        "t": "p",
+        "zh": "最近，Searchlight Cyber 研究团队的 Adam Kues（在新窗口中打开）借助 Codex 和 OpenAI 的 Daybreak 模型，在 Windows 上的 .NET 中发现了一个严重漏洞。Searchlight Cyber 与我们分享这一发现后，我们开始合作，了解这个漏洞的影响范围有多大，以及我们能做些什么来保护客户。",
+        "en": "Recently, Adam Kues of Searchlight Cyber’s research team⁠(opens in a new window) discovered a serious vulnerability in.NET on Windows using Codex and OpenAI’s Daybreak⁠ models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers."
+      },
+      {
+        "t": "p",
+        "zh": "这个被称为 NemesIIS 的漏洞，涉及 Microsoft Exchange Server 和 SharePoint Server 共用的软件中一连串的逻辑缺陷。由于这两款产品使用这段软件的方式不同，确认其中一个存在漏洞，对于判断另一个面临的风险意义相对有限。",
+        "en": "The vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Because the two products use that software differently, confirming that one was vulnerable told us relatively little about the risk to the other."
+      },
+      {
+        "t": "p",
+        "zh": "这正是 AI 可以承担安全调查中一些最耗费人力的工作的地方。研究人员常常需要安装和配置同一软件的多个版本，比较它们的表现，并核实哪些版本和配置受到影响。",
+        "en": "This is where AI can take on some of the most labor-intensive work in a security investigation. Researchers often need to install and configure multiple versions of the same software, compare how they behave and verify which versions and configurations are affected."
+      },
+      {
+        "t": "p",
+        "zh": "我们使用 Codex 分析了这两款产品的二进制文件，并在我们自己拥有的系统上、在受控的研究环境中独立核实了我们的发现。",
+        "en": "We used Codex to analyze the binaries for both products and independently verified our findings in controlled research environments on systems we owned."
+      },
+      {
+        "t": "p",
+        "zh": "在我们测试的 Exchange 服务器上，攻击者无需登录就能运行代码（未经身份验证的远程代码执行，即 RCE）。在我们测试的 SharePoint 服务器上，要做到这一点则需要一个有权限添加或编辑站点内容的账户。",
+        "en": "On the Exchange server we tested, an attacker could run code without signing in (unauthenticated remote code execution, or RCE). On the SharePoint server we tested, doing so required an account with permission to add or edit site content."
+      },
+      {
+        "t": "p",
+        "zh": "对于同时负责这两个系统的安全团队来说，这一区别可能会改变他们优先处理哪些服务器，以及如何保护这些服务器。",
+        "en": "For a security team responsible for both systems, that distinction can change which servers they prioritize and how they protect them."
+      },
+      {
+        "t": "p",
+        "zh": "我们与 Searchlight Cyber 共同把我们的发现报告给了微软，并通知了美国网络安全和基础设施安全局（CISA）。",
+        "en": "We jointly reported our findings to Microsoft with Searchlight Cyber and notified the U.S. Cybersecurity and Infrastructure Security Agency (CISA)."
+      },
+      {
+        "t": "p",
+        "zh": "在微软开发补丁期间，我们还使用 Codex 在实验室里设计和测试临时防护措施。对于可能需要时间在其系统中测试和部署安全更新的组织来说，这项工作尤其重要。",
+        "en": "While Microsoft developed a patch, we also used Codex to design and test temporary protections in our lab. This work is especially important for organizations that may need time to test and deploy a security update across their systems."
+      },
+      {
+        "t": "h",
+        "zh": "防御者的时间窗口正在收窄",
+        "en": "A narrowing window for defenders"
+      },
+      {
+        "t": "p",
+        "zh": "我们预计，随着 AI 让研究人员能够重新审视几十年的软件，并发现那些否则可能多年都不会被发现的缺陷，这类发现会变得越来越常见。",
+        "en": "We expect discoveries like these to become increasingly common as AI gives researchers the ability to revisit decades of software and uncover flaws that might otherwise remain undiscovered for years."
+      },
+      {
+        "t": "p",
+        "zh": "攻击者也将越来越多地获得这些能力。这让防御者抢先一步的时间窗口越来越窄。",
+        "en": "Attackers will increasingly have access to these capabilities, too. That gives defenders a narrowing window to get ahead."
+      },
+      {
+        "t": "p",
+        "zh": "对于广泛使用的软件中的漏洞，防御者能多快采取行动，往往取决于许多不同的组织能多快开展合作。",
+        "en": "For vulnerabilities in widely used software, how quickly defenders can act often depends on how quickly many different organizations can work together."
+      },
+      {
+        "t": "p",
+        "zh": "10 月，我们分享了 Calif 的研究人员如何使用我们的一个模型，在 PHP 中发现了一个严重漏洞。PHP 是网络上使用最广泛的编程语言之一。PHP 的维护者主导了修复工作。我们协助与 Wiz、Cloudflare 等机构协调应对，与维护者合作测试修复，并发布了一个工具，帮助各组织识别可能存在漏洞的 PHP 版本。",
+        "en": "In October, we shared⁠ how researchers at Calif used one of our models to discover a critical vulnerability in PHP, one of the most widely used programming languages on the web. PHP’s maintainers led the fixes. We helped coordinate the response with Wiz, Cloudflare and others, worked with maintainers to test fixes and released a tool to help organizations identify potentially vulnerable versions of PHP."
+      },
+      {
+        "t": "h",
+        "zh": "把更强大的 AI 交到防御者手中",
+        "en": "Putting more capable AI in the hands of defenders"
+      },
+      {
+        "t": "p",
+        "zh": "我们希望更多负责保障全球软件安全的人，能够获得那些正在加速漏洞发现的同样能力。",
+        "en": "We want more of the people responsible for securing the world’s software to have access to the same capabilities that are accelerating vulnerability discovery."
+      },
+      {
+        "t": "p",
+        "zh": "正因如此，我们最近扩大了面向可信安全研究人员、安全公司、开源维护者和保护关键服务的组织的 Daybreak 访问权限。",
+        "en": "That’s why we’ve recently expanded⁠ Daybreak access for trusted security researchers, security companies, open source maintainers and organizations protecting essential services."
+      },
+      {
+        "t": "p",
+        "zh": "通过 Patch the Planet（在新窗口中打开），我们正在帮助开源维护者调查漏洞，并开发和测试补丁。我们还与商业软件厂商和安全服务商合作，评估漏洞对不同产品的影响，协调披露，并更快地把修复送到客户手中。",
+        "en": "Through Patch the Planet⁠(opens in a new window), we’re helping open source maintainers investigate vulnerabilities and develop and test patches. With commercial software vendors and security providers, we’re working to assess the impact of vulnerabilities across products, coordinate disclosure and get fixes to customers faster."
+      },
+      {
+        "t": "p",
+        "zh": "因为互联网的很大一部分运行在共享软件之上，一次发现就能帮助世界各地的人们和组织得到保护，包括那些没有自己专门安全团队的人们和组织。",
+        "en": "Because so much of the internet runs on shared software, a single discovery can help protect people and organizations around the world, including those without dedicated security teams of their own."
+      },
+      {
+        "t": "p",
+        "zh": "对于一家自己运行邮件服务器的小企业来说，几个研究团队的工作成果，最终可能以一次安全更新的形式送到它面前。",
+        "en": "For a small business running its own email server, the work of several research teams can arrive in the form of a single security update."
+      },
+      {
+        "t": "p",
+        "zh": "随着我们的模型不断改进，衡量进步最重要的标准之一，将是我们能在多大程度上缩短从发现漏洞到把修复部署到人们所依赖的系统上之间的时间。",
+        "en": "As our models improve, one of the most important measures of progress will be how much we can shorten the time between discovering a vulnerability and getting a fix onto the systems people rely on."
+      },
+      {
+        "t": "p",
+        "zh": "我们感谢 Searchlight Cyber 分享他们的发现并与我们并肩合作，也感谢微软迅速行动保护客户。",
+        "en": "We’re grateful to Searchlight Cyber for sharing their discovery and working alongside us, and to Microsoft for moving quickly to protect customers."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ne4507a5db644",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Odyssey 与 AWS 合作优化 B200 上的实时世界模型推理",
+  "original_title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+  "summary": "Odyssey 与 AWS 前沿部署工程团队合作，把世界模型 Odyssey-2 Max 从 H100 迁移到 EC2 P6-B200。直接迁移只达到 10 帧每秒，经优化后提升到 13.3 帧每秒，约为 H100 的 2.1 倍。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "is_primary": true,
+      "published_at": "2026-12-09T05:36:23+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T05:36:23+08:00",
+  "updated_at": "2026-12-09T05:36:23+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Odyssey 与 AWS 合作优化 B200 上的实时世界模型推理",
+  "lead_zh": "Odyssey 与 AWS 前沿部署工程团队合作，优化世界模型 Odyssey-2 Max 在 EC2 P6-B200 上的实时推理，帧率从直接迁移的 10 帧每秒提升到 13.3 帧每秒。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "AWS 机器学习博客介绍了 AI 实验室 Odyssey 与 AWS 前沿部署工程团队合作，迁移实时世界模型推理的过程。Odyssey-2 Max 每一步生成所需的浮点运算量是上一代 Odyssey-2 Pro 的 **6 倍**，在英伟达 H100 上只有 **6.3** 帧每秒，低于 **16** 帧每秒的目标。纸面规格上，英伟达 B200 的半精度稠密算力是 H100 的 **2.3 倍**。",
+        "直接迁移到 Amazon EC2 P6-B200 实例后只达到 **10.0** 帧每秒，是 H100 基线的 **1.6 倍**，远低于规格暗示的 **2.3 倍**。双方把项目分为两个阶段：第一阶段缩小原生精度下的效率差距，第二阶段在仍未达标时探索量化或并行等进一步优化。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "优化措施与结果",
+      "paras": [
+        "性能分析显示，B200 有 **18%** 的时间处于空闲，因为内核执行太快，内核启动开销难以被掩盖；编译器还错过了一些算子融合机会。团队用 CUDA Graphs 把空闲时间降到 **0.4%**，启用融合内核，并在升级到 CUDA 13.0 后采用 FlashAttention-4，其吞吐量比 cuDNN 高 **3.8%**。这些改进让端到端延迟降低 **24.6%**，帧率从 **10.0** 提升到 **13.3**，是 H100 的 **2.1 倍**。",
+        "第一阶段没有达到 **16** 帧每秒的目标。Odyssey 团队后来通过改用优化的 MXFP8 内核实施第二阶段，补上剩余差距。此外，通过缩小编译区域，编译时间从 **466 秒**降到 **24 秒**，约减少到原来的二十分之一，运行时没有损失。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

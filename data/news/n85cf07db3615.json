@@ -1,0 +1,166 @@
+{
+  "id": "n85cf07db3615",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": false,
+  "title": "Anthropic 禁止用 Claude 做密码分析，其数学家称取得数论突破",
+  "original_title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+  "summary": "Anthropic 在有报道称 AI 模型发现常用互联网加密存在弱点后，禁止用 Claude 做密码分析，并提醒过滤机制也可能拦截数论研究。与此同时，其数学家 Levent Alpöge 宣布计划发表一系列借助 AI 完成的新证明。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "is_primary": false,
+      "published_at": "2026-12-09T05:03:07+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T05:03:07+08:00",
+  "updated_at": "2026-12-09T05:03:07+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic 禁止用 Claude 做密码分析，其数学家称取得数论突破",
+  "lead_zh": "Anthropic 禁止用 Claude 做密码分析，并提醒过滤机制也可能拦截数论研究；与此同时，其数学家 Levent Alpöge 宣布计划发表一系列借助 AI 完成的新证明。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "在有报道称 AI 模型发现常用互联网加密存在弱点后，Anthropic 禁止用 Claude 做密码分析。其使用政策现在禁止用 Claude 开发破解广泛使用的加密的方法，或解决保障这些加密安全的数学问题。根据其更新日志，扩展后的过滤机制已对 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 生效，公司预计受影响的 Opus 会话不到 **0.006%**。",
+        "政策仍允许开发者在应用中加入加密、研究非密码学的量子算法，以及修复现有密码学代码中的漏洞。Anthropic 承认，过滤机制可能拦截被允许的工作，包括数论研究。此前《纽约时报》报道，Anthropic 和 OpenAI 的模型发现了椭圆曲线密码学的弱点。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "数学家的说法",
+      "paras": [
+        "与此同时，Anthropic 数学家 Levent Alpöge 称，他和一位“暂时匿名的同事”用 Claude 解决了数论中的几个重大问题，列出 **8** 个主题，包括对黎曼猜想扩展版本的新证明。不过他目前只发布了包含 **41** 个 Lean 文件的存档，并说正式证明将很快发布。滑铁卢大学的一项分析发现，每个文件都陈述了一个命题，并以表示证明缺失的占位符 sorry 结尾。",
+        "Alpöge 此前在 **2026 年 11 月 20 日**提出了一个借助 AI 的黎曼猜想证明，当时发布了完整的 Lean 形式化证明，约 **1700 万**行。Lean 和 Mathlib 社区正式确认该证明正确，但它仍有争议。克莱数学研究所正在审查借助 AI 的证明能否获得 **100 万美元**奖金。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/5057be8d24080de5d27aee2095bc1254aab45729.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Matthias Bastian",
+    "author_title_zh": "",
+    "published_at": "2026-12-08",
+    "title_en": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+    "title_zh": "Anthropic 禁止用 Claude 做密码分析，而其自家数学家称在数论上取得突破",
+    "dek_en": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.”",
+    "dek_zh": "在有报道称 AI 模型发现了广泛使用的互联网加密存在弱点之后，Anthropic 现在禁止使用 Claude 进行密码分析。它警告说，其过滤器也可能拦截数论研究。与此同时，Anthropic 数学家 Levent Alpöge 宣布了更多借助 AI 完成的证明，称他与 Claude 合作的成果“真正握在手里时，感觉相当科幻”。",
+    "word_count_zh": 1352,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "在有报道称 AI 模型发现了广泛使用的互联网加密存在弱点之后，Anthropic 已禁止使用 Claude 进行密码分析。该公司警告说，其过滤器也可能拦截数论方面的工作。大约在同一时间，Anthropic 数学家 Levent Alpöge 宣布计划发表一系列新的、借助 AI 完成的证明。",
+        "en": "Anthropic has banned the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. The company warns that its filters could also block work in number theory. Around the same time, Anthropic mathematician Levent Alpöge announced plans to publish a series of new AI-assisted proofs."
+      },
+      {
+        "t": "p",
+        "zh": "Anthropic 的使用政策现在禁止使用 Claude 开发破解广泛使用的加密的方法，或解决保障这些加密安全的数学问题。该公司指出，现代语言模型的数学能力正在快速提升。",
+        "en": "Anthropic's usage policy now prohibits using Claude to develop methods for breaking widely used encryption or to solve the mathematical problems that keep it secure. The company cites rapid gains in the mathematical abilities of modern language models."
+      },
+      {
+        "t": "p",
+        "zh": "根据 Anthropic 的更新日志，扩展后的过滤器已经对 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 生效。该公司预计，这些过滤器影响的 Opus 会话将少于 0.006%。它们适用于所有客户，包括网络验证计划（Cyber Verification Program）的参与者。被标记的请求将归入“密码分析”类别。",
+        "en": "According to Anthropic's changelog, the expanded filters are already active for Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The company expects them to affect fewer than 0.006 percent of Opus sessions. They apply to all customers, including participants in the Cyber Verification Program. Flagged requests will appear under the category \"cryptanalysis.\""
+      },
+      {
+        "t": "p",
+        "zh": "该政策仍然允许开发者为应用添加加密、研究与密码学无关的量子算法，以及修复现有密码学代码中的漏洞。Anthropic 承认，这些过滤器可能会拦截被允许的工作，包括开发新的密码学方法，以及数论和复杂性理论方面的研究。用户可以在 Claude Code 中通过 /feedback 报告误拦截。",
+        "en": "The policy still allows developers to add encryption to apps, work on noncryptographic quantum algorithms, and fix bugs in existing cryptographic code. Anthropic acknowledges that the filters could block permitted work, including the development of new cryptographic methods and research in number theory and complexity theory. Users can report false positives in Claude Code with /feedback."
+      },
+      {
+        "t": "h",
+        "zh": "NSA 担心 AI 可能削弱互联网加密",
+        "en": "NSA fears AI could undermine internet encryption"
+      },
+      {
+        "t": "p",
+        "zh": "这些限制是在针对复杂数学训练的模型最近取得进展之后出台的。《纽约时报》报道，Anthropic 和 OpenAI 的模型发现了椭圆曲线密码学中的一个弱点，这种密码学用于保护比特币等加密货币、银行交易和一些通信平台。",
+        "en": "The restrictions follow recent advances in models trained on complex math. The New York Times reported that models from Anthropic and OpenAI found a weakness in elliptic curve cryptography, which secures cryptocurrencies such as Bitcoin, bank transactions, and some communications platforms."
+      },
+      {
+        "t": "p",
+        "zh": "在周末发布的一份联合声明中，OpenAI 和 Anthropic 提到了“保护互联网的部分密码学中存在的弱点”。两家公司都没有具体说明模型可能发现了什么样的弱点。",
+        "en": "In a joint statement over the weekend, OpenAI and Anthropic described \"weaknesses in parts of the cryptography that protects the internet.\" Neither company specified what kind of weakness the models might have found."
+      },
+      {
+        "t": "p",
+        "zh": "《纽约时报》援引知情人士的话报道，Anthropic 最早在 10 月发现了这个弱点，OpenAI 在 11 月基本复现了这一发现。该报报道，这些发现令特朗普政府感到警觉。美国安全机构担心，AI 有朝一日可能破解一种长期以来被认为几乎无法破解、用于保护国家机密和其他敏感数据的加密形式。",
+        "en": "The Times, citing people familiar with the matter, reported that Anthropic first found the weakness in October and that OpenAI largely replicated the finding in November. The discoveries alarmed the Trump administration, the paper reported. US security agencies fear AI could one day break a form of encryption long considered virtually unbreakable and used to protect state secrets and other sensitive data."
+      },
+      {
+        "t": "h",
+        "zh": "Alpöge 宣布新成果，但尚未公开证明",
+        "en": "Alpöge announces new results but hasn't released the proofs"
+      },
+      {
+        "t": "p",
+        "zh": "在 Anthropic 限制使用 Claude 进行密码分析之际，Levent Alpöge 声称，他和一位“目前匿名的同事”使用 Claude 解决了数论中的几个重大问题。Alpöge 就是提出黎曼相关成果的那位 Anthropic 数学家。",
+        "en": "As Anthropic restricts the use of Claude for cryptanalysis, Levent Alpöge claims that he and an \"anonymous-for-now colleague\" used Claude to solve several major problems in number theory. Alpöge is the Anthropic mathematician behind the Riemann result."
+      },
+      {
+        "t": "p",
+        "zh": "这篇帖子列出了八个主题，包括黎曼猜想一个扩展版本的新证明、数论中的其他猜想和问题、一个新提出的概念，以及超出这些问题范围的推论。按照 Alpöge 的说法，数论学家长期以来一直怀疑背后有类似的东西在起作用，但突破出现在他和同事“最终”找到了“正确的定义”之时。",
+        "en": "The post lists eight topics, including a new proof of an extended version of the Riemann hypothesis, other conjectures and questions in number theory, a proposed new concept, and implications that extend beyond those problems. In Alpöge's account, number theorists had long suspected that something like this was at work behind the scenes, but the breakthrough came when he and his colleague \"eventually\" found \"the right definition.\""
+      },
+      {
+        "t": "p",
+        "zh": "Alpöge 把这种体验描述为“终于能够第一次与整数见面”，并称这一成果“真正握在手里时，感觉相当科幻”。他承认，其他研究人员可能更早想到了其中一些想法。",
+        "en": "Alpöge describes the experience as \"finally being able to meet the integers for the first time\" and the result as \"quite sci-fi to actually have in hand.\" He acknowledges that other researchers probably got to some of the ideas first."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/1a1de5e7dddd7b84109bf6112f52e6c20c01b150.jpg",
+        "origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/alpoege_math_x.png",
+        "caption_zh": "来自 X | 图片：Levent Alpöge 发布于 X",
+        "source": "The Decoder",
+        "w": 594,
+        "h": 998
+      },
+      {
+        "t": "p",
+        "zh": "Alpöge 几乎没有为他的新说法提供证据。到目前为止，他只发布了一个包含 41 个 Lean 文件的压缩包（直接下载），用他的话说，里面“还有一些垃圾”。他说证明很快就会公布。滑铁卢大学的一项分析发现，每个文件都陈述了一个命题，并以 sorry 结尾，sorry 是 Lean 中表示证明缺失的占位符。",
+        "en": "Alpöge has offered little evidence for his new claims. So far, he's released only an archive of 41 Lean files (direct download), with \"some garbage still in there,\" as he puts it. He says the proofs will follow soon. An analysis at the University of Waterloo found that each file states a proposition and ends with sorry, Lean's placeholder for a missing proof."
+      },
+      {
+        "t": "h",
+        "zh": "Alpöge 早先的黎曼证明通过了验证，但仍有争议",
+        "en": "Alpöge's earlier Riemann proof passed verification but remains controversial"
+      },
+      {
+        "t": "p",
+        "zh": "Alpöge 的这项宣布迄今在 X 上获得了超过 700 万次浏览，很大程度上是因为他早先的工作。2026 年 11 月 20 日，他展示了一个借助 AI 完成的黎曼猜想证明。那一次，他发布了一个完整的 Lean 形式化证明，共约 1700 万行，分布在 175,187 个文件中。",
+        "en": "Alpöge's announcement has drawn more than 7 million views on X so far, in large part because of his earlier work. On Nov. 20, 2026, he presented an AI-assisted proof of the Riemann hypothesis. That time, he released a complete formal proof in Lean, with about 17 million lines across 175,187 files."
+      },
+      {
+        "t": "p",
+        "zh": "Lean 和 Mathlib 社区正式确认该证明是正确的，滑铁卢大学的检查也使用多个独立内核验证了原始版本和一个较短的版本。",
+        "en": "The Lean and Mathlib community officially confirmed that the proof was correct, and checks at the University of Waterloo verified both the original and a shorter version using several independent kernels."
+      },
+      {
+        "t": "p",
+        "zh": "这个证明仍然存在争议。Alpöge 后来承认，他在传达自己的发现时犯了一些令人尴尬的错误。克雷数学研究所正在审查借助 AI 完成的证明能否获得 100 万美元奖金的资格，并强调人们也必须能够理解这个证明。",
+        "en": "The proof remains controversial. Alpöge later acknowledged embarrassing mistakes in how he communicated his findings. The Clay Mathematics Institute is reviewing whether an AI-assisted proof can qualify for the $1 million prize and has stressed that people must also understand the proof."
+      }
+    ]
+  }
+}

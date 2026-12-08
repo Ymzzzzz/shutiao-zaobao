@@ -1,0 +1,56 @@
+{
+  "id": "nf769cb1b681d",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出常量存储的程序化神经网络，并在 Lean 4 中验证",
+  "original_title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+  "summary": "一篇论文提出第三版两层常量存储程序化边界验证方案，用一个 24 字节的坐标种子替代隐藏权重张量，以便在以太坊虚拟机等确定性虚拟机中原生执行，并在 Lean 4.21.0 中证明了 20 个无外部依赖的定理。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2609.33066",
+      "is_primary": true,
+      "published_at": "2026-12-08T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T08:00:00+08:00",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出常量存储的程序化神经网络，并在 Lean 4 中验证",
+  "lead_zh": "一篇论文提出常量存储的程序化边界验证方案，用 24 字节坐标种子替代隐藏权重张量，并在 Lean 4 中证明 20 个定理，面向以太坊虚拟机等确定性环境。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "一篇论文指出，传统神经网络架构要存储与权重数量成正比的浮点权重张量，造成内存瓶颈，也妨碍在以太坊虚拟机（EVM）这类确定性虚拟机中原生执行。作者提出其两层常量存储程序化边界验证方案的第 **3** 版，整合了 FNS v4.0、OED v4.0、WERR Map v3.0 和 Werracle v2.0。",
+        "该方案用一个 **24 字节**的坐标种子替代隐藏权重张量，相当于一个 **32 字节**的 EVM 存储槽。作者在 Lean 4.21.0 中证明了 **20** 个无外部依赖的定理，称其中没有 sorry、没有警告，只使用标准核心公理。这些定理包括模 9 的理想与单位划分、8 状态立方体不变性、迭代次数上下界，以及在坐标绝对值不超过 2.0 时归纳证明的 64 位整数不溢出。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "实验与结果",
+      "paras": [
+        "作者把 Lean 4 证明与 40 核至强处理器的遥测数据结合： **10 万**次决策用时 **6.49 秒**。精确的二维乘积柯西积分达到 **88.36%**，一维为 **62.57%**。在平台逃逸基准中，样本数 200 时，柯西方法平均 3.0 步，IQR 高斯方法为 7.0 步。",
+        "软通过率为 **89.58%**，二值误报率为 **0.25%**。在一项 **180** 个半素数的消融实验中，该方法为 **180/180**，对照组为 **131/180**。论文还给出按以太坊黄皮书和 EIP-2929 校准的 gas 上限，例如 66 次迭代时不超过 **17050**。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/e7775b4107e18b948fdde0ebdcbaa7105cc9f07f.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.33066.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

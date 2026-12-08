@@ -1,0 +1,56 @@
+{
+  "id": "nfe3ab490cc8a",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文称单个程序化神经元可实现全部 16 种两输入布尔函数",
+  "original_title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
+  "summary": "一篇论文在保留 1969 年仿射不可能性定理的前提下，证明由三个标量坐标种子参数化的单个程序化边界神经元，无需隐藏层和存储的权重矩阵，即可实现异或、同或以及全部 16 种两输入布尔函数，并在 Lean 4 中完成机器检验。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.10752",
+      "is_primary": true,
+      "published_at": "2026-12-08T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T08:00:00+08:00",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文称单个程序化神经元可实现全部 16 种两输入布尔函数",
+  "lead_zh": "一篇论文称，由三个标量种子参数化的单个程序化边界神经元，无需隐藏层即可实现全部 16 种两输入布尔函数，相关 27 个定理已在 Lean 4 中机器检验。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "自 Minsky 和 Papert **1969** 年的研究以来，异或（XOR）一直是典型的数学障碍，说明单个仿射线性阈值单元在没有参数化隐藏层时，准确率最多只有 **3/4**（**75%**）。一篇论文在保持这一仿射不可能性定理不变的前提下，证明由一个三标量坐标种子参数化的单个程序化边界神经元，可以解决异或、同或以及全部 **16** 种两输入布尔函数，不需要参数化隐藏层，也不存储突触权重矩阵。",
+        "证明既在 Lean 4 内核中形式化完成，也在连续高斯扰动下做了实证检验。作者称，其无外部依赖的 Lean 4 工件机器检验了 **27** 个定理，没有 sorry、警告、自定义公理，也不依赖编译器信任，同时确认了 **1969** 年的仿射障碍，并为全部 **16** 种布尔门给出了构造性的三标量见证。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "噪声实验",
+      "paras": [
+        "在 30 批蒙特卡洛噪声实验中，每档 12000 个样本，一个基于原始浮点位的 **8 字节**种子在噪声标准差为万亿分之一时降到 **49.50%**，最优最大间隔仿射感知机仍停留在 **75.00%** 左右。",
+        "相比之下，平滑的程序化神经元在标准差为 **0.15**、0.25 和 **0.35** 时分别保持 **95.49%**、**91.61%** 和 **86.55%**，30 组配对全部获胜。对 **10 万**个种子的全局扫描显示，这类种子以正测度的比例存在。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/6be96500eb8a88317e9c785e24a38249b9e4db2c.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10752.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

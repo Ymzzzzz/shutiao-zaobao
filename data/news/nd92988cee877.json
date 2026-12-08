@@ -1,0 +1,56 @@
+{
+  "id": "nd92988cee877",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "新研究提出交错文本与视觉潜变量的多模态思维链",
+  "original_title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+  "summary": "一篇论文提出多模态思维链方法 CoMT，把自由文本与连续的视觉思维交错起来，在提升感知推理的同时保留文本思维链的分析优势。在 16 个多模态基准上，CoMT 平均比 CoVT-4B 高 4.8 分。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04778",
+      "is_primary": true,
+      "published_at": "2026-12-08T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T08:00:00+08:00",
+  "updated_at": "2026-12-08T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "新研究提出交错文本与视觉潜变量的多模态思维链",
+  "lead_zh": "一篇论文提出多模态思维链 CoMT，把自由文本与连续视觉思维交错，提升感知推理并保留文本推理优势，在 16 个多模态基准上平均比 CoVT-4B 高 4.8 分。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "文本思维链通过用文字表达中间推理步骤，帮助语言模型解决复杂问题，但深度、物体边界等视觉细节很难用文字精确描述。潜在视觉思维链可以用连续的视觉 token 编码这些细节，但感知能力的提升可能以分析推理为代价。论文提出多模态思维链（Chain-of-Multimodal-Thought，CoMT），把自由形式的文本与连续的视觉思维交错起来。",
+        "模型先生成场景的视觉摘要，并在文本提到单个物体时生成物体级的视觉潜变量。在监督预热阶段，研究者把三个冻结的视觉专家的知识蒸馏进这些潜变量：DINOv2 和 Depth Anything V2 分别监督场景语义和深度，SAM 3 提供实例级监督以定位单个物体。为鼓励模型使用视觉潜变量，他们在一部分预热样本中阻断文本 token 对图像块的直接注意力。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "评测结果",
+      "paras": [
+        "随后，研究者用强化学习对 CoMT 做后训练。序列级奖励只对回答正确的自然图像问题加入深度和物体定位项；在数学和图表问题上，则用一个纯文本教师模型的在线策略蒸馏来引导文本推理步骤。",
+        "在 **16** 个多模态基准上，CoMT 平均比 CoVT-4B 高 **4.8** 分。与从同一基础模型、用相同强化学习数据训练的纯文本基线 Vero 相比，CoMT 在以感知为中心的基准上平均准确率提高 **2.0** 分，在以文本推理为中心的基准上平均得分相当。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/8aa0fe735694986568024225e19e7cc1de2edfed.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04778.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

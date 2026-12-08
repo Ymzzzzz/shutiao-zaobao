@@ -1,0 +1,181 @@
+{
+  "id": "nc04126a69788",
+  "category": "芯片与算力",
+  "importance": 2,
+  "verified": true,
+  "title": "Perplexity Computer 接入英伟达加速计算，在英伟达内部提升效率",
+  "original_title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "summary": "Perplexity 把智能体从云端延伸到用户本地设备，推出 Perplexity Computer，运行在英伟达加速计算和 Nemotron 开放模型上。英伟达内部试点超过 200 万次会话，团队用它把每周战略报告从一小时以上压缩到几分钟。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "is_primary": true,
+      "published_at": "2026-12-09T00:12:03+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T00:12:03+08:00",
+  "updated_at": "2026-12-09T00:12:03+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Perplexity Computer 接入英伟达加速计算，在英伟达内部提升效率",
+  "lead_zh": "Perplexity 把智能体从云端延伸到本地设备，推出运行在英伟达加速计算和 Nemotron 开放模型上的 Perplexity Computer，英伟达内部团队已用它缩短报告时间。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Perplexity 正把智能体从云端延伸到用户的本地设备，推出 Perplexity Computer，运行在英伟达加速计算和英伟达 Nemotron 开放模型上。在英伟达内部，这个平台把内部知识与外部研究连接起来。全球内部开放后，英伟达举办了启动活动，**4 天**内带来数千人注册。",
+        "Perplexity 的智能体在云端运行于英伟达 GPU 上，并通过 Portable Computer 在本地的 DGX Spark、RTX Spark PC 和 RTX GPU 上运行。本地运行可实现零边际成本推理，数据留在本地，需要时再升级到云端模型。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "英伟达怎么说",
+      "paras": [
+        "英伟达称，Nemotron 开放模型，包括 Nemotron 3.5 Super VL 和 Nemotron 3 Ultra，已集成进 Perplexity Search。在 DGX Spark 上，Portable Computer 支持用 Nemotron 3.5 Bolt 做本地智能体编排。Perplexity 还在用 OpenShell 安全运行时，为 Windows 上的 Portable Computer 提供隔离沙箱和策略管控。",
+        "英伟达内部试点运行了超过**200 万**次会话，平均每次约 **15** 个智能体动作。英伟达称，现场和高管战略团队用它把每周战略报告从一小时以上压缩到几分钟，并把零售商品列表的匹配准确率从 **95%** 提高到 **99%**；合规和运营团队则用它自动检查 Cookie 合规、起草年度评估、离线完成报销，以及用现有材料制作全员大会视频和演示文稿。"
+      ],
+      "sources": [
+        "NVIDIA Blog"
+      ]
+    }
+  ],
+  "image_url": "img/56f563fcf1f45f83320f2da6bdb71cf59170f368.jpg",
+  "image_source": "NVIDIA Blog",
+  "image_origin_url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "NVIDIA Writers",
+    "author_title_zh": "",
+    "published_at": "2026-12-08",
+    "title_en": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "title_zh": "Perplexity Computer 运行在 NVIDIA 加速计算平台上，提升 NVIDIA 内部的工作效率",
+    "dek_en": "NVIDIA accelerated computing and Nemotron open models power Perplexity’s agents from the cloud to the desktop, helping NVIDIA employees work faster while keeping agent access controlled.",
+    "dek_zh": "NVIDIA 加速计算和 Nemotron 开放模型为 Perplexity 的智能体提供支持，覆盖从云端到桌面的场景，帮助 NVIDIA 员工更快地工作，同时让智能体的访问权限始终受到管控。",
+    "word_count_zh": 1224,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Perplexity 正通过 Perplexity Computer，把智能体从云端扩展到用户的本地设备上，运行 NVIDIA 加速计算和 NVIDIA Nemotron 开放模型。",
+        "en": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models."
+      },
+      {
+        "t": "p",
+        "zh": "在 NVIDIA 内部，Perplexity 的智能体平台把内部知识与外部研究连接起来，帮助团队更快、更准确地工作，应用场景从一线业务运营和高管战略，到 Cookie 合规和运营自动化。在全球范围内向内部开放之后，NVIDIA 举办了一场线上线下结合的启动活动，让员工聚在一起分享工作流、最佳实践和现场演示，四天内带来了数千次注册。",
+        "en": "Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share workflows, best practices and live demos, driving thousands of sign-ups within four days."
+      },
+      {
+        "t": "p",
+        "zh": "Perplexity 的智能体在云端运行于 NVIDIA GPU 上，并通过 Portable Computer 在本地运行于 NVIDIA DGX Spark、RTX Spark PC 和 RTX GPU 上，由 NVIDIA Nemotron 为多模型编排和设备端智能体提供支持。",
+        "en": "Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent."
+      },
+      {
+        "t": "p",
+        "zh": "对企业而言，每一层负责工作中不同的部分：生成答案、选择工作在哪里运行，以及控制智能体可以访问哪些内容。",
+        "en": "For enterprises, each layer handles a distinct part of the job: generating answers, choosing where work runs and controlling what an agent can access."
+      },
+      {
+        "t": "h",
+        "zh": "在云端和设备端运行智能体",
+        "en": "Running Agents in the Cloud and on Device"
+      },
+      {
+        "t": "p",
+        "zh": "大规模编排和运行模型，需要在数据中心和桌面两端都具备高吞吐量、低延迟的基础设施。Perplexity 在这两端都使用了 NVIDIA 技术：",
+        "en": "Orchestrating and running models at scale requires high-throughput, low-latency infrastructure across both the data center and the desktop. Perplexity uses NVIDIA technology for each:"
+      },
+      {
+        "t": "p",
+        "zh": "• 加速云端推理：Perplexity 的核心搜索引擎、实时网络索引和 Perplexity API Platform 在云端运行于 NVIDIA GPU 上，并使用 NVIDIA Dynamo、NVIDIA FlashInfer 和定制的 NVIDIA CuTeDSL 内核进行了优化。这些软件和芯片层面的优化，提供了把复杂的企业查询同时路由到多个模型所需的 token 吞吐量和成本效率。",
+        "en": "• Accelerated Cloud Inference: Perplexity’s core search engine, live web index and Perplexity API Platform run on NVIDIA GPUs in the cloud and are optimized with NVIDIA Dynamo, NVIDIA FlashInfer and custom NVIDIA CuTeDSL kernels. These software and silicon optimizations deliver the token throughput and cost efficiency needed to route complex enterprise queries across multiple models simultaneously."
+      },
+      {
+        "t": "p",
+        "zh": "• NVIDIA 上的本地优先智能体：对于在本地运行敏感工作负载的团队，Perplexity Portable Computer 直接运行在 DGX Spark 和 RTX Spark 上。在本地运行 Portable Computer 可以实现零边际成本的推理，并让数据完全保持私密；同时，当需要更广泛的研究时，用户可以启用从本地模型到云端模型的混合升级。",
+        "en": "• Local-First Agents on NVIDIA: For teams running sensitive workloads on premises, Perplexity Portable Computer runs directly on DGX Spark and RTX Spark. Running Portable Computer locally enables zero-marginal-cost inference and keeps data fully private, while letting users enable hybrid escalation from local to cloud models when broader research is required."
+      },
+      {
+        "t": "h",
+        "zh": "开放模型与智能体访问控制",
+        "en": "Open Models and Controls for Agent Access"
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA Nemotron 为 Perplexity 整个技术栈中的关键能力提供支持：",
+        "en": "NVIDIA Nemotron powers key capabilities across Perplexity’s stack:"
+      },
+      {
+        "t": "p",
+        "zh": "• 多模型编排：包括 Nemotron 3.5 Super VL 和 Nemotron 3 Ultra 在内的 Nemotron 开放模型已集成到 Perplexity Search 中——提供先进的推理能力、高效的推理执行，以及针对每项任务动态路由到合适模型的能力。",
+        "en": "• Multi-Model Orchestration: Nemotron open models including Nemotron 3.5 Super VL and Nemotron 3 Ultra are integrated into Perplexity Search — delivering advanced reasoning, efficient inference, and dynamic routing to the right model for each task."
+      },
+      {
+        "t": "p",
+        "zh": "• 为本地智能体提供支持：在 NVIDIA DGX Spark 上，Portable Computer 支持用 Nemotron 3.5 Bolt 进行本地智能体编排，同时支持 NVIDIA Nemotron 3.5 ASR 模型，让用户可以通过语音口述提示，处理私有代码库和文档，而数据始终不会离开设备。",
+        "en": "• Powering Local Agents: On NVIDIA DGX Spark, Portable Computer supports Nemotron 3.5 Bolt for local agent orchestration alongside the NVIDIA Nemotron 3.5 ASR model, allowing users to dictate prompts over private codebases and documents without data ever leaving the device."
+      },
+      {
+        "t": "p",
+        "zh": "Perplexity 是 Nemotron Coalition 的成员，也是即将推出的 NVIDIA Nemotron 4 模型系列的贡献者，该系列在 NVIDIA GTC Washington, D.C. 上发布。",
+        "en": "Perplexity is a member of the Nemotron Coalition and a contributor to the upcoming NVIDIA Nemotron 4 model family, announced at NVIDIA GTC Washington, D.C."
+      },
+      {
+        "t": "p",
+        "zh": "同样在这次活动上发布的是，Perplexity 正在利用 OpenShell 安全运行时，为 Windows 上的 Perplexity Portable Computer 强制实施隔离的沙箱执行和策略治理。OpenShell 围绕文件系统和网络访问设立严格的边界，确保智能体与企业系统的交互保持安全、可审计且合规。",
+        "en": "Also announced at the event, Perplexity is harnessing OpenShell secure runtime to enforce isolated sandbox execution and policy governance for Perplexity Portable Computer on Windows. OpenShell establishes strict boundaries around file-system and network access, ensuring agent interactions with enterprise systems remain secure, auditable and compliant."
+      },
+      {
+        "t": "h",
+        "zh": "NVIDIA 团队把 Perplexity Computer 投入实际使用",
+        "en": "NVIDIA Teams Put Perplexity Computer to Work"
+      },
+      {
+        "t": "p",
+        "zh": "在一次内部试点之后（该试点运行了超过 200 万次会话，每次平均包含 15 个智能体操作），全球一线业务运营、GeForce 业务规划、自动驾驶汽车工程和 IT 等团队正在使用 Perplexity Computer，把多步骤的研究和报告转化为自动化工作流：",
+        "en": "Following an internal pilot, which ran more than two million sessions averaging 15 agent actions each, teams across worldwide field operations, GeForce business planning, autonomous vehicle engineering and IT are using Perplexity Computer to turn multi-step research and reporting into automated workflows:"
+      },
+      {
+        "t": "p",
+        "zh": "• 一线业务和高管战略：团队把内部背景信息与外部研究连接起来，把每周战略报告的耗时从 一个多小时缩短到几分钟，同时把零售商品列表匹配的准确率从 95% 提升到 99%。",
+        "en": "• Field and Executive Strategy: Teams connect internal context with external research to compress weekly strategic reporting from over an hour to minutes, while raising the accuracy of matching retail product listings from 95% to 99%."
+      },
+      {
+        "t": "p",
+        "zh": "• 合规和运营自动化：团队正在使用 Perplexity Computer 自动进行 Cookie 合规检查、起草年度考核、离线完成报销单，并利用现有材料制作全员大会视频和演示文稿。",
+        "en": "• Compliance and Operations Automation: Teams are using Perplexity Computer to automate cookie compliance checks, draft annual reviews, complete expense reports offline and create all-hands videos and presentations from existing materials."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/b38c78eb8162130e77b96f0bf73a17628a84ec9f.jpg",
+        "origin_url": "https://www.youtube.com/watch?v=GRusZv1M32M",
+        "caption_zh": "NVIDIA 如何使用 Perplexity Enterprise 保持竞争优势 | 客户案例",
+        "source": "NVIDIA Blog",
+        "w": 480,
+        "h": 360
+      },
+      {
+        "t": "p",
+        "zh": "NVIDIA 和 Perplexity 正在共同推进 Perplexity Computer——从 Nemotron 开放模型和 OpenShell 安全运行时，到在 NVIDIA 加速计算平台上大规模运行智能体。",
+        "en": "Together, NVIDIA and Perplexity are advancing the Perplexity Computer — from Nemotron open models and the OpenShell secure runtime to running agents at scale on the NVIDIA accelerated computing platform."
+      },
+      {
+        "t": "p",
+        "zh": "阅读 Perplexity 关于 NVIDIA 团队如何使用 Perplexity Enterprise 的客户案例，并了解 OpenShell 和 NVIDIA Nemotron，以构建安全的企业智能体。",
+        "en": "Read Perplexity’s customer story on how NVIDIA teams use Perplexity Enterprise, and explore OpenShell and NVIDIA Nemotron to build secure enterprise agents."
+      }
+    ]
+  }
+}

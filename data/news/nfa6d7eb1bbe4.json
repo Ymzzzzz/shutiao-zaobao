@@ -1,0 +1,56 @@
+{
+  "id": "nfa6d7eb1bbe4",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "Anthropic 将阻止 Claude 用于可能破解加密的网络安全研究",
+  "original_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "summary": "Anthropic 将阻止用户用 Claude 开发新的或改进的破解密码学方法，并称这是鉴于其 AI 模型近期发现了密码学弱点而更新使用政策。新防护适用于 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "is_primary": false,
+      "published_at": "2026-12-09T05:31:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T05:31:00+08:00",
+  "updated_at": "2026-12-09T05:31:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic 将阻止 Claude 用于可能破解加密的网络安全研究",
+  "lead_zh": "Anthropic 将阻止用户用 Claude 开发破解密码学的新方法，称其 AI 模型近期发现了密码学弱点，新防护适用于 Opus 5.5、Fable 5.2 和 Mythos 5.2。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Anthropic 将阻止 Claude 开发新的或改进的破解密码学的方法，密码学是互联网安全的基础。Anthropic 在公告中说，鉴于近期的进展使其 AI 模型发现了密码学中的弱点，公司正在更新使用政策。",
+        "据 Anthropic 称，这些防护将阻止用户用 Claude 研究“破解广泛使用的密码学的新方法，例如针对当今标准算法、其后量子替代方案或安全通信协议设计的攻击”。这些防护适用于 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2。密码学指用数学和算法保护网络上的信息，是加密通信和加密货币等技术的基础。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "背景",
+      "paras": [
+        "上周，包括谷歌、微软、亚马逊、苹果、OpenAI 和 Anthropic 在内的主要科技公司宣布，支持美国政府推动转向后量子密码标准。随后 OpenAI 和 Anthropic 表示，它们尚未发布的 AI 模型各自发现了当前密码系统中的缺陷，但补充说这些缺陷不对公众构成“即时威胁”。",
+        "Anthropic 称，新防护并非为了阻止用户在应用中加入加密、开发非密码学的量子算法，或查找密码学代码中的漏洞。它还指出，该政策可能拦截一些“并不违规”的工作，例如新密码学的设计或某些数学研究，但公司计划根据反馈继续完善防护。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/49aa6ced0f146688a541eba39fc8b6a7787fcf53.jpg",
+  "image_source": "The Verge",
+  "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
