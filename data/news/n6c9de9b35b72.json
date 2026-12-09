@@ -1,0 +1,56 @@
+{
+  "id": "n6c9de9b35b72",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "World Mechanics 获 3000 万美元融资，研究机器人 AI 的内部机制",
+  "original_title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+  "summary": "新成立的研究型 AI 公司 World Mechanics 宣布完成 3000 万美元“预种子”轮融资，由 a16z 领投，专注于可解释性研究，试图深入控制机器人和机器的 AI 模型内部，理解它们究竟在“想”什么。公司与安全、医疗和航空航天等领域的合作伙伴共同开发白盒工具。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "is_primary": false,
+      "published_at": "2026-12-10T05:17:22+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T05:17:22+08:00",
+  "updated_at": "2026-12-10T05:17:22+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "World Mechanics 融资 3000 万美元，解读机器人 AI 内部",
+  "lead_zh": "研究型 AI 公司 World Mechanics 完成由 a16z 领投的 3000 万美元融资，专注可解释性研究，分析控制机器人和机器的 AI 模型内部结构，开发用于调试和验证模型的白盒工具。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch 报道，新成立的研究型 AI 公司 World Mechanics 正式亮相，专注于可解释性研究。这类研究此前大多限于大语言模型，World Mechanics 希望把它应用到控制机器人和机器的 AI 上，即深入物理 AI 模型的神经网络结构，理解它究竟在“想”什么。",
+        "联合创始人包括前 Meta AI 研究员 Sonia Joseph、在攻读博士期间曾在 Meta 和 Anthropic 工作的 Constantin Venhoff，以及曾在咨询公司工作的 Ananya Kachru。公司完成了 **3000 万美元**“预种子”轮融资，由 a16z 领投，Radical Ventures、Laude Ventures 等参投。公司今年成立，位于旧金山。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "创始人与投资方怎么说",
+      "paras": [
+        "Joseph 告诉 TechCrunch，公司正与安全、医疗和航空航天等领域的公司合作，“与设计合作伙伴一起开发白盒工具，用于调试、更好地解释模型，并基于模型内部验证其行为是否得当”。她举例说，团队发现在一个模型中，方向概念被表示为 **60** 维的超球面，Transformer 中的一些多层感知机神经元几乎像指南针一样工作。",
+        "Joseph 说，可解释性对手术机器人很有用：当训练视频中的动脉暂时被遮挡时，可以查看模型是否仍在潜在空间中表征这条动脉。a16z 合伙人 Justine Moore 称，演示中能运行与能放心把系统部署到各种难以预测的场景中，是两回事。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/0ee78a8b80019778245978759a913a39eacc4c58.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

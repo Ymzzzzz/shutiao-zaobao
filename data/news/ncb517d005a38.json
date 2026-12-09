@@ -1,0 +1,246 @@
+{
+  "id": "ncb517d005a38",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "马自达与 OpenAI 合作，用 AI 智能体 Astra 优化汽车碰撞与空气动力设计",
+  "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "summary": "OpenAI 与马自达合作，让 AI 智能体 Astra 自主探索碰撞吸能盒和车头面板的形状并运行仿真。吸能盒在仿真中吸收的能量接近矩形坯料的两倍且更轻；车头面板局部压力损失降低 12.8%，但整车阻力反而上升。多智能体团队优化后的设计估计阻力降低 9.3%。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "is_primary": true,
+      "published_at": "2026-12-10T00:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T00:00:00+08:00",
+  "updated_at": "2026-12-10T00:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "马自达与 OpenAI 合作，用 AI 智能体优化汽车设计",
+  "lead_zh": "OpenAI 与马自达合作，让 AI 智能体 Astra 自主设计碰撞吸能盒和车头面板并运行仿真；吸能盒吸收能量接近原来两倍，车头局部改善却让整车阻力上升，促使双方转向多智能体整车优化。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 的前线部署工程师与马自达的碰撞安全和空气动力学团队合作。碰撞安全方面，双方从一块矩形坯料出发，让 Astra 寻找能尽可能多吸收能量、同时把峰值力控制在限定值以下的碰撞吸能盒形状。数十次迭代后，Astra 找到的设计在仿真中吸收的能量接近矩形坯料的**两倍**，重量更轻，传递的峰值力相同。",
+        "空气动力学方面，Astra 自主调整连接格栅和引擎盖的车头上面板并运行仿真，约 **24** 小时内找到一个局部压力损失比量产面板低 **12.8%** 的方案。但马自达用更高精度的整车仿真发现，整车总阻力反而上升：车头气流保留更多能量并卷到车尾，扰乱尾流，尾部增加的阻力超过了前部的收益。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "OpenAI 怎么说",
+      "paras": [
+        "这一发现促使 OpenAI 探索由 AI 智能体团队合作的整车优化。针对 2017 款马自达 CX-5，OpenAI 组建了 **4** 个团队、每队 4 个智能体共同降低整车阻力。各团队通过共享留言板交流设计，更长时间的仿真估计，最终选出的设计比基准 CX-5 阻力低 **9.3%**。",
+        "为缓解仿真耗时的瓶颈，OpenAI 让 Astra 基于 DrivAerML 数据集构建代理模型，其预测车辆阻力的平均误差从零样本的 **5.7%** 降到 **0.95%**，优于 NVIDIA DoMINO。OpenAI 称，其内部模型在未见过的工程任务上，推理时间更长时平均表现从 **0.26** 升至 **0.52**，而 Astra 在 0.21 到 0.25 之间。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/7418c1f3d813fda13424d3e6ad0adb6eb6e21dee.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 7,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-10-22",
+    "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "title_zh": "马自达与 OpenAI 如何借助 Astra 重新思考汽车设计",
+    "dek_en": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "dek_zh": "马自达与 OpenAI 探索将 AI 智能体用于汽车设计，利用仿真测试碰撞部件、改善空气动力学，并为未来研究提供参考。",
+    "word_count_zh": 2617,
+    "read_minutes": 7,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "我们最近分享了模型能力方面的进展，这些进展正在加速 AI 在物理工程中的应用。现在，我们正与合作伙伴一起，把这些能力应用到现实世界的问题中。今天，我们分享与马自达合作中学到的经验。",
+        "en": "We recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda."
+      },
+      {
+        "t": "h",
+        "zh": "走进马自达的设计流程",
+        "en": "Inside Mazda’s design process"
+      },
+      {
+        "t": "p",
+        "zh": "我们的前线部署工程师与马自达的空气动力学团队和碰撞安全团队并肩工作，了解他们面临的工程挑战，并探索 AI 如何融入他们现有的工具、工作流程和设计约束。",
+        "en": "Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints."
+      },
+      {
+        "t": "p",
+        "zh": "与马自达碰撞安全团队合作时，我们着手设计一个碰撞吸能盒，这是一个位于保险杠后方、在碰撞中通过自身溃缩来吸收能量的部件。我们从一个简单的矩形坯料开始，要求 Astra 找到一种形状，在把传递给车辆其余部分的峰值力控制在规定限值以下的同时，尽可能多地吸收能量。",
+        "en": "With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit."
+      },
+      {
+        "t": "p",
+        "zh": "我们首先把马自达的设计和仿真规范纳入 Codex 技能。随后，Astra 利用这些技能，在 Siemens NX 中自主探索不同的碰撞吸能盒形状，使用 HyperMesh 把数字模型划分为更小的单元（这一过程称为网格划分），为仿真做好准备，并运行复杂的碰撞仿真。通过分析零件在仿真中如何折叠，Astra 可以决定在下一轮迭代中如何以及在何处改变碰撞吸能盒的三维形状。经过数十次迭代，Astra 找到了一个设计：在仿真中，它吸收的能量接近矩形坯料的两倍，同时重量更轻，传递的峰值力相同。",
+        "en": "We first incorporated Mazda’s design and simulation guidelines into Codex skills. Astra then used those skills to autonomously explore different crash can shapes in Siemens NX, prepare them for simulation using HyperMesh to divide the digital models into smaller elements (a process called meshing), and run complex crash simulations. By analyzing how the part folded during the simulation, Astra could decide where and how to change the three-dimensional shape of the crash can for the next iteration. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force."
+      },
+      {
+        "t": "p",
+        "zh": "我们与马自达空气动力学团队采用了类似的方法来降低车辆阻力。我们从 face upper 开始，这是一块连接格栅和发动机罩的面板。当空气向上流过车头时，可能会脱离表面，导致湍流、能量损失，最终增加车辆的阻力。",
+        "en": "We applied a similar approach with Mazda’s aerodynamics team to reduce vehicle drag. We started with the face upper, a panel that connects the grille and the hood. As air flows up and over the nose of the car, it can pull away from the surface, leading to turbulence, energy loss, and ultimately increased drag on the vehicle."
+      },
+      {
+        "t": "p",
+        "zh": "我们与 Astra 一起探索 face upper 的形状，帮助气流保持附着在表面上。为了比较不同设计，我们使用局部总压亏损作为指标，衡量空气流过车头时损失了多少能量。",
+        "en": "We worked with Astra to explore face upper shapes that would help the airflow stay attached to the surface. To compare designs, we used the local total-pressure deficit as an indicator of how much energy was lost as air passed over the nose."
+      },
+      {
+        "t": "p",
+        "zh": "Astra 自主重塑了这块面板，对汽车前部运行 OpenFOAM 仿真，并分析气流以指导下一轮迭代。在大约 24 小时内，它测试了数十种设计，找到了一种局部压力亏损比量产面板低 12.8% 的设计。在此过程中，Astra 生成了可视化和报告，帮助工程师和设计师理解为什么有些形状的表现优于其他形状。",
+        "en": "Astra autonomously reshaped the panel, ran OpenFOAM simulations of the front of the car, and analyzed the airflow to guide the next iteration. In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Along the way, Astra generated visualizations and reports to help engineers and designers understand why some shapes performed better than others."
+      },
+      {
+        "t": "p",
+        "zh": "随后，马自达使用 STAR-CCM+ 运行了更高保真度的仿真，观察空气如何随时间流过整车。车头处的改善依然成立，但出乎意料的是，整车的总阻力反而增加了。马自达工程师的分析解释了原因：从车头流出的气流保留了更多能量，被引导绕到车身两侧，最终卷到车辆尾部，扰乱了车后的尾流。这导致车尾阻力增加，抵消了车头的收益。这一发现促使我们探索由 AI 智能体组成团队进行整车优化。",
+        "en": "Mazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team."
+      },
+      {
+        "t": "h",
+        "zh": "用智能体团队优化设计",
+        "en": "Optimizing designs with teams of agents"
+      },
+      {
+        "t": "p",
+        "zh": "我们与马自达一起探索的这些挑战有着共同的底层结构。目标是找到一种在仿真中表现更好、同时满足工程约束的设计。对于车头面板，这意味着在保持安装点固定、并限制面板可延伸距离的同时，降低局部压力亏损。",
+        "en": "The challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend."
+      },
+      {
+        "t": "p",
+        "zh": "优化整辆车需要评估数十个部件如何相互作用，而不只是它们各自的表现。这使它成为 AI 智能体团队的理想问题：它们可以并行探索设计可能性，同时相互协调，以考虑这些相互作用。",
+        "en": "Optimizing an entire vehicle requires evaluating how dozens of components interact, not just how they perform individually. This makes it an ideal problem for teams of AI agents, who can work to explore design possibilities in parallel while coordinating to account for their interactions."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/2eaa5db10f6ab543dc2bd8ff8c43096c5ca01112.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=3840&q=90&fm=webp",
+        "caption_zh": "智能体团队探索车辆设计、模拟气流，并通过一个公共记忆板共享结果的示意图。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 516
+      },
+      {
+        "t": "p",
+        "zh": "我们把这种方法应用于优化一辆 2017 款马自达 CX-5 的空气动力学性能，组建了 4 个团队，每个团队 4 个智能体，每个智能体都由一个 OpenAI 内部模型驱动，所有团队都致力于降低整车阻力。每个团队开发自己的设计，由一个主导智能体协调 3 个探索汽车不同区域的智能体。",
+        "en": "We applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents, each powered by an internal OpenAI model and all working toward reducing total vehicle drag. Each team developed its own design, with a lead agent coordinating three agents exploring different regions of the car."
+      },
+      {
+        "t": "p",
+        "zh": "各团队并行工作，智能体能够：",
+        "en": "Teams worked in parallel, with agents able to:"
+      },
+      {
+        "t": "p",
+        "zh": "• 探索新设计。修改几何形状，探索替代形状，并在自己团队或其他团队的有前景设计基础上继续推进。",
+        "en": "• Explore new designs. Modify geometry, explore alternative shapes, and build on promising designs from their own or other teams."
+      },
+      {
+        "t": "p",
+        "zh": "• 评估性能。运行仿真来估计整车阻力，检查设计约束，并将结果与之前的设计进行比较。",
+        "en": "• Evaluate performance. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs."
+      },
+      {
+        "t": "p",
+        "zh": "• 分享发现。通过一个共享留言板交流设计、结果和观察，使各团队能够在彼此的发现基础上继续推进。",
+        "en": "• Share findings. Communicate designs, results, and observations through a shared message board, enabling teams to build on one another’s discoveries."
+      },
+      {
+        "t": "p",
+        "zh": "当一个团队分享了一个延长后扰流板并重塑后角的设计时，另一个团队复现了这些改动，并将其与自己对车头和车轮的修改结合起来。随后，智能体测试了另一种扰流板形状，比较了结果，并选出更有前景的设计进行更长时间的 OpenFOAM 仿真，该仿真估计其阻力比 CX-5 基准设计低 9.3%。",
+        "en": "When one team shared a design extending the rear spoiler and reshaping the rear corners, another team reproduced those changes and combined them with its own nose and wheel modifications. The agents then tested an alternative spoiler shape, compared results, and selected the more promising design for a longer OpenFOAM simulation, which estimated 9.3% lower drag than the baseline CX-5 design."
+      },
+      {
+        "t": "p",
+        "zh": "随着智能体并行探索更多设计，仿真时间日益成为瓶颈。这促使我们探索如何更高效地评估更多候选方案，同时仍让优化立足于准确的物理仿真。",
+        "en": "As agents explored more designs in parallel, simulation time increasingly became the bottleneck. This led us to explore evaluating more candidates efficiently while still grounding the optimization in accurate physics simulations."
+      },
+      {
+        "t": "h",
+        "zh": "用代理模型加速优化",
+        "en": "Accelerating optimization with surrogates"
+      },
+      {
+        "t": "p",
+        "zh": "借助 AI 驱动的工程，生成新设计变得更快、成本更低，瓶颈转移到了通过高保真物理仿真来评估这些设计。这类仿真每个设计可能需要几天甚至几周。为解决这一问题，我们探索了 AI 智能体能否根据以往的仿真数据预测设计的表现。",
+        "en": "With AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data."
+      },
+      {
+        "t": "p",
+        "zh": "我们使用了开源的 DrivAerML 数据集（Ashton 等人，2024 年），其中包含对 DrivAer 参考车 500 个几何形态各异的版本进行的高保真 CFD 仿真。我们在两种设置下评估了 Astra：",
+        "en": "We used the open-source DrivAerML dataset (Ashton et al., 2024⁠(opens in a new window)) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:"
+      },
+      {
+        "t": "p",
+        "zh": "• 零样本预测：给定一辆测试车的形状，Astra 在无法访问数据集训练样本的情况下，预测其表面的压力和壁面剪切应力（气流产生的摩擦）。",
+        "en": "• Zero-shot prediction: Given a test car’s shape, Astra predicted pressure and wall shear stress (friction from airflow) across its surface, without access to the dataset’s training examples."
+      },
+      {
+        "t": "p",
+        "zh": "• 构建预测模型：给定一组训练车辆的仿真数据，Astra 构建一个代理模型，即一个近似仿真结果的模型，用来预测测试车辆的压力和壁面剪切应力。",
+        "en": "• Build a predictive model: Given simulation data from a set of training cars, Astra built a surrogate, a model that approximates simulation results, to predict pressure and wall shear stress on the test cars."
+      },
+      {
+        "t": "p",
+        "zh": "它预测车辆阻力的平均误差从零样本模式下的 5.7%，降至使用基于 67 辆车仿真数据训练的代理模型时的 1.14%，使用 400 辆车时进一步降至 0.95%，优于在该数据集上训练的专用 NVIDIA DoMINO 代理模型。",
+        "en": "Its average error in predicting vehicle drag fell from 5.7% in zero-shot mode to 1.14% using a surrogate trained on simulation data from 67 cars, and to 0.95% with 400 cars, outperforming a dedicated NVIDIA DoMINO⁠(opens in a new window) surrogate model trained on this dataset."
+      },
+      {
+        "t": "p",
+        "zh": "利用它构建的预测模型，Astra 在 4 小时的主动搜索中探索了超过 1,200 次设计试验，找到了一个预计整车阻力比基准降低 8% 的设计。",
+        "en": "Using the predictive model it built, Astra explored over 1,200 design trials in four hours of active search and found a design with a predicted 8% reduction in whole-vehicle drag relative to the baseline."
+      },
+      {
+        "t": "p",
+        "zh": "更快的预测模型让智能体能够探索数千种设计，但针对一个近似结果进行优化也带来了新的挑战：智能体可能找到利用代理模型误差的设计，而不是真正改善空气动力学性能的设计。一个关键的研究方向是教会智能体何时信任近似预测，何时投入高保真仿真，以及如何结合两者高效地发现更好的物理设计。",
+        "en": "Faster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs."
+      },
+      {
+        "t": "h",
+        "zh": "把工作流程转化为训练任务",
+        "en": "Turning workflows into training tasks"
+      },
+      {
+        "t": "p",
+        "zh": "我们与马自达的合作提出了一个更广泛的问题：模型能否利用仿真来改进其他工程领域的设计？为了探索这一点，我们创建了涵盖流体力学、结构力学和机器人技术的仿真优化任务，并将其作为训练任务加入一个内部模型。",
+        "en": "Our work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model."
+      },
+      {
+        "t": "p",
+        "zh": "我们在一组模型训练期间未见过的任务上评估了性能，例如降低汽车阻力、设计能够承受不同载荷的自行车车架，以及构建能够操作物体的机械手。模型的输出由仿真工具评分，看它们在多大程度上满足任务的功能目标。当获得更多推理时间时，该内部模型的平均性能从 0.26 提升到 0.52，而 Astra 保持在 0.21 到 0.25 之间。我们认为，这为我们的下一代模型开启了令人兴奋的前沿能力。",
+        "en": "We evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models."
+      },
+      {
+        "t": "h",
+        "zh": "展望未来",
+        "en": "Looking ahead"
+      },
+      {
+        "t": "p",
+        "zh": "我们与马自达的合作让我们得以一窥 AI 可能如何改变物理工程。由 Astra 承担设计、网格划分、仿真和优化，工程师可以把更多时间用于创造性地探索新设计、研究其背后的物理原理，并在发现哪些做法有效时引入新的约束。",
+        "en": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works."
+      },
+      {
+        "t": "p",
+        "zh": "随着模型不断改进，我们很期待继续与马自达和其他工程合作伙伴一起，攻克日益宏大的问题。这些合作帮助我们了解模型在真实工程任务上的不足，并把这些挑战转化为改进下一代模型的研究。",
+        "en": "As our models improve, we’re excited to continue working alongside Mazda and other engineering partners to tackle increasingly ambitious problems. These collaborations help us understand where our models fall short on real engineering tasks and turn those challenges into research that improves the next generation of models."
+      }
+    ]
+  }
+}

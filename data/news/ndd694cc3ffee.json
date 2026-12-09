@@ -1,0 +1,56 @@
+{
+  "id": "ndd694cc3ffee",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "谷歌与世界气象组织试点：全球洪水预报模型结合本地河流数据",
+  "original_title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+  "summary": "谷歌与世界气象组织及捷克、尼日利亚、乌拉圭、越南的国家机构合作，评估全球机器学习洪水预报在实际业务中的表现。加入国家历史河流流量记录后，各合作方测站的中位预报技巧 KGE 从 0.57 提高到 0.73。在捷克，当地业务模型在 0 到 1 天预见期上优于谷歌模型。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "is_primary": true,
+      "published_at": "2026-12-09T06:34:04+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T06:34:04+08:00",
+  "updated_at": "2026-12-09T06:34:04+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌与世界气象组织试点评估全球洪水预报模型",
+  "lead_zh": "谷歌与世界气象组织及四个国家的水文机构合作试点，评估全球机器学习洪水预报在实际业务中的表现；加入本地历史流量记录后预报更准，但捷克当地模型在短期预见期上仍领先。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌在过去 **3** 年与世界气象组织（WMO）以及捷克、尼日利亚、乌拉圭和越南的国家机构合作，评估全球机器学习洪水预报在业务环境中的表现。试点由世界气象组织协调，四方合作伙伴共共享了 **279** 个河流测站的历史流量记录。谷歌的模型是一个长短期记忆神经网络，在全球约 **15000** 个公开流域上训练。",
+        "把国家历史河流流量记录加入全球训练集后，以两种常用水文指标衡量，所有合作方测站的中位预报技巧都有提高：KGE 从 **0.57** 提高到 **0.73**，NSE 从 **0.51** 提高到 **0.64**。当某些位置的数据被留出、而用同一河流网络上其他测站的数据训练时，模型弥补了有测站与无测站流域之间 **72%**（KGE）到 **89%**（NSE）的预测技巧差距。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "在捷克，当地水文气象研究所的业务模型在 0 到 **1** 天预见期上优于谷歌加入测站数据的模型，到第 **6** 天相近或略好，第 **7** 天两者相当。谷歌称，这反映了本地洪水预报模型的优势，它们能同化实时河流流量数据和计划中的水库泄流。",
+        "谷歌称，全球机器学习预报在缺乏监测的流域中尤其有价值，同时可以补充本地测站、本地模型和本地预报员。试点还发现，协调不同合作方不一致的文件格式、元数据和测站坐标所花的时间比建模本身更长。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/a6b6db0fc2a13c7fea80cfc715f5ecf6414ce50b.jpg",
+  "image_source": "Google Research Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

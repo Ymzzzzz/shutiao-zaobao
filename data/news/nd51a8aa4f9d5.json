@@ -1,0 +1,56 @@
+{
+  "id": "nd51a8aa4f9d5",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "AWS AgentCore payments 扩展到智能体商务，首发接入 Stripe、PayPal 和 Amazon Pay",
+  "original_title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+  "summary": "AWS 表示，上周在 re:Invent 上将 AgentCore payments 扩展到智能体商务。商家可构建在聊天窗口内完成交易的购物智能体，首发支持 Stripe、PayPal 和 Amazon Pay，每笔扣款都需买家批准。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "is_primary": true,
+      "published_at": "2026-12-10T01:59:36+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T01:59:36+08:00",
+  "updated_at": "2026-12-10T01:59:36+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AWS 将 AgentCore payments 扩展到智能体商务",
+  "lead_zh": "AWS 在 re:Invent 上把支付能力扩展到智能体商务，商家可构建在聊天窗口内完成交易的购物智能体，首发支持三家支付服务商，每笔扣款都需买家批准。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "AWS 表示，上周在 AWS re:Invent 上将 Amazon Bedrock AgentCore 的一项能力 AgentCore payments 扩展到智能体商务。该能力自 **8 月**起已正式可用，用于智能体为 API、MCP 服务器和内容付费。现在商家、软件公司及其合作伙伴可以构建在聊天窗口内完成交易的购物智能体，首发支持 Stripe、PayPal 和 Amazon Pay。",
+        "商家的智能体帮助购物者找到商品并建立购物车，购物者审核并批准后，通过上述支付服务商付款，无需离开对话。商家可选择在结账时、商品发货时扣款，或在购物者预先批准的金额内稍后扣款，最后一种首发仅支持 Stripe。购物者在支付服务商自己的安全表单中付款，银行卡信息不经过智能体或商家系统。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "AWS 称，买家批准每一笔扣款，智能体无法更改已批准的内容；买家批准时，系统会签名保存一份记录，没有匹配记录就不能开始付款。AWS 引用 Baymard Institute 的数据称，约 **70%** 的网购购物车在购买前被放弃；Forrester 预计 **2027** 年三分之一的商务服务提供商将推出智能体商务平台。",
+        "Stripe 支付与风险负责人 Kevin Miller 称，购物智能体能真正代用户完成购买时会更有用。PayPal 智能体商务副总裁 Mike Edmonds 称，信任是让支付成为 AI 智能体能力的关键。Amazon Pay 副总裁 Sandeep Gupta 称，相关商家可在结账时提供 Amazon Pay。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

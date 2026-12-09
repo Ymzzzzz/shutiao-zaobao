@@ -1,0 +1,56 @@
+{
+  "id": "n26005cd2c688",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Hugging Face 推出 recall-eval，评测智能体记忆能否找回答案",
+  "original_title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "summary": "Hugging Face 发布 recall-eval 数据集，衡量记忆工具能否在真实编程智能体会话记录中找到答案，含英、中、葡三种语言的六个子集、共 676 个问题。在编程智能体记录上，关键词检索的前 30 条会漏掉 19% 到 33% 问题的答案。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "is_primary": true,
+      "published_at": "2026-12-09T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T08:00:00+08:00",
+  "updated_at": "2026-12-09T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Hugging Face 推出记忆评测数据集 recall-eval",
+  "lead_zh": "Hugging Face 发布 recall-eval，用真实编程智能体会话记录衡量记忆工具能否找回过去工作中的答案，数据集含三种语言的六个子集、共 676 个问题。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Hugging Face 发布了数据集 huggingface/recall-eval，用于衡量记忆工具在真实编程智能体会话记录中找到答案的能力。团队称，常用的 LongMemEval 基于聊天记录构建，而编程智能体的会话大多是工具调用和工具结果，因此不太适合。数据集包含 **676** 个问题，分布在英语、中文和葡萄牙语的 **6** 个子集中，其中 **4** 个来自 Hub 上公开的真实编程智能体记录，两个 sharegpt 子集作为纯聊天对照。",
+        "每个问题只询问过去工作中的一件事，在编程智能体子集中分为决策、调查和结论三类。问题的措辞模拟几周后有人提问的方式，不包含答案本身，也不与含答案的消息共享连续四个词（中文为六个字）。评分时，如果前 **8** 条命中中有一条展示了标准答案列出的消息，就算找到答案；评分器同时报告回复的中位长度，防止工具靠把整段记录塞进上下文来抬高成绩。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "团队怎么说",
+      "paras": [
+        "团队用自带的基线工具验证数据集：在 sharegpt 聊天上，关键词检索 BM25 的前 **30** 条几乎包含每个问题的答案；在编程智能体记录上，BM25 的前 30 条会漏掉 **19%** 到 **33%** 问题的答案，重排模型因此看不到它们。",
+        "团队称，其开源记忆工具 funes 结合混合检索和“交流片段”组织方式，在四个编程智能体子集上的 found@8 达到 **71%** 到 **86%**，但 funes 是在这个数据集上调优的，相当于在主场比赛。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/4e6861c0fcaef1606be3e803a91c164d0179e256.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "n5f4904d937a4",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "亚马逊 Bedrock AgentCore payments 支持智能体在对话中完成结账",
+  "original_title": "Enable safe agentic payments through your agent with AgentCore payments",
+  "summary": "亚马逊 Bedrock AgentCore payments 现已正式可用，并扩展到智能体商务，让开发者通过一个统一 API 接入 Stripe、PayPal 和 Amazon Pay。买家在托管的审批组件中确认商家、总额和商品数量后，付款才能开始，付款凭证不会经过智能体。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "is_primary": true,
+      "published_at": "2026-12-10T01:59:42+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T01:59:42+08:00",
+  "updated_at": "2026-12-10T01:59:42+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊 AgentCore payments 支持智能体对话内结账",
+  "lead_zh": "亚马逊的智能体支付能力已正式可用并扩展到智能体商务，开发者可用一个统一接口接入多家支付服务商，买家确认后付款才会开始。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊表示，AgentCore payments 现已正式可用，把原先面向智能体微支付的、与支付服务商无关的支付基础设施扩展到智能体商务。开发者可以通过一个统一 API，接入商家现有的支付服务商和钱包，包括 Stripe、PayPal 和 Amazon Pay，商家保留原有的支付关系和记录商户安排。",
+        "买家准备结账时，智能体的结账工具根据购物车和商品目录价格创建一个支付意图，这是一笔购买对应的一条记录。买家在 AgentCore 托管的审批组件中看到商家、总额和商品数量，并选择批准。审批在智能体控制之外完成，AgentCore payments 将其签名并保存为支付授权记录；只有与当前购物车匹配、已确认且未过期的授权记录，才能让付款开始。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "亚马逊怎么说",
+      "paras": [
+        "亚马逊称，AI 智能体可能产生幻觉，因此需要明确的买家授权机制，在执行任何扣款前取得同意。授权链接只对一个支付意图版本有效，绑定到第一个打开它的页面，买家 **5** 分钟内未打开即过期；组件会检测并拒绝自动化浏览器。授权在买家批准后 **15** 分钟过期，旧的批准无法在之后启动付款。",
+        "亚马逊也说明，这些检查让智能体自行批准变得困难得多，但不能证明是真人点击，因此应把批准视为链接持有者接受了所示条款的记录。商家可在智能体的支付工具前加上 AgentCore 策略，例如限制一笔订单中同一商品的购买数量。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

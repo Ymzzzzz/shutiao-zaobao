@@ -1,0 +1,56 @@
+{
+  "id": "nea9365aaf40a",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "IBM 为 CUGA 智能体加入事件触发和聊天渠道，可定时巡检并回报",
+  "original_title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "summary": "IBM 研究院介绍开源智能体框架 CUGA 新增的事件和渠道能力：智能体可由定时计划、外部系统变更或轮询唤醒，并把结果发到 Discord、Slack 等团队聊天应用。示例 GitHub Watcher 只读监控代码仓库，每天 9 点发布日报。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "is_primary": true,
+      "published_at": "2026-12-10T01:04:49+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T01:04:49+08:00",
+  "updated_at": "2026-12-10T01:04:49+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "IBM 让 CUGA 智能体定时醒来巡检并回报团队",
+  "lead_zh": "IBM 研究院为开源智能体框架 CUGA 新增事件和渠道能力，智能体可由定时计划、系统变更或轮询唤醒，并把结果发到 Discord、Slack 等团队聊天应用。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IBM 研究院介绍了 CUGA 的两个新部分：事件和渠道。CUGA 是 IBM 的开源智能体框架。事件让智能体由定时计划（CRON）、其他系统的变更（PUSH，内置 **42** 种触发器或任意 webhook）或轮询检查（POLL）启动；渠道让同一个智能体在 Discord、Slack、WhatsApp、Telegram 等聊天应用中回答。",
+        "文章示例是 GitHub Watcher：一个监控 CUGA 代码仓库并在 Discord 汇报的智能体，只读取 GitHub，不评论、不加标签、不合并。每天 **9:00** 由时钟唤醒并发布日报；有人给仓库加星时，约一分钟后发布提示；每 **30** 分钟的检查没有变化就不发帖。文章开头的场景中，新 issue 在不到 30 分钟内出现在动态里。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "IBM 怎么说",
+      "paras": [
+        "IBM 称，这项工作始于 **2026** 年初 OpenClaw 走红之后，团队想把常驻、主动沟通的个人智能体思路带到企业团队场景。系统分为两层：事件服务负责接收事件、运行计划和检查，并把机密与智能体隔开；CUGA 核心负责决定说什么。所有子智能体使用 watsonx.ai 上的 gpt-oss-120b。",
+        "IBM 表示，下一步是让智能体处理跨越多个触发器的长流程工作，由事件服务保存状态，确保步骤不会重复执行。IBM 也承认工作尚未完成，部分回答较慢，部分工具调用会失败。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/f46a2efc31a0d8425d062ed0975b96e1608be673.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

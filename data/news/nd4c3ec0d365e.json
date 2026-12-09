@@ -1,0 +1,56 @@
+{
+  "id": "nd4c3ec0d365e",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI 称内部模型借助更多推理算力实现工程设计能力跃升",
+  "original_title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+  "summary": "OpenAI 训练了一个内部 AI 模型，在流体力学、结构力学和机器人仿真中自主优化工程设计。在训练中未见过的任务上，给予更多推理时间后，该模型平均得分从 0.26 升至 0.52，Astra 则在 0.21 到 0.25 之间。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "is_primary": false,
+      "published_at": "2026-12-10T02:51:07+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T02:51:07+08:00",
+  "updated_at": "2026-12-10T02:51:07+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 称内部模型推理算力增加后工程设计得分翻倍",
+  "lead_zh": "OpenAI 训练内部模型在流体力学、结构力学和机器人仿真中自主优化设计；在未见过的任务上，更多推理时间让平均得分从 0.26 升至 0.52。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder 报道，OpenAI 训练了一个内部 AI 模型，利用仿真改进多个工程学科的设计。训练包括流体力学、结构力学和机器人方面的任务。OpenAI 表示，随后在模型训练期间未见过的任务上对其进行测试，包括降低汽车阻力、设计能承受不同载荷的自行车车架，以及构建能操纵物体的机械手。仿真软件根据每个设计满足任务要求的程度打分。",
+        "在获得更多推理时间后，该内部模型的平均得分从 **0.26** 升至 **0.52**。在相同任务上，Astra 的得分保持在 **0.21** 到 **0.25** 之间。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "OpenAI 怎么说",
+      "paras": [
+        "OpenAI 写道：“我们把这视为为我们的下一代模型解锁令人兴奋的前沿能力。”OpenAI 表示，这些测试任务是模型在训练期间没有见过的。",
+        "The Decoder 指出，OpenAI 没有说明 Astra 是否在类似任务上训练过。文章认为，内部模型显然从额外的计算时间中获益更多，但这一优势中有多少来自其专门训练仍不清楚。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/03b6db9b2015ae9da36b019272cb1ff6d7b142e7.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

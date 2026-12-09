@@ -1,0 +1,56 @@
+{
+  "id": "n9602a47473f4",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出 VLX-Decide，让多模态智能体一次前向选出候选",
+  "original_title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+  "summary": "论文提出系统一决策模型 VLX-Decide，把指令和多模态上下文一次前向映射为给定候选项上的概率分布，并引入混合读出机制。论文还提出包含 4400 个图像和视频决策的基准 MADI，称 27B 模型在六项能力上领先全部 29 个基线。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.11416",
+      "is_primary": true,
+      "published_at": "2026-12-09T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T08:00:00+08:00",
+  "updated_at": "2026-12-09T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出多模态智能体决策模型 VLX-Decide",
+  "lead_zh": "论文提出系统一决策模型 VLX-Decide，一次前向传播就能在给定候选项中做出选择，适用于屏幕界面元素和机器人轨迹等场景；论文称其 2B 模型超过了最强的 27B 基线。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "论文指出，在数字和物理环境中运行的多模态智能体，必须反复在基于当前观察的备选项中做出选择，从屏幕上的界面元素到可行的机器人轨迹。论文提出 VLX-Decide，一个系统一决策模型，在一次前向传播中把指令和多模态上下文映射为给定候选项上的概率分布。",
+        "VLX-Decide 引入混合读出机制，把答案代码预测与一个学习到的门控结合起来，用于将查询与每个候选项的表示进行匹配。论文用递归自我改进的方式训练了 **2B** 和 **27B** 两个模型，让反复出现的评估错误指导后续训练。论文还提出多模态智能体决策指数（MADI），一个包含 **4400** 个图像和视频决策、覆盖六项基于观察的能力的留出基准。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "论文称，在受控的三随机种子文本研究中，混合读出机制使域内准确率总体提高 **1.0** 个百分点，在有 **10** 个或更多候选项的问题上提高 **4.1** 个百分点。经过多轮递归自我改进，2B 模型在公开的决策指数文本赛道上从 **35.3** 提升到 **64.5**。",
+        "论文称，VLX-Decide-27B 在全部六项能力上领先所有 **29** 个基线，MADI 得分为 **85.9**；VLX-Decide-2B 得分为 **80.4**，比最强基线（一个 27B 模型）高出 **9.2** 分。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/4c8d03d3051a24fe5888178cb2b3e8a7470e3bf3.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11416.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

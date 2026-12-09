@@ -1,0 +1,56 @@
+{
+  "id": "ndc527c7e2ec9",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出 One-VIO，无需预先标定即可用于任意镜头的视觉惯性里程计",
+  "original_title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+  "summary": "论文提出学习式视觉惯性里程计 One-VIO，无需已知相机内参和相机与惯性测量单元之间的外参，就能在线估计这些参数，适用于任意镜头。论文称，在没有标定的情况下，它在留出序列上成功跟踪的数量是对比系统中最好者的两倍多。代码、镜头先验、训练渲染和基准将公开。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.12068",
+      "is_primary": true,
+      "published_at": "2026-12-09T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T08:00:00+08:00",
+  "updated_at": "2026-12-09T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出无需预先标定的视觉惯性里程计 One-VIO",
+  "lead_zh": "论文提出学习式视觉惯性里程计 One-VIO，可在没有相机内参和外参的情况下在线估计这些参数，适用于任意镜头；论文称无标定条件下它成功跟踪的序列数量是对比系统最好者的两倍多。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "论文指出，视觉惯性里程计需要相机内参以及相机到惯性测量单元（IMU）的外参，而这些参数常常未知或已经过时。学习式里程计通常假设已标定的针孔相机，经典系统则需要两者的初始值。",
+        "论文提出 One-VIO，一种学习式视觉惯性里程计，启动时不需要内参或外参，并能在线估计它们，适用于任意镜头。它通过一个在超过 **180** 度时仍然有效的相机模型，跟踪未经校正的图像。一个从一万多次真实镜头标定中学习到的镜头先验，减少了焦距与畸变之间的歧义。由于相机和 IMU 转动的角度相同，陀螺仪可以在相机与 IMU 之间的旋转尚不清楚时约束焦距；随后惯性后端从单位初值出发，估计旋转、杆臂和时间偏移。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "论文称，在使用官方标定的情况下，One-VIO 在 **7** 个数据集中的大多数上与最好的视觉惯性系统一样准确，并且失败的序列比其中任何一个都少。",
+        "论文称，在没有标定的情况下，它在留出序列上成功跟踪的数量是这些系统中最好者的**两倍多**，即使与获得官方标定的系统相比，也排在最准确的行列。论文表示，代码、镜头先验、训练渲染和基准将会公开。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/9056a3106d03c18dbca51e7888a98400ceed832b.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12068.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

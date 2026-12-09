@@ -1,0 +1,56 @@
+{
+  "id": "n38f722855a55",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文研究复用任务向量，降低预训练检查点的后训练评估成本",
+  "original_title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+  "summary": "论文研究任务向量复用，把锚点检查点的任务向量迁移到同一预训练轨迹上的其他检查点，作为逐个做监督微调再评估的低成本替代。论文称，从用迁移任务向量初始化的目标检查点继续微调，平均只用完整微调 22% 的计算量，就能接近逐个微调再评估的结果。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.11879",
+      "is_primary": true,
+      "published_at": "2026-12-09T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T08:00:00+08:00",
+  "updated_at": "2026-12-09T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文研究复用任务向量，加速预训练检查点评估",
+  "lead_zh": "论文研究把锚点检查点的任务向量迁移到同一预训练轨迹的其他检查点，以较低成本评估各检查点的后训练潜力；论文称继续微调时平均只用完整微调 22% 的计算量，就能接近逐个微调的结果。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "论文指出，评估预训练轨迹上各检查点的后训练潜力，可能需要为每个检查点单独做一次监督微调（SFT），再进行下游评估。论文把这一流程称为“先微调再评估”，当考虑的检查点很多时成本很高。论文研究任务向量复用这一低成本替代方案，把锚点检查点的任务向量迁移到同一预训练轨迹上的其他检查点。",
+        "在 **4** 条不同预训练设置的轨迹上，论文发现任务向量迁移可以让预训练检查点获得后训练能力。不过，目标离锚点越远，与“先微调再评估”的得分差距往往越大，而使用较晚的锚点时，检查点排序的一致性总体上会提高。对模型权重模式的分析发现，任务向量与预训练权重变化几乎正交，其范数在各检查点之间变化很小，较晚检查点的任务向量在参数空间中聚集得更紧密。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "论文进一步探索了两种目标不同的策略。由主成分分析引导的任务向量修正，提高了复用任务向量时的预测准确度，在五种修正基线中得到最接近“先微调再评估”的结果。",
+        "论文称，从用迁移任务向量初始化的目标检查点继续微调，可以减少训练计算量，平均只用完整微调 **22%** 的计算量就能接近“先微调再评估”的结果；与直接迁移任务向量相比，检查点排序一致性从 **0.39** 提高到 **0.43**。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/d8de6ae74daaaadd791a7ed333c2053876a55b7c.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11879.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

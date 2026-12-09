@@ -1,0 +1,217 @@
+{
+  "id": "n550e879ddd76",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI 与 Moonshot 合作，为 ChatGPT 加入更早的防暴力干预",
+  "original_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "summary": "OpenAI 与专注在线安全和暴力预防的 Moonshot 合作，在 ChatGPT 中推出新的干预措施：对持续关注暴力的对话发出聊天内警告、结束相关对话，必要时将账号暂停 24 小时。OpenAI 估计，在此前需专家审核的账号中，约 60% 本可更早收到干预。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "is_primary": true,
+      "published_at": "2026-12-10T02:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T02:00:00+08:00",
+  "updated_at": "2026-12-10T02:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 联手 Moonshot，为 ChatGPT 加入防暴力早期干预",
+  "lead_zh": "OpenAI 与暴力预防机构 Moonshot 合作，在 ChatGPT 中加入聊天内警告、结束对话和临时暂停账号等措施，针对持续表现出令人担忧的暴力兴趣的对话，在风险升级前更早介入。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 公布了 ChatGPT 中的一组新干预措施，用于更早打断可能有害的互动，包括聊天内警告、结束令人担忧的对话，以及在某些情况下临时暂停账号访问。这些措施与模型拒答、账号停用等现有保护并行运作。",
+        "当用户似乎对暴力表现出执念时，系统会发出自动的聊天内警告。当对话引发对他人安全的担忧时，ChatGPT 可能结束交流并说明原因，该对话随后对用户不再可见；提示信息会鼓励用户联系危机支持服务或可信任的人。",
+        "如果令人担忧的使用方式跨多次对话持续出现，OpenAI 可能将账号访问临时暂停 **24** 小时，期满后用户可重新登录，除非账号另有处理。对于最严重的违规，账号可能被永久停用；家长或监护人可能在青少年对话被关闭或账号被暂停时收到安全通知。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "OpenAI 怎么说",
+      "paras": [
+        "OpenAI 称，讨论暴力本身并不是结束对话的理由；这些干预针对的是表现出持续且令人担忧的暴力兴趣的对话，即使没有严重到需要停用账号的违规，也能应对潜在风险。",
+        "OpenAI 称，回顾此前符合安全专家审核条件的账号，估计约 **60%** 本可在审核之前就收到警告、被结束对话或被临时暂停访问。在逐步推出期间，启用新保护的账号平均发出的、显示可能伤害他人风险的消息减少了 **43%**。",
+        "OpenAI 与 Moonshot 合作开发了这些措施，Moonshot 帮助确定早期干预的时机并设计相关提示。OpenAI 称没有单一技术能可靠预测或阻止所有暴力行为，并计划在 **2027** 年初发布首份社区安全报告。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/e9eca48ae69d3fa7b200236336a410adb69a2180.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 6,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-03",
+    "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "title_zh": "OpenAI 与 Moonshot 合作，推出更早的干预措施，帮助预防与暴力相关的伤害",
+    "dek_en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "dek_zh": "了解 OpenAI 与 Moonshot 如何通过对话内警告和临时暂停账户，加强 ChatGPT 的安全防护，帮助预防与暴力相关的伤害。",
+    "word_count_zh": 2217,
+    "read_minutes": 6,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "人们使用 ChatGPT 查找信息、思考问题并完成事情。我们在继续构建安全防护，更好地考虑这些广泛对话的上下文，并在对话引发对伤害的担忧时帮助我们更有效地作出回应。今天，我们公布 ChatGPT 中新干预措施的细节，这些措施有助于更早打断可能有害的互动，包括对话内警告、结束令人担忧的对话，以及在某些情况下临时暂停账户访问。",
+        "en": "People use ChatGPT to find information, think through problems, and get things done. We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access."
+      },
+      {
+        "t": "p",
+        "zh": "我们最近关于社区安全的更新，概述了帮助 ChatGPT 更谨慎地回应可能存在暴力迹象的改进。我们还预告了这些干预措施的计划，它们旨在更早打断令人担忧的行为模式，强化安全边界，并鼓励更安全的下一步。它们让我们能够在用户与 ChatGPT 互动的不同节点进行干预，并与我们现有的安全防护协同运作，包括模型拒绝、停用账户，以及移交执法部门。",
+        "en": "Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence. We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps. They allow us to intervene at different points in a person’s interactions with ChatGPT and work alongside our existing safeguards, including model refusals, account deactivation, and referrals to law enforcement."
+      },
+      {
+        "t": "p",
+        "zh": "我们与专注于网络安全和暴力预防的机构 Moonshot 合作开发了这些干预措施，借鉴了内部在暴力威胁评估方面的专业经验，以及外部专家的意见。",
+        "en": "We developed these interventions in partnership with Moonshot⁠(opens in a new window), an organization focused on online safety and violence prevention, drawing on internal expertise in violence threat assessment and input from outside specialists."
+      },
+      {
+        "t": "h",
+        "zh": "风险升级时的新产品干预措施",
+        "en": "New product interventions when risk escalates"
+      },
+      {
+        "t": "p",
+        "zh": "对于用户似乎执着于暴力的情况，我们正在引入自动的对话内警告。这些警告可以补充模型的拒绝，并给用户一个改变方向的机会。",
+        "en": "We are introducing automated, in-chat warnings for situations where a person appears to be fixated on violence. These warnings can complement the model’s refusals and give the person a chance to change course."
+      },
+      {
+        "t": "p",
+        "zh": "当一段对话引发对他人安全的担忧时，ChatGPT 可能会结束这次交流，并显示一条说明原因的消息。此后用户将无法再访问这段对话。该消息还会鼓励用户联系危机支持服务、专业人士或他们信任的人。对于青少年，它会建议联系父母、监护人、辅导员、老师或其他值得信赖的成年人。",
+        "en": "When a conversation raises concerns about the safety of others, ChatGPT may end the exchange and display a message explaining why. The conversation is then no longer accessible to the user. The message also encourages the person to reach out to a crisis support service, a professional, or someone they trust. For teens, it will suggest reaching out to a parent, guardian, counselor, teacher, or another trusted adult."
+      },
+      {
+        "t": "p",
+        "zh": "讨论暴力本身并不是结束对话的理由。例如，人们可能会询问新闻中的暴力事件，或如何避免暴力。这些干预措施针对的是一种特定风险：表现出持续且令人担忧的暴力兴趣的对话。即使没有严重到需要停用账户的政策违规，它们也能让我们应对潜在的安全风险。",
+        "en": "Discussing violence is not, by itself, a reason to end a chat. For example, people may ask about violence in the news or how to avoid it. These interventions are designed for a specific kind of risk: conversations that show persistent and concerning interest in violence. They allow us to respond to potential safety risks even when there’s no policy violation serious enough to warrant deactivating an account."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/0212f14e45b944c4def20706260a9b59051f82d9.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/7uJggI6a3PM6AQYCvjywjm/d248407faee5e6d49f235d4f862fb0ca/violence-interventions-conversation-and-account-pause.webp?w=3840&q=90&fm=webp",
+        "caption_zh": "ChatGPT 的“我们先停在这里”消息结束了一段涉及暴力风险的对话，旁边是一条说明 24 小时账户暂停和支持资源的通知。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "限制账户访问",
+        "en": "Restricting account access"
+      },
+      {
+        "t": "p",
+        "zh": "当令人担忧的使用行为跨多段对话持续出现时，我们可能会临时暂停该账户的访问权限 24 小时。这段时间结束后，除非我们已对该账户采取另行处理，用户可以重新登录。触发暂停的那段对话仍对用户不可用。对于最严重的《使用政策》违规行为，我们可能会永久停用账户。",
+        "en": "When concerning use continues across conversations, we may temporarily pause access to the account for 24 hours. Once that period ends, the person can sign back in unless we’ve taken separate action on the account. The conversation that prompted the pause remains unavailable to the user. For the most serious violations of our Usage Policies, we may permanently deactivate an account."
+      },
+      {
+        "t": "p",
+        "zh": "7 月，我们扩大了安全通知的范围，纳入关联的青少年账户因违反我们关于暴力威胁或网络暴力行为的使用政策而被停用的情况。随着这些新干预措施逐步推出，如果青少年的对话被关闭，或账户因严重的暴力担忧而被暂停，拥有关联账户的父母或监护人可能会收到安全通知。",
+        "en": "In July, we expanded safety notifications to include cases where a linked teen account has been deactivated for violating our usage policies on violent threats or acts of violence online. As these new interventions gradually roll out, parents or guardians with linked accounts may receive a safety notification if their teen’s conversation is closed or if the account is paused because of serious concerns about violence."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/ce7f593acbd95f0bd05981b4d75e148736a9dc38.jpg",
+        "origin_url": "https://images.ctfassets.net/kftzwdyauwt9/23SYlH4bE1LHyTLfmbEyzk/d674d9bd047c17de731f62d3a5d42734/violence-interventions-teen-and-parent-notifications.png?w=3840&q=90&fm=webp",
+        "caption_zh": "并排展示的两封 24 小时 ChatGPT 暂停邮件示例，分别发送给青少年账户持有人及其关联的父母或监护人。",
+        "source": "OpenAI News",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "目前我们观察到的情况",
+        "en": "What we’re seeing so far"
+      },
+      {
+        "t": "p",
+        "zh": "我们正在评估这些新防护措施如何帮助我们以不同方式进行干预，减少可能有害的交流。初步发现表明：",
+        "en": "We’re evaluating how these new protections can help us intervene in different ways to reduce potentially harmful exchanges. Our initial findings suggest:"
+      },
+      {
+        "t": "p",
+        "zh": "• 新的防护措施可能帮助我们更早干预。回顾那些符合条件、交由我们安全专家审查的账户，我们估计其中约 60% 会在该审查之前收到警告、被结束对话，或被临时暂停 ChatGPT 访问权限。",
+        "en": "• The new protections could help us intervene sooner. Looking back at accounts that qualified for review by our safety experts, we estimate that about 60% would have received a warning, had a conversation ended, or had access to ChatGPT temporarily paused before that review."
+      },
+      {
+        "t": "p",
+        "zh": "• 新的防护措施也有助于减少请求协助实施暴力的情况。在推出期间，我们比较了两组账户：一组启用了新防护措施，一组没有启用。平均而言，启用防护措施的账户发出的、表明可能对他人造成伤害风险的消息少了 43%。",
+        "en": "• The new protections can also help reduce requests for help with violence. During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+      },
+      {
+        "t": "p",
+        "zh": "随着这些干预措施的推出，我们将继续评估其效果并完善我们的做法。",
+        "en": "As these interventions roll out, we’ll continue to evaluate their performance and refine our approach."
+      },
+      {
+        "t": "h",
+        "zh": "我们与 Moonshot 的合作",
+        "en": "Our partnership with Moonshot"
+      },
+      {
+        "t": "p",
+        "zh": "有效的暴力预防需要理解通往暴力的复杂路径以及如何进行干预。因此，我们与 Moonshot 建立了合作。Moonshot 是网络安全和暴力预防领域的全球领先机构，拥有十多年接触有暴力风险的人群并将他们与支持资源连接起来的经验。这一合作建立在我们与全球医师网络中的暴力预防专家以及独立顾问的合作之上。通过其 AI Safety Lab，Moonshot 把这些专业经验带给 AI 开发者，帮助加强 AI 系统识别和回应潜在伤害迹象的方式。",
+        "en": "Effective violence prevention requires understanding the complex pathways to violence and how to intervene. This is why we have partnered with Moonshot⁠(opens in a new window), a global leader in online safety and violence prevention, with more than a decade of experience reaching people at risk of violence and connecting them with support. This partnership builds on our work with violence prevention experts in our Global Physicians Network and with independent consultants. Through its AI Safety Lab⁠(opens in a new window), Moonshot brings this expertise to AI developers to help strengthen how AI systems recognize and respond to signs of potential harm."
+      },
+      {
+        "t": "p",
+        "zh": "在过去几个月里，Moonshot 汇集了来自世界各地的临床医生、威胁评估专家和暴力预防从业者与我们合作。他们帮助用真实世界的案例测试模型回应，并完善 ChatGPT 对令人担忧的对话的回应方式。",
+        "en": "Over the past several months, Moonshot has brought together clinicians, threat assessment specialists and violence prevention practitioners from around the world to work with us. They’ve helped test model responses against real-world cases and refine how ChatGPT responds to concerning conversations."
+      },
+      {
+        "t": "p",
+        "zh": "我们今天推出的干预措施是这一合作的首个公开成果。Moonshot 帮助确定了早期干预的恰当时机，并参与设计了对话结束或账户被暂停时用户看到的通知。对于青少年，这些指引包括鼓励他们联系一位值得信赖的成年人。我们将继续与 Moonshot 合作，评估 ChatGPT 在困难情境中的回应，并随着防护措施的扩展和演进不断完善这些干预。",
+        "en": "The interventions we’re introducing today are the first public result of this partnership. Moonshot helped identify the right moments for early intervention and shaped the design of the notices people see when a conversation ends or an account is paused. For teens, the guidance includes encouragement to reach out to a trusted adult. We’ll continue working with Moonshot to evaluate how ChatGPT responds in difficult situations and refine these interventions as our protections scale and evolve."
+      },
+      {
+        "t": "h",
+        "zh": "分层的暴力预防方法",
+        "en": "A layered approach to violence prevention"
+      },
+      {
+        "t": "p",
+        "zh": "我们的暴力预防方法结合了模型训练、内置于 ChatGPT 的安全防护，以及对账户的处置。我们训练模型，围绕有害协助设定清晰边界。当对话朝令人担忧的方向发展时，额外的安全防护可以通过转移话题或结束互动来强化这些边界。我们也可以对违反《使用政策》的账户采取措施。在适当情况下，我们可能会将迫在眉睫的威胁移交执法部门。",
+        "en": "Our approach to violence prevention combines model training, safeguards built into ChatGPT, and account enforcements. We train our models to set clear boundaries around harmful assistance. When a conversation moves in a concerning direction, additional safeguards can reinforce those boundaries by redirecting or ending the interaction. We can also take action on accounts that violate our Usage Policies. Where appropriate, we may refer imminent threats to law enforcement."
+      },
+      {
+        "t": "p",
+        "zh": "我们的 Model Spec 说明了 ChatGPT 应如何回应涉及暴力的请求。我们训练模型拒绝可能助长伤害的帮助，并在有人表达伤害他人的想法时，鼓励更安全的下一步。10 月，我们概述了计划，扩大模型利用潜在警示信号中与安全相关的上下文的方式，以便在后续对话中引导更谨慎的回应。",
+        "en": "Our Model Spec⁠(opens in a new window) explains how ChatGPT should respond to requests involving violence. We train our models to refuse help that may facilitate harm and, when someone expresses thoughts of harming others, to encourage safer next steps. In October, we outlined plans to broaden how our models use safety-relevant context from potential warning signs to guide more cautious responses in later conversations."
+      },
+      {
+        "t": "p",
+        "zh": "我们还针对与大规模袭击相关的对话实施了额外的安全防护。ChatGPT 可以提供关于以往袭击的高层次事实信息，但会限制有关袭击如何发生、使用了哪些武器，以及不同袭击之间伤害规模如何比较的细节。对于青少年，即使没有暴力意图的迹象，ChatGPT 也会限制关于武器和安保系统、可能帮助某人实施暴力的实用信息。青少年仍然可以向 ChatGPT 寻求帮助，以预防暴力、缓和局势、寻找支持，或联系一位值得信赖的成年人。",
+        "en": "We’ve also implemented additional safeguards for conversations related to mass attacks. ChatGPT can provide high-level, factual information about past attacks, but limits details about how attacks unfolded, which weapons were used, and how the scale of harm compares across attacks. For teens, ChatGPT also limits practical information about weapons and security systems that could help someone carry out violence, even when there’s no sign of violent intent. Teens can still turn to ChatGPT for help preventing violence, de-escalating a situation, finding support, or reaching out to a trusted adult."
+      },
+      {
+        "t": "h",
+        "zh": "我们将如何持续改进",
+        "en": "How we’ll keep improving"
+      },
+      {
+        "t": "p",
+        "zh": "没有任何单一技术能够可靠地预测谁会伤害他人，或防止每一暴力行为。更早的支持、更清晰的产品边界、专家审查和账户处置，各自为我们提供了帮助降低风险的不同机会。我们将继续从这些措施以及 Moonshot 等专家那里学习。如先前所述，我们计划在 2027 年初发布首份社区安全报告。随着我们了解哪些做法能帮助人们改变方向并获得现实世界的支持，我们将继续完善这些安全防护。",
+        "en": "No single technology can reliably predict who will harm someone or prevent every act of violence. Earlier support, clearer product boundaries, specialist review, and account enforcement each give us a different opportunity to help reduce risk. We’ll keep learning from those measures and from experts like Moonshot. As previously shared, we plan to publish our first Community Safety Report in early 2027. We’ll keep refining these safeguards as we learn what helps people change course and reach real-world support."
+      }
+    ]
+  }
+}

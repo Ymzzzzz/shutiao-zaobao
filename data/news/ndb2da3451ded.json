@@ -1,0 +1,56 @@
+{
+  "id": "ndb2da3451ded",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出 FAR，用冻结视觉特征直接回归机器人动作",
+  "original_title": "A Simple World Action Model",
+  "summary": "论文提出简单快速的世界动作模型方案 FAR，只用 L1 损失从冻结的视觉特征直接回归动作，一次前向传播生成动作片段，不做未来想象。论文称最佳配置在 LIBERO 上成功率 98.50%，在 RoboTwin 2.0 上为 93.00%，与领先的世界动作模型相当。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.07966",
+      "is_primary": true,
+      "published_at": "2026-12-09T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T08:00:00+08:00",
+  "updated_at": "2026-12-09T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出 FAR，从冻结视觉特征直接预测机器人动作",
+  "lead_zh": "论文提出世界动作模型方案 FAR，只用 L1 损失从冻结的预训练视觉特征直接回归动作，一次前向传播即可生成动作片段；论文称其表现与领先方法相当，最快配置延迟约 5.7 毫秒。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "论文指出，世界动作模型利用视觉世界建模，根据当前观察指导动作预测。在训练中见过的任务上预测下一段动作时，现有方法常使用下游视觉微调、未来想象和迭代式动作去噪，把预训练视觉模型变成机器人策略。论文提出问题：这些机制是否必要？",
+        "论文给出的回答是，良好的预训练视觉特征就足够了。论文提出 FAR（特征到动作回归），一种简单快速的方案，只用 L1 损失从冻结的视觉特征直接回归动作。它在一次前向传播中生成动作片段，不做未来想象，训练期间视觉主干保持固定。论文用 **7** 个预训练视觉编码器实现 FAR，并在 LIBERO、RoboTwin 2.0 和真实世界传送带抓取任务上评估。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "论文称，最佳配置在 LIBERO 上成功率为 **98.50%**，在 RoboTwin 2.0 上为 **93.00%**，与领先的世界动作模型相当。在真实世界传送带抓取任务中，传送带速度为 **6.0** 厘米每秒时，FAR 成功率为 **60%**，而 FastWAM 和 π0.5 为 **0%**。",
+        "论文称，得益于算法简单和硬件加速，最快配置在 LIBERO 上的 H100 中位延迟为 **5.70** 毫秒，在 RoboTwin 2.0 上为 **5.72** 毫秒（不含输入输出）。论文表示，据其所知，在这一设定下，FAR 是迄今最简单、硬件加速时最快的世界动作模型方案之一。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/41a44b5c6e8bf09b4117ffd87274d171d3a2f680.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07966.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

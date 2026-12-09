@@ -1,0 +1,56 @@
+{
+  "id": "na1ac1d500978",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "研究显示 OpenAI 文本水印 textGrain 经编辑后检出率明显下降",
+  "original_title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+  "summary": "The Decoder 报道，OpenAI 的 textGrain 在未编辑、带水印的 GPT-5.4 文本中约 90% 能检出水印；随机删除 20% 的词后，检出率降至 47.26%，用同义词替换约 6% 的词后为 80.37%。文章认为，编辑后的检出率可能低到不适合日常使用。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "is_primary": false,
+      "published_at": "2026-12-10T04:27:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T04:27:00+08:00",
+  "updated_at": "2026-12-10T04:27:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "研究：OpenAI 文本水印经编辑后检出率明显下降",
+  "lead_zh": "The Decoder 报道，OpenAI 的文本水印 textGrain 在未编辑文本中约 90% 能被检出，随机删除 20% 的词后降至约 47%；文章认为编辑后的检出率可能低到不适合日常使用。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder 报道，在一项新发布的扩展研究中，OpenAI 的 textGrain 在未编辑、带水印的 GPT-5.4 文本中，约 **90%** 能检出其水印。当研究人员随机删除 **20%** 的词时，检出率降至 **47.26%**，谷歌 DeepMind 的 SynthID-Text 为 **43.45%**，TextSeal 为 **38.78%**。当研究人员用同义词替换约 **6%** 的词时，textGrain 仍能检出 **80.37%** 的带水印文本。OpenAI 在 GitHub 上以 Apache License 2.0 公开了代码。",
+        "研究作者指出，可靠检测与多样、高质量的回答之间存在权衡，使用 textGrain 时可以在连续尺度上调节水印对模型随机选择 token 的约束程度。在作者测试的任务上，带水印的回答在质量上接近未加水印生成的回答。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "媒体怎么看",
+      "paras": [
+        "The Decoder 认为，编辑后文本的检出率较差，可能低到不适合日常使用，尤其是与 Pangram 等系统宣称的检出率相比；但 Pangram 在修改过的文本上同样表现不佳。文章还指出，这些技术并非在各方面都可直接比较，随机删词也不等同于为缩短篇幅而编辑。",
+        "The Decoder 分析称，OpenAI 可能没有太大动力提供特别精密的检测系统。一篇 **2023** 年对 ChatGPT 用户的调查显示，近 **30%** 的受访者表示，如果 OpenAI 引入水印而竞争对手没有，他们会减少使用。文章称，与 Anthropic 不同，OpenAI 只在欧盟强制使用其水印。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/5743538fef1a5e7ad63a06f53379dff1c943ba44.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "n756019390af2",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌与南非总统府共建政策研究助手 Policy Compass",
+  "original_title": "We’re co-designing an AI research assistant for policymakers.",
+  "summary": "谷歌研究院正与南非总统府、斯泰伦博斯大学政策创新实验室合作，共同设计面向政策制定者的早期 AI 研究助手 Policy Compass。双方通过在比勒陀利亚启动的为期两年的研究合作和“生活实验室”，让政策制定者在草案提交决策者之前，用真实的公共数据检验草案并评估潜在经济影响。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "is_primary": true,
+      "published_at": "2026-12-10T01:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T01:00:00+08:00",
+  "updated_at": "2026-12-10T01:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌与南非总统府共建 AI 政策研究助手 Policy Compass",
+  "lead_zh": "谷歌研究院与南非总统府、斯泰伦博斯大学政策创新实验室合作，共同设计 Policy Compass，帮助政策制定者在草案进入决策前，用真实公共数据检验草案并评估潜在经济影响。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌研究院正与南非总统府以及斯泰伦博斯大学政策创新实验室合作，共同设计 Policy Compass，这是一款面向政策制定者的早期 AI 研究助手。双方在比勒陀利亚启动了一项为期 **两年** 的研究合作和“生活实验室”，团队与总统府官员一起处理真实的政策案例。",
+        "合作双方正在探索，政策制定者如何在草案提交给决策者之前，用真实世界的公共数据检验政策草案，并评估其潜在的经济影响。双方还在研究谷歌地球 AI 的地理空间模型如何捕捉传统政府数据可能遗漏的内容，例如非正规经济中的活动。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "谷歌称，防护措施从第一天起就内置其中：只使用公共数据，每一项发现都有可追溯的来源，所有决定都由人来做。谷歌把 AI 定位为“指南针，而不是船长”，即辅助政策制定者判断，而不是替他们做决定。",
+        "谷歌表示，关于 Policy Compass 以及谷歌在南非更广泛的 AI 计划，可以在谷歌非洲博客上阅读更多内容。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/048335b6f32ebb4ccdeb43d6d406204343cc1250.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "By Hartmut Neven",
+    "author_title_zh": "",
+    "published_at": "2026-12-09",
+    "title_en": "We’re co-designing an AI research assistant for policymakers.",
+    "title_zh": "我们正在共同设计一款面向政策制定者的 AI 研究助手。",
+    "dek_en": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "dek_zh": "谷歌正在共同设计 Policy Compass，一款帮助南非政策制定者检验政策草案的 AI 助手。了解详情。",
+    "word_count_zh": 304,
+    "read_minutes": 1,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Google Research 正与南非总统府以及斯泰伦博斯大学的政策创新实验室合作，共同设计 Policy Compass，一款面向政策制定者的早期 AI 研究助手。",
+        "en": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass, an early-stage AI research assistant for policymakers."
+      },
+      {
+        "t": "p",
+        "zh": "通过在比勒陀利亚启动的一项为期两年的研究合作与“生活实验室”，我们的团队正与总统府官员一起处理真实的政策案例。我们共同探索政策制定者如何在政策草案提交给决策者之前，用真实世界的公开数据对其进行检验，并评估其潜在的经济影响。",
+        "en": "Through a two-year research partnership and living lab launched in Pretoria, our teams are working alongside Presidency officials on real policy cases. Together, we’re exploring how policymakers can test draft policies against real-world public data and assess their potential economic impact before they reach decision-makers."
+      },
+      {
+        "t": "p",
+        "zh": "我们也在研究 Google Earth AI 地理空间模型如何捕捉传统政府数据可能遗漏的内容，例如非正规经济中的活动。",
+        "en": "We’re also looking at how Google Earth AI geospatial models can pick up what traditional government data might miss, such as activity in the informal economy."
+      },
+      {
+        "t": "p",
+        "zh": "防护措施从第一天起就已纳入：只使用公开数据，每项发现都有可追溯的来源，所有决定都由人来做。AI 充当的是指南针，而不是掌舵者。",
+        "en": "Guardrails are built in from day one: public data only, traceable sources for every finding, and every decision stays with people. AI serves as a compass, not the captain."
+      },
+      {
+        "t": "p",
+        "zh": "关于 Policy Compass 以及我们在南非更广泛的 AI 计划，可在 Google Africa 博客上阅读更多内容。",
+        "en": "Read more about Policy Compass and our broader AI initiatives in South Africa on the Google Africa blog."
+      }
+    ]
+  }
+}

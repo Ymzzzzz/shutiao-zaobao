@@ -1,0 +1,56 @@
+{
+  "id": "nb3f03dc92c3b",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出 QScientist，用智能体自动发现面向部署的量化方案",
+  "original_title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+  "summary": "一篇论文提出全自动智能体框架 QScientist，针对具体部署发现新的量化方案，并把量化与底层 GPU 内核协同设计。论文称，一次 4 小时探索中找到的方案在下游精度相当时，在 RTX PRO 6000 上比 MACaQ 快 1.26 倍。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.12957",
+      "is_primary": true,
+      "published_at": "2026-12-09T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T08:00:00+08:00",
+  "updated_at": "2026-12-09T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出智能体框架，自动发现部署专用量化方案",
+  "lead_zh": "论文提出全自动智能体框架 QScientist，针对具体的模型和 GPU 组合发现新的量化方案，并与底层 GPU 内核协同设计；论文称其在多项基准上超过现有先进量化方法的帕累托前沿。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "论文内容",
+      "paras": [
+        "论文指出，量化能降低大模型推理的内存、带宽和计算需求，但其端到端收益高度依赖具体部署。通常由人类专家提出一种量化方法，并试图证明它在所有模型和硬件组合上都更优，从而忽略了针对具体部署进行优化的机会。",
+        "为此，论文提出 QScientist，称其为首个全自动的智能体框架，用于发现专门适配当前部署的新量化方案，并把量化与底层 GPU 内核协同设计，以充分利用硬件原生支持的计算原语。论文称，无需人工干预，QScientist 在不同下游基准上超过了现有先进量化方法的帕累托前沿，并在多种 GPU 与模型组合上持续发现真正新颖的量化策略。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "论文举例称，在一次 **4** 小时的探索中，QScientist 发现的量化方案在下游精度相当时，在 RTX PRO 6000 上比先进方法 MACaQ 快 **1.26** 倍，在用 vLLM 提供服务的 H200 上比 NVIDIA 的 NVFP4 快 **1.23** 倍。",
+        "论文称，QScientist 让从业者可以自动获得针对具体部署的量化方案，而不必依赖通用方案或成本高昂的人工协同设计；更广泛地说，结果表明自主智能体有潜力优化大模型服务量化这类关键基础设施组件。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/cef26c4e99a37aeaaa500b59d55ac369b6d3b818.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12957.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

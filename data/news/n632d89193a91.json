@@ -1,0 +1,56 @@
+{
+  "id": "n632d89193a91",
+  "category": "芯片与算力",
+  "importance": 1,
+  "verified": false,
+  "title": "解封短信显示 Alice Huang 涉嫌协助向中国走私英伟达芯片",
+  "original_title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+  "summary": "美国本周开始起诉三名男子，指控他们帮助 Megaspeed 等公司违反美国出口管制，把英伟达芯片走私到中国。司法部称解封的短信显示，Alice Huang 充当关键中间人加快交付，但她和 Megaspeed 都未被列为被告。三人若被定罪，最高可面临 30 年监禁。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "is_primary": false,
+      "published_at": "2026-12-10T05:15:28+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T05:15:28+08:00",
+  "updated_at": "2026-12-10T05:15:28+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "解封短信显示 Alice Huang 涉嫌协助走私英伟达芯片",
+  "lead_zh": "美国开始起诉三名被控协助向中国走私英伟达芯片的男子；司法部称解封短信显示 Alice Huang 充当关键中间人加快交付，但她未被列为被告，检方称尚无证据表明英伟达参与其中。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Ars Technica 报道，本周美国开始起诉三名男子，指控他们帮助 Megaspeed 等公司违反美国出口管制，把英伟达芯片走私到中国。司法部称，短信暴露了一起数十亿美元的共谋，涉及 **52** 岁的中国公民 Shuwei “Sam” Shao、**71** 岁的美国公民 Yih-Shyan “Wally” Liaw 和 **53** 岁的台湾公民 Ruei-Tsang “Steven” Chang。",
+        "纽约南区联邦检察官 Jamie McDonald 告诉 ABC News，这套骗局依靠空壳公司和一支 **100** 人的团队布置“假服务器”，向海关掩盖发往中国的订单。共谋者用吹风机揭下真服务器的标签和序列号贴到假服务器上，使其通过检查。司法部起诉书称，总计约 **25 亿美元**、集成英伟达 GPU 的超微服务器在没有许可证的情况下被送到中国。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "各方怎么说",
+      "paras": [
+        "司法部起诉书中解封的短信显示，美国情报部门怀疑可能是中国间谍的 Alice Huang 充当关键中间人加快交付，但她和 Megaspeed 都未被列为被告。Chang 和 Shao 仍在逃，Liaw 正在候审；三人若被定罪，最高可面临 **30** 年监禁。超微称自己从未成为调查目标。",
+        "McDonald 告诉 ABC News，目前没有证据表明英伟达或其首席执行官黄仁勋参与其中。Ars Technica 指出，指控似乎回避了英伟达的一些失误，例如调查 Megaspeed 设施时没有仔细检查疑似装有服务器的未开封箱子。中国否认 Alice Huang 是代表中国政府的间谍。"
+      ],
+      "sources": [
+        "Ars Technica"
+      ]
+    }
+  ],
+  "image_url": "img/b533d94f4cd509408d20d103e180dd986a0bd540.jpg",
+  "image_source": "Ars Technica",
+  "image_origin_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

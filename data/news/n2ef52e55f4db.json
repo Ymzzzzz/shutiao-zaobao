@@ -1,0 +1,100 @@
+{
+  "id": "n2ef52e55f4db",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": false,
+  "title": "谷歌推出 Gemini Minis 个人与团队 AI 助手，开始分批开放预览",
+  "original_title": "谷歌入局个人 AI 助手赛道，推出 Gemini Minis",
+  "summary": "谷歌宣布 Gemini Minis 人工智能助手，可在 Google Workspace 各款应用中使用，用户输入简单提示词就能把任务交给 AI。每个 Minis 拥有独立邮箱和云盘账号，能像真人一样与人协作。个人和团队版 Minis 从当天起分 10 天陆续开放预览。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/039/541.htm",
+      "is_primary": false,
+      "published_at": "2026-12-09T23:01:48+08:00"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+      "is_primary": false,
+      "published_at": "2026-12-10T01:59:47+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T23:01:48+08:00",
+  "updated_at": "2026-12-10T01:59:47+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌推出 Gemini Minis，个人与团队 AI 助手开放预览",
+  "lead_zh": "谷歌发布 Gemini Minis 人工智能助手，可在 Google Workspace 中用简单提示词交办任务；个人和团队版从当天起分 10 天陆续开放预览，团队版拥有独立的公司邮箱。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌宣布推出 Gemini Minis 人工智能助手。IT之家注意到，这款助手与 Meta 的 Muse、ChatGPT 的 Dots 类似，采用色彩鲜艳的团块状外观，可在 Google Workspace 各款应用中使用，用户输入简单提示词就能把任务交给 AI 处理。",
+        "Gemini Minis 拥有独立的电子邮箱地址和谷歌云盘账号，因此可以像真人一样与人类协同工作。The Decoder 报道，谷歌从当天起在 **10** 天内陆续开放个人版和团队版 Minis 的预览；团队版 Minis 拥有自己的公司邮箱，据谷歌称可以加入群聊、跟踪项目进展，并对草稿提出修改建议。客户可以按用量付费，也可以选择带用量额度并设上限的订阅。"
+      ],
+      "sources": [
+        "IT之家",
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "谷歌表示，Personal Minis 是专属于用户个人的 Gemini 智能体，使用用户现有的身份凭证运行，只能访问用户授权的系统和数据，并且只与用户本人交互；用户可借此把复杂项目拆成多个并行工作流程，把需要持续执行的任务交给已连接的各类工具。",
+        "据 The Decoder 报道，谷歌同一天开始在全球向企业推出 Gemini 智能体，它与 Google Workspace 集成，还能连接 Microsoft 365、Salesforce 和 Slack。谷歌称该智能体可为每项任务自动选择模型，首发可选较小的 Gemini 模型，管理员启用后也可选 Anthropic 的 Claude，并计划从 **12 月 14 日**起试用 OpenAI 模型。"
+      ],
+      "sources": [
+        "IT之家",
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/3b9b1cdd5c3b4182dcad28e195b1620b1fa2fc16.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/295fd29b-ce96-4ad3-8cb1-174c2ecdfa1c.png",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "zh",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-09",
+    "title_en": "",
+    "title_zh": "谷歌入局个人 AI 助手赛道，推出 Gemini Minis",
+    "dek_en": "",
+    "dek_zh": "谷歌发布 Gemini Minis 人工智能助手，可在 Google Workspace 各应用中使用，用户通过简单提示词即可将任务交给 AI 处理。每个 Minis 拥有独立邮箱和云盘账号，能像真人一样与人类协同工作。#谷歌GeminiMinis#",
+    "word_count_zh": 278,
+    "read_minutes": 1,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "IT之家 12 月 9 日消息，当地时间周三，谷歌宣布 Gemini Minis 人工智能助手。该产品与 Muse、ChatGPT Dots 类似，采用色彩鲜艳的团块状外观，能够协助用户处理日常任务。",
+        "en": ""
+      },
+      {
+        "t": "p",
+        "zh": "IT之家注意到，谷歌的这款 AI 助手可以在 Google Workspace 各款应用中使用，只需要输入简单的提示词，就能将任务交给 AI 处理。",
+        "en": ""
+      },
+      {
+        "t": "p",
+        "zh": "谷歌表示：“Personal Minis 是专属于用户个人 Gemini 智能体。它们使用用户现有的身份凭证运行，只能访问用户授权的系统和数据，并且只与用户本人进行交互。借助这一功能，用户可以将复杂项目拆分为多个并行工作流程，并把需要持续执行的任务分配给已连接的各类工具。”",
+        "en": ""
+      },
+      {
+        "t": "p",
+        "zh": "同时，Gemini Minis 甚至拥有独立的电子邮箱地址和谷歌云盘账号，因此可以像真人一样与人类协同工作。",
+        "en": ""
+      }
+    ]
+  }
+}

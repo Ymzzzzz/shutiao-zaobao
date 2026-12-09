@@ -1,0 +1,56 @@
+{
+  "id": "n4fd2cc89ad01",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Dharma-AI 在一台联想 ThinkStation PGX 上训练并同时运行多个小模型",
+  "original_title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "summary": "Dharma-AI 在联想和 NVIDIA 黑客松上，用一台基于 GB10 芯片、配 128GB 统一内存的 ThinkStation PGX，两天内训练、量化并同时运行多个小模型，搭建防止企业敏感数据外流的本地网关。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "is_primary": true,
+      "published_at": "2026-12-10T03:14:53+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T03:14:53+08:00",
+  "updated_at": "2026-12-10T03:14:53+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Dharma-AI 用一台桌面工作站训练并运行多个小模型",
+  "lead_zh": "Dharma-AI 在联想和 NVIDIA 黑客松上，用一台基于 GB10 芯片的桌面工作站，两天内训练、量化并同时运行多个小模型，搭建防止企业敏感数据外流的本地网关。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Dharma-AI 参加了联想和 NVIDIA 的黑客松。**11 月 28 日**和 **29 日**，团队在联想工厂用一台基于 NVIDIA GB10 芯片、配备 **128GB** 统一内存的 ThinkStation PGX 开发应用。两天内，团队训练了两个模型、量化了两个模型，同时为 **4** 个模型提供推理，并设置两个持续学习循环，一夜之间把训练过的模型更新了 **4** 次。",
+        "团队针对的问题是：让员工继续使用熟悉的 AI 助手，同时不让企业敏感信息随提示外流。系统在本机逐页判断请求敏感程度，分为不敏感、可匿名化和不可匿名化；不可匿名化的内容直接交给本地模型，可匿名化的内容先用占位符替换敏感值，回答返回后再还原。系统失败即关闭：相关服务不可用时，任何内容都不会外发。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "团队怎么说",
+      "paras": [
+        "本地网关由三个专用小模型支撑：DharmaOCR V2、**2B** 参数的匿名化模型和基于 d1-600M 微调的决策模型，另有一个 30B 本地模型负责写回答。团队称，决策模型在合成测试集上页面级敏感度准确率为 **98.5%**，在真实流量上为 **68.0%**，一夜持续学习后升至 **87.6%**。",
+        "团队也指出薄弱环节：匿名化模型实体级召回率为 **96.2%**，但在密钥类测试集上有 **15%** 的文档出现泄漏；决策模型的错误全部偏向放行。团队表示，下一步将用真实数据重新训练决策模型，并优先降低密钥和凭证相关的泄漏率。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/f4d478e14ebfcc822daaf9da875434cd8698c26c.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

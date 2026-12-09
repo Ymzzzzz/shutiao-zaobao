@@ -1,0 +1,56 @@
+{
+  "id": "n0e8074df34c8",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "Claude 推出 Explore 页面，可发现同事创建的作品",
+  "original_title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+  "summary": "Anthropic 推出 Claude Explore 页面，让用户发现同事制作的文档、仪表盘、小应用等作品并加以改造。公司页面仅限 Team 和 Enterprise 商业计划客户，新页面在网页端和桌面端测试，除欧盟和英国外全球可用。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "is_primary": false,
+      "published_at": "2026-12-10T03:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T03:00:00+08:00",
+  "updated_at": "2026-12-10T03:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Claude 推出探索页面，可发现同事创建的作品",
+  "lead_zh": "Anthropic 推出 Claude 探索页面，让用户发现同事制作的文档、仪表盘和小应用等作品并加以改造；公司同时发布一个任何人都能浏览的公开作品页面，新功能在网页端和桌面端测试。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "TechCrunch 报道，Anthropic 当天推出新的 Claude Explore 页面，让用户发现同事制作的作品并加以改造用于自己的工作。作品是人们通过向 Claude 描述需求而制作的文档、仪表盘、小应用等，Anthropic 在 **2024** 年推出了这一功能。公司还发布了一个公开页面，任何人都可以浏览用 Claude 制作的各类作品。",
+        "据 Anthropic 帮助页面，公司页面仅限 Claude 的 Team 和 Enterprise 商业计划客户使用。Team 计划默认开启该功能，Enterprise 账户所有者则需要手动开启。它不在 Claude 移动应用中提供，也不向为处理受保护健康信息而设置的 HIPAA 就绪组织提供。新的 Explore 页面在网页端和桌面端处于测试阶段，除欧盟和英国外全球可用。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Anthropic 怎么说",
+      "paras": [
+        "这一设计旨在帮助不同团队复用同事已经做好的作品，避免重复劳动，例如定制公司里某人已搭建好的任务追踪器。TechCrunch 认为，这一概念类似 OpenAI 几年前推出但未流行起来的自定义 GPT；而在 Anthropic 的做法下，公司拥有自己的小应用合集。",
+        "Anthropic 称，公司管理员可以在页面上推荐某些作品，让热门作品更容易被找到；Explore 页面只显示公司内其他人本来就能访问的作品。用户发布作品时可勾选“在 Explore 中显示”，使其对公司内部其他人可见。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/131794d5c5bebd881d4bb16a67965f42a7a58ff9.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
