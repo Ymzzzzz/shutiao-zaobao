@@ -1,0 +1,136 @@
+{
+  "id": "n869e6acd58c4",
+  "category": "政策与安全",
+  "importance": 2,
+  "verified": true,
+  "title": "OpenAI 公布澳大利亚用户个人信息使用的补充说明",
+  "original_title": "Additional privacy information for Australian users",
+  "summary": "OpenAI 依据澳大利亚隐私法，补充说明其计算机程序可能如何使用澳大利亚用户的个人信息，包括判断是否对账号采取执法措施、是否标记潜在有害活动，以及个性化回复和广告，并列出账户详情、使用数据、提示词和支付信息等数据类别。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "is_primary": true,
+      "published_at": "2026-12-10T20:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T20:00:00+08:00",
+  "updated_at": "2026-12-10T20:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 公布澳大利亚用户个人信息使用说明",
+  "lead_zh": "OpenAI 依据澳大利亚隐私法补充说明，其计算机程序可能使用用户个人信息来管理账号、判断是否采取执法措施，以及提供个性化回复和广告，并列出涉及的数据类别。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 发布一份面向澳大利亚用户的补充隐私信息，称此举是为了按照澳大利亚隐私法，让澳大利亚用户了解其个人信息如何被管理。OpenAI 说明，用户的个人信息可能被其计算机程序用于支持管理与用户的关系。",
+        "这些用途包括：判断是否对用户账号采取执法措施，例如在检测到欺诈、滥用或违反使用条款、使用政策的情况时；判断是否标记潜在有害活动以供审查，并可能移送执法部门或其他相关机构；判断是否应用适合年龄的保护措施；以及根据用户的套餐确定其对模型和功能的访问权限、使用额度和退款资格。用户的个人信息还可能被计算机程序用于为用户个性化服务，包括提供定制回复和广告。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "涉及哪些信息",
+      "paras": [
+        "据 OpenAI 称，可能使用的个人信息种类包括：账号详情和设置，其中包括推断出的年龄；使用数据，例如登录活动、位置、设备和 IP 地址信息；用户提供的任何身份或验证信息；用户的提示词、上传的文件、对话历史、保存的记忆和自定义指令，其中可能包含敏感信息；以及用户的支付和交易信息。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/a8b2940fd794ac9f3a3c7396f6a2ac75a68144bc.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 2,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-10",
+    "title_en": "Additional information for Australian users",
+    "title_zh": "面向澳大利亚用户的补充信息",
+    "dek_en": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "dek_zh": "了解 OpenAI 的计算机程序可能如何使用个人信息，来管理澳大利亚用户的账户并为其提供个性化服务。",
+    "word_count_zh": 404,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "我们提供以下信息，以便按照澳大利亚隐私法，让我们的澳大利亚用户了解我们如何管理其个人信息。",
+        "en": "We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law."
+      },
+      {
+        "t": "p",
+        "zh": "我们的计算机程序可能会使用你的个人信息，协助我们管理与你的关系，包括帮助我们确定：",
+        "en": "Your personal information may be used by our computer programs to support us in managing our relationship with you, including helping us determine:"
+      },
+      {
+        "t": "p",
+        "zh": "• 是否对你的账户采取处置措施，包括在我们检测到欺诈、滥用或违反我们的使用条款或使用政策的情况时；",
+        "en": "• Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies;"
+      },
+      {
+        "t": "p",
+        "zh": "• 是否标记可能有害的活动以供审查，并可能移交执法部门或其他相关主管部门；",
+        "en": "• Whether to flag potentially harmful activity for review and possible referral to law enforcement or other relevant authorities;"
+      },
+      {
+        "t": "p",
+        "zh": "• 我们是否采取适合年龄的保护措施；以及",
+        "en": "• Whether we apply age-appropriate protections; and"
+      },
+      {
+        "t": "p",
+        "zh": "• 你对模型和功能的访问权限、你的使用限额，以及根据你的套餐享有的任何退款权利。",
+        "en": "• Your access to models and features, your usage limits, and any refund entitlements in accordance with your plan."
+      },
+      {
+        "t": "p",
+        "zh": "我们的计算机程序也可能使用你的个人信息，为你提供个性化服务，包括提供定制化回复和广告。",
+        "en": "Your personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising."
+      },
+      {
+        "t": "p",
+        "zh": "我们可能使用的个人信息种类包括：",
+        "en": "The kinds of personal information we may use include:"
+      },
+      {
+        "t": "p",
+        "zh": "• 你的账户详情和设置，包括推断出的年龄；",
+        "en": "• Your account details and settings, including your inferred age;"
+      },
+      {
+        "t": "p",
+        "zh": "• 你的使用数据，例如登录活动和位置、设备和 IP 地址信息；",
+        "en": "• Your usage data such as login activity and location, device and IP address information;"
+      },
+      {
+        "t": "p",
+        "zh": "• 你提供的任何身份或验证信息；",
+        "en": "• Any identity or verification information you provide;"
+      },
+      {
+        "t": "p",
+        "zh": "• 你的提示词、上传的文件、对话历史、保存的记忆和自定义指令（其中可能包含敏感信息）；以及",
+        "en": "• Your prompts, uploaded files, conversation history, saved memories and custom instructions (which may include sensitive information); and"
+      },
+      {
+        "t": "p",
+        "zh": "• 你的付款和交易信息。",
+        "en": "• Your payment and transaction information."
+      }
+    ]
+  }
+}

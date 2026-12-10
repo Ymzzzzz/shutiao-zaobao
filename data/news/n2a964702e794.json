@@ -1,0 +1,56 @@
+{
+  "id": "n2a964702e794",
+  "category": "芯片与算力",
+  "importance": 1,
+  "verified": true,
+  "title": "Tether 发布第二代开源语音识别模型 TranscribePsy2",
+  "original_title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "summary": "Tether AI Research 发布第二代开源语音识别模型 TranscribePsy2，有两个尺寸。0.6B 版本覆盖 25 种欧洲语言，在 Open ASR 排行榜全部 25 个测试集上优于英伟达 Parakeet-TDT-0.6B-v3；254M 版本覆盖 8 种语言。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "is_primary": true,
+      "published_at": "2026-12-10T17:18:08+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T17:18:08+08:00",
+  "updated_at": "2026-12-10T17:18:08+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Tether 发布第二代开源语音识别模型",
+  "lead_zh": "Tether 旗下研究团队发布第二代开源语音识别模型，其中较大的版本覆盖 25 种欧洲语言，在开放语音识别排行榜全部 25 个测试集上优于英伟达同尺寸的模型。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Tether AI Research 发布 TranscribePsy2，这是其开源语音识别系列的第二代，有两个尺寸。TranscribePsy2-0.6B（**6.27 亿**参数）覆盖与英伟达 Parakeet-TDT-0.6B-v3 相同的 **25** 种欧洲语言；TranscribePsy2-250M-EU-sub（**2.54 亿**参数）覆盖多语言 LibriSpeech 的 **8** 种语言。两者都能以 GGUF 格式在手机、笔记本和工作站上运行。",
+        "文章说明，文中的排行榜比较是对照截至 2026 年 12 月 2 日的 Open ASR 排行榜准备并经内部审核的。两个模型均以 Apache 2.0 许可证发布 PyTorch 检查点、示例 TensorRT 构建和从 16 位到 4 位的 GGUF 构建。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Tether 怎么说",
+      "paras": [
+        "据 Tether 称，TranscribePsy2-0.6B 在 Open ASR 排行榜全部 **25** 个测试集上优于 Parakeet-TDT-0.6B-v3，英语错误减少 **19%**，多语言赛道错误减少 **17%**；在 Common Voice 测试集的 24 种语言上平均错误减少 **20%**，尺寸和速度相同。250M 版本在全部 25 个测试集上优于上一代，英语错误减少 **27%**，多语言赛道减少 **25%**。",
+        "Tether 称，借助 fast-gpu-asr，0.6B 版本在同一 GPU 上比在英伟达 NeMo 中快 **2.5 到 3.3 倍**；250M 版本在单张英伟达 H100 GPU 上英语转写速度超过实时的 **17000 倍**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/02242e26f46cfaf5ec93d59331a7d3029ad6f8d0.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

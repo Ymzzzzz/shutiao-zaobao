@@ -1,0 +1,172 @@
+{
+  "id": "n1db7d8237c51",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌与美国农场局联合会合作，支持农民和乡村创业",
+  "original_title": "Our work with the Farm Bureau to support U.S. farmers",
+  "summary": "谷歌宣布与美国农场局联合会开展多年合作，担任 2027 年农场局农业创新挑战赛的主要赞助方，为决赛入围的乡村创业公司提供资金、工程指导和每家最高 20 万美元的谷歌云算力积分，并向农场局员工和会员家庭免费开放谷歌 AI 专业证书课程。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "is_primary": true,
+      "published_at": "2026-12-11T00:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T00:00:00+08:00",
+  "updated_at": "2026-12-11T00:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌与美国农场局合作支持农民和乡村创业",
+  "lead_zh": "谷歌宣布与美国农场局联合会开展多年合作，为乡村农业创业公司提供资金和云积分，并向农场局员工及会员家庭免费开放谷歌 AI 专业证书课程。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌宣布与美国农场局联合会（AFBF）开展多年合作，将与 AFBF 及其州、县级农场局一起围绕四项举措展开：赞助 **2027 年** AFBF 农业创新挑战赛，这是一项展示美国乡村创业公司农业解决方案的全国性商业竞赛；支持竞赛决赛入围者，提供资金、技术工程指导，以及每家最高 **20 万美元**的谷歌云算力积分。",
+        "另外两项是：向 AFBF 员工及其全国会员家庭免费开放谷歌 AI 专业证书课程，帮助农民学习把 AI 用到日常经营中；扩大与州、县级农场局的联系，设立专门的内部资源收集对谷歌本地运营和技术的反馈。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌称，借助谷歌云 AI 和机器学习，Taranis、Agrow Analytics 等精准农业平台正在整合航拍、热成像、天气和土壤数据，帮助农民及早发现养分缺口和作物胁迫。谷歌称，在 Google.org 资助和志愿工程人员支持下，Wadhwani AI 开发的 CottonAce 应用帮助农民快速发现并处理虫害，使农药使用减少 **25%**、农民利润增加 **20%**。",
+        "谷歌还称，其节水项目正与美国种植者和 Arable、N-Drip 等农业科技公司合作，在卡罗来纳州 **2 万英亩**土地上部署智能灌溉传感器，每年节省超过 **5 亿加仑**水。谷歌 DeepMind 的 GraphCast 和 WeatherNext 3 提供逐小时、5 公里分辨率的本地预报，降雨预测准确率最高提升 **50%**。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/5b0f78c404ef43cb9a14f816adc4a10bffc76db6.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Daniel Nibarger",
+    "author_title_zh": "农业战略合作负责人",
+    "published_at": "2026-12-10",
+    "title_en": "Our work with the Farm Bureau to support U.S. farmers",
+    "title_zh": "我们与美国农场局合作支持美国农民",
+    "dek_en": "We’re announcing a multi-year partnership with the American Farm Bureau Federation (AFBF) to support U.S. farmers and ranchers by funding rural startups, offering no-cost digital skills training, and setting up new ways for farmers to share feedback with us.",
+    "dek_zh": "我们宣布与美国农场局联合会（AFBF）开展多年合作，通过资助乡村初创企业、提供免费数字技能培训，以及建立让农民向我们反馈意见的新渠道，支持美国的农民和牧场主。",
+    "word_count_zh": 1410,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "我们正在与美国农场局联合会合作，通过资金、云服务抵扣额和技术指导，支持美国农民和乡村初创企业。这一合作帮助种植者提高作物产量、保护自然资源，并准确追踪当地天气模式。如果你是 AFBF 会员家庭或工作人员，现在可以免费获得 Google AI Professional Certificate，为你的经营培养实用的数字技能。",
+        "en": "We're partnering with the American Farm Bureau Federation to support U.S. farmers and rural startups with funding, cloud credits, and technical mentorship. This collaboration helps growers boost crop yields, protect natural resources, and track local weather patterns accurately. If you're an AFBF member family or staff, you can now access the no-cost Google AI Professional Certificate to build practical digital skills for your operations."
+      },
+      {
+        "t": "p",
+        "zh": "• 我们正在与美国农场局联合会合作，通过资金和云服务抵扣额支持乡村农业初创企业。",
+        "en": "• We're partnering with the American Farm Bureau Federation to support rural agricultural startups with funding and Cloud credits."
+      },
+      {
+        "t": "p",
+        "zh": "• 我们向全国各地的农场局工作人员和会员家庭提供免费的 Google AI Professional Certificate 课程。",
+        "en": "• We're offering no-cost Google AI Professional Certificate courses to farm bureau staff and member families nationwide."
+      },
+      {
+        "t": "p",
+        "zh": "• 使用我们云端 AI 工具的农业平台帮助农民及早发现作物胁迫，并减少化学品浪费。",
+        "en": "• Agricultural platforms using our Cloud AI tools help farmers spot crop stress early and reduce chemical waste."
+      },
+      {
+        "t": "p",
+        "zh": "• 我们的天气预报模型和节水项目帮助美国各地的种植者保护作物、节约用水。",
+        "en": "• Our weather forecasting models and water conservation projects help growers protect crops and save water across the U.S."
+      },
+      {
+        "t": "p",
+        "zh": "我们正在与美国农场局联合会合作，支持美国农民和乡村企业主。我们为农业家庭提供免费 AI 培训，为当地创业者提供初创资金，并为农田提供精准测绘工具。这些工具帮助种植者追踪天气变化、及早发现作物病虫害，并节约数百万加仑的水。你可以利用这些实用资源保护作物产量，并节省农场工作时间。",
+        "en": "We're partnering with the American Farm Bureau Federation to support U.S. farmers and rural business owners. We're providing free AI training for farming families, startup funding for local entrepreneurs, and precision mapping tools for fields. These tools help growers track changing weather, spot crop pests early, and save millions of gallons of water. You can use these practical resources to protect crop yields and save time on your farm."
+      },
+      {
+        "t": "h",
+        "zh": "探索其他风格：",
+        "en": "Explore other styles:"
+      },
+      {
+        "t": "p",
+        "zh": "今天，我们宣布与美国农场局联合会（AFBF）开展多年合作。我们将与 AFBF 及其州级和县级农场局一起，重点推进四项举措：",
+        "en": "Today, we are announcing a multi-year partnership with the American Farm Bureau Federation (AFBF). Together with AFBF and its state and county farm bureaus, we will focus on four initiatives:"
+      },
+      {
+        "t": "p",
+        "zh": "• 赞助 2027 年 AFBF 农业创新挑战赛：我们将担任 2027 年 AFBF 农业创新挑战赛的首要赞助商——这是一项全国性商业竞赛，展示致力于解决紧迫农业挑战的美国乡村初创企业。",
+        "en": "• Sponsoring the 2027 AFBF Ag Innovation Challenge: We will serve as a premier sponsor of the 2027 AFBF Agriculture Innovation Challenge — a national business competition showcasing U.S. rural startups developing solutions to pressing agricultural challenges."
+      },
+      {
+        "t": "p",
+        "zh": "• 助力乡村农业科技初创企业扩大规模：作为 AFBF 农业创新挑战赛的一部分，我们将通过资金、技术工程指导和每位决赛选手最高 $200,000 的谷歌云算力抵扣额，支持竞赛决赛选手，帮助乡村创业者把想法做大。",
+        "en": "• Scaling rural agtech startups: As part of the AFBF Ag Innovation Challenge, we will support competition finalists through funding, technical engineering mentorship, and up to $200,000 in Google Cloud computing credits per finalist, to help rural entrepreneurs scale their ideas."
+      },
+      {
+        "t": "p",
+        "zh": "• 培养日常 AI 和数字技能：我们还向 AFBF 工作人员及其遍布全国的会员家庭网络免费开放 Google AI Professional Certificate。这帮助农民学习在日常经营中运用 AI，节省经营和发展业务的时间。",
+        "en": "• Building everyday AI and digital skills: We are also offering no-cost access to the Google AI Professional Certificate to AFBF staff and its nationwide network of member families. This helps farmers learn to put AI to work in their day-to-day operations and save time on running and growing their business."
+      },
+      {
+        "t": "p",
+        "zh": "• 扩展现有的反馈机制：我们正在扩展与州级和县级农场局的关系，设立专门的内部资源，收集关于谷歌本地运营和技术的反馈，并采取行动解决各种问题。",
+        "en": "• Expanding ongoing feedback systems: We are expanding our relationships with state and county farm bureaus by setting up dedicated internal resources to capture feedback about Google’s local operations and technology, and take action to address any concerns."
+      },
+      {
+        "t": "h",
+        "zh": "带来真实世界的成果",
+        "en": "Delivering real-world results"
+      },
+      {
+        "t": "p",
+        "zh": "通过这一合作，农民将更容易获得多项关键技术，帮助他们更好地追踪天气、提高产量并保护自然资源。其中包括通过 Google Earth Engine 和 WeatherNext 3 提供的面向农场的洞察，以及对水资源管理、土壤保护和基于农业的碳移除（如强化岩石风化和生物炭）的投入。以下是这项工作如何帮助农民：",
+        "en": "Through this partnership, farmers will have better access to several key technologies to help better track weather, improve their yields, and protect natural resources. That includes farm-specific insights through Google Earth Engine and WeatherNext 3, along with investments in water stewardship, soil conservation, and agriculture-based carbon removal like enhanced rock weathering and biochar. Here’s how this work is helping farmers:"
+      },
+      {
+        "t": "p",
+        "zh": "• 提高作物产量：借助谷歌云 AI 和机器学习，Taranis 以及基于 Vertex AI 的 Agrow Analytics 等精准农业科技平台正在整合航拍、热成像、天气和土壤数据，帮助农民及早定位养分缺口和作物胁迫，在保护产量的同时减少水、化肥和化学品的浪费。",
+        "en": "• Boosting crop yields: Using Google Cloud AI and machine learning, precision agtech platforms like Taranis and Agrow Analytics on Vertex AI are combining aerial, thermal, weather, and soil data to help farmers pinpoint nutrient gaps and crop stress early, protecting yields while cutting water, fertilizer, and chemical waste."
+      },
+      {
+        "t": "p",
+        "zh": "• 保护作物免受害虫侵扰：在 Google.org 的资助资金和公益工程研究员的支持下，Wadhwani AI 开发了 CottonAce 应用，帮助农民快速发现并处理虫害——使农药使用量减少 25%，农民利润提高 20%，其模型目前正在扩展到玉米、小麦和水稻等主要作物。",
+        "en": "• Protecting crops against pest infestations: With grant funding and pro-bono engineering Fellows from Google.org, Wadhwani AI built the CottonAce app to help farmers quickly spot and treat pest infestations — cutting pesticide use by 25% and increasing farmer profits by 20%, with its models now expanding to staple crops like corn, wheat, and rice."
+      },
+      {
+        "t": "p",
+        "zh": "• 通过智能节水节约用水：通过我们的水资源管理计划，我们直接与美国种植者以及 Arable 和 N-Drip 等农业科技领军企业合作，在卡罗来纳地区 20,000 英亩土地上部署智能灌溉传感器，每年节约超过 5 亿加仑水，并将内布拉斯加州 1,000 英亩玉米和大豆田改造成微灌系统。",
+        "en": "• Saving water with smart conservation: Through our water stewardship initiatives, we are partnering directly with U.S. growers and agtech leaders like Arable and N-Drip, rolling out smart-irrigation sensors across 20,000 acres in the Carolinas to save more than 500 million gallons of water annually and converting 1,000 acres of Nebraska corn and soybean fields to a micro-irrigation system."
+      },
+      {
+        "t": "p",
+        "zh": "• 改进天气预报：谷歌 DeepMind 的 GraphCast 和 WeatherNext 3 模型提供每小时、5 公里分辨率的本地预报——在搜索、地图和 Earth Engine 中的降雨预测准确度最高提升 50%。谷歌研究院与芝加哥大学合作开发的 NeuralGCM 已经向 3800 万农民提供提前一个月的播种预报，帮助保护作物免受意外干旱和极端天气影响。",
+        "en": "• Improving weather forecasts: Google DeepMind’s GraphCast and WeatherNext 3 models are delivering hourly, 5-kilometer local forecasts — with up to 50% more accurate rain predictions in Search, Maps, and Earth Engine. Google Research’s NeuralGCM collaboration with the University of Chicago has already delivered month-ahead planting forecasts to 38 million farmers to help protect crops from unexpected dry spells and extreme weather."
+      },
+      {
+        "t": "h",
+        "zh": "与美国农业共同建设",
+        "en": "Building alongside American agriculture"
+      },
+      {
+        "t": "p",
+        "zh": "通过直接倾听农民和牧场主的声音、投资乡村创业者，并提供回应他们需求的实用 AI 工具，我们承诺成为美国农业今天以及未来几代人的长期合作伙伴。",
+        "en": "By listening directly to farmers and ranchers, investing in rural entrepreneurs, and delivering practical AI tools that respond to their needs, we are committed to being a long-term partner to American agriculture today and for generations to come."
+      }
+    ]
+  }
+}

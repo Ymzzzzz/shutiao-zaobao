@@ -1,0 +1,91 @@
+{
+  "id": "nbc75fa071059",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌 Search Live 为语音对话加入屏幕可视化回复",
+  "original_title": "Search Live adds new visual responses for your voice conversations.",
+  "summary": "借助新的 Gemini 4 Live 模型，谷歌 Search Live 现在会在屏幕上实时显示可视化回复，配合语音对话，用户可以看到分步说明、对比信息或本地商店列表等关键细节，以及深入了解的网页链接。该更新已在全球上线。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "is_primary": true,
+      "published_at": "2026-12-11T01:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T01:00:00+08:00",
+  "updated_at": "2026-12-11T01:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌 Search Live 为语音对话加入可视化回复",
+  "lead_zh": "借助新的 Gemini 4 Live 模型，谷歌 Search Live 会在屏幕上实时显示可视化回复和网页链接，配合语音对话展示分步说明、对比或本地商店列表，该更新已在全球上线。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌宣布，借助新的 Gemini 4 Live 模型，Search Live 现在会在屏幕上提供一眼可读的可视化回复，用来配合语音对话。Search Live 适合大声提问和讨论想法，但有时把信息以视觉形式呈现出来会更有帮助。",
+        "用户可以在 Google 应用（支持 Android 和 iOS）中点按 Live 图标，开启视频并提出问题，例如需要帮忙搭姜饼屋，或想找一家本地店铺修补麂皮夹克。与搜索对话的同时，关键细节会实时出现在屏幕上，并附带可以深入了解的网页链接。屏幕上的文字和图像会根据问题调整，用户可以快速查阅分步说明、对比信息或本地商店列表，而不会打断对话。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌称，Search Live 很适合大声提问和讨论想法，但有时同时以视觉方式看到信息会更有帮助。谷歌表示，这次更新现已在全球上线，用户当天即可试用。例如，用户想找一家本地店铺修补麂皮夹克时，可以边说边在屏幕上看到相关的本地商店列表。"
+      ],
+      "sources": [
+        "Google AI Blog"
+      ]
+    }
+  ],
+  "image_url": "img/26ea1ca318c40012557ec78762eee41ac041290c.jpg",
+  "image_source": "Google AI Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
+  "fulltext_status": "ok",
+  "read_minutes": 1,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Tejas Mehta",
+    "author_title_zh": "搜索产品经理",
+    "published_at": "2026-12-10",
+    "title_en": "Search Live adds new visual responses for your voice conversations.",
+    "title_zh": "Search Live 为你的语音对话加入全新的可视化回复。",
+    "dek_en": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "dek_zh": "谷歌 Search Live 现在会提供可视化回复来辅助语音对话。了解详情。",
+    "word_count_zh": 283,
+    "read_minutes": 1,
+    "omitted_note": "原文另有 1 条脚注，未收录",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Search Live 很适合大声提问和讨论想法——但有时，以可视化方式查看信息也会很有帮助。得益于我们全新的 Gemini 4 Live 模型，Search Live 现在会在你的屏幕上提供一目了然的可视化回复，作为语音对话的补充。",
+        "en": "Search Live is great for asking questions and talking through ideas out loud — but sometimes, it’s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation."
+      },
+      {
+        "t": "p",
+        "zh": "也许你需要帮助搭建一座姜饼屋，或者想找一家本地店铺修补你的绒面皮夹克。只需在谷歌应用（支持 Android 和 iOS）中点按 Live 图标，开启视频，然后提出你的问题。",
+        "en": "Maybe you need help building a gingerbread house, or want a local shop to mend your suede jacket. Just tap the Live icon in the Google app (available on Android and iOS), enable video, and ask your question."
+      },
+      {
+        "t": "p",
+        "zh": "在你与搜索对话的同时，你会看到关键信息实时出现在屏幕上，并附有可供深入了解的网页链接。屏幕上的文字和图像会根据你的问题量身定制，让你可以快速查看分步说明、对比信息或本地商店列表等内容——而且不会打断你的对话。",
+        "en": "While you talk with Search, you’ll see key details appear in real-time on your screen, along with web links to go deeper. The on-screen text and visuals are tailored to your question, letting you quickly reference things like step-by-step instructions, comparisons, or a list of local stores — all without interrupting your conversation."
+      },
+      {
+        "t": "p",
+        "zh": "此次更新现已在全球范围内推出，你今天就可以试用。",
+        "en": "This update is now available globally, so you can try it out today."
+      }
+    ]
+  }
+}

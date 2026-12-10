@@ -1,0 +1,56 @@
+{
+  "id": "nf213d469e569",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Color 借助 Hugging Face 语音框架加快测试版开发",
+  "original_title": "Accelerating Color’s beta development with open models",
+  "summary": "AI 助手 Color 基于 Hugging Face 的 speech-to-speech 框架搭建语音流水线，可以替换轮次检测模型和语音识别、合成引擎。换用更小的 Smart Turn 模型后，等待检测的时间减少 61%，过早处理话轮的比例降低 25%。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/color-speech",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "AI 助手 Color 借助开源语音框架加快测试版开发",
+  "lead_zh": "AI 助手 Color 基于 Hugging Face 的语音对话框架搭建语音流水线；换用更小的轮次检测模型后，等待检测的时间减少 61%，过早处理话轮的比例降低 25%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Color 团队发文介绍如何借助开放模型加快其 AI 助手 Color 的测试版开发。文章把 Color 描述为一个有自己个性和声音的 AI 守护者，能记住对用户重要的事情。团队基于 Hugging Face 的 speech-to-speech 框架设计 Color 的语音流水线，从而可以替换轮次检测模型或语音识别、语音合成推理引擎。",
+        "在早期 alpha 设置中，Silero 语音活动检测会发现停顿，再由 LiveKit 的多语言端点模型读取转录文本判断话轮是否结束。这种做法无法区分语气肯定的“是”（话轮结束）和犹豫的“是”（后面还有话），导致过多误判的话轮结束事件。新设计仍由 Silero 拦截短暂静音，但改用 Pipecat 的 Smart Turn v3.2 模型分析用户音频的语气，同时由 Qwen3-ASR 完成语音转录。所用的 Smart Turn ONNX 模型文件只有 **8.68 MB**，比 LiveKit 多语言检查点小 **98%**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Color 团队怎么说",
+      "paras": [
+        "据 Color 团队称，在一次配对实验中，他们把相同的录音实时播放给两套系统，并保持声学降噪和转录后端开启。结果显示，等待检测器的时间减少 **61%**，过早处理话轮的比例降低 **25%**。",
+        "团队称，更小的端点模型也让语音输入路径更快、更省资源：设置时间从 **1.63 秒**降到 **178 毫秒**，减少 **89%**；处理一分钟音频的 CPU 时间从 **6.33** CPU 秒降到 **3.45** 秒。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/94ad6bb291374caaafe042b0f5ecf8970d5572c4.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

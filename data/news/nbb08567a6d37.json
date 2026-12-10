@@ -1,0 +1,56 @@
+{
+  "id": "nbb08567a6d37",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "研究提出只改初始画面即可劫持视频世界模型行为",
+  "original_title": "Behavioral Hijacking of World Models",
+  "summary": "论文研究针对视频生成世界模型的定向行为劫持：攻击者只对初始观察加入难以察觉的扰动，就能诱导模型产生指定行为，而模型权重和原有指令或动作序列保持不变。提出的 SPiCA 在 ViDAR 上定向成功率为 76.9%。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.04135",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "研究提出只改初始画面即可劫持世界模型行为",
+  "lead_zh": "论文研究针对视频生成世界模型的定向行为劫持：攻击者只对初始观察加入难以察觉的扰动，就能诱导指定行为；提出的两阶段攻击方法在 ViDAR 上定向成功率为 76.9%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文研究视频生成世界模型的定向行为劫持。论文指出，这类模型在合成逼真且符合物理规律的视频方面表现出显著能力，但它们可能生成视觉上连贯、却偏离条件指令或控制动作的未来。",
+        "在论文研究的定向行为劫持中，攻击者利用这一弱点，只对初始观察加入难以察觉的扰动，就能诱导模型产生攻击者指定的行为，而模型权重和原有的指令或动作序列保持不变。论文提出 SPiCA（语义-像素级联攻击），这是一个两阶段框架：先让语义响应和去噪器预测与目标行为对齐，再合成对抗性输入。论文还推出 BHBench，一个包含 **78** 对源行为与目标行为的基准，覆盖语言条件下的机器人操作和动作条件下的游戏。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "据论文称，SPiCA 在 ViDAR 上的定向成功率为 **76.9%**，在 ForgeWM 上为 **89.7%**；当生成的视频通过一个冻结的逆动力学模型在仿真中执行时，在 ViDAR 上为 **71.8%**。在 ViDAR 上，它比最强基线 VPH 高出 **41.0** 个百分点，同时把输入均方误差降低 **99.4%**，尽管没有施加范数约束。",
+        "论文称，这些攻击对进一步训练的衍生模型迁移较弱，输入缩放可以抑制攻击，但考虑缩放的优化能部分恢复攻击效果。论文认为，这些结果表明，即使模型权重和任务条件受到保护，初始观察也是世界模型中对安全至关重要的接口。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/38d6bcb7a90b25e583a3b1b01331436f13c6a934.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04135.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

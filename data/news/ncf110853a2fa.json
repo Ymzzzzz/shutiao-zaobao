@@ -1,0 +1,56 @@
+{
+  "id": "ncf110853a2fa",
+  "category": "芯片与算力",
+  "importance": 1,
+  "verified": true,
+  "title": "Ai2 与谷歌云合作，用 TPU 训练下一代 Olmo 混合专家模型",
+  "original_title": "Training the next Olmo with Google Cloud TPUs",
+  "summary": "Ai2 与谷歌云合作，用一片 3072 颗 Cloud TPU v4 芯片，在 17.8 天内预训练下一代 Olmo。这是一个总参数 726 亿、每个 token 激活 41 亿的混合专家模型，训练数据为 14 万亿 token；初步评估显示其表现与 Olmo 3 32B 相当或更好。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "is_primary": true,
+      "published_at": "2026-12-10T23:05:52+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T23:05:52+08:00",
+  "updated_at": "2026-12-10T23:05:52+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Ai2 与谷歌云合作，用 TPU 训练下一代开源模型",
+  "lead_zh": "Ai2 与谷歌云合作，用一片 3072 颗 TPU v4 芯片在 17.8 天内预训练下一代 Olmo 混合专家模型；初步评估显示其表现与 Olmo 3 32B 相当或更好，训练算力约少 70%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "艾伦人工智能研究所（Ai2）发文称，正与谷歌云合作探索模型架构、训练方法和大规模 AI 基础设施的进步如何带来更强大、更高效的开放模型。自 2024 年 2 月首个 Olmo 发布以来，每个 Olmo 版本都包含权重、训练数据和代码。本周在 NeurIPS 上，双方分享了合作的早期成果：下一代 Olmo，一个总参数 **726 亿**、每个 token 激活 **41 亿**的混合专家模型。",
+        "使用一片 **3072** 颗 Cloud TPU v4 芯片，双方在 **17.8 天**内用 **14 万亿** token 完成了预训练。Ai2 设计了模型架构，构建了 Dolma 训练数据，并开发了训练方案和评估；谷歌云提供 TPU 算力，并在面向硬件的架构协同设计上合作，包括专家粒度和 7:1 混合注意力比例的消融实验。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "双方怎么说",
+      "paras": [
+        "据文章称，在初步评估中，新模型的表现与 Olmo 3 32B 相当或更好，而训练算力约少 **70%**。文章提到，9 月谷歌云团队曾证明可以用 MaxText 和 Cloud TPU 复现 Olmo 3 7B 的预训练和中期训练，评估结果与 Ai2 基于 PyTorch 的原始训练一致。",
+        "在 **422** 小时的实际耗时中，**406.5** 小时（**96.3%**）用于训练步骤，峰值 MFU 从 10 月初的 12% 提升到正式训练时的约 **30%**。文章称后训练仍在进行中。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/db630181bea3c7a1340ecb5273dfd7d6e174bbc9.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

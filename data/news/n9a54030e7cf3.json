@@ -1,0 +1,56 @@
+{
+  "id": "n9a54030e7cf3",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "Amazon SageMaker AI 接入 Glue 数据目录和 AWS Context",
+  "original_title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+  "summary": "亚马逊宣布 Amazon SageMaker AI 与 AWS Glue Data Catalog 和 AWS Context 集成。选择启用后，SageMaker AI 会自动把模型、特征组、评估器和数据集编入 Glue 数据目录，并记录从来源数据经训练到部署的血缘。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "is_primary": true,
+      "published_at": "2026-12-11T02:52:09+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T02:52:09+08:00",
+  "updated_at": "2026-12-11T02:52:09+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "SageMaker AI 接入数据目录，统一管理数据和 AI 资产",
+  "lead_zh": "亚马逊宣布 Amazon SageMaker AI 与 AWS Glue 数据目录和 AWS Context 集成，启用后会自动编目模型、特征组、评估器和数据集，并记录从来源数据到部署的血缘。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊宣布 Amazon SageMaker AI 与 AWS Glue Data Catalog 和 AWS Context 集成。构建和部署 AI 模型的团队需要查找、复用和治理模型背后的资产，但这些资产分散在各个服务中：表在数据湖，特征在特征库，模型在模型注册库，评估结果在笔记本里。",
+        "选择启用后，SageMaker AI 会自动把模型、特征组、评估器和数据集编入 Glue 数据目录，并记录从来源数据经训练到部署的血缘。在 Amazon SageMaker AI Studio 中，用户可以在已编目的数据表旁边发现 AI 资产，核实每个资产是如何构建的。将目录连接到 AWS Context 后，数据科学家、机器学习工程师及其 AI 智能体可以按业务含义搜索资产，并把任何模型追溯到来源数据。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "亚马逊怎么说",
+      "paras": [
+        "据亚马逊称，数据和 AI 资产共用一个目录，由机构已在使用的 IAM 基于角色的控制来治理；AWS Context 增加一个描述数据和 AI 资产相互关系的知识图谱。团队还可以连接 Databricks Unity Catalog 和 Snowflake Horizon Catalog 等第三方目录。",
+        "文章引用拜耳作物科学高级数据工程师 Michael Madsen 的话说，把数据科学模型从本地笔记本迁移到统一的云端 SageMaker AI 目录，确保研究可重复、科学有效并可以扩展；该系统减少了 **70%** 的算力浪费，每部署 **10** 个模型可节省超过 **700 小时**的开发时间。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

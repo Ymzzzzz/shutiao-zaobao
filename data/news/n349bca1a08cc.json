@@ -1,0 +1,56 @@
+{
+  "id": "n349bca1a08cc",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "端侧语音合成模型 Phonon 新增 10 种语言，共支持 15 种",
+  "original_title": "Phonon TTS now speaks 15 languages",
+  "summary": "今年 10 月发布的端侧文本转语音模型 Phonon 新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，合计支持 15 种语言。每种语言模型约 4000 万参数，可在手机、笔记本或浏览器中运行。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "端侧语音合成模型新增 10 种语言，共支持 15 种",
+  "lead_zh": "端侧文本转语音模型 Phonon 新增阿拉伯语、日语、韩语、印地语等 10 种语言，合计支持 15 种；每种语言模型约 4000 万参数，可在手机、笔记本或浏览器中运行。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "今年 10 月发布的端侧文本转语音模型 Phonon 新增 **10** 种语言：阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，加上原有的英语、法语、德语、西班牙语和葡萄牙语，合计支持 **15** 种语言。文章称，此后 Phonon 模型在 Hugging Face 上的下载量已超过 **100 万**次。",
+        "每种语言有各自约 **4000 万**参数的模型，可以在手机、笔记本或浏览器标签页中用 CPU 运行。在 MacBook Pro（Apple M5 Pro）的单个核心上，它生成语音的速度约为实时的 **35 倍**，首段音频约 **5 毫秒**后输出。模型可以从一段短录音克隆声音。十个新模型与 Phonon 40M 一样，以 CC BY-NC 4.0 许可证发布，可免费用于研究和非商业用途。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "开发方怎么说",
+      "paras": [
+        "据开发方称，在盲测中，母语听众在所有可测试的语言里都更偏好 Phonon。在表达力句子的盲测中，十种语言中有九种的母语听众在 **78% 到 97%** 的投票中选择了 Phonon；在挪威语上与体积约为其 **15 倍**的 OmniVoice 相比，Phonon 赢得 **61%** 的投票。",
+        "开发方称，在覆盖 35 种语言的 Open TTS 排行榜上，Phonon 在十种语言中有九种的固定声音和声音克隆两项都排名第一；唯一排名第二的是意大利语固定声音，由体积约为其 **7 倍**的 Reverb-TTS 以很小的差距领先。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/7dc044552c760e2c6ef69829eb01b4ce10c46be1.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

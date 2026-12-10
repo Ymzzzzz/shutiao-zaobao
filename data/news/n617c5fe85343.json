@@ -1,0 +1,56 @@
+{
+  "id": "n617c5fe85343",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "SageMaker AI optimizer 用智能体引导加速数据准备",
+  "original_title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+  "summary": "亚马逊推出 SageMaker AI optimizer，由 AI 智能体把用例转化为评估标准，并串联数据准备、评估、模型定制、部署和监控。文章以自行车零件商品列表的 16 项属性抽取为例，说明智能体如何生成带标签的合成数据。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "is_primary": true,
+      "published_at": "2026-12-11T01:09:29+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T01:09:29+08:00",
+  "updated_at": "2026-12-11T01:09:29+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "SageMaker AI 推出智能体引导的优化器，加速数据准备",
+  "lead_zh": "亚马逊推出 SageMaker AI optimizer，由智能体把用例转成评估标准并串联数据准备到监控的流程；文章以自行车零件 16 项属性抽取为例，说明如何生成带标签的合成数据。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "亚马逊推出 SageMaker AI optimizer，这是一个面向机器学习工程师和数据科学家、由智能体引导的体验，帮助找到或构建满足质量、延迟和成本标准的模型。AI 智能体把用例转化为评估标准，并把 SageMaker AI 的数据准备、评估、模型定制、部署和监控串联在一个工作流中。本文聚焦数据准备阶段。",
+        "文中的例子是：一个电商目录团队想把数千个独立卖家发布的杂乱自行车零件商品列表，转成 **16** 项结构化属性，例如零件类型、品牌、变速档数、轮胎宽度和材质。对每项属性，模型返回两个值：商品列表中的原文，以及规范化后的值，例如轮胎标注“2.4in”时，抽取值为“2.4in”，规范化值为 **61**（毫米）。由于没有现成的标注数据，团队让智能体生成逼真的商品列表及其标签，标签由 Claude Haiku 5.5 模型基于网络来源生成，并带有置信度分数。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "亚马逊怎么说",
+      "paras": [
+        "据亚马逊称，对许多团队来说，微调大语言模型的难点不在训练，而在于先构建高质量数据集。文章称，前沿模型可以完成这种抽取，但在整个目录上运行既慢又贵；小型的微调开源模型，例如 Qwen 系列中的一个，可以在这个细分任务上以更低的成本和延迟达到较高的标注质量。",
+        "亚马逊称，用户用日常语言描述任务，智能体会提出计划，并把繁重工作作为托管的后台作业运行。在任何花钱或更改数据的步骤之前，它会展示将要做什么、花费多少，然后等待用户批准、修改或调整方向。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

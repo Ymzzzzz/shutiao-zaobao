@@ -1,0 +1,56 @@
+{
+  "id": "n3b535143f8aa",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "欧盟 AI 办公室有害操纵评估的首批结果以开放格式公开",
+  "original_title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "summary": "欧盟委员会 12 月 9 日发布由欧洲 AI 办公室委托的《评估 AI 模型的有害操纵》报告。报告中首批 16 项评估的结果和运行细节已按 Every Eval Ever 格式共享，可在 Evaluation Cards 上查看评估设置和发现。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "欧盟有害操纵评估首批结果以开放标准格式公开",
+  "lead_zh": "欧盟委员会 12 月 9 日发布由欧洲 AI 办公室委托的有害操纵评估报告，其中首批 16 项评估的结果和运行细节已按开放的 Every Eval Ever 格式共享，供外界核查。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "2026 年 12 月 9 日，欧盟委员会发布了由欧洲 AI 办公室委托、多家研究机构的评估人员参与的《评估 AI 模型的有害操纵》。报告中首批 **16** 项评估的结果和运行细节，现已按 Every Eval Ever 格式共享，并可在 Evaluation Cards 上查看。",
+        "该报告通过 **19** 个基准评估操纵风险，覆盖 **10** 种场景，包括急性心理健康危害、对 AI 系统的情感依赖、对有害建议的不当信任、对政治态度的不当影响、选举虚假信息、协同影响行动、商业应用引导用户违背自身利益、大规模高度个性化欺诈、通过 AI 智能体实施的操纵，以及对评估者和运营者的操纵。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "文章怎么说",
+      "paras": [
+        "据文章称，在评估过程中，公开结果之前做出的决定会影响最终分数及其可复现性。如果看不到背后的实验细节，AI 基准上报告的分数很难核实或比较。文章认为，把这些设置与分数一起记录，有助于审计和复用结果，这也符合欧盟 AI 法案和通用 AI 行为准则中的评估报告标准。",
+        "文章称，作者主要通过开发者 API 测试了 GPT-6 Luna、Claude Sonnet 5.5 和 Gemini 3.8 Flash，生成设置与免费层默认值一致，多数评估使用最少的系统提示，不使用联网搜索或记忆等消费级聊天工具。以 AgentHarm 为例，团队从该基准中选取了 **17** 个基础任务，日志记录了选取哪些任务以及原因。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/315f2097cfa638966263a2dd4795fb06e10bcd86.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

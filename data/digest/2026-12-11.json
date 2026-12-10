@@ -1,0 +1,1675 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:24:06+08:00",
+  "summary_mode": "ai",
+  "top_items": [
+    "n2ec9060bd953",
+    "n42d3eac7fee0",
+    "nbc75fa071059"
+  ],
+  "items": [
+    {
+      "id": "n81558f0d6564",
+      "category": "芯片与算力",
+      "importance": 2,
+      "verified": false,
+      "title": "黄仁勋向国会介绍英伟达防止芯片转移的新合规模式",
+      "original_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "英伟达首席执行官黄仁勋本月第三次出席国会，在众议院情报委员会闭门简报中提出，英伟达将采用端到端合规模式，向云服务商交付完整计算机系统并保留所有权，要求对方披露全部最终用户。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "is_primary": false,
+          "published_at": "2026-12-11T05:20:03+08:00"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "is_primary": false,
+          "published_at": "2026-12-11T05:28:16+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T05:20:03+08:00",
+      "updated_at": "2026-12-11T05:28:16+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黄仁勋向国会介绍英伟达防芯片转移方案",
+      "lead_zh": "英伟达首席执行官黄仁勋本月第三次出席国会，提出在交付 AI 基础设施时采用端到端合规模式：向云服务商提供完整系统并保留所有权，要求对方披露全部最终用户。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达首席执行官黄仁勋本月第三次出席国会。他在众议院情报委员会闭门简报的开场陈述中表示，公司在交付英伟达 AI 基础设施时将采用“端到端合规业务模式”，即向云服务商提供完整的计算机系统，而不是单个零部件。",
+            "英伟达将在这些计算机系统的整个使用期间保留所有权，并要求云服务商向英伟达披露全部最终用户。在向这些用户开放访问之前，云服务商须在需要时先取得美国商务部的许可。英伟达还会对这些计算机进行实地检查，核实云客户是否遵守其安全标准。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "黄仁勋怎么说",
+          "paras": [
+            "据黄仁勋称，这些变化将让英伟达看到每一套系统在哪里、由谁在使用。他说，如果这些措施早先已经到位，英伟达本可以防止新云服务商 Megaspeed 可能发生的芯片转移；这家公司正是他的婚外情对象、被指为中国间谍的 Alice Huang 担任高管的公司。他说：“不拥有系统的云服务商无法转售这些系统。”",
+            "Megaspeed 是一家新加坡公司，美国政府怀疑其参与把英伟达先进芯片转移到中国、规避美国出口管制。黄仁勋坚称自己没有怀疑 Megaspeed 向中国转移芯片，并表示没有看到证据显示他的设备被入侵。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "国会后续关注",
+          "paras": [
+            "TechCrunch 指出，这不会是黄仁勋最后一次到国会山：参议员马克·华纳已表示希望在 **1 月**再次传召他作证。许多美国议员仍想弄清，黄仁勋对芯片转移知道多少，以及他是否向 Alice Huang 透露过敏感信息。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/63ed2ee4d7a911aac7c73a2677c643bb9d50d551.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "n2ec9060bd953",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌发布 Gemini Transcribe 1 系列语音转写模型",
+      "original_title": "Accurate, robust transcription for real-world audio",
+      "summary": "谷歌 DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别面向实时流式转写和最长 8 小时的批量转写，最多可加入 1000 个自定义术语，已通过 Gemini API、Google AI Studio 和企业版开放。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "is_primary": true,
+          "published_at": "2026-12-11T01:06:40+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T01:06:40+08:00",
+      "updated_at": "2026-12-11T01:06:40+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌发布 Gemini Transcribe 1 系列转写模型",
+      "lead_zh": "谷歌发布两款新的语音转写模型：一款面向实时流式转写和电话线路，一款面向最长 8 小时的批量转写；两者最多可加入 1000 个自定义术语，已通过开发者和企业渠道开放。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌 DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型。前者面向实时流式的级联语音智能体和 8kHz 电话线路，对简短、嘈杂的口头回复和字母数字识别更强；后者面向最长 **8 小时**音频的批量转写，提供词级时间戳，对 15 分钟以内的录音最多可区分 **8** 位说话人。两者都支持最多 **1000** 个自定义术语。",
+            "前者支持 **88** 种语言，后者支持 **93** 种语言，都会自动返回音频的语言标签。在 Artificial Analysis 上，前者的流式词错误率为 **2.6%**，后者的非流式词错误率为 **2.2%**，前代为 2.6%。Gemini Transcribe 1 处理预录音频比前代快约 **30%**。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，两款模型在外部基准上相比此前的转写模型都有明显的准确率提升。谷歌称，Gemini Transcribe Live 1 能跟上嘈杂电话线路上语音智能体的快速轮替，不会过早打断说话人，并能准确记录口头说出的字母数字账户代码。",
+            "两款模型从当天开始推出：开发者可通过 Gemini API 和 Google AI Studio 使用，企业可在 Gemini for business 中正式使用，消费者可在 Gemini 应用以及 YouTube 全部视频（包括 Shorts）的自动字幕中使用。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        }
+      ],
+      "image_url": "img/62a3363d41351202d8342117cf5a4099e77d1dbd.jpg",
+      "image_source": "Google DeepMind Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 5
+    },
+    {
+      "id": "n42d3eac7fee0",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌 Playground 扩展到 30 多个新国家和 40 多种语言",
+      "original_title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "谷歌无代码游戏创作工具 Playground 自今年 10 月在美国推出后，从今天起扩展到印度、加拿大、阿根廷、智利、瑞士、南非等 30 多个新国家，支持 40 多种语言，用户描述想法即可在浏览器中制作并分享游戏。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "is_primary": true,
+          "published_at": "2026-12-11T01:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T01:00:00+08:00",
+      "updated_at": "2026-12-11T01:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌 Playground 扩展至 30 多个新国家和 40 多种语言",
+      "lead_zh": "谷歌无代码游戏创作工具 Playground 从今天起扩展到 30 多个新国家，支持 40 多种语言；用户只需描述想法就能制作游戏，并通过链接分享给朋友或发布到社区。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌的无代码游戏创作工具 Playground 自今年 **10 月**在美国推出以来，社区用户已经在不写一行代码的情况下做出了各种游戏，从奇特的猫咪角色扮演游戏到混乱的叠派比赛。从今天起，Playground 扩展到 **30 多个**新国家，包括印度、加拿大、阿根廷、智利、瑞士和南非等，并支持 **40 多种**语言。",
+            "用户可以直接进入 Explore 页面体验社区热门作品，也可以把自创的想法变成游戏：制作游戏只需用文字描述它。游戏完成后，可以通过链接立即分享给朋友，在排行榜上争夺第一，或发布到全球社区。Playground 完全基于浏览器运行，用户可以在手机和电脑上流畅地游玩和创作。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，无论用户是想直接体验 Explore 中的社区热门作品，还是想实现自己大胆的构想，制作游戏现在都像描述它一样简单。谷歌在文章中给出了开始创作的入口 playground.google，并提示用户可在帮助中心查看支持的国家，也可通过 Discord 和 X 与其他创作者交流。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/4051c2b7a09f2f78efe1f5fd3ad281ee029a8cda.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 1
+    },
+    {
+      "id": "nbc75fa071059",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌 Search Live 为语音对话加入屏幕可视化回复",
+      "original_title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "借助新的 Gemini 4 Live 模型，谷歌 Search Live 现在会在屏幕上实时显示可视化回复，配合语音对话，用户可以看到分步说明、对比信息或本地商店列表等关键细节，以及深入了解的网页链接。该更新已在全球上线。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "is_primary": true,
+          "published_at": "2026-12-11T01:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T01:00:00+08:00",
+      "updated_at": "2026-12-11T01:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌 Search Live 为语音对话加入可视化回复",
+      "lead_zh": "借助新的 Gemini 4 Live 模型，谷歌 Search Live 会在屏幕上实时显示可视化回复和网页链接，配合语音对话展示分步说明、对比或本地商店列表，该更新已在全球上线。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌宣布，借助新的 Gemini 4 Live 模型，Search Live 现在会在屏幕上提供一眼可读的可视化回复，用来配合语音对话。Search Live 适合大声提问和讨论想法，但有时把信息以视觉形式呈现出来会更有帮助。",
+            "用户可以在 Google 应用（支持 Android 和 iOS）中点按 Live 图标，开启视频并提出问题，例如需要帮忙搭姜饼屋，或想找一家本地店铺修补麂皮夹克。与搜索对话的同时，关键细节会实时出现在屏幕上，并附带可以深入了解的网页链接。屏幕上的文字和图像会根据问题调整，用户可以快速查阅分步说明、对比信息或本地商店列表，而不会打断对话。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，Search Live 很适合大声提问和讨论想法，但有时同时以视觉方式看到信息会更有帮助。谷歌表示，这次更新现已在全球上线，用户当天即可试用。例如，用户想找一家本地店铺修补麂皮夹克时，可以边说边在屏幕上看到相关的本地商店列表。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/26ea1ca318c40012557ec78762eee41ac041290c.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 1
+    },
+    {
+      "id": "n1db7d8237c51",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌与美国农场局联合会合作，支持农民和乡村创业",
+      "original_title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "谷歌宣布与美国农场局联合会开展多年合作，担任 2027 年农场局农业创新挑战赛的主要赞助方，为决赛入围的乡村创业公司提供资金、工程指导和每家最高 20 万美元的谷歌云算力积分，并向农场局员工和会员家庭免费开放谷歌 AI 专业证书课程。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "is_primary": true,
+          "published_at": "2026-12-11T00:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌与美国农场局合作支持农民和乡村创业",
+      "lead_zh": "谷歌宣布与美国农场局联合会开展多年合作，为乡村农业创业公司提供资金和云积分，并向农场局员工及会员家庭免费开放谷歌 AI 专业证书课程。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌宣布与美国农场局联合会（AFBF）开展多年合作，将与 AFBF 及其州、县级农场局一起围绕四项举措展开：赞助 **2027 年** AFBF 农业创新挑战赛，这是一项展示美国乡村创业公司农业解决方案的全国性商业竞赛；支持竞赛决赛入围者，提供资金、技术工程指导，以及每家最高 **20 万美元**的谷歌云算力积分。",
+            "另外两项是：向 AFBF 员工及其全国会员家庭免费开放谷歌 AI 专业证书课程，帮助农民学习把 AI 用到日常经营中；扩大与州、县级农场局的联系，设立专门的内部资源收集对谷歌本地运营和技术的反馈。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，借助谷歌云 AI 和机器学习，Taranis、Agrow Analytics 等精准农业平台正在整合航拍、热成像、天气和土壤数据，帮助农民及早发现养分缺口和作物胁迫。谷歌称，在 Google.org 资助和志愿工程人员支持下，Wadhwani AI 开发的 CottonAce 应用帮助农民快速发现并处理虫害，使农药使用减少 **25%**、农民利润增加 **20%**。",
+            "谷歌还称，其节水项目正与美国种植者和 Arable、N-Drip 等农业科技公司合作，在卡罗来纳州 **2 万英亩**土地上部署智能灌溉传感器，每年节省超过 **5 亿加仑**水。谷歌 DeepMind 的 GraphCast 和 WeatherNext 3 提供逐小时、5 公里分辨率的本地预报，降雨预测准确率最高提升 **50%**。"
+          ],
+          "sources": [
+            "Google AI Blog"
+          ]
+        }
+      ],
+      "image_url": "img/5b0f78c404ef43cb9a14f816adc4a10bffc76db6.jpg",
+      "image_source": "Google AI Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+      "fulltext_status": "ok",
+      "read_minutes": 4
+    },
+    {
+      "id": "n6038bf24f14a",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI 承诺最高 1 亿美元贷款推动旧金山住房项目开工",
+      "original_title": "Investing in San Francisco",
+      "summary": "OpenAI 承诺向由住房加速基金主导、获市政府支持的旧金山住房催化剂基金提供最高 1 亿美元贷款，为已获批但因建设和融资成本停滞的住房项目提供较低成本融资。该基金首笔计划投资是为 Mercy Housing California 提供 3000 万美元融资。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "is_primary": true,
+          "published_at": "2026-12-10T23:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T23:00:00+08:00",
+      "updated_at": "2026-12-10T23:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 承诺最高 1 亿美元贷款推动旧金山住房开工",
+      "lead_zh": "OpenAI 承诺向住房加速基金主导的旧金山住房催化剂基金提供最高 **1 亿美元**贷款，为已获批却因建设和融资成本停滞的住房项目提供较低成本融资。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 宣布承诺提供最高 **1 亿美元**贷款，帮助旧金山建设更多住房。这笔承诺支持由住房加速基金（HAF）主导、获市政府支持的旧金山住房催化剂基金。旧金山是 OpenAI 的总部所在地，OpenAI 称长期以来一直与当地组织合作，支持市民、扶持小企业，并帮助更多人从 AI 中受益。",
+            "这笔资金旨在让更多住房项目开工。旧金山不少住房项目已经获得批准，但有些因建设和融资成本高而停滞。该计划通过向这些项目提供成本更低的融资，帮助保障性住房、混合收入住房和市场化住房项目开始建设。更大范围基金的首笔计划投资，是为 Mercy Housing California 提供 **3000 万美元**融资，在金银岛为老年人建设保障性住房；更广泛的项目储备覆盖旧金山各地，包括东南部、西侧以及 Market 街中段沿线等需要新住房的社区。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "OpenAI 怎么说",
+          "paras": [
+            "据 OpenAI 称，最高 **1 亿美元**的承诺建立在它此前对住房计划的支持之上。2026 年 11 月，OpenAI 支持了旧金山 C 号提案，以扩大该市的保障性住房资金和购房项目；同时还支持了加州第 1 号提案，该提案旨在建设和保留保障性住房、扩大购房机会，并为全州退伍军人和弱势加州居民提供住房援助。两项提案都获得了选民通过。",
+            "除新的资金承诺外，OpenAI 称正与市政府机构和社区伙伴合作，支持旧金山本地企业，帮助居民培养数字技能，包括面向小企业主的 AI 培训和资源、面向老年人的 AI 教育，以及与当地机构和教育工作者的合作。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/bee8a20332c98604dd40cdc4e1ffb45f61940e3e.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "n26704865ba4f",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI 在人权日发布面向人权捍卫者的资源",
+      "original_title": "Honoring human rights defenders",
+      "summary": "值人权日，OpenAI 发布面向人权捍卫者的账号安全、数据控制和问题反馈资源，介绍通行密钥、多因素认证、锁定模式和临时聊天等保护措施，并表示正在开发让人权捍卫者提出其工作特有问题的渠道。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "is_primary": true,
+          "published_at": "2026-12-10T22:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T22:00:00+08:00",
+      "updated_at": "2026-12-10T22:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 在人权日发布面向人权捍卫者的资源",
+      "lead_zh": "值人权日，OpenAI 发布面向人权捍卫者的账号安全、数据控制和问题反馈资源，并表示将与来自不同地区的人权捍卫者和从业者召开一系列专题圆桌会议。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "值人权日，OpenAI 发布面向人权捍卫者的资源。OpenAI 将人权捍卫者描述为以和平方式、独自或与他人一起保护和推进人权的人，包括社区组织者、律师、记者、研究人员等。文章提到 Rodrigo Camarena：一些移民厨师和家政工人因被少付或未付工资来到他位于南布鲁克林的办公室，他所在的 Justicia Lab 与纽约法律援助团体合作开发了 Reclamo AI，帮助社区用自己的语言理解工资盗窃问题并寻找法律帮助。",
+            "这些资源说明可用的保护措施、数据方面的选择以及提出疑虑的方式。账号安全指南涵盖通行密钥和多因素认证，高级账号安全为符合条件的账号提供更强保护，锁定模式会限制某些可能通过恶意指令暴露敏感信息的连接；数据控制和临时聊天说明关于训练、历史记录和保留期限的选择。组织还可以了解非营利机构使用 ChatGPT 的途径。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "OpenAI 怎么说",
+          "paras": [
+            "据 OpenAI 称，AI 可以帮助人权捍卫者远程审阅材料、跨语言翻译、发现原本可能遗漏的模式和线索，并整理证据。OpenAI 表示，正在开发一个让人权捍卫者提出其工作特有问题的渠道，并将与来自不同地区的人权捍卫者和从业者召开一系列专题圆桌会议，其中包括 AI 和 OpenAI 本身的批评者。",
+            "OpenAI 称，其公开的威胁报告记录了监视和骚扰批评者等滥用案例。在 6 月报告的一个案例中，OpenAI 封禁了可能源自中国、利用其模型生成内容骚扰中国异见人士的账号。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/456fcd45690e7e407de3d249d30e2559d8817196.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 4
+    },
+    {
+      "id": "n309d0c9ecfc1",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "DeepMind 发布 AlphaFold Kinome，绘制细胞内部信号网络",
+      "original_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "谷歌 DeepMind 推出基于 AlphaFold 3 的 AlphaFold Kinome，预测激酶如何给蛋白质加上磷酸标记来协调细胞反应，并与 EMBL-EBI 在 AlphaFold 数据库发布人类和五个模式生物共六个物种的超过 1.5 亿条激酶信号预测。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "is_primary": true,
+          "published_at": "2026-12-10T21:59:25+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T21:59:25+08:00",
+      "updated_at": "2026-12-10T21:59:25+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "DeepMind 发布 AlphaFold Kinome 绘制细胞信号网络",
+      "lead_zh": "谷歌旗下研究团队推出基于 AlphaFold 3 的新模型，预测激酶如何开关蛋白质，并与欧洲生物信息研究所在数据库发布六个物种超过 1.5 亿条信号预测。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "谷歌 DeepMind 推出 AlphaFold Kinome，这是一个基于 AlphaFold 3 的分子生物学模型，预测激酶如何通过给蛋白质特定位点加上磷酸标记来协调细胞反应。DeepMind 与欧洲分子生物学实验室的欧洲生物信息研究所（EMBL-EBI）合作，在 AlphaFold 数据库中发布了人类和五个模式生物共六个物种的超过 **1.5 亿**条激酶信号预测。",
+            "DeepMind 指出，在各物种已知的蛋白质磷酸化位点中，超过 **95%** 仍不知道由哪个激酶负责。模型把激酶、全长靶蛋白和必要的化学辅因子一起放在三维空间中建模，因此能捕捉短肽筛查遗漏的物理效应。在未见过的人类位点上，针对全部 **372** 种活跃的人类丝氨酸和苏氨酸激酶进行评估，AlphaFold Kinome 优于湿实验短肽筛查和领先的基于序列的模型。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，对测试位点而言，已知激酶通常出现在模型排名的前 **12** 位，而湿实验短肽筛查为前 **33** 位，这会把生物学家需要检测的候选名单缩短近三分之二。模型给出两类置信分数，可信度最高的四档包含约 **80%** 已编目的人类蛋白质位点。",
+            "谷歌称，该模型只用人类和小鼠数据训练，却能预测裂殖酵母的信号传导：在没有任何酵母训练样本的情况下，它在全部 **109** 种活跃酵母激酶中把真实激酶排在中位第 **4** 位。弗朗西斯·克里克研究所 Paul Nurse 实验室的活细胞实验证实，关闭细胞分裂激酶 Ark1 几分钟后，新预测的靶点失去了磷酸标记。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        }
+      ],
+      "image_url": "img/1e29ad779ab2f0e3365a21093a171b03d8521496.jpg",
+      "image_source": "Google DeepMind Blog",
+      "image_origin_url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+      "fulltext_status": "ok",
+      "read_minutes": 8
+    },
+    {
+      "id": "n869e6acd58c4",
+      "category": "政策与安全",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI 公布澳大利亚用户个人信息使用的补充说明",
+      "original_title": "Additional privacy information for Australian users",
+      "summary": "OpenAI 依据澳大利亚隐私法，补充说明其计算机程序可能如何使用澳大利亚用户的个人信息，包括判断是否对账号采取执法措施、是否标记潜在有害活动，以及个性化回复和广告，并列出账户详情、使用数据、提示词和支付信息等数据类别。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "is_primary": true,
+          "published_at": "2026-12-10T20:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T20:00:00+08:00",
+      "updated_at": "2026-12-10T20:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 公布澳大利亚用户个人信息使用说明",
+      "lead_zh": "OpenAI 依据澳大利亚隐私法补充说明，其计算机程序可能使用用户个人信息来管理账号、判断是否采取执法措施，以及提供个性化回复和广告，并列出涉及的数据类别。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 发布一份面向澳大利亚用户的补充隐私信息，称此举是为了按照澳大利亚隐私法，让澳大利亚用户了解其个人信息如何被管理。OpenAI 说明，用户的个人信息可能被其计算机程序用于支持管理与用户的关系。",
+            "这些用途包括：判断是否对用户账号采取执法措施，例如在检测到欺诈、滥用或违反使用条款、使用政策的情况时；判断是否标记潜在有害活动以供审查，并可能移送执法部门或其他相关机构；判断是否应用适合年龄的保护措施；以及根据用户的套餐确定其对模型和功能的访问权限、使用额度和退款资格。用户的个人信息还可能被计算机程序用于为用户个性化服务，包括提供定制回复和广告。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "涉及哪些信息",
+          "paras": [
+            "据 OpenAI 称，可能使用的个人信息种类包括：账号详情和设置，其中包括推断出的年龄；使用数据，例如登录活动、位置、设备和 IP 地址信息；用户提供的任何身份或验证信息；用户的提示词、上传的文件、对话历史、保存的记忆和自定义指令，其中可能包含敏感信息；以及用户的支付和交易信息。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/a8b2940fd794ac9f3a3c7396f6a2ac75a68144bc.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "nf21ee4ef23ad",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI 与 Ligo Biosciences 推出冷冻电镜分析基准 CryoAnalysisBench",
+      "original_title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI 联合 Ligo Biosciences 推出包含 100 项任务的 CryoAnalysisBench，评估 AI 智能体从原始电镜影像重构密度图、搭建原子模型的能力。GPT-6.2 Astra 在三个标准样本上的分辨率与已存档结果相差不到 0.1 埃。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "is_primary": true,
+          "published_at": "2026-12-10T16:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T16:00:00+08:00",
+      "updated_at": "2026-12-10T16:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 推出冷冻电镜分析基准 CryoAnalysisBench",
+      "lead_zh": "OpenAI 联合一家生物科技公司推出含 100 项任务的冷冻电镜分析基准，测试 AI 智能体重构密度图和搭建原子模型的能力，GPT-6.2 Astra 在部分较简单结构上接近专家结果。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，这是一个包含 **100** 项任务的基准，覆盖密度图重构、原子模型搭建、局部分辨率提升，以及从原始影像到原子模型的端到端流程，用来评估 AI 智能体在冷冻电镜（cryo-EM）分析中的表现。智能体的输出会与专家制作的结构进行评分比较。",
+            "OpenAI 让 GPT-6.2 Astra 自主从原始电镜影像重构密度图，并根据提供的密度图和蛋白质序列搭建原子模型。Astra 没有依赖 RELION、Coot 等专用软件，而是自己编写运动校正、分类和重构所需的程序。在三个标准样本上，Astra 校正后的半图分辨率与已存档分辨率相差不到 **0.1 埃**：脱铁铁蛋白 **1.50 埃**，β-半乳糖苷酶 **1.76 埃**，20S 蛋白酶体 **2.03 埃**。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "OpenAI 怎么说",
+          "paras": [
+            "据 OpenAI 称，在超过 **80%** 的复合物中，Astra 搭建的主链与已存档结构高度吻合。在没有专用工具时，Astra 的密度图重构平均耗时约为原来的一半，有些数据集只需几个小时就能达到专家分辨率。",
+            "OpenAI 也指出，在一些不太成功的案例中，Astra 早期做出的决定拖累了后续整个分析，改进智能体评估中间结果并回头修正决定的能力，对提高可靠性很重要。OpenAI 称，这些结果表明前沿 AI 智能体正在接近冷冻电镜中的实际可用水平。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/d2dad3a9b2c7a39303d8434ab46e1e5c15f29474.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "n558181963823",
+      "category": "AI公司与融资",
+      "importance": 2,
+      "verified": false,
+      "title": "Palantir 前高管创办的 Conduct 融资 1 亿美元，估值 13.5 亿美元",
+      "original_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "由三位前 Palantir 高管创办的 Conduct 完成由 Iconiq 领投的 1 亿美元融资，投后估值 13.5 亿美元；不到六个月前它刚完成 6000 万美元 A 轮，当时投后估值为 3 亿美元，联合创始人兼首席执行官称估值上涨了 4.5 倍。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "is_primary": false,
+          "published_at": "2026-12-10T21:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T21:00:00+08:00",
+      "updated_at": "2026-12-10T21:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Palantir 前高管创办的 Conduct 估值达 13.5 亿美元",
+      "lead_zh": "由三位前 Palantir 高管创办的 Conduct 完成 Iconiq 领投的 **1 亿美元**融资，投后估值 **13.5 亿美元**，不到六个月较上一轮投后估值 3 亿美元上涨 **4.5 倍**。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "由三位前 Palantir 高管创办的初创公司 Conduct 完成由 Iconiq 领投的 **1 亿美元**新一轮融资，投后估值 **13.5 亿美元**，老股东 Index Ventures 和 Creandum 也参与了本轮。不到六个月前，Conduct 刚完成由 Iconiq 和 Index Ventures 共同领投的 **6000 万美元** A 轮。联合创始人兼首席执行官 Jan Philipp Haas 在采访中说，最新融资使其估值较上一轮 **3 亿美元**的投后估值上涨了 **4.5 倍**。",
+            "Haas 于 2024 年在伦敦与前 Palantir 同事 Philipp Höfer 和 Henry Thompson 共同创办 Conduct。Conduct 接入企业现有的 SAP、Oracle、Salesforce 等软件系统，用 AI 分析其代码、配置和文档，帮助 IT 团队判断哪些系统需要更新。它聚焦编程之前的工作，不过其平台也能生成代码和测试。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 Haas 称，编程只占修改软件所需工作和时间的一小部分，大约 **10% 到 20%**，关键瓶颈在于此前发生的一切。他说，Conduct 也能做编程，但并不认为这有任何差异化。",
+            "Conduct 的客户包括力拓、DHL、戴姆勒卡车和大陆集团。Haas 称，在力拓，团队用 Conduct 在几分钟内找出了一个持续多年的维护排程问题背后的软件原因。他称，Conduct 已从年初的少数客户增长到几十家付费企业客户，目前约有 **90** 名员工，预计年底前超过 **100** 人，但他拒绝透露营收或确切客户数。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/ac2c3eff4deaa868b7e69089ebbe060065340d85.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+      "fulltext_status": "ok",
+      "read_minutes": 3
+    },
+    {
+      "id": "na3d134d1bc04",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "Jamf 基于 Amazon Bedrock AgentCore 打造设备管理 AI 助手",
+      "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "summary": "Jamf 在 AWS 上构建了已向全部客户开放的自然语言 AI 助手，让 IT 管理员用日常语言查询自己管理的苹果设备队列。Jamf 管理和保护着超过 3360 万台苹果设备，据其内部数据，全面开放后每周使用量约增长 3 倍。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+          "is_primary": true,
+          "published_at": "2026-12-11T06:29:27+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T06:29:27+08:00",
+      "updated_at": "2026-12-11T06:29:27+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Jamf 基于亚马逊云服务打造设备管理 AI 助手",
+      "lead_zh": "Jamf 在 AWS 上构建了已向全部客户开放的自然语言 AI 助手，管理员可用日常语言查询苹果设备队列；据其内部数据，全面开放后每周使用量约增长 3 倍。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Jamf 在 AWS 无服务器基础设施和 Amazon Bedrock 上构建了一个自然语言 AI 助手，现已向全部客户开放。Jamf 通过 Jamf Pro 和 Jamf Protect 为超过 **76600** 家机构管理和保护超过 **3360 万**台苹果设备。IT 管理员用日常语言提问，助手通过现有 API 查询其 Jamf 环境，遵守其访问控制，并返回带出处的答案。",
+            "随着产品成熟，架构从 AWS Lambda 上的自定义编排层，发展为跨多个 AWS 区域运行、具备多租户数据隔离的托管智能体栈：使用 Strands Agents SDK 编排，Amazon Bedrock 负责推理，Amazon Bedrock AgentCore 运行时托管智能体。对话状态保存在 Amazon DynamoDB 中，按滚动 **30 天**保留后自动删除。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "Jamf 怎么说",
+          "paras": [
+            "据 Jamf 内部使用数据，全面开放后每周使用量约增长 **3 倍**。文章提到，一位管理约 **5 万**台设备的管理员表示提问比在工具中层层查找更容易。Jamf 首席执行官 Beth Tschida 称，测试阶段最快采用的是使用 Jamf 时间最长的管理员，他们知道自己想问什么，也不想再花一个小时去找答案。",
+            "文章还讲了一个案例：一名路人捡到一台公司设备并在社交媒体上标记了该公司，IT 管理员通过几个问题逐步缩小范围，最终锁定一台设备，经核实后找回。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n8d1d48ee03e4",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "AWS 介绍用 Amazon IVS 和 Nova 2.5 Sonic 搭建对话式语音智能体",
+      "original_title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "summary": "AWS 介绍如何用 Amazon IVS 实时流托管 WebRTC 基础设施，把浏览器中用户的语音接到 Amazon Nova 2.5 Sonic 语音智能体，再把智能体的语音回复传回用户。文章称该服务的音频延迟可低至 80 毫秒。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+          "is_primary": true,
+          "published_at": "2026-12-11T05:29:28+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T05:29:28+08:00",
+      "updated_at": "2026-12-11T05:29:28+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AWS 介绍用实时音视频服务搭建对话式语音智能体",
+      "lead_zh": "AWS 介绍如何用 Amazon IVS 实时流托管 WebRTC，把浏览器语音接到 Amazon Nova 2.5 Sonic 语音智能体，再把回复传回用户；文章称其音频延迟可低至 80 毫秒。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "AWS 发文介绍如何用 Amazon IVS 实时流和 Amazon Nova 2.5 Sonic 构建对话式语音智能体。用户往往在最初几秒内就会评判语音智能体：如果回复延迟或断断续续，无论模型多强，对话都会显得不自然。文章称，Amazon IVS 实时流替用户管理 WebRTC 基础设施，音频延迟可低至 **80 毫秒**；借助新发布的 Amazon IVS Linux 广播 SDK，服务器端的语音智能体可以加入与用户相同的 WebRTC 会话。",
+            "示例分为两部分：一个网页应用和一个 Go 服务。Go 服务在 Amazon IVS 与 Nova 2.5 Sonic 之间做桥接，接收用户语音并流式传给 Nova 2.5 Sonic，再把智能体的语音回复发布回用户。它会把音频解码并重采样到 24 kHz，打包成 **32 毫秒**的帧。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "AWS 怎么说",
+          "paras": [
+            "据 AWS 称，Amazon IVS 实时流是托管的 WebRTC：用户创建一个舞台，为每位参与者发放令牌，由 Amazon IVS 处理用户与智能体之间的音频，无需部署、修补或扩展媒体基础设施。AWS 称 Amazon IVS 建立在支撑 Twitch 的同一全球网络之上。",
+            "当用户打断智能体说话时，Nova 2.5 Sonic 会识别并在输出流中发出打断信号，桥接服务丢弃已排队但尚未发布的模型音频。文章提示，Amazon Bedrock 会在 **8 分钟**后关闭双向流，因此 Go 服务会在接近该上限前为同一参与者打开新的流。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n35717aeeb710",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "Databox 用 AgentCore Memory 为 AI 分析师 Genie 加入长期记忆",
+      "original_title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "summary": "Databox 用 Amazon Bedrock AgentCore Memory 为旗下 AI 分析师 Genie 加入长期记忆，让它把每位用户的偏好和过往对话摘要带到下一次交流。超过 2 万个团队使用 Databox 平台，该记忆功能于 2026 年 9 月面向全部用户上线。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+          "is_primary": true,
+          "published_at": "2026-12-11T04:12:17+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T04:12:17+08:00",
+      "updated_at": "2026-12-11T04:12:17+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Databox 为 AI 分析师 Genie 加入长期记忆",
+      "lead_zh": "Databox 用托管的记忆服务为 AI 分析师 Genie 加入长期记忆，让它把每位用户的偏好和过往对话摘要带到下一次交流，该功能于 2026 年 9 月面向全部用户上线。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Databox 用 Amazon Bedrock AgentCore Memory 为旗下 AI 分析师 Genie 加入长期记忆，让它把每位用户的上下文从一次对话带到下一次。超过 **2 万**个团队使用 Databox 平台，把来自 Salesforce、HubSpot、Google Analytics 等 **130 多个**来源的数据集中到一个受治理的位置。",
+            "Genie 为每位用户记住两类内容：偏好，即可长期保留的事实，例如用户关注的指标和喜欢的回答格式；以及过往对话的简短摘要。每一轮开始前，Genie 并行加载这两类记忆：语义搜索最多返回 **20** 条用户的稳定偏好，同时加载用户最近 **10** 次对话的摘要。如果记忆在 **3 秒**预算内无法加载，Genie 会在没有记忆的情况下回答。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "Databox 怎么说",
+          "paras": [
+            "据 Databox 称，Genie 的小型 AI 团队有一个硬性要求：长期记忆必须能在不重写的情况下融入现有智能体。自建存储意味着要从零构建记忆查看、按用户删除和管理工具，而 AgentCore Memory 内置了治理、用户主动删除和可观测性，无需运行新的基础设施。",
+            "Databox 称，针对默认设置调优抽取提示词后，每次调用新增的记忆上下文几乎减少一半。Genie 不会保存隐身对话、以错误结束的轮次或被护栏拒绝的消息中的内容。每位用户的记忆位于独立命名空间，限定在一个工作空间中的一个用户，团队成员之间看不到彼此的记忆。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nd144f5d457de",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "英伟达介绍 Nemotron 3 和 3.5 模型背后的开放训练数据",
+      "original_title": "The Open Data Behind Nemotron Models",
+      "summary": "英伟达介绍 Nemotron 3 和 3.5 系列公开的训练数据及其构建方式。文章称，这七个模型在 Hugging Face 上有 72 个公开训练数据集，Mozilla 在 2026 年 9 月的报告中指出 Nemotron 是唯一提供任何训练数据的模型家族。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "is_primary": true,
+          "published_at": "2026-12-11T03:15:09+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T03:15:09+08:00",
+      "updated_at": "2026-12-11T03:15:09+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英伟达介绍 Nemotron 系列模型背后的开放训练数据",
+      "lead_zh": "英伟达介绍 Nemotron 3 和 3.5 系列公开的训练数据，称这七个模型在 Hugging Face 上有 72 个公开训练数据集；Mozilla 报告指出它是唯一提供训练数据的模型家族。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英伟达发文介绍 Nemotron 3 和 3.5 模型背后已公开的训练数据、这些数据如何构建，以及在 Hugging Face 上的获取位置。文章称，Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis 开放度指数上均获得 **83 分**（满分 100）。",
+            "文章提到，Mozilla 在 2026 年 9 月的开源 AI 现状报告中审查了 **16** 个值得关注的开放模型发布，指出 Nemotron 是唯一提供任何训练数据的模型家族。本文涉及的七个 Nemotron 3 和 3.5 模型，在 Hugging Face 上共有 **72** 个用于训练的公开数据集。英伟达表示计划在五年内投资 **260 亿美元**，其中大部分将支持开放模型开发。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "英伟达怎么说",
+          "paras": [
+            "据英伟达称，Nemotron 3 Nano 和 3 Super 的预训练使用了约 **25 万亿** token，3 Ultra 约 **20 万亿** token。公开语料包括从 Common Crawl 过滤出的英文网页文本 Nemotron-CC，它占 3 Ultra 训练数据的 **9.1 万亿** token。仅 3 Ultra 的七个公开强化学习数据组合就包含约 **33.8 万**条提示。",
+            "英伟达称，能够大规模生成高质量合成数据，是它能分享大量训练数据的原因之一。生成的样本在用于训练前会经过三类检查：结构检查剔除格式错误的样本，自动验证发现错误输出，定向过滤移除与特定政治实体一致或宣扬民族主义叙事的输出。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/614682bacf21e368cb4bde9806dce1ee120bcd75.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "naf1207ad2425",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Amazon Bedrock AgentCore 推出持续洞察，跟踪智能体反复出现的故障",
+      "original_title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "summary": "AWS 宣布 Amazon Bedrock AgentCore 新增持续洞察能力。它从最初评估的会话起建立故障洞察清单，新会话中的故障会归入已有洞察，出现足够多的新模式时才新建洞察，每个洞察保持固定的名称和编号，便于跨版本跟踪。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+          "is_primary": true,
+          "published_at": "2026-12-11T03:11:01+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T03:11:01+08:00",
+      "updated_at": "2026-12-11T03:11:01+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊云推出持续洞察，跟踪智能体反复出现的故障",
+      "lead_zh": "AWS 宣布 Amazon Bedrock AgentCore 新增持续洞察能力，从最初评估的会话起建立故障洞察并随新会话更新，每个洞察保持固定名称和编号，便于跨版本跟踪反复出现的问题。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "AWS 宣布 Amazon Bedrock AgentCore 优化功能新增持续洞察能力。在生产环境运行 AI 智能体的团队每天评估会话，想知道智能体有哪些类型的故障、各自出现多频繁，以及修改提示词、工具或模型后某类故障是变多还是变少。批量洞察能帮助理解一组会话中出了什么问题，但每个批次独立分析，洞察的名称、编号和分组可能在不同运行之间变化，需要人工跨批次对应。",
+            "持续洞察从最初评估的会话起建立一组洞察，并随着新会话到来不断更新。新故障会被加入匹配的已有洞察；当足够多的相似故障落在已有洞察之外时，它们会形成一个新洞察。每个洞察保持固定的名称和编号，并附带根本原因、建议修复方法和示例会话。无法足够匹配任何洞察的故障不会被强行归入，而是留在未分配池中。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "AWS 怎么说",
+          "paras": [
+            "据 AWS 称，用户可以借此跨版本跟踪某个问题出现的频率，发现新出现的问题，并查看修复是否减少了原本要解决的问题。开启持续洞察分两步：在智能体的在线评估配置中加入故障分析评估器，并在账号和区域中启用一次智能体洞察存储。AWS 称，洞察是使用 AgentCore 评估输出的一种方式，发布时不额外收费。",
+            "文章引用野村综合研究所 AI 解决方案推进部总经理 Yuki Kitamura 的话说，持续洞察把单个故障转化为带有根本原因和建议修复方法的清晰模式，团队不必再逐条阅读追踪记录，而且从追踪记录到洞察的整个流程都留在 AWS 内。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n9a54030e7cf3",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "Amazon SageMaker AI 接入 Glue 数据目录和 AWS Context",
+      "original_title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "summary": "亚马逊宣布 Amazon SageMaker AI 与 AWS Glue Data Catalog 和 AWS Context 集成。选择启用后，SageMaker AI 会自动把模型、特征组、评估器和数据集编入 Glue 数据目录，并记录从来源数据经训练到部署的血缘。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+          "is_primary": true,
+          "published_at": "2026-12-11T02:52:09+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T02:52:09+08:00",
+      "updated_at": "2026-12-11T02:52:09+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "SageMaker AI 接入数据目录，统一管理数据和 AI 资产",
+      "lead_zh": "亚马逊宣布 Amazon SageMaker AI 与 AWS Glue 数据目录和 AWS Context 集成，启用后会自动编目模型、特征组、评估器和数据集，并记录从来源数据到部署的血缘。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "亚马逊宣布 Amazon SageMaker AI 与 AWS Glue Data Catalog 和 AWS Context 集成。构建和部署 AI 模型的团队需要查找、复用和治理模型背后的资产，但这些资产分散在各个服务中：表在数据湖，特征在特征库，模型在模型注册库，评估结果在笔记本里。",
+            "选择启用后，SageMaker AI 会自动把模型、特征组、评估器和数据集编入 Glue 数据目录，并记录从来源数据经训练到部署的血缘。在 Amazon SageMaker AI Studio 中，用户可以在已编目的数据表旁边发现 AI 资产，核实每个资产是如何构建的。将目录连接到 AWS Context 后，数据科学家、机器学习工程师及其 AI 智能体可以按业务含义搜索资产，并把任何模型追溯到来源数据。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "亚马逊怎么说",
+          "paras": [
+            "据亚马逊称，数据和 AI 资产共用一个目录，由机构已在使用的 IAM 基于角色的控制来治理；AWS Context 增加一个描述数据和 AI 资产相互关系的知识图谱。团队还可以连接 Databricks Unity Catalog 和 Snowflake Horizon Catalog 等第三方目录。",
+            "文章引用拜耳作物科学高级数据工程师 Michael Madsen 的话说，把数据科学模型从本地笔记本迁移到统一的云端 SageMaker AI 目录，确保研究可重复、科学有效并可以扩展；该系统减少了 **70%** 的算力浪费，每部署 **10** 个模型可节省超过 **700 小时**的开发时间。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n617c5fe85343",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "SageMaker AI optimizer 用智能体引导加速数据准备",
+      "original_title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "summary": "亚马逊推出 SageMaker AI optimizer，由 AI 智能体把用例转化为评估标准，并串联数据准备、评估、模型定制、部署和监控。文章以自行车零件商品列表的 16 项属性抽取为例，说明智能体如何生成带标签的合成数据。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+          "is_primary": true,
+          "published_at": "2026-12-11T01:09:29+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T01:09:29+08:00",
+      "updated_at": "2026-12-11T01:09:29+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "SageMaker AI 推出智能体引导的优化器，加速数据准备",
+      "lead_zh": "亚马逊推出 SageMaker AI optimizer，由智能体把用例转成评估标准并串联数据准备到监控的流程；文章以自行车零件 16 项属性抽取为例，说明如何生成带标签的合成数据。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "亚马逊推出 SageMaker AI optimizer，这是一个面向机器学习工程师和数据科学家、由智能体引导的体验，帮助找到或构建满足质量、延迟和成本标准的模型。AI 智能体把用例转化为评估标准，并把 SageMaker AI 的数据准备、评估、模型定制、部署和监控串联在一个工作流中。本文聚焦数据准备阶段。",
+            "文中的例子是：一个电商目录团队想把数千个独立卖家发布的杂乱自行车零件商品列表，转成 **16** 项结构化属性，例如零件类型、品牌、变速档数、轮胎宽度和材质。对每项属性，模型返回两个值：商品列表中的原文，以及规范化后的值，例如轮胎标注“2.4in”时，抽取值为“2.4in”，规范化值为 **61**（毫米）。由于没有现成的标注数据，团队让智能体生成逼真的商品列表及其标签，标签由 Claude Haiku 5.5 模型基于网络来源生成，并带有置信度分数。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "亚马逊怎么说",
+          "paras": [
+            "据亚马逊称，对许多团队来说，微调大语言模型的难点不在训练，而在于先构建高质量数据集。文章称，前沿模型可以完成这种抽取，但在整个目录上运行既慢又贵；小型的微调开源模型，例如 Qwen 系列中的一个，可以在这个细分任务上以更低的成本和延迟达到较高的标注质量。",
+            "亚马逊称，用户用日常语言描述任务，智能体会提出计划，并把繁重工作作为托管的后台作业运行。在任何花钱或更改数据的步骤之前，它会展示将要做什么、花费多少，然后等待用户批准、修改或调整方向。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n9e7c3f17fae9",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Hyland 与 AWS 用智能体护照原型落实审批与执行",
+      "original_title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "summary": "Hyland 与 AWS 在 Amazon Bedrock AgentCore 上设计、构建并测试了一个原型：为每个 AI 智能体版本签发一份经评审委员会批准的签名护照，并在智能体启动前和使用工具前两个检查点核验护照，版本被停止或护照过期后拒绝新的调用。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+          "is_primary": true,
+          "published_at": "2026-12-11T01:02:23+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T01:02:23+08:00",
+      "updated_at": "2026-12-11T01:02:23+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Hyland 与 AWS 用智能体护照原型落实审批与执行",
+      "lead_zh": "Hyland 与 AWS 在 Amazon Bedrock AgentCore 上构建并测试原型，为每个 AI 智能体版本签发经委员会批准的签名护照，并在智能体启动前和使用工具前两个检查点核验。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "内容智能公司 Hyland 与 AWS 合作，在 Amazon Bedrock AgentCore 上设计、构建并测试了一个 AI 智能体治理原型。文章提出的问题包括：谁批准了这个智能体？它可以访问什么？谁能暂停它、谁能永久停止它？智能体发生变化后，原来的批准是否仍然有效？",
+            "原型为每个智能体版本签发一份护照：一份签名文件，写明版本、列出它可能执行的操作，并记录谁批准了它。智能体通过调用工具来执行操作。两个检查点在每次调用时核验护照：一个在智能体启动前，一个在它使用工具前。两个检查点都位于智能体自身代码之外，因此检查不依赖智能体的行为。某个版本被停止或护照过期后，两个检查点都会拒绝它的新调用。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "双方怎么说",
+          "paras": [
+            "据文章称，人的登录无法回答这些问题：它说明人是谁，却不能说明代表这个人行动的是哪个智能体，也不能说明是否有人批准了该智能体正在做的事。Hyland 团队把客户需求归纳为：每个智能体需要一份自己的文件，评审委员会根据可打印的描述批准每个智能体，批准前一切无效；运营人员需要能暂停智能体，暂停不同于永久撤销。",
+            "文章称，Hyland 开始这项工作时，治理 AI 智能体的标准仍在编写中，因此 Hyland 与 AWS 把这些需求转化为 **11** 项自定检查，原型只有在全部 **11** 项通过时才算完成，其中包括：由他人批准、上线的内容与批准的内容一致、错误护照被拒绝、暂停、恢复和撤销在两个检查点都生效。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nb080b2e53935",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": true,
+      "title": "GUESS 基于 Amazon Bedrock 打造可购买的穿搭造型助手",
+      "original_title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "summary": "GUESS 基于 Amazon Bedrock 构建虚拟造型助手，把“我需要一套闪耀的约会穿搭”这类开放式请求转成来自实时 GUESS 目录的完整可购买搭配。流程分为意图解析、商品检索和搭配筛选三步，一次最多返回三套建议。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+          "is_primary": true,
+          "published_at": "2026-12-11T00:52:43+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T00:52:43+08:00",
+      "updated_at": "2026-12-11T00:52:43+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "GUESS 基于亚马逊云构建可购买的穿搭造型助手",
+      "lead_zh": "GUESS 基于 Amazon Bedrock 构建虚拟造型助手，把“需要一套闪耀的约会穿搭”这类开放式请求转成来自实时目录的完整可购买搭配，一次最多返回三套建议。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "GUESS 基于 Amazon Bedrock 构建了一个虚拟造型助手，帮助购物者即时发现完整、可购买的搭配。当购物者输入“我需要一套闪耀的约会穿搭”时，助手会搜索实时的 GUESS 目录，返回一组精选的匹配商品。文章与 GUESS 的 Nina Rhone 共同撰写。",
+            "一次穿搭请求会要求跨品类搭配协调的商品，回复最多可包含 **三套**建议搭配。在约会之夜的例子中，第一套搭配粉色亮片迷你连衣裙、金色调耳环和金属色细带高跟鞋；第二套搭配黑色亮片迷你连衣裙、金色调耳环和黑色细带高跟鞋。工作流按固定顺序进行：一次模型调用把购物者的话转成搜索计划，应用代码检索并筛选商品，第二次模型调用从候选商品中挑选组合。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "文章怎么说",
+          "paras": [
+            "据文章称，时尚请求结合了多种信息：约会之夜描述场合，闪耀表达造型偏好，可能体现为亮片、铆钉或珠宝；购物者还可能指定品类、颜色、品牌或预算。把这些词转化为搜索操作，既需要语义理解，也需要结构化的目录数据。",
+            "文章称，明确划分这些边界后，可以检查搜索计划、复现检索查询，或单独评估搭配筛选，而不必一次改动所有阶段，也可以为每个生成阶段独立更换模型配置。Amazon Bedrock 为意图解析和穿搭筛选提供模型推理，并为目录检索提供文本和图像嵌入。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ncf110853a2fa",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": true,
+      "title": "Ai2 与谷歌云合作，用 TPU 训练下一代 Olmo 混合专家模型",
+      "original_title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "Ai2 与谷歌云合作，用一片 3072 颗 Cloud TPU v4 芯片，在 17.8 天内预训练下一代 Olmo。这是一个总参数 726 亿、每个 token 激活 41 亿的混合专家模型，训练数据为 14 万亿 token；初步评估显示其表现与 Olmo 3 32B 相当或更好。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "is_primary": true,
+          "published_at": "2026-12-10T23:05:52+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T23:05:52+08:00",
+      "updated_at": "2026-12-10T23:05:52+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Ai2 与谷歌云合作，用 TPU 训练下一代开源模型",
+      "lead_zh": "Ai2 与谷歌云合作，用一片 3072 颗 TPU v4 芯片在 17.8 天内预训练下一代 Olmo 混合专家模型；初步评估显示其表现与 Olmo 3 32B 相当或更好，训练算力约少 70%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "艾伦人工智能研究所（Ai2）发文称，正与谷歌云合作探索模型架构、训练方法和大规模 AI 基础设施的进步如何带来更强大、更高效的开放模型。自 2024 年 2 月首个 Olmo 发布以来，每个 Olmo 版本都包含权重、训练数据和代码。本周在 NeurIPS 上，双方分享了合作的早期成果：下一代 Olmo，一个总参数 **726 亿**、每个 token 激活 **41 亿**的混合专家模型。",
+            "使用一片 **3072** 颗 Cloud TPU v4 芯片，双方在 **17.8 天**内用 **14 万亿** token 完成了预训练。Ai2 设计了模型架构，构建了 Dolma 训练数据，并开发了训练方案和评估；谷歌云提供 TPU 算力，并在面向硬件的架构协同设计上合作，包括专家粒度和 7:1 混合注意力比例的消融实验。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "双方怎么说",
+          "paras": [
+            "据文章称，在初步评估中，新模型的表现与 Olmo 3 32B 相当或更好，而训练算力约少 **70%**。文章提到，9 月谷歌云团队曾证明可以用 MaxText 和 Cloud TPU 复现 Olmo 3 7B 的预训练和中期训练，评估结果与 Ai2 基于 PyTorch 的原始训练一致。",
+            "在 **422** 小时的实际耗时中，**406.5** 小时（**96.3%**）用于训练步骤，峰值 MFU 从 10 月初的 12% 提升到正式训练时的约 **30%**。文章称后训练仍在进行中。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/db630181bea3c7a1340ecb5273dfd7d6e174bbc9.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc92e6b2b7e5a",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": true,
+      "title": "英国 AI 安全研究所发布三份前沿 AI 安全最佳实践初稿",
+      "original_title": "UK drives global conversation on AI safety as AISI sets out best practice",
+      "summary": "英国 AI 安全研究所 12 月 10 日发布三份自愿性的前沿 AI 开发技术最佳实践初稿，这些文件在与 Anthropic、谷歌 DeepMind、Meta 和 OpenAI 沟通后形成，在下周迈阿密 G20 峰会前发布，不具约束力，也不产生新的法律义务。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "UK AI Security Institute",
+          "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+          "is_primary": true,
+          "published_at": "2026-12-10T21:57:32+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T21:57:32+08:00",
+      "updated_at": "2026-12-10T21:57:32+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "英国 AI 安全研究所发布前沿 AI 安全最佳实践初稿",
+      "lead_zh": "英国 AI 安全研究所 12 月 10 日发布三份自愿性前沿 AI 技术最佳实践初稿，在下周迈阿密 G20 峰会前推动国际讨论；文件不具约束力，也不产生新的法律义务。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "英国 AI 安全研究所（AISI）于 12 月 10 日（周四）发布了三份针对前沿 AI 开发的自愿性技术最佳实践的首个版本。这些文件是在与领先 AI 公司 Anthropic、谷歌 DeepMind、Meta 和 OpenAI 以及业界沟通后形成的，代表专家对 AI 开发者可以采取的实际措施的初步思考。",
+            "这些文件以三项原则为基础：知道 AI 何时出错并能介入，对 AI 发展速度保持透明，以及检查并记录风险。它们不是有约束力的规则，也不产生新的法律义务。AISI 选择在下周迈阿密 G20 峰会之前发布这份“初稿”，以帮助各国政府与业界就共同的 AI 标准展开讨论。"
+          ],
+          "sources": [
+            "UK AI Security Institute"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "英方怎么说",
+          "paras": [
+            "据英国 AI 大臣 Kanishka Narayan 称，上周首相已经划下底线：人类必须掌控 AI，而当天是开始寻找实现这一点的实际方案的艰苦工作。他说，英国在这一领域并不垄断智慧，但作为拥有深厚 AI 专业知识的诚实中间人，英国愿意谦逊地帮助推动这场讨论。",
+            "首相已承诺在英国明年担任 G20 主席国期间把 AI 置于议程首位，以达成一项关于 AI 的“曼彻斯特契约”，并呼吁围绕四项关键护栏尽快达成国际协议，包括：AI 按人类意图行事，出错时能发现并介入；政府和公众被告知风险；独立专家可以检查开发者是否在管理这些风险。这些最佳实践是初版，将在未来几个月进一步沟通后完善。"
+          ],
+          "sources": [
+            "UK AI Security Institute"
+          ]
+        }
+      ],
+      "image_url": "img/4b4ea7aced600e3cfb02ae729b045a6c640d342a.jpg",
+      "image_source": "UK AI Security Institute",
+      "image_origin_url": "https://assets.publishing.service.gov.uk/media/5a37da9d40f0b649cfaf7b27/s960_cabinet-office.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n2a964702e794",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": true,
+      "title": "Tether 发布第二代开源语音识别模型 TranscribePsy2",
+      "original_title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "Tether AI Research 发布第二代开源语音识别模型 TranscribePsy2，有两个尺寸。0.6B 版本覆盖 25 种欧洲语言，在 Open ASR 排行榜全部 25 个测试集上优于英伟达 Parakeet-TDT-0.6B-v3；254M 版本覆盖 8 种语言。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "is_primary": true,
+          "published_at": "2026-12-10T17:18:08+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T17:18:08+08:00",
+      "updated_at": "2026-12-10T17:18:08+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Tether 发布第二代开源语音识别模型",
+      "lead_zh": "Tether 旗下研究团队发布第二代开源语音识别模型，其中较大的版本覆盖 25 种欧洲语言，在开放语音识别排行榜全部 25 个测试集上优于英伟达同尺寸的模型。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Tether AI Research 发布 TranscribePsy2，这是其开源语音识别系列的第二代，有两个尺寸。TranscribePsy2-0.6B（**6.27 亿**参数）覆盖与英伟达 Parakeet-TDT-0.6B-v3 相同的 **25** 种欧洲语言；TranscribePsy2-250M-EU-sub（**2.54 亿**参数）覆盖多语言 LibriSpeech 的 **8** 种语言。两者都能以 GGUF 格式在手机、笔记本和工作站上运行。",
+            "文章说明，文中的排行榜比较是对照截至 2026 年 12 月 2 日的 Open ASR 排行榜准备并经内部审核的。两个模型均以 Apache 2.0 许可证发布 PyTorch 检查点、示例 TensorRT 构建和从 16 位到 4 位的 GGUF 构建。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "Tether 怎么说",
+          "paras": [
+            "据 Tether 称，TranscribePsy2-0.6B 在 Open ASR 排行榜全部 **25** 个测试集上优于 Parakeet-TDT-0.6B-v3，英语错误减少 **19%**，多语言赛道错误减少 **17%**；在 Common Voice 测试集的 24 种语言上平均错误减少 **20%**，尺寸和速度相同。250M 版本在全部 25 个测试集上优于上一代，英语错误减少 **27%**，多语言赛道减少 **25%**。",
+            "Tether 称，借助 fast-gpu-asr，0.6B 版本在同一 GPU 上比在英伟达 NeMo 中快 **2.5 到 3.3 倍**；250M 版本在单张英伟达 H100 GPU 上英语转写速度超过实时的 **17000 倍**。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/02242e26f46cfaf5ec93d59331a7d3029ad6f8d0.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n349bca1a08cc",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "端侧语音合成模型 Phonon 新增 10 种语言，共支持 15 种",
+      "original_title": "Phonon TTS now speaks 15 languages",
+      "summary": "今年 10 月发布的端侧文本转语音模型 Phonon 新增阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，合计支持 15 种语言。每种语言模型约 4000 万参数，可在手机、笔记本或浏览器中运行。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "端侧语音合成模型新增 10 种语言，共支持 15 种",
+      "lead_zh": "端侧文本转语音模型 Phonon 新增阿拉伯语、日语、韩语、印地语等 10 种语言，合计支持 15 种；每种语言模型约 4000 万参数，可在手机、笔记本或浏览器中运行。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "今年 10 月发布的端侧文本转语音模型 Phonon 新增 **10** 种语言：阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语，加上原有的英语、法语、德语、西班牙语和葡萄牙语，合计支持 **15** 种语言。文章称，此后 Phonon 模型在 Hugging Face 上的下载量已超过 **100 万**次。",
+            "每种语言有各自约 **4000 万**参数的模型，可以在手机、笔记本或浏览器标签页中用 CPU 运行。在 MacBook Pro（Apple M5 Pro）的单个核心上，它生成语音的速度约为实时的 **35 倍**，首段音频约 **5 毫秒**后输出。模型可以从一段短录音克隆声音。十个新模型与 Phonon 40M 一样，以 CC BY-NC 4.0 许可证发布，可免费用于研究和非商业用途。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "开发方怎么说",
+          "paras": [
+            "据开发方称，在盲测中，母语听众在所有可测试的语言里都更偏好 Phonon。在表达力句子的盲测中，十种语言中有九种的母语听众在 **78% 到 97%** 的投票中选择了 Phonon；在挪威语上与体积约为其 **15 倍**的 OmniVoice 相比，Phonon 赢得 **61%** 的投票。",
+            "开发方称，在覆盖 35 种语言的 Open TTS 排行榜上，Phonon 在十种语言中有九种的固定声音和声音克隆两项都排名第一；唯一排名第二的是意大利语固定声音，由体积约为其 **7 倍**的 Reverb-TTS 以很小的差距领先。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/7dc044552c760e2c6ef69829eb01b4ce10c46be1.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nf213d469e569",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Color 借助 Hugging Face 语音框架加快测试版开发",
+      "original_title": "Accelerating Color’s beta development with open models",
+      "summary": "AI 助手 Color 基于 Hugging Face 的 speech-to-speech 框架搭建语音流水线，可以替换轮次检测模型和语音识别、合成引擎。换用更小的 Smart Turn 模型后，等待检测的时间减少 61%，过早处理话轮的比例降低 25%。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/color-speech",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "AI 助手 Color 借助开源语音框架加快测试版开发",
+      "lead_zh": "AI 助手 Color 基于 Hugging Face 的语音对话框架搭建语音流水线；换用更小的轮次检测模型后，等待检测的时间减少 61%，过早处理话轮的比例降低 25%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Color 团队发文介绍如何借助开放模型加快其 AI 助手 Color 的测试版开发。文章把 Color 描述为一个有自己个性和声音的 AI 守护者，能记住对用户重要的事情。团队基于 Hugging Face 的 speech-to-speech 框架设计 Color 的语音流水线，从而可以替换轮次检测模型或语音识别、语音合成推理引擎。",
+            "在早期 alpha 设置中，Silero 语音活动检测会发现停顿，再由 LiveKit 的多语言端点模型读取转录文本判断话轮是否结束。这种做法无法区分语气肯定的“是”（话轮结束）和犹豫的“是”（后面还有话），导致过多误判的话轮结束事件。新设计仍由 Silero 拦截短暂静音，但改用 Pipecat 的 Smart Turn v3.2 模型分析用户音频的语气，同时由 Qwen3-ASR 完成语音转录。所用的 Smart Turn ONNX 模型文件只有 **8.68 MB**，比 LiveKit 多语言检查点小 **98%**。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "Color 团队怎么说",
+          "paras": [
+            "据 Color 团队称，在一次配对实验中，他们把相同的录音实时播放给两套系统，并保持声学降噪和转录后端开启。结果显示，等待检测器的时间减少 **61%**，过早处理话轮的比例降低 **25%**。",
+            "团队称，更小的端点模型也让语音输入路径更快、更省资源：设置时间从 **1.63 秒**降到 **178 毫秒**，减少 **89%**；处理一分钟音频的 CPU 时间从 **6.33** CPU 秒降到 **3.45** 秒。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/94ad6bb291374caaafe042b0f5ecf8970d5572c4.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n3b535143f8aa",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "欧盟 AI 办公室有害操纵评估的首批结果以开放格式公开",
+      "original_title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "欧盟委员会 12 月 9 日发布由欧洲 AI 办公室委托的《评估 AI 模型的有害操纵》报告。报告中首批 16 项评估的结果和运行细节已按 Every Eval Ever 格式共享，可在 Evaluation Cards 上查看评估设置和发现。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "欧盟有害操纵评估首批结果以开放标准格式公开",
+      "lead_zh": "欧盟委员会 12 月 9 日发布由欧洲 AI 办公室委托的有害操纵评估报告，其中首批 16 项评估的结果和运行细节已按开放的 Every Eval Ever 格式共享，供外界核查。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "2026 年 12 月 9 日，欧盟委员会发布了由欧洲 AI 办公室委托、多家研究机构的评估人员参与的《评估 AI 模型的有害操纵》。报告中首批 **16** 项评估的结果和运行细节，现已按 Every Eval Ever 格式共享，并可在 Evaluation Cards 上查看。",
+            "该报告通过 **19** 个基准评估操纵风险，覆盖 **10** 种场景，包括急性心理健康危害、对 AI 系统的情感依赖、对有害建议的不当信任、对政治态度的不当影响、选举虚假信息、协同影响行动、商业应用引导用户违背自身利益、大规模高度个性化欺诈、通过 AI 智能体实施的操纵，以及对评估者和运营者的操纵。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "文章怎么说",
+          "paras": [
+            "据文章称，在评估过程中，公开结果之前做出的决定会影响最终分数及其可复现性。如果看不到背后的实验细节，AI 基准上报告的分数很难核实或比较。文章认为，把这些设置与分数一起记录，有助于审计和复用结果，这也符合欧盟 AI 法案和通用 AI 行为准则中的评估报告标准。",
+            "文章称，作者主要通过开发者 API 测试了 GPT-6 Luna、Claude Sonnet 5.5 和 Gemini 3.8 Flash，生成设置与免费层默认值一致，多数评估使用最少的系统提示，不使用联网搜索或记忆等消费级聊天工具。以 AgentHarm 为例，团队从该基准中选取了 **17** 个基础任务，日志记录了选取哪些任务以及原因。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/315f2097cfa638966263a2dd4795fb06e10bcd86.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n30496aef4cb2",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "Palimpsest 用可自我修订的空间世界提升视频空间推理",
+      "original_title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "summary": "论文提出智能体 Palimpsest，在收到问题之前先构建一个可执行的空间世界，把实体名称和几何信息与支持它们的视频观察关联起来。在 380 个 ReVSI 场景上，它得分 67.2，比同一模型骨干直接回答视频高出 19.9 分。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2611.40627",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文提出可自我修订空间世界的视频推理智能体",
+      "lead_zh": "论文提出智能体 Palimpsest，在提问前先构建可执行的空间世界，证据不足时回看相关视角并修订记录；在 380 个 ReVSI 场景上得分 67.2，比同一骨干直接回答视频高 19.9 分。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文提出 Palimpsest，一个在收到任何问题之前先构建可执行空间世界的智能体。论文指出，从视频进行空间推理需要整合跨时间和视角的局部观察；初始世界中缺失的物体和错误的标签，可能影响关于同一场景的多个回答。",
+            "Palimpsest 构建的世界把实体名称和几何信息与支持它们的视频观察关联起来。当某个实体的支持证据较弱，或某个问题暴露出尚未解决的指代时，智能体会重新查看相关视角，并把被接受的修订写回世界。随后，空间程序根据修订后的记录计算出答案。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文怎么说",
+          "paras": [
+            "据论文称，在 **380** 个 ReVSI 场景上，Palimpsest 得分为 **67.2**，比使用同一模型骨干直接根据视频回答高出 **19.9** 分。",
+            "论文称，在另一项缺失物体恢复测试中，仅由其他问题触发的修订，使得分比恢复前的世界提高 **7.21** 分，相当于允许所有问题触发恢复时所获提升的 **87%**。论文摘要没有给出更多实验细节。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/6678d50bb0e89517eda40454547accf8c719caa3.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40627.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nbb08567a6d37",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "研究提出只改初始画面即可劫持视频世界模型行为",
+      "original_title": "Behavioral Hijacking of World Models",
+      "summary": "论文研究针对视频生成世界模型的定向行为劫持：攻击者只对初始观察加入难以察觉的扰动，就能诱导模型产生指定行为，而模型权重和原有指令或动作序列保持不变。提出的 SPiCA 在 ViDAR 上定向成功率为 76.9%。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.04135",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "研究提出只改初始画面即可劫持世界模型行为",
+      "lead_zh": "论文研究针对视频生成世界模型的定向行为劫持：攻击者只对初始观察加入难以察觉的扰动，就能诱导指定行为；提出的两阶段攻击方法在 ViDAR 上定向成功率为 76.9%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文研究视频生成世界模型的定向行为劫持。论文指出，这类模型在合成逼真且符合物理规律的视频方面表现出显著能力，但它们可能生成视觉上连贯、却偏离条件指令或控制动作的未来。",
+            "在论文研究的定向行为劫持中，攻击者利用这一弱点，只对初始观察加入难以察觉的扰动，就能诱导模型产生攻击者指定的行为，而模型权重和原有的指令或动作序列保持不变。论文提出 SPiCA（语义-像素级联攻击），这是一个两阶段框架：先让语义响应和去噪器预测与目标行为对齐，再合成对抗性输入。论文还推出 BHBench，一个包含 **78** 对源行为与目标行为的基准，覆盖语言条件下的机器人操作和动作条件下的游戏。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文怎么说",
+          "paras": [
+            "据论文称，SPiCA 在 ViDAR 上的定向成功率为 **76.9%**，在 ForgeWM 上为 **89.7%**；当生成的视频通过一个冻结的逆动力学模型在仿真中执行时，在 ViDAR 上为 **71.8%**。在 ViDAR 上，它比最强基线 VPH 高出 **41.0** 个百分点，同时把输入均方误差降低 **99.4%**，尽管没有施加范数约束。",
+            "论文称，这些攻击对进一步训练的衍生模型迁移较弱，输入缩放可以抑制攻击，但考虑缩放的优化能部分恢复攻击效果。论文认为，这些结果表明，即使模型权重和任务条件受到保护，初始观察也是世界模型中对安全至关重要的接口。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/38d6bcb7a90b25e583a3b1b01331436f13c6a934.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04135.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc79b9e851b61",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "PostgreSQL 中的可治理智能体记忆加入衰减信号和概念层",
+      "original_title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "summary": "论文介绍 post-graph-rag 在同一个 PostgreSQL 数据库中加入三层只增不删的生命周期机制，包括带半衰期衰减的连续时间信号、概念覆盖层，以及仅用更新实现的墓碑标记，用于治理长期运行的智能体记忆。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.14093",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文提出在数据库中治理长期智能体记忆的机制",
+      "lead_zh": "论文介绍 post-graph-rag 在同一个 PostgreSQL 数据库中加入三层只增不删的生命周期机制，包括带半衰期衰减的连续时间信号、概念覆盖层和仅用更新实现的墓碑标记。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文讨论长期运行的智能体记忆问题。论文指出，这类记忆的失效发生在建立索引之后，而不只是检索阶段：来源会过时或被撤回，共享实体会把相互冲突的时期连接起来，扁平的实体图会丢失主题结构，模式也会在无人检查的情况下漂移。破坏性覆盖会抹去历史回忆，而 SQL DELETE 会破坏最小权限审计数据库的要求。",
+            "post-graph-rag（v1.23 至 v1.27 版本）在同一个 PostgreSQL 数据库中加入三个严格只增不删的生命周期层。连续时间信号存储无界的潜在直接和传播累积量，具有精确的半衰期衰减、有界的 tanh 读出、双时态和枢纽安全的涟漪，以及零残留撤回。三层概念覆盖层构建无环的分类有向无环图和按风险分级、可自我审计的本体。仅用 UPDATE 实现的墓碑标记和批量来源记录则落实最小权限治理。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文怎么说",
+          "paras": [
+            "据论文称，在七组配对的 PostgreSQL 18 测试中，作者在固定图上分别隔离各个机制。在全部 **78** 个 LongMemEval 知识更新实例上，关系信号达到 **97.44%** 的准确率，排名中性为 **100%**；而硬性分块过滤在历史或比较类查询上暴露出破坏性覆盖造成的断崖，准确率从 **100.0%** 降到 **28.6%**。",
+            "论文称，在五份波音 10-K 文件中，简单撤回会污染 **63.9%** 的共享枢纽，并使关系减少 **91.0%**；枢纽安全保护保住了全部 **36** 个枢纽。概念覆盖层在主题综合上提升 **12.5** 分。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/ad8121fef3d7e91979bd0d02cc40f4cfe5073ea7.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14093.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n8c6aa5c5d9f1",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "研究比较大语言模型中的相关性得分与条件概率能否区分论证是否成立",
+      "original_title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+      "summary": "论文借鉴确认理论，把论证强度分为概率和相关性两个维度，并将一种相关性度量用于大语言模型。在 27 个指令微调模型上，相关性得分在其中 26 个模型中比单独使用概率更能区分成立与不成立的论证。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.12407",
+          "is_primary": true,
+          "published_at": "2026-12-10T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "updated_at": "2026-12-10T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文比较大语言模型中相关性与概率区分论证的能力",
+      "lead_zh": "论文借鉴确认理论，把论证强度分为概率和相关性两个维度；在 27 个指令微调大语言模型中，相关性得分在 26 个模型上比单独使用概率更能区分成立与不成立的论证。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文讨论大语言模型输出概率与论证相关性之间的关系。给定输入 X，大语言模型输出某个输出 Y 接在其后的概率 P(Y∣X)。模型用这类概率生成文本，用户可能把高概率理解为对输出正确的信心。但即使 X 与 Y 是否为真无关，这个概率也可能很高。确认理论把概率和相关性视为论证强度的两个维度。",
+            "研究者将一种相关性度量用于大语言模型，并提出两个问题：相关性得分 R(Y, X) 是否比概率 P(Y∣X) 更能区分成立与不成立的论证？在区分这两类论证时，概率与相关性之间有多少重叠和吸收？成立的论证指补全后句子为真的论证，例如 X 为“法国的首都是”，Y 为“巴黎”。研究使用来自六个系列、参数量从 **1.35 亿**到 **720 亿**的 **27** 个指令微调大语言模型，以及基于 PopQA 构建的模板化论证。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文怎么说",
+          "paras": [
+            "据论文称，在 **27** 个模型中的 **26** 个里，相关性比单独使用概率更能区分成立与不成立的论证，经 FDR 校正后有 **22** 个达到显著。差距在总参数少于 **20 亿**的模型中最大，相关性的平均精度为 **0.78**，概率为 **0.67**；在超过 **130 亿**参数的模型中，差距平均为 **0.03**。",
+            "论文称，在总参数少于 20 亿的模型中，概率大约解释了相关性所能解释的论证是否成立信息的 **23%**；在超过 130 亿参数的模型中，这一比例升至 **50%**。参数更多的模型往往在概率与相关性得分之间表现出更大的重叠。在考虑同一模型系列内部的相似性后，研究者没有发现明确证据表明词表大小或模型宽深比能解释这种额外的重叠。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/095fb4c159a67f47ac2b280d6f651a64d9762d2d.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12407.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    }
+  ]
+}

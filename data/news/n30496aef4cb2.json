@@ -1,0 +1,56 @@
+{
+  "id": "n30496aef4cb2",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "Palimpsest 用可自我修订的空间世界提升视频空间推理",
+  "original_title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+  "summary": "论文提出智能体 Palimpsest，在收到问题之前先构建一个可执行的空间世界，把实体名称和几何信息与支持它们的视频观察关联起来。在 380 个 ReVSI 场景上，它得分 67.2，比同一模型骨干直接回答视频高出 19.9 分。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.40627",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出可自我修订空间世界的视频推理智能体",
+  "lead_zh": "论文提出智能体 Palimpsest，在提问前先构建可执行的空间世界，证据不足时回看相关视角并修订记录；在 380 个 ReVSI 场景上得分 67.2，比同一骨干直接回答视频高 19.9 分。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文提出 Palimpsest，一个在收到任何问题之前先构建可执行空间世界的智能体。论文指出，从视频进行空间推理需要整合跨时间和视角的局部观察；初始世界中缺失的物体和错误的标签，可能影响关于同一场景的多个回答。",
+        "Palimpsest 构建的世界把实体名称和几何信息与支持它们的视频观察关联起来。当某个实体的支持证据较弱，或某个问题暴露出尚未解决的指代时，智能体会重新查看相关视角，并把被接受的修订写回世界。随后，空间程序根据修订后的记录计算出答案。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "据论文称，在 **380** 个 ReVSI 场景上，Palimpsest 得分为 **67.2**，比使用同一模型骨干直接根据视频回答高出 **19.9** 分。",
+        "论文称，在另一项缺失物体恢复测试中，仅由其他问题触发的修订，使得分比恢复前的世界提高 **7.21** 分，相当于允许所有问题触发恢复时所获提升的 **87%**。论文摘要没有给出更多实验细节。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/6678d50bb0e89517eda40454547accf8c719caa3.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40627.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

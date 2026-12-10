@@ -1,0 +1,148 @@
+{
+  "id": "n81558f0d6564",
+  "category": "芯片与算力",
+  "importance": 2,
+  "verified": false,
+  "title": "黄仁勋向国会介绍英伟达防止芯片转移的新合规模式",
+  "original_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "summary": "英伟达首席执行官黄仁勋本月第三次出席国会，在众议院情报委员会闭门简报中提出，英伟达将采用端到端合规模式，向云服务商交付完整计算机系统并保留所有权，要求对方披露全部最终用户。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "is_primary": false,
+      "published_at": "2026-12-11T05:20:03+08:00"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "is_primary": false,
+      "published_at": "2026-12-11T05:28:16+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T05:20:03+08:00",
+  "updated_at": "2026-12-11T05:28:16+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "黄仁勋向国会介绍英伟达防芯片转移方案",
+  "lead_zh": "英伟达首席执行官黄仁勋本月第三次出席国会，提出在交付 AI 基础设施时采用端到端合规模式：向云服务商提供完整系统并保留所有权，要求对方披露全部最终用户。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达首席执行官黄仁勋本月第三次出席国会。他在众议院情报委员会闭门简报的开场陈述中表示，公司在交付英伟达 AI 基础设施时将采用“端到端合规业务模式”，即向云服务商提供完整的计算机系统，而不是单个零部件。",
+        "英伟达将在这些计算机系统的整个使用期间保留所有权，并要求云服务商向英伟达披露全部最终用户。在向这些用户开放访问之前，云服务商须在需要时先取得美国商务部的许可。英伟达还会对这些计算机进行实地检查，核实云客户是否遵守其安全标准。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "黄仁勋怎么说",
+      "paras": [
+        "据黄仁勋称，这些变化将让英伟达看到每一套系统在哪里、由谁在使用。他说，如果这些措施早先已经到位，英伟达本可以防止新云服务商 Megaspeed 可能发生的芯片转移；这家公司正是他的婚外情对象、被指为中国间谍的 Alice Huang 担任高管的公司。他说：“不拥有系统的云服务商无法转售这些系统。”",
+        "Megaspeed 是一家新加坡公司，美国政府怀疑其参与把英伟达先进芯片转移到中国、规避美国出口管制。黄仁勋坚称自己没有怀疑 Megaspeed 向中国转移芯片，并表示没有看到证据显示他的设备被入侵。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "国会后续关注",
+      "paras": [
+        "TechCrunch 指出，这不会是黄仁勋最后一次到国会山：参议员马克·华纳已表示希望在 **1 月**再次传召他作证。许多美国议员仍想弄清，黄仁勋对芯片转移知道多少，以及他是否向 Alice Huang 透露过敏感信息。"
+      ],
+      "sources": [
+        "TechCrunch"
+      ]
+    }
+  ],
+  "image_url": "img/63ed2ee4d7a911aac7c73a2677c643bb9d50d551.jpg",
+  "image_source": "TechCrunch",
+  "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+  "fulltext_status": "ok",
+  "read_minutes": 3,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Amanda Silberling",
+    "author_title_zh": "",
+    "published_at": "2026-12-10",
+    "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "title_zh": "黄仁勋防止英伟达芯片转移的计划是这样的",
+    "dek_en": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "dek_zh": "这位处境尴尬的英伟达首席执行官本月第三次在国会作证。",
+    "word_count_zh": 908,
+    "read_minutes": 3,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "黄仁勋本月第三次出席国会，介绍了英伟达正在对其业务做出的一项改变，他认为这将更好地保护美国国家安全。",
+        "en": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security."
+      },
+      {
+        "t": "p",
+        "zh": "在众议院情报委员会闭门简报的开场陈述中，黄仁勋表示，公司“在交付英伟达 AI 基础设施时将采用端到端合规业务模式”。这意味着公司将向其云服务商提供完整的计算机系统，而不是单个零部件。",
+        "en": "In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers."
+      },
+      {
+        "t": "p",
+        "zh": "英伟达将在这些计算机系统的整个使用期间保留所有权，并要求云服务商向英伟达披露全部最终用户。在向这些用户开放访问之前，云服务商须在需要时先取得美国商务部的许可。",
+        "en": "Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end-users to Nvidia. Before providing access to those users, the cloud providers will have to obtain licensing from the U.S. Department of Commerce in cases when it’s required."
+      },
+      {
+        "t": "p",
+        "zh": "黄仁勋说，这些变化将“[让英伟达]看到每一套系统在哪里、由谁在使用”。英伟达还会对这些计算机进行实地检查，核实其云客户是否遵守其安全标准。",
+        "en": "Huang says these changes will “[give Nvidia] visibility into where every system is and who is using it.” Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards."
+      },
+      {
+        "t": "p",
+        "zh": "正如英伟达此前所述，公司现在还将要求所有美国以外的新兴云服务商客户使用其 Fleet intelligence 软件，这是一款开源监控程序，用于追踪 GPU 部署后的活动。",
+        "en": "As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open-source monitoring program that tracks GPU activity after deployment."
+      },
+      {
+        "t": "p",
+        "zh": "黄仁勋说，如果这些措施早先已经到位，英伟达本可以防止新兴云服务商 Megaspeed 可能发生的芯片转移；这家公司正是他的婚外情对象、被指为中国间谍的 Alice Huang 担任高管的公司。",
+        "en": "Huang said that if these measures had been in place before, then Nvidia would have been able to prevent potential chip diversion from the neocloud Megaspeed, the company where his affair partner and alleged Chinese spy Alice Huang was an executive."
+      },
+      {
+        "t": "p",
+        "zh": "“云服务商无法转售自己并不拥有的系统。”黄仁勋说。",
+        "en": "“A cloud provider cannot resell systems it does not own,” Huang said."
+      },
+      {
+        "t": "p",
+        "zh": "虽然 Megaspeed 是一家新加坡公司，但美国政府怀疑该企业参与把英伟达先进芯片转移到中国、规避美国出口管制。据彭博社报道，英伟达的 Blackwell 半导体——这些芯片原本不允许出口到中国——被安装在一个与 Alice Huang 有关联的上海数据中心里。",
+        "en": "Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls. According to a report from Bloomberg, Nvidia’s Blackwell semiconductors — which were not allowed to be exported to China — were installed in a Shanghai data center linked to Alice Huang."
+      },
+      {
+        "t": "p",
+        "zh": "尽管与这位 Megaspeed 高管有恋情，这位英伟达首席执行官仍坚称自己没有怀疑 Megaspeed 向中国转移芯片。虽然他承认自己曾把个人设备带到中国——对一位他这种级别的商人来说，这是一个奇怪的疏忽——但黄仁勋表示，他没有看到证据显示他的设备被入侵。",
+        "en": "Despite his romantic entanglement with the Megaspeed executive, the Nvidia CEO maintains that he did not suspect Megaspeed of diverting chips to China. While he admits that he brought his personal devices to China — an odd oversight for a businessman of his caliber — Huang says he has seen no evidence that his devices were compromised."
+      },
+      {
+        "t": "p",
+        "zh": "“我与 Alice Huang 的婚外情是一个严重的个人错误。它也反映出我对安全判断不当。我对设备的处理也是如此。我没有像英伟达这样一家公司的领导者必须做到的那样保护它们。”黄仁勋说。",
+        "en": "“My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices. I did not protect them the way the leader of a company like Nvidia must,” Huang said."
+      },
+      {
+        "t": "p",
+        "zh": "这不会是黄仁勋最后一次到国会山。参议员马克·华纳（弗吉尼亚州民主党）已经表示，他希望在 1 月再次传召黄仁勋作证。和华纳一样，许多其他美国议员仍想弄清，黄仁勋对芯片转移知道多少，以及他是否向 Alice Huang 透露过任何敏感信息。",
+        "en": "This won’t be Huang’s last appearance on Capitol Hill. Sen. Mark Warner (D-VA) already said he wants to call Huang back to testify in January. Like Warner, many other U.S. legislators still have questions about how much Huang knew about chip diversion, and if he revealed any sensitive information to Alice Huang."
+      },
+      {
+        "t": "p",
+        "zh": "上周黄仁勋在参议院银行委员会公开作证时，他一再表示自己不记得或不知道委员会成员所提问题的答案，这让议员和公众旁听者都感到失望。",
+        "en": "When Huang testified publicly before the Senate Banking Committee last week, he routinely remarked that he didn’t remember or didn’t know the answers to committee members’ questions, frustrating the lawmakers and public onlookers alike."
+      }
+    ]
+  }
+}

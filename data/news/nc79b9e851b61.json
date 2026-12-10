@@ -1,0 +1,56 @@
+{
+  "id": "nc79b9e851b61",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "PostgreSQL 中的可治理智能体记忆加入衰减信号和概念层",
+  "original_title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+  "summary": "论文介绍 post-graph-rag 在同一个 PostgreSQL 数据库中加入三层只增不删的生命周期机制，包括带半衰期衰减的连续时间信号、概念覆盖层，以及仅用更新实现的墓碑标记，用于治理长期运行的智能体记忆。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.14093",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出在数据库中治理长期智能体记忆的机制",
+  "lead_zh": "论文介绍 post-graph-rag 在同一个 PostgreSQL 数据库中加入三层只增不删的生命周期机制，包括带半衰期衰减的连续时间信号、概念覆盖层和仅用更新实现的墓碑标记。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文讨论长期运行的智能体记忆问题。论文指出，这类记忆的失效发生在建立索引之后，而不只是检索阶段：来源会过时或被撤回，共享实体会把相互冲突的时期连接起来，扁平的实体图会丢失主题结构，模式也会在无人检查的情况下漂移。破坏性覆盖会抹去历史回忆，而 SQL DELETE 会破坏最小权限审计数据库的要求。",
+        "post-graph-rag（v1.23 至 v1.27 版本）在同一个 PostgreSQL 数据库中加入三个严格只增不删的生命周期层。连续时间信号存储无界的潜在直接和传播累积量，具有精确的半衰期衰减、有界的 tanh 读出、双时态和枢纽安全的涟漪，以及零残留撤回。三层概念覆盖层构建无环的分类有向无环图和按风险分级、可自我审计的本体。仅用 UPDATE 实现的墓碑标记和批量来源记录则落实最小权限治理。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "据论文称，在七组配对的 PostgreSQL 18 测试中，作者在固定图上分别隔离各个机制。在全部 **78** 个 LongMemEval 知识更新实例上，关系信号达到 **97.44%** 的准确率，排名中性为 **100%**；而硬性分块过滤在历史或比较类查询上暴露出破坏性覆盖造成的断崖，准确率从 **100.0%** 降到 **28.6%**。",
+        "论文称，在五份波音 10-K 文件中，简单撤回会污染 **63.9%** 的共享枢纽，并使关系减少 **91.0%**；枢纽安全保护保住了全部 **36** 个枢纽。概念覆盖层在主题综合上提升 **12.5** 分。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/ad8121fef3d7e91979bd0d02cc40f4cfe5073ea7.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14093.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "n9e7c3f17fae9",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Hyland 与 AWS 用智能体护照原型落实审批与执行",
+  "original_title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+  "summary": "Hyland 与 AWS 在 Amazon Bedrock AgentCore 上设计、构建并测试了一个原型：为每个 AI 智能体版本签发一份经评审委员会批准的签名护照，并在智能体启动前和使用工具前两个检查点核验护照，版本被停止或护照过期后拒绝新的调用。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "is_primary": true,
+      "published_at": "2026-12-11T01:02:23+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T01:02:23+08:00",
+  "updated_at": "2026-12-11T01:02:23+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Hyland 与 AWS 用智能体护照原型落实审批与执行",
+  "lead_zh": "Hyland 与 AWS 在 Amazon Bedrock AgentCore 上构建并测试原型，为每个 AI 智能体版本签发经委员会批准的签名护照，并在智能体启动前和使用工具前两个检查点核验。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "内容智能公司 Hyland 与 AWS 合作，在 Amazon Bedrock AgentCore 上设计、构建并测试了一个 AI 智能体治理原型。文章提出的问题包括：谁批准了这个智能体？它可以访问什么？谁能暂停它、谁能永久停止它？智能体发生变化后，原来的批准是否仍然有效？",
+        "原型为每个智能体版本签发一份护照：一份签名文件，写明版本、列出它可能执行的操作，并记录谁批准了它。智能体通过调用工具来执行操作。两个检查点在每次调用时核验护照：一个在智能体启动前，一个在它使用工具前。两个检查点都位于智能体自身代码之外，因此检查不依赖智能体的行为。某个版本被停止或护照过期后，两个检查点都会拒绝它的新调用。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "双方怎么说",
+      "paras": [
+        "据文章称，人的登录无法回答这些问题：它说明人是谁，却不能说明代表这个人行动的是哪个智能体，也不能说明是否有人批准了该智能体正在做的事。Hyland 团队把客户需求归纳为：每个智能体需要一份自己的文件，评审委员会根据可打印的描述批准每个智能体，批准前一切无效；运营人员需要能暂停智能体，暂停不同于永久撤销。",
+        "文章称，Hyland 开始这项工作时，治理 AI 智能体的标准仍在编写中，因此 Hyland 与 AWS 把这些需求转化为 **11** 项自定检查，原型只有在全部 **11** 项通过时才算完成，其中包括：由他人批准、上线的内容与批准的内容一致、错误护照被拒绝、暂停、恢复和撤销在两个检查点都生效。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

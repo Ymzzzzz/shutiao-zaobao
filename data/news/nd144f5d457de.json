@@ -1,0 +1,56 @@
+{
+  "id": "nd144f5d457de",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "英伟达介绍 Nemotron 3 和 3.5 模型背后的开放训练数据",
+  "original_title": "The Open Data Behind Nemotron Models",
+  "summary": "英伟达介绍 Nemotron 3 和 3.5 系列公开的训练数据及其构建方式。文章称，这七个模型在 Hugging Face 上有 72 个公开训练数据集，Mozilla 在 2026 年 9 月的报告中指出 Nemotron 是唯一提供任何训练数据的模型家族。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "is_primary": true,
+      "published_at": "2026-12-11T03:15:09+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T03:15:09+08:00",
+  "updated_at": "2026-12-11T03:15:09+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "英伟达介绍 Nemotron 系列模型背后的开放训练数据",
+  "lead_zh": "英伟达介绍 Nemotron 3 和 3.5 系列公开的训练数据，称这七个模型在 Hugging Face 上有 72 个公开训练数据集；Mozilla 报告指出它是唯一提供训练数据的模型家族。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "英伟达发文介绍 Nemotron 3 和 3.5 模型背后已公开的训练数据、这些数据如何构建，以及在 Hugging Face 上的获取位置。文章称，Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis 开放度指数上均获得 **83 分**（满分 100）。",
+        "文章提到，Mozilla 在 2026 年 9 月的开源 AI 现状报告中审查了 **16** 个值得关注的开放模型发布，指出 Nemotron 是唯一提供任何训练数据的模型家族。本文涉及的七个 Nemotron 3 和 3.5 模型，在 Hugging Face 上共有 **72** 个用于训练的公开数据集。英伟达表示计划在五年内投资 **260 亿美元**，其中大部分将支持开放模型开发。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "英伟达怎么说",
+      "paras": [
+        "据英伟达称，Nemotron 3 Nano 和 3 Super 的预训练使用了约 **25 万亿** token，3 Ultra 约 **20 万亿** token。公开语料包括从 Common Crawl 过滤出的英文网页文本 Nemotron-CC，它占 3 Ultra 训练数据的 **9.1 万亿** token。仅 3 Ultra 的七个公开强化学习数据组合就包含约 **33.8 万**条提示。",
+        "英伟达称，能够大规模生成高质量合成数据，是它能分享大量训练数据的原因之一。生成的样本在用于训练前会经过三类检查：结构检查剔除格式错误的样本，自动验证发现错误输出，定向过滤移除与特定政治实体一致或宣扬民族主义叙事的输出。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/614682bacf21e368cb4bde9806dce1ee120bcd75.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

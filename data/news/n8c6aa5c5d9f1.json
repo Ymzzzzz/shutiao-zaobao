@@ -1,0 +1,56 @@
+{
+  "id": "n8c6aa5c5d9f1",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "研究比较大语言模型中的相关性得分与条件概率能否区分论证是否成立",
+  "original_title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+  "summary": "论文借鉴确认理论，把论证强度分为概率和相关性两个维度，并将一种相关性度量用于大语言模型。在 27 个指令微调模型上，相关性得分在其中 26 个模型中比单独使用概率更能区分成立与不成立的论证。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.12407",
+      "is_primary": true,
+      "published_at": "2026-12-10T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "updated_at": "2026-12-10T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文比较大语言模型中相关性与概率区分论证的能力",
+  "lead_zh": "论文借鉴确认理论，把论证强度分为概率和相关性两个维度；在 27 个指令微调大语言模型中，相关性得分在 26 个模型上比单独使用概率更能区分成立与不成立的论证。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文讨论大语言模型输出概率与论证相关性之间的关系。给定输入 X，大语言模型输出某个输出 Y 接在其后的概率 P(Y∣X)。模型用这类概率生成文本，用户可能把高概率理解为对输出正确的信心。但即使 X 与 Y 是否为真无关，这个概率也可能很高。确认理论把概率和相关性视为论证强度的两个维度。",
+        "研究者将一种相关性度量用于大语言模型，并提出两个问题：相关性得分 R(Y, X) 是否比概率 P(Y∣X) 更能区分成立与不成立的论证？在区分这两类论证时，概率与相关性之间有多少重叠和吸收？成立的论证指补全后句子为真的论证，例如 X 为“法国的首都是”，Y 为“巴黎”。研究使用来自六个系列、参数量从 **1.35 亿**到 **720 亿**的 **27** 个指令微调大语言模型，以及基于 PopQA 构建的模板化论证。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么说",
+      "paras": [
+        "据论文称，在 **27** 个模型中的 **26** 个里，相关性比单独使用概率更能区分成立与不成立的论证，经 FDR 校正后有 **22** 个达到显著。差距在总参数少于 **20 亿**的模型中最大，相关性的平均精度为 **0.78**，概率为 **0.67**；在超过 **130 亿**参数的模型中，差距平均为 **0.03**。",
+        "论文称，在总参数少于 20 亿的模型中，概率大约解释了相关性所能解释的论证是否成立信息的 **23%**；在超过 130 亿参数的模型中，这一比例升至 **50%**。参数更多的模型往往在概率与相关性得分之间表现出更大的重叠。在考虑同一模型系列内部的相似性后，研究者没有发现明确证据表明词表大小或模型宽深比能解释这种额外的重叠。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/095fb4c159a67f47ac2b280d6f651a64d9762d2d.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12407.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

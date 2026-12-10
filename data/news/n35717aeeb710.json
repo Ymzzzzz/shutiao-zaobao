@@ -1,0 +1,56 @@
+{
+  "id": "n35717aeeb710",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "Databox 用 AgentCore Memory 为 AI 分析师 Genie 加入长期记忆",
+  "original_title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+  "summary": "Databox 用 Amazon Bedrock AgentCore Memory 为旗下 AI 分析师 Genie 加入长期记忆，让它把每位用户的偏好和过往对话摘要带到下一次交流。超过 2 万个团队使用 Databox 平台，该记忆功能于 2026 年 9 月面向全部用户上线。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "is_primary": true,
+      "published_at": "2026-12-11T04:12:17+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T04:12:17+08:00",
+  "updated_at": "2026-12-11T04:12:17+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Databox 为 AI 分析师 Genie 加入长期记忆",
+  "lead_zh": "Databox 用托管的记忆服务为 AI 分析师 Genie 加入长期记忆，让它把每位用户的偏好和过往对话摘要带到下一次交流，该功能于 2026 年 9 月面向全部用户上线。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Databox 用 Amazon Bedrock AgentCore Memory 为旗下 AI 分析师 Genie 加入长期记忆，让它把每位用户的上下文从一次对话带到下一次。超过 **2 万**个团队使用 Databox 平台，把来自 Salesforce、HubSpot、Google Analytics 等 **130 多个**来源的数据集中到一个受治理的位置。",
+        "Genie 为每位用户记住两类内容：偏好，即可长期保留的事实，例如用户关注的指标和喜欢的回答格式；以及过往对话的简短摘要。每一轮开始前，Genie 并行加载这两类记忆：语义搜索最多返回 **20** 条用户的稳定偏好，同时加载用户最近 **10** 次对话的摘要。如果记忆在 **3 秒**预算内无法加载，Genie 会在没有记忆的情况下回答。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Databox 怎么说",
+      "paras": [
+        "据 Databox 称，Genie 的小型 AI 团队有一个硬性要求：长期记忆必须能在不重写的情况下融入现有智能体。自建存储意味着要从零构建记忆查看、按用户删除和管理工具，而 AgentCore Memory 内置了治理、用户主动删除和可观测性，无需运行新的基础设施。",
+        "Databox 称，针对默认设置调优抽取提示词后，每次调用新增的记忆上下文几乎减少一半。Genie 不会保存隐身对话、以错误结束的轮次或被护栏拒绝的消息中的内容。每位用户的记忆位于独立命名空间，限定在一个工作空间中的一个用户，团队成员之间看不到彼此的记忆。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

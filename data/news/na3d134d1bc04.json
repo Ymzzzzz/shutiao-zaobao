@@ -1,0 +1,56 @@
+{
+  "id": "na3d134d1bc04",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "Jamf 基于 Amazon Bedrock AgentCore 打造设备管理 AI 助手",
+  "original_title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+  "summary": "Jamf 在 AWS 上构建了已向全部客户开放的自然语言 AI 助手，让 IT 管理员用日常语言查询自己管理的苹果设备队列。Jamf 管理和保护着超过 3360 万台苹果设备，据其内部数据，全面开放后每周使用量约增长 3 倍。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "is_primary": true,
+      "published_at": "2026-12-11T06:29:27+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T06:29:27+08:00",
+  "updated_at": "2026-12-11T06:29:27+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Jamf 基于亚马逊云服务打造设备管理 AI 助手",
+  "lead_zh": "Jamf 在 AWS 上构建了已向全部客户开放的自然语言 AI 助手，管理员可用日常语言查询苹果设备队列；据其内部数据，全面开放后每周使用量约增长 3 倍。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Jamf 在 AWS 无服务器基础设施和 Amazon Bedrock 上构建了一个自然语言 AI 助手，现已向全部客户开放。Jamf 通过 Jamf Pro 和 Jamf Protect 为超过 **76600** 家机构管理和保护超过 **3360 万**台苹果设备。IT 管理员用日常语言提问，助手通过现有 API 查询其 Jamf 环境，遵守其访问控制，并返回带出处的答案。",
+        "随着产品成熟，架构从 AWS Lambda 上的自定义编排层，发展为跨多个 AWS 区域运行、具备多租户数据隔离的托管智能体栈：使用 Strands Agents SDK 编排，Amazon Bedrock 负责推理，Amazon Bedrock AgentCore 运行时托管智能体。对话状态保存在 Amazon DynamoDB 中，按滚动 **30 天**保留后自动删除。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Jamf 怎么说",
+      "paras": [
+        "据 Jamf 内部使用数据，全面开放后每周使用量约增长 **3 倍**。文章提到，一位管理约 **5 万**台设备的管理员表示提问比在工具中层层查找更容易。Jamf 首席执行官 Beth Tschida 称，测试阶段最快采用的是使用 Jamf 时间最长的管理员，他们知道自己想问什么，也不想再花一个小时去找答案。",
+        "文章还讲了一个案例：一名路人捡到一台公司设备并在社交媒体上标记了该公司，IT 管理员通过几个问题逐步缩小范围，最终锁定一台设备，经核实后找回。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

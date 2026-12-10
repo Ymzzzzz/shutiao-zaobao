@@ -1,0 +1,287 @@
+{
+  "id": "n2ec9060bd953",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌发布 Gemini Transcribe 1 系列语音转写模型",
+  "original_title": "Accurate, robust transcription for real-world audio",
+  "summary": "谷歌 DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别面向实时流式转写和最长 8 小时的批量转写，最多可加入 1000 个自定义术语，已通过 Gemini API、Google AI Studio 和企业版开放。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "is_primary": true,
+      "published_at": "2026-12-11T01:06:40+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T01:06:40+08:00",
+  "updated_at": "2026-12-11T01:06:40+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌发布 Gemini Transcribe 1 系列转写模型",
+  "lead_zh": "谷歌发布两款新的语音转写模型：一款面向实时流式转写和电话线路，一款面向最长 8 小时的批量转写；两者最多可加入 1000 个自定义术语，已通过开发者和企业渠道开放。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌 DeepMind 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型。前者面向实时流式的级联语音智能体和 8kHz 电话线路，对简短、嘈杂的口头回复和字母数字识别更强；后者面向最长 **8 小时**音频的批量转写，提供词级时间戳，对 15 分钟以内的录音最多可区分 **8** 位说话人。两者都支持最多 **1000** 个自定义术语。",
+        "前者支持 **88** 种语言，后者支持 **93** 种语言，都会自动返回音频的语言标签。在 Artificial Analysis 上，前者的流式词错误率为 **2.6%**，后者的非流式词错误率为 **2.2%**，前代为 2.6%。Gemini Transcribe 1 处理预录音频比前代快约 **30%**。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌称，两款模型在外部基准上相比此前的转写模型都有明显的准确率提升。谷歌称，Gemini Transcribe Live 1 能跟上嘈杂电话线路上语音智能体的快速轮替，不会过早打断说话人，并能准确记录口头说出的字母数字账户代码。",
+        "两款模型从当天开始推出：开发者可通过 Gemini API 和 Google AI Studio 使用，企业可在 Gemini for business 中正式使用，消费者可在 Gemini 应用以及 YouTube 全部视频（包括 Shorts）的自动字幕中使用。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    }
+  ],
+  "image_url": "img/62a3363d41351202d8342117cf5a4099e77d1dbd.jpg",
+  "image_source": "Google DeepMind Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+  "fulltext_status": "ok",
+  "read_minutes": 5,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Parisa Haghani",
+    "author_title_zh": "首席软件工程师",
+    "published_at": "2026-12-10",
+    "title_en": "Accurate, robust transcription for real-world audio",
+    "title_zh": "面向真实场景音频的准确、稳健转写",
+    "dek_en": "Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products.",
+    "dek_zh": "Gemini Transcribe Live 1 和 Gemini Transcribe 1 为实时语音智能体、长音频和日常谷歌产品带来更高准确率的语音转文字能力。",
+    "word_count_zh": 1614,
+    "read_minutes": 5,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "今天我们发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，它们建立在我们此前发布的转写模型之上。这是我们首批采用新命名体系的 Gemini 音频模型，标志着随着我们在这一领域的研究持续加速，音频模型进入了一个新时代。这两个模型都提供了更高的准确率，并允许你添加最多 1,000 个自定义术语来提升识别效果，分别针对两种核心转写工作流：",
+        "en": "Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. These are our first Gemini Audio models to use a new naming system, marking a new era of audio models as our research in this area continues to accelerate. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows:"
+      },
+      {
+        "t": "p",
+        "zh": "• Gemini Transcribe Live 1：面向实时流式级联语音智能体和实时电话通话（8kHz 电话音频），对简短、嘈杂的口头回复以及字母数字内容有更强的识别能力。",
+        "en": "• Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics."
+      },
+      {
+        "t": "p",
+        "zh": "• Gemini Transcribe 1：面向时长最长 8 小时音频的批量转写，提供词级时间戳，并支持在 15 分钟以内的录音中识别最多 8 位说话人。",
+        "en": "• Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes."
+      },
+      {
+        "t": "h",
+        "zh": "在真实场景音频中实现更高精度",
+        "en": "Higher precision across real-world audio"
+      },
+      {
+        "t": "p",
+        "zh": "转写质量体现在细节上：一个药品名称拼写正确，一个账号按正确顺序被记录下来，或者一句回复在背景噪音中被理解。在各项外部基准测试中，无论是流式场景还是预录音频场景，Gemini Transcribe Live 1 和 Gemini Transcribe 1 相比我们此前的转写模型都取得了明显的准确率提升。",
+        "en": "Transcription quality shows up in the details: a pharmaceutical drug name spelled correctly, an account number captured in the right order, or a reply understood through background noise. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models, in both streaming and on pre-recorded audio use-cases."
+      },
+      {
+        "t": "p",
+        "zh": "在 Voice Arena 上，Gemini Transcribe Live 1 在流式场景的词错误率（WER）和实体准确率两项中均排名第 1，即使在背景嘈杂声中也能保持准确，在预录音频场景中排名第 3。在 Artificial Analysis 上，两个模型相比各自的前代产品 Gemini 3.5 Transcribe Live 和 Gemini 3.5 Transcribe 也都取得了显著的准确率提升。在 Artificial Analysis 上，Gemini Transcribe Live 1 的流式 WER 达到 2.6%（总体排名第 3），Gemini Transcribe 1 的非流式 WER 达到 2.2%，低于此前的 2.6%。",
+        "en": "On Voice Arena, Gemini Transcribe Live 1 ranks #1 for streaming on both word error rate (WER) and entity accuracy, staying accurate even through background chatter, and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. On Artificial Analysis, Gemini Transcribe Live 1 reaches a 2.6% streaming WER (#3 overall) and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/435967d8fa98f0ceffcc283d07d553badcad6cf5.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-transcribe__benchmark__Vo.height-605.format-webp.webp",
+        "caption_zh": "一张展示 Gemini Transcribe Live 1 在 Voice Arena 流式场景表现的基准测试图",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/9c172a8ddd1491bc8e19e6f0bf9cd988acc15a16.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-transcribe__benchmark__Ar.height-605.format-webp.webp",
+        "caption_zh": "一张 Artificial Analysis 流式准确率的基准测试图",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/9602af0e5f3a9e314556fa38885239df8be1232c.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-transcribe__benchmark__Ar.height-605.format-webp_yEuWKU3.webp",
+        "caption_zh": "一张 Artificial Analysis 批量准确率的基准测试图",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "p",
+        "zh": "Gemini Transcribe Live 1 在日常背景噪音下也能保持稳定表现。在覆盖 12 个语言地区的 Simple Voice Queries（SVQ）流式基准测试中，它在各竞争者中领先，并在各种真实场景音频条件下优于我们此前的转写模型 Gemini 3.5 Transcribe Live，表现接近其在干净语音上的准确率。",
+        "en": "Gemini Transcribe Live 1 also holds up under everyday background noise. On the Simple Voice Queries (SVQ) streaming benchmark across 12 locales, it leads across competitors and outperforms our previous transcription model, Gemini 3.5 Transcribe Live, across real-world audio conditions, staying close to its clean-speech accuracy."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/c39cd9934cf5cb534532cf73e2334d5244a166a7.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-transcribe__benchmark__No.width-1200.format-webp.webp",
+        "caption_zh": "一张展示 Gemini Transcribe Live 1 抗噪能力的评估图",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "跨语言和口音的一致准确率",
+        "en": "Consistent accuracy across languages and accents"
+      },
+      {
+        "t": "p",
+        "zh": "Gemini Transcribe Live 1 支持 88 种语言，Gemini Transcribe 1 支持 93 种语言。在 Voice Arena 上，Gemini Transcribe Live 1 在全部七种受测口音中的 WER 和实体准确率都达到领先水平。在 FLEURS 上，两个模型在 25 种主要语言中都保持了稳定的低词错误率，其中 19 种语言的 WER/CER 低于 5%。它们还能自动识别并返回所说话音频的语言标签，这样下游应用就可以省去手动选择语言，自动路由来电、选择地区格式，并触发地区合规工作流。",
+        "en": "Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages. On Voice Arena, Gemini Transcribe Live 1 achieves top performance in WER and entity accuracy across all seven evaluated accents. On FLEURS, both models deliver consistently low word error rates across 25 major languages, with 19 below 5% WER/CER.They also automatically identify and return the language tags of the spoken audio so that downstream applications can skip manual language selection, automatically route calls, pick regional formatting, and trigger regional compliance workflows."
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/656ab1f7bd5640f5c80b63485f23795f068b2445.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-transcribe__benchmark__Vo.height-605.format-webp_Pj1iQP2.webp",
+        "caption_zh": "一张展示 Voice Arena 各口音 WER 的评估图",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/4b471827a514d8b440784248545fdb770d15e434.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-transcribe__benchmark__FL.height-605.format-webp.webp",
+        "caption_zh": "一张展示 FLEURS 结果的评估图",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "嘈杂电话线路上的实时语音智能体",
+        "en": "Real-time voice agents on noisy phone lines"
+      },
+      {
+        "t": "p",
+        "zh": "联络中心和实时支持中心正是实时语音转文字经受考验的地方：经过压缩的 8kHz 电话音频、背景嘈杂声，以及只用一个简短的“是”或几个词作答的来电者。Gemini Transcribe Live 1 能在嘈杂的电话线路上跟上语音智能体快速的轮流对话，而不会过早打断说话人。它还能准确记录来电者口头说出的字母数字账号代码。",
+        "en": "Contact and live support centers are where live speech-to-text gets put to the test: compressed 8kHz phone audio, background chatter, and callers who answer with a quick \"yes\" or few words. Gemini Transcribe Live 1 can keep up with rapid voice-agent turn-taking on noisy phone lines without cutting speakers off early. It also accurately captures alphanumeric account codes as they are spoken out."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/637991e7652532e920f611b5f4d1c9101135156d.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_live_1_contact_center_v8_final_full.mp4",
+        "caption_zh": "Gemini Transcribe Live 1 处理嘈杂的 8kHz 电话音频、背景嘈杂声以及语音智能体的快速轮流对话。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "最长 8 小时的转写，带词级时间戳",
+        "en": "Up to 8-hour transcription with word-level timestamps"
+      },
+      {
+        "t": "p",
+        "zh": "会议、财报电话会和播客往往持续数小时。Gemini Transcribe 1 可以处理最长 8 小时的连续音频而不丢失对录音的追踪，处理预录音频的速度比 Gemini 3.5 Transcribe 快约 30%。词级时间戳让团队能够直接构建同步字幕、字幕对齐和合规审查工具。",
+        "en": "Meetings, earnings calls, and podcasts often run for hours. Gemini Transcribe 1 can handle continuous audio up to 8 hours long without losing track of the recording, processing pre-recorded audio ~30% faster than Gemini 3.5 Transcribe. Word-level timestamps let teams build synced captions, subtitle alignment, and compliance review tools out of the box."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/4c90f6251da1112073aa6a3e69630c742a341b9b.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_1_long_form_1h20m_v5_globalpd_full.mp4",
+        "caption_zh": "一段视频，展示如何在一次请求中转写一段 6 小时 37 分钟的录音，并获得词级时间戳和准确的实体。Gemini Transcribe 1 支持最长 8 小时的录音。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "最多支持 1,000 个术语的上下文偏置自定义词汇",
+        "en": "Custom vocabulary for contextual biasing for up to 1,000 terms"
+      },
+      {
+        "t": "p",
+        "zh": "在金融、法律和客户支持等领域，一个拼错的术语就可能改变一条记录的含义，无论它是药品名称、股票代码还是法律引用。借助自定义词汇偏置，团队可以在一次请求中传入最多 1,000 个领域专用术语，这样 Gemini Transcribe Live 1 和 Gemini Transcribe 1 在这些术语被说出时能正确拼写，在没有说出时也不会把它们写进去。",
+        "en": "In domains like finance, legal, and customer support, one misspelled term can change the meaning of a record, whether it's a medication name, a ticker symbol, or a legal citation. With custom vocabulary biasing, teams can pass up to 1,000 domain-specific terms in a single request, so both Gemini Transcribe Live 1 and Gemini Transcribe 1 spell them correctly when they're spoken and leave them out when they're not."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/f6a3706e3f5cc619894a19a54a3e110faaec6a41.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_1_custom_vocab_v9_final_full.mp4",
+        "caption_zh": "一段视频，展示 Gemini 如何借助自定义医学词汇表（最多支持 1,000 个术语），帮助你在 Gemini Transcribe 1 中准确拼写复杂的医学和药品术语。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "升级的多说话人识别，最多支持 8 位说话人",
+        "en": "Upgraded multi-speaker recognition for up to 8 speakers"
+      },
+      {
+        "t": "p",
+        "zh": "准确区分不同说话人对视频转写至关重要。对于 15 分钟以内的录音，Gemini Transcribe 1 可以在一次请求中清晰地区分最多 8 位说话人。",
+        "en": "Accurately separating different speakers is essential for transcribing videos. For recordings under 15 minutes, Gemini Transcribe 1 can separate up to 8 speakers cleanly in a single request."
+      },
+      {
+        "t": "video",
+        "poster": "img/fulltext/b67cce274442d9c6cf9f0c954334fe08cb1d4561.jpg",
+        "origin_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_1_diarization_15m_v14_final_full.mp4",
+        "caption_zh": "一段视频，展示 Gemini Audio 在最多 8 位说话人之间的词级时间戳",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "h",
+        "zh": "来自合作伙伴、开发者和企业的早期成果",
+        "en": "Early results from partners, developers, and enterprises"
+      },
+      {
+        "t": "p",
+        "zh": "无论你是在构建新的级联语音智能体，还是在扩展大批量的联络中心和媒体转写流程，Gemini Transcribe 1 和 Gemini Transcribe Live 1 都能直接接入 Google AI Studio 和 Gemini for business 上现有的生产系统。Pipecat、Agora、LiveKit 和 Stream 等实时语音平台已经在集成 Gemini Transcribe Live 1，团队可以把流式转写直接接入语音智能体、电话流程和网页应用：",
+        "en": "Whether you are building a new cascaded voice agent or scaling high-volume contact center and media transcription pipelines, Gemini Transcribe 1 and Gemini Transcribe Live 1 fit directly into existing production stacks on Google AI Studio and Gemini for business. Real-time voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1, so teams can drop streaming transcription directly into voice agents, telephony pipelines, and web apps:"
+      },
+      {
+        "t": "p",
+        "zh": "早期试用团队已经在多语言言语治疗、有声书质量控制、联络中心和实时语音智能体字幕等场景中使用 Gemini Transcribe 1 和 Gemini Transcribe Live 1：",
+        "en": "Early access teams are already putting Gemini Transcribe 1 and Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions:"
+      },
+      {
+        "t": "h",
+        "zh": "开始使用我们最新的转写模型",
+        "en": "Start using our latest transcription models"
+      },
+      {
+        "t": "p",
+        "zh": "Gemini Transcribe Live 1 和 Gemini Transcribe 1 从今天开始陆续推出：",
+        "en": "Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today:"
+      },
+      {
+        "t": "p",
+        "zh": "• 面向开发者：今天起可通过 Gemini API 和 Google AI Studio 使用。",
+        "en": "• For Developers: Available today via the Gemini API and Google AI Studio."
+      },
+      {
+        "t": "p",
+        "zh": "• 面向企业：在 Gemini for business 中通过 API 和控制台正式推出。",
+        "en": "• For Enterprises: Generally available in Gemini for business via API and the console."
+      },
+      {
+        "t": "p",
+        "zh": "• 面向消费者：今天起可在 Gemini 应用中使用，并用于 YouTube 所有视频（包括 Shorts）的自动字幕，还将陆续登陆 Chrome 和 Google Antigravity。",
+        "en": "• For Consumers: Available today in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity."
+      }
+    ]
+  }
+}

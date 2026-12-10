@@ -1,0 +1,342 @@
+{
+  "id": "n309d0c9ecfc1",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "DeepMind 发布 AlphaFold Kinome，绘制细胞内部信号网络",
+  "original_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "summary": "谷歌 DeepMind 推出基于 AlphaFold 3 的 AlphaFold Kinome，预测激酶如何给蛋白质加上磷酸标记来协调细胞反应，并与 EMBL-EBI 在 AlphaFold 数据库发布人类和五个模式生物共六个物种的超过 1.5 亿条激酶信号预测。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "is_primary": true,
+      "published_at": "2026-12-10T21:59:25+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T21:59:25+08:00",
+  "updated_at": "2026-12-10T21:59:25+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "DeepMind 发布 AlphaFold Kinome 绘制细胞信号网络",
+  "lead_zh": "谷歌旗下研究团队推出基于 AlphaFold 3 的新模型，预测激酶如何开关蛋白质，并与欧洲生物信息研究所在数据库发布六个物种超过 1.5 亿条信号预测。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "谷歌 DeepMind 推出 AlphaFold Kinome，这是一个基于 AlphaFold 3 的分子生物学模型，预测激酶如何通过给蛋白质特定位点加上磷酸标记来协调细胞反应。DeepMind 与欧洲分子生物学实验室的欧洲生物信息研究所（EMBL-EBI）合作，在 AlphaFold 数据库中发布了人类和五个模式生物共六个物种的超过 **1.5 亿**条激酶信号预测。",
+        "DeepMind 指出，在各物种已知的蛋白质磷酸化位点中，超过 **95%** 仍不知道由哪个激酶负责。模型把激酶、全长靶蛋白和必要的化学辅因子一起放在三维空间中建模，因此能捕捉短肽筛查遗漏的物理效应。在未见过的人类位点上，针对全部 **372** 种活跃的人类丝氨酸和苏氨酸激酶进行评估，AlphaFold Kinome 优于湿实验短肽筛查和领先的基于序列的模型。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌称，对测试位点而言，已知激酶通常出现在模型排名的前 **12** 位，而湿实验短肽筛查为前 **33** 位，这会把生物学家需要检测的候选名单缩短近三分之二。模型给出两类置信分数，可信度最高的四档包含约 **80%** 已编目的人类蛋白质位点。",
+        "谷歌称，该模型只用人类和小鼠数据训练，却能预测裂殖酵母的信号传导：在没有任何酵母训练样本的情况下，它在全部 **109** 种活跃酵母激酶中把真实激酶排在中位第 **4** 位。弗朗西斯·克里克研究所 Paul Nurse 实验室的活细胞实验证实，关闭细胞分裂激酶 Ark1 几分钟后，新预测的靶点失去了磷酸标记。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    }
+  ],
+  "image_url": "img/1e29ad779ab2f0e3365a21093a171b03d8521496.jpg",
+  "image_source": "Google DeepMind Blog",
+  "image_origin_url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+  "fulltext_status": "ok",
+  "read_minutes": 8,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "AlphaFold Kinome team",
+    "author_title_zh": "",
+    "published_at": "2026-12-10",
+    "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "title_zh": "AlphaFold Kinome：绘制细胞内部的信号网络",
+    "dek_en": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+    "dek_zh": "AlphaFold Kinome 是我们基于 AlphaFold 3 构建的全新分子生物学模型，可预测激酶如何开启和关闭蛋白质，从而绘制细胞信号传导图谱。",
+    "word_count_zh": 3122,
+    "read_minutes": 8,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "img",
+        "src": "img/fulltext/d2e038f6c0d36c6219fc99c180f8964f37350daf.jpg",
+        "origin_url": "https://lh3.googleusercontent.com/BYvL9-IMbpYb8GmK80ZaLwWSXt065bePPRnL5P8lcV4gKRSMBDpr9a2EtGPke_xU-ihg-94eb3Kryxqj3y4zE_E5wQgf6aKKeifE83ytshwewaPJ=w1440-h810-n-nu",
+        "caption_zh": "一幅抽象的 3D 插图：由光滑、有光泽的蓝色和橙色豆状图形组成的网络，彼此以细线相连，背景为浅色网格。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 422
+      },
+      {
+        "t": "p",
+        "zh": "我们的新模型可预测激酶如何开启和关闭蛋白质以协调细胞决策，帮助加深我们对疾病的理解",
+        "en": "Our new model predicts how kinases switch proteins on and off to coordinate cellular decisions, helping deepen our understanding of disease"
+      },
+      {
+        "t": "p",
+        "zh": "今天，我们推出 AlphaFold Kinome，这是我们全新的分子生物学模型，揭示了生命的细胞信息网络。生物学的一个根本挑战，是揭示细胞如何解读并响应不断变化的外部条件（如温度或食物缺乏）以及内部信号（如细胞应激和 DNA 损伤）。AlphaFold Kinome 基于 AlphaFold 3 构建，可预测细胞的信号酶——称为激酶，统称为激酶组——如何拨动协调其反应的分子开关，帮助我们更好地理解细胞如何运作，以及癌症等疾病的机制。",
+        "en": "Today, we are introducing AlphaFold Kinome, our new molecular biology model that reveals lifeâs cellular messaging networks. One of biology's fundamental challenges is to uncover how cells interpret and respond to changing external conditions, like temperature or lack of food, and internal signals, like cell stress and DNA damage. Built on AlphaFold 3, AlphaFold Kinome predicts how a cellâs signaling enzymes â called kinases, and collectively known as the kinome â flip the molecular switches that coordinate its responses, helping us better understand how cells function and the mechanisms of diseases like cancer."
+      },
+      {
+        "t": "p",
+        "zh": "我们与 EMBL 的欧洲生物信息学研究所（EMBL-EBI）合作，在 AlphaFold 数据库中发布了涵盖六个物种——人类和五种模式生物——的超过 1.5 亿条激酶信号预测，同时推出面向 Google Antigravity 的 AlphaFold Kinome 科学技能。",
+        "en": "With EMBLâs European Bioinformatics Institute (EMBL-EBI), we are releasing more than 150 million kinase signaling predictions across six species â humans and five model organisms â in the AlphaFold Database, alongside an AlphaFold Kinome Science Skill for Google Antigravity."
+      },
+      {
+        "t": "h",
+        "zh": "通过蛋白质结构解码细胞信号传导",
+        "en": "Decoding cellular signaling through protein structure"
+      },
+      {
+        "t": "p",
+        "zh": "激酶通过在特定位点连接化学磷酸标签来作用于靶蛋白。目前，要明确确认哪种激酶修饰了某个蛋白质，需要复杂且耗时的湿实验检测。还有一种更快但近似的途径，即逐一检查激酶，并用称为肽段的短蛋白质片段对其进行测试，由此可以预测激酶与蛋白质之间的相互作用。",
+        "en": "Kinases act on target proteins by attaching chemical phosphate tags to specific sites. Right now, definitively confirming which kinase modifies a given protein requires a complex and time-consuming wet-lab assay. There is a faster, approximate route, which involves examining kinases one by one and testing them against short protein fragments, called peptides, from which kinase-protein interactions can be predicted."
+      },
+      {
+        "t": "p",
+        "zh": "然而，即使是这种短肽筛选方法也耗时且成本高昂，并且无法完全反映全长蛋白质在3D空间中如何折叠和相遇。像 AlphaFold 这样的 AI 模型已经能够准确预测蛋白质的3D结构，但这些预测并不能显示蛋白质在生物体内如何短暂地相互作用。",
+        "en": "However, even this short peptide screening approach is time-intensive and costly, and doesnât fully capture how full-length proteins fold and meet in 3D space. AI models like AlphaFold have enabled accurate prediction of the 3D structure of proteins, but these predictions donât show how proteins transiently interact in living organisms."
+      },
+      {
+        "t": "p",
+        "zh": "因此，对于跨物种已知蛋白质磷酸化位点中超过 95% 的位点，科学家仍然不知道是哪种激酶拨动了这个开关。没有这张细胞的线路图，我们就无法追踪细胞如何协调复杂的决策，例如何时生长、分裂或修复 DNA 损伤，也无法理解错误的信号传导如何导致癌症等疾病。",
+        "en": "As a result, for more than 95% of known protein phosphate sites across species, scientists still do not know which kinase flips the switch. Without this wiring diagram of the cell, we cannot trace how cells coordinate complex decisions, such as when to grow, divide or repair DNA damage, or understand how faulty signaling drives diseases like cancer."
+      },
+      {
+        "t": "p",
+        "zh": "借助 AlphaFold Kinome，我们现在可以开始绘制细胞的线路图，预测激酶如何在不同生物体中调控蛋白质，并为每一次短暂的激酶相互作用给出置信度分数，从静态结构迈向网络生物学。为此，该模型利用 AlphaFold 3，在3D空间中同时对激酶、全长靶蛋白和必要的化学辅因子进行建模。",
+        "en": "With AlphaFold Kinome, we can now start to map out our cellsâ wiring diagrams, predicting how kinases regulate proteins across organisms, along with confidence scores for each short-lived kinase interaction, moving from static structures into network biology. To do this, the model leverages AlphaFold 3, modeling the kinase, full-length target protein, and essential chemical cofactors together in 3D space."
+      },
+      {
+        "t": "p",
+        "zh": "由于该模型把多个组分作为一个在3D空间中相互作用的整体来看待，它可以捕捉肽段筛选所遗漏的物理效应，包括激酶与蛋白质底物之间远距离的停靠相互作用。",
+        "en": "Because the model looks at several components as a single interacting unit in 3D, it can capture physical effects that peptide screening misses, including distant docking interactions between the kinase and protein substrate."
+      },
+      {
+        "t": "p",
+        "zh": "为了在实验数据最丰富的地方测试该模型，我们在未见过的人类位点上，针对全部 372 种活性人类丝氨酸和苏氨酸激酶——这些酶添加了细胞中超过 90% 的磷酸标签——对其进行了评估。AlphaFold Kinome 的表现优于湿实验肽段筛选和领先的基于序列的模型。",
+        "en": "To test the model where experimental data is richest, we evaluated it on unseen human sites against all 372 active human serine and threonine kinases â the enzymes that add more than 90% of the cellâs phosphate tags. AlphaFold Kinome outperforms both wet-lab peptide screens and leading sequence-based models."
+      },
+      {
+        "t": "h",
+        "zh": "科学家可以信赖的领先预测",
+        "en": "State-of-the-art predictions that scientists can trust"
+      },
+      {
+        "t": "p",
+        "zh": "单个蛋白质靶位点可能受一种或多种激酶调控。对于每个位点，AlphaFold Kinome 会将所有候选激酶从最可能到最不可能进行排序。我们测量了排名最高的已知激酶在这些排序中出现的位置，发现对于受测位点，已知激酶通常出现在前 12 个预测中，而湿实验肽段筛选则为前 33 个。这将使生物学家需要测试的典型候选名单缩短近三分之二。",
+        "en": "A single protein target site can be regulated by one or more kinases. For each site, AlphaFold Kinome ranks all candidate kinases from most to least likely. We measured where the highest-ranked known kinase appears in these rankings, and found that a known kinase typically appears in the top 12 predictions for tested sites, compared to the top 33 for wet-lab peptide screens. This would cut the typical shortlist of candidates a biologist needs to test by nearly two-thirds."
+      },
+      {
+        "t": "p",
+        "zh": "不过，并非每个位点都同样容易预测。对于某些位点，正确的激酶位于名单的最前列，而另一些位点则难判断得多。与 AlphaFold 数据库类似，AlphaFold Kinome 为其排序配有两个分数，帮助生物学家判断模型何时对预测有信心、何时应当谨慎：",
+        "en": "Still, not every site is equally predictable. For some, the right kinase sits near the very top of the list, while others are much harder to call. Much like the AlphaFold Database, AlphaFold Kinome pairs its rankings with two scores that help biologists judge when the model is confident in a prediction, and when to be cautious:"
+      },
+      {
+        "t": "p",
+        "zh": "• 成对相互作用概率：衡量每种激酶与给定靶位点的匹配强度。",
+        "en": "• Pairwise interaction probability scores how strongly each individual kinase matches a given target site."
+      },
+      {
+        "t": "p",
+        "zh": "• 位点可信度分数：估计某个蛋白质位点最可能的前 10 种激酶中包含多少真正的激酶伙伴，并将其分为从“极低”到“极高”的五个等级。位点可信度分数越高，与模型预测的置信度越高相关。",
+        "en": "• Site trust score estimates how many true kinase partners appear in a protein siteâs top 10 most likely kinases, sorting it into five tiers, from Very Low to Very High. A higher site trust score correlates with a higher confidence in the modelâs predictions."
+      },
+      {
+        "t": "p",
+        "zh": "该模型可信度最高的四个等级包含了约 80% 已编目的人类蛋白质位点。在人类“极高”可信度等级中，真正激酶的排名中位数达到 5，接近真实基准的准确度。",
+        "en": "The modelâs top four trusted tiers contain roughly 80% of catalogued human protein sites. In the human Very High trust tier, the true kinase reaches a median rank of 5, approaching ground-truth accuracy."
+      },
+      {
+        "t": "p",
+        "zh": "这些置信度分数让研究人员能够确定优先在实验室中测试哪些激酶-靶标配对。重要的是，对于“极低”可信度的位点，可信度等级会标记这些预测应予放弃，而不是促使科学家依赖一个把握不大的猜测。在人类质谱测量数据中，低可信度分数与嘈杂的实验检测结果相关，因此放弃预测还可以保护科学家，避免他们去追查实验假象以及不可靠的预测。",
+        "en": "These confidence scores let researchers prioritize which kinase-target pairs to test in the lab. Importantly, on Very Low trust sites, the trust tier flags predictions for abstention rather than pushing scientists to rely on a weak guess. Across human mass-spectrometry measurements, low-trust scores correlated with noisy lab detections, so abstention can protect scientists from chasing experimental artifacts as well as weak predictions."
+      },
+      {
+        "t": "h",
+        "zh": "AlphaFold Kinome 的表现优于湿实验肽段筛选、基于序列的模型和通用的 AlphaFold 3，并提供有置信度支持的激酶排名",
+        "en": "AlphaFold Kinome outperforms wet-lab peptide screens, sequence-based models, and general-purpose AlphaFold 3, with confidence-backed kinase ranks"
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/f0d45713505c9ebd2f4566b4bf3bc3fd6e508cc3.jpg",
+        "origin_url": "https://lh3.googleusercontent.com/UtBh_xvDmIZi37gYPlwYervc9_MdDohTpdvtw1CP85gPC4FFizyBdDupF6wWCfNkKKSHQsMjS9l06oEI5Zt2wf1lw8--mHekhuK83bw4NK6XI9MN_Q=w1440",
+        "caption_zh": "AlphaFold Kinome 会对自身的置信度进行评分。可信度越高，其预测越好，并且它会标记可信度最低的位点，而不是进行猜测。",
+        "source": "Google DeepMind Blog",
+        "w": 750,
+        "h": 508
+      },
+      {
+        "t": "h",
+        "zh": "重建跨越超过 10 亿年进化历程的通路",
+        "en": "Reconstructing pathways across more than 1 billion years of evolution"
+      },
+      {
+        "t": "p",
+        "zh": "覆盖整个激酶组的肽段筛选耗费大量资源，因此历史上一直偏向人类和小鼠激酶。这意味着其他生物体几乎没有信号传导图谱。尽管 AlphaFold Kinome 仅在人类和小鼠数据上训练，它学习到了激酶如何识别其靶标的共通3D物理规律，使其能够预测从未见过的物种中的信号传导。",
+        "en": "Kinome-wide peptide screens are resource-intensive, so they have historically been biased toward human and mouse kinases. This means that signaling maps barely exist for other organisms. Even though AlphaFold Kinome was trained only on human and mouse data, it learns the shared 3D physics of how kinases recognize their targets, letting it predict signaling in species it has never seen before."
+      },
+      {
+        "t": "p",
+        "zh": "为了展示这种泛化能力，我们使用该模型预测裂殖酵母 Schizosaccharomyces pombe 中的信号传导；这种生物在超过 10 亿年前与哺乳动物分化，与我们的蛋白质序列相似性很低。",
+        "en": "To demonstrate this generalization, we used the model to predict signaling in the fission yeast Schizosaccharomyces pombe, an organism that diverged from mammals more than 1 billion years ago and with which we share little protein sequence similarity."
+      },
+      {
+        "t": "p",
+        "zh": "在没有任何酵母训练样本的情况下，AlphaFold Kinome 的表现优于肽段筛选预测，在全部 109 种活性酵母激酶中，将真正的激酶排在中位数第 4 位，并且在可信位点上的表现接近真实基准。这一准确度足以从零开始还原经典的酵母信号通路，并在一条保守且必需的细胞分裂通路中发现缺失的环节。",
+        "en": "With zero yeast training examples, AlphaFold Kinome beats peptide screening predictions, placing the true kinase at a median rank of 4 across all 109 active yeast kinases, with performance approaching ground truth across trusted sites. This is accurate enough to recover canonical yeast signaling pathways from scratch and spot missing links in a conserved and essential cell-division pathway."
+      },
+      {
+        "t": "p",
+        "zh": "为了在活细胞中检验这些预测，我们与弗朗西斯·克里克研究所 Paul Nurse 爵士的实验室合作，他们改造了活的裂殖酵母，使一种必需的细胞分裂激酶 Ark1 能够按需被迅速关闭。在 Ark1 被关闭后的几分钟内，我们新预测的靶标就失去了它们的磷酸标签。这些活细胞实验证实，此前未被关联的、参与染色体分离和细胞核 RNA 加工的靶标迅速失去了磷酸标签，表明 Ark1 在细胞分裂过程中发挥着更广泛的作用，也表明 AlphaFold Kinome 可以帮助研究人员发现新的生物学现象。",
+        "en": "To test those predictions in living cells, we collaborated with Sir Paul Nurse's laboratory at the Francis Crick Institute, who engineered live fission yeast so that Ark1, an essential cell-division kinase, could be rapidly switched off on demand. Within minutes of shutting Ark1 off, our newly predicted targets lost their phosphate tags. These live-cell experiments confirmed rapid loss of phosphate tags on previously unlinked targets involved in chromosome separation and nuclear RNA processing, pointing to a broader role for Ark1 during cell division, and showing that AlphaFold Kinome can help researchers uncover new biology."
+      },
+      {
+        "t": "h",
+        "zh": "解锁六个物种中的新生物学发现",
+        "en": "Unlocking new biology across six species"
+      },
+      {
+        "t": "p",
+        "zh": "为了让各地的科学家都能广泛获取并使用这些预测，我们在 AlphaFold 数据库中免费向非商业研究发布预计算的 AlphaFold Kinome 预测，涵盖人类和五种模式生物：小鼠、果蝇、线虫、 芽殖酵母和裂殖酵母。",
+        "en": "To make these predictions broadly accessible and useful for scientists everywhere, we are releasing precomputed AlphaFold Kinome predictions at no cost for non-commercial research within the AlphaFold Database for humans and five model organisms: mouse, fruit fly, nematode worm, budding yeast, and fission yeast."
+      },
+      {
+        "t": "p",
+        "zh": "在数据库中，任何相关3D蛋白质结构上的磷酸标签位点现在还附有一份经过排序、带置信度评分的候选激酶名单，帮助从零开始绘制信号通路。",
+        "en": "In the database, phosphate tag sites on any relevant 3D protein structure now also include a ranked, confidence-scored shortlist of candidate kinases to help map signaling pathways from scratch."
+      },
+      {
+        "t": "p",
+        "zh": "3D化学告诉我们激酶是否能够修饰靶标，但在活细胞内，这两种蛋白质还必须在正确的组织、区室和时间点相遇。借助我们在 Google Antigravity 上的 AlphaFold Kinome 技能，有助于把不同分子尺度的生物学联系起来：可解释的 AI 智能体将我们的3D预测与细胞表达和定位数据，以及 AlphaGenome 等互补模型结合起来。",
+        "en": "3D chemistry tells us whether a kinase can modify a target, yet inside a living cell both proteins must also meet in the right tissue, compartment, and moment in time. Working with our AlphaFold Kinome skill on Google Antigravity helps connect biology across molecular scales: interpretable AI agents combine our 3D predictions with cellular expression and localization data alongside complementary models such as AlphaGenome."
+      },
+      {
+        "t": "p",
+        "zh": "例如，我们让 Antigravity 中的一个 Gemini 智能体将 AlphaFold Kinome 与公开的癌症数据集结合起来，追踪一个抑癌基因的突变如何通过激酶信号传导与一个代谢调节因子联系起来。它还原了一条生物学上已确立的通路，而其中的激酶环节很容易被基于肽段筛选的模型遗漏，这表明研究人员可以迅速从癌症突变推进到一个具体、可检验的信号传导假设。",
+        "en": "For example, we tasked a Gemini agent inside Antigravity with combining AlphaFold Kinome with public cancer datasets, tracing how mutations in a tumor-suppressor gene link through kinase signaling to a metabolic regulator. It recovered a biologically established pathway whose kinase link is easily missed by peptide-screen models, showing how researchers can move rapidly from a cancer mutation to a concrete, testable signaling hypothesis."
+      },
+      {
+        "t": "h",
+        "zh": "解码细胞",
+        "en": "Decoding the cell"
+      },
+      {
+        "t": "p",
+        "zh": "AlphaFold Kinome 能够查看其所建模激酶的全部预测概率，这使得细胞信号传导成为一个可以在进化尺度上进行计算研究的领域，也意味着我们能够更好地理解复杂细胞如何运作。",
+        "en": "AlphaFold Kinomeâs ability to look at the full set of predicted probabilities across the kinases it models makes cell signaling a computationally tractable field of study across evolution, and means we can better understand how a complex cell functions."
+      },
+      {
+        "t": "p",
+        "zh": "把基因组、静态3D结构和动态信号网络连接起来，也让生物学离虚拟细胞更近一步：虚拟细胞是一种预测模型，描述数千个分子如何作为一个整合的生命系统协同工作。",
+        "en": "Connecting the genome, static 3D structures, and dynamic signaling networks also brings biology a step closer to a virtual cell: a predictive model of how thousands of molecules work together as an integrated living system."
+      },
+      {
+        "t": "p",
+        "zh": "我们期待看到研究人员如何利用 AlphaFold 数据库中的这些新内容，绘制尚未探明的通路，把数月的筛选变为数天的定向实验，并加深我们在健康、农业和疾病领域对生命的理解。",
+        "en": "We look forward to seeing how researchers use these new additions to the AlphaFold Database to chart unmapped pathways, turn months of screening into days of targeted experiments, and deepen our understanding of life across health, agriculture, and disease."
+      },
+      {
+        "t": "h",
+        "zh": "进一步了解 AlphaFold Kinome",
+        "en": "Learn more about AlphaFold Kinome"
+      },
+      {
+        "t": "p",
+        "zh": "• 在 EMBL-EBI 的 AlphaFold 数据库中探索 AlphaFold Kinome 预测",
+        "en": "• Explore AlphaFold Kinome predictions on the EMBL-EBI AlphaFold Database"
+      },
+      {
+        "t": "p",
+        "zh": "• 阅读我们的预印本",
+        "en": "• Read our preprint"
+      },
+      {
+        "t": "p",
+        "zh": "• 在 Google Antigravity 上探索 AlphaFold Kinome 技能",
+        "en": "• Explore the AlphaFold Kinome skill on Google Antigravity"
+      },
+      {
+        "t": "h",
+        "zh": "致谢",
+        "en": "Acknowledgements"
+      },
+      {
+        "t": "p",
+        "zh": "核心研究工作由 Souradeep Basu、Michal Zielinski 和 Yannis Assael 完成，弗朗西斯·克里克研究所的 Joseph Curran 和 Paul Nurse 爵士也参与其中；Anne Mottram、Natasha Latysheva、Josh Abramson、Nigel Leung、Zoi Tsangalidou、Charlie Taylor、Sebastian Nowozin、Lindsay Willmore、Andrew Cowie、Akvilė Žemgulytė、John Jumper、Demis Hassabis 和 Pushmeet Kohli 提供了贡献和指导，谷歌 DeepMind 和 Isomorphic Labs 的同事们也给予了广泛支持。",
+        "en": "The core research work was done by Souradeep Basu, Michal Zielinski, and Yannis Assael, alongside Joseph Curran and Sir Paul Nurse at the Francis Crick Institute, with contributions and guidance from Anne Mottram, Natasha Latysheva, Josh Abramson, Nigel Leung, Zoi Tsangalidou, Charlie Taylor, Sebastian Nowozin, Lindsay Willmore, Andrew Cowie, AkvilÄ Å½emgulytÄ, John Jumper, Demis Hassabis, and Pushmeet Kohli, and broader support from colleagues across Google DeepMind and Isomorphic Labs."
+      },
+      {
+        "t": "p",
+        "zh": "我们感谢弗朗西斯·克里克研究所质谱与蛋白质组学科学技术平台提供的实验支持，并感谢 EMBL-EBI 的 Sameer Velankar、Jen Fleming 以及 AlphaFold 数据库、PDBe 和 UniProt 团队整合并托管这些激酶组预测。",
+        "en": "We thank the Mass Spectrometry and Proteomics Science Technology Platform at the Francis Crick Institute for experimental support, and Sameer Velankar, Jen Fleming, and the AlphaFold Database, PDBe, and UniProt teams at EMBL-EBI for integrating and hosting these kinome predictions."
+      },
+      {
+        "t": "p",
+        "zh": "我们还要感谢 Žiga Avsec、Adam Gayoso、Ali Cowen-Rivers、Agata Laydon、Joshua Pan、Matteo Perino、Alexander Karollus、Kyle Taylor、Augustin Žídek、James Spencer、Jacob Kelly、Jean-Baptiste Lespiau、Sebastian Bodenstein、Sukhdeep Singh、Abi Ramanan、Uchechi Okereke、Francesca Pietra、Rebecca Cripps、Risha Patel 和 Elisa Wong 提供的支持、工程贡献和反馈。",
+        "en": "We also wish to thank Å½iga Avsec, Adam Gayoso, Ali Cowen-Rivers, Agata Laydon, Joshua Pan, Matteo Perino, Alexander Karollus, Kyle Taylor, Augustin Å½Ã­dek, James Spencer, Jacob Kelly, Jean-Baptiste Lespiau, Sebastian Bodenstein, Sukhdeep Singh, Abi Ramanan, Uchechi Okereke, Francesca Pietra, Rebecca Cripps, Risha Patel, and Elisa Wong for their support, engineering contributions, and feedback."
+      },
+      {
+        "t": "p",
+        "zh": "最后，我们要感谢 Adriana Fernandez Lara、Alex Wilkins、Chris Kwaku-Abdullahi、Danielle Breen、Dimple Vijaykumar、Evie Gray、Kathryn Seager 和 Muinat Abdul 在传播这项工作方面的专业贡献。",
+        "en": "Finally, we wish to thank Adriana Fernandez Lara, Alex Wilkins, Chris Kwaku-Abdullahi, Danielle Breen, Dimple Vijaykumar, Evie Gray, Kathryn Seager, and Muinat Abdul for their expertise in communicating this work."
+      },
+      {
+        "t": "h",
+        "zh": "相关文章",
+        "en": "Related posts"
+      },
+      {
+        "t": "h",
+        "zh": "AlphaFold",
+        "en": "AlphaFold"
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/6a61cb682bad0591a0486b75bde77d01ec2f3e1d.jpg",
+        "origin_url": "https://lh3.googleusercontent.com/WE-es_TUK-WlZPr5G7FKB3dHyHq9eoFMXlT-Dcog3QAwFOpAv0z-507EOFWN3v3K_c-ZkO8uUt1gXlILG9SZ7DfIVqordlfsXdngryR7IDQywDha=w704-h704-n-nu",
+        "caption_zh": "",
+        "source": "Google DeepMind Blog",
+        "w": 704,
+        "h": 704
+      },
+      {
+        "t": "h",
+        "zh": "AlphaFold：五年影响",
+        "en": "AlphaFold: Five years of impact"
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/219a6b4057ade1bd1b6c95beb0b0a138ac7de276.jpg",
+        "origin_url": "https://lh3.googleusercontent.com/rRK9ftz6LGaz3EUDP0XxKNnn37tel43DiQ5k12YQUsMiEJvc-ruaALu-NzH0v7e2nr2FZLjZAox3wyw0ud6LVTTyojCSRfiD8Mr1j7Kv00JogcYKJQ=w704-h704-n-nu",
+        "caption_zh": "",
+        "source": "Google DeepMind Blog",
+        "w": 704,
+        "h": 704
+      },
+      {
+        "t": "h",
+        "zh": "AlphaGenome：用于更好理解基因组的 AI",
+        "en": "AlphaGenome: AI for better understanding the genome"
+      },
+      {
+        "t": "img",
+        "src": "img/fulltext/0ab93cb6fdd069089e8d4c2145bb29bdedcf5cc5.jpg",
+        "origin_url": "https://lh3.googleusercontent.com/yLg7d2oeaNPTxb9kKu5m6bM6lA7PAjnlJ2bmPMrtQSr2GGICGH_P9sV_z4k92yvmvrlvOnKfuKWzqO5X8-w5djihD8OSwuHWeexKShGmxmTpy6fr8w=w704-h704-n-nu",
+        "caption_zh": "",
+        "source": "Google DeepMind Blog",
+        "w": 704,
+        "h": 704
+      }
+    ]
+  }
+}

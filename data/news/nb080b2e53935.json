@@ -1,0 +1,56 @@
+{
+  "id": "nb080b2e53935",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": true,
+  "title": "GUESS 基于 Amazon Bedrock 打造可购买的穿搭造型助手",
+  "original_title": "How GUESS builds shoppable looks with Amazon Bedrock",
+  "summary": "GUESS 基于 Amazon Bedrock 构建虚拟造型助手，把“我需要一套闪耀的约会穿搭”这类开放式请求转成来自实时 GUESS 目录的完整可购买搭配。流程分为意图解析、商品检索和搭配筛选三步，一次最多返回三套建议。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "is_primary": true,
+      "published_at": "2026-12-11T00:52:43+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T00:52:43+08:00",
+  "updated_at": "2026-12-11T00:52:43+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "GUESS 基于亚马逊云构建可购买的穿搭造型助手",
+  "lead_zh": "GUESS 基于 Amazon Bedrock 构建虚拟造型助手，把“需要一套闪耀的约会穿搭”这类开放式请求转成来自实时目录的完整可购买搭配，一次最多返回三套建议。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "GUESS 基于 Amazon Bedrock 构建了一个虚拟造型助手，帮助购物者即时发现完整、可购买的搭配。当购物者输入“我需要一套闪耀的约会穿搭”时，助手会搜索实时的 GUESS 目录，返回一组精选的匹配商品。文章与 GUESS 的 Nina Rhone 共同撰写。",
+        "一次穿搭请求会要求跨品类搭配协调的商品，回复最多可包含 **三套**建议搭配。在约会之夜的例子中，第一套搭配粉色亮片迷你连衣裙、金色调耳环和金属色细带高跟鞋；第二套搭配黑色亮片迷你连衣裙、金色调耳环和黑色细带高跟鞋。工作流按固定顺序进行：一次模型调用把购物者的话转成搜索计划，应用代码检索并筛选商品，第二次模型调用从候选商品中挑选组合。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "文章怎么说",
+      "paras": [
+        "据文章称，时尚请求结合了多种信息：约会之夜描述场合，闪耀表达造型偏好，可能体现为亮片、铆钉或珠宝；购物者还可能指定品类、颜色、品牌或预算。把这些词转化为搜索操作，既需要语义理解，也需要结构化的目录数据。",
+        "文章称，明确划分这些边界后，可以检查搜索计划、复现检索查询，或单独评估搭配筛选，而不必一次改动所有阶段，也可以为每个生成阶段独立更换模型配置。Amazon Bedrock 为意图解析和穿搭筛选提供模型推理，并为目录检索提供文本和图像嵌入。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
