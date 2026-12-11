@@ -1,0 +1,56 @@
+{
+  "id": "n51f2b3cffcab",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Hugging Face 讨论多智能体何时值得互相通信",
+  "original_title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "summary": "Hugging Face 博客系列第二部分讨论，在相同生成预算下，让多个智能体互相通信是否比各自作答再投票更好。在 HiddenBench 的实验中，只转发事实的共享留言板帮助四个智能体超过独立投票，即使大家一开始看到的线索相同。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "多智能体何时值得互相通信，实验给出条件",
+  "lead_zh": "Hugging Face 讨论在相同生成预算下，让智能体互相通信是否比独立作答再投票更好。实验中，只转发事实的留言板帮助团队超过独立投票。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Hugging Face 博客系列第二部分讨论：多个智能体互相通信，究竟有没有帮助，还是只是多花了算力。文章比较三种用法：一个智能体用完全部预算，四个智能体独立作答后取多数，以及先通过留言板交流再投票。",
+        "在 HiddenBench 上，普通留言板得分 **36.9%**，已经高于独立投票。要求转发自身证据的做法得分 **95.9%**，比独立的 pass@n 高约 **31** 个百分点。作为对照，同等预算下看到全部事实的单个智能体得分 **94.2%**。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "实验结果",
+      "paras": [
+        "笔记本实验使用同一个四比特模型，在 **60** 道题上比较。线索拆开时，可见留言板在较大上限下比投票多解出 **10** 题，增益为 **16.7** 个百分点。",
+        "线索共享时，留言板没有带来新事实，团队仍解出 **29** 题，比独立投票多 **11** 题。文章结论是，共享既可以补上缺失事实，也可以让被忽略的线索重新得到注意。下一步是检验用成功的团队对话做训练，能否改善协作。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/85aaa68228a3f8fb4bd29aa10342819556b27303.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

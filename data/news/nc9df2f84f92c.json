@@ -1,0 +1,56 @@
+{
+  "id": "nc9df2f84f92c",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出保留引导的自博弈，减少任务原则遗忘",
+  "original_title": "Preserving Task Principles in Recursive Self-Play",
+  "summary": "一篇论文指出，生成任务的递归自博弈能让语言模型通过反复出题和学习来提升，但模型可能在总体表现提高的同时，不再可靠地遵守原先遵守的任务原则，作者称之为原则遗忘。他们提出保留引导的自博弈，在多个数据集上优于技能自博弈。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.14114",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出方法，减少自博弈中的原则遗忘",
+  "lead_zh": "论文指出，递归自博弈可能让模型在任务表现提高的同时，不再可靠遵守原先的任务原则。作者提出保留引导的自博弈，在多个评测上优于对照方法。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文讨论生成任务的递归自博弈：语言模型通过反复生成任务并学习来提升自己。作者指出，这类学习目标主要关注不断变化的课程上的表现，没有明确要求模型继续遵守有效推理和行为所依据的原则。",
+        "模型可能提高总体任务表现，却变得不再可靠地遵守它原先遵守的任务原则。作者把这一现象称为原则遗忘，并把对原则的遵守落实为约束保真度，覆盖协议、依据和表示三个方面。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "方法与结果",
+      "paras": [
+        "作者提出保留引导的自博弈。提问者生成参考任务，验证步骤检查候选的任务与回答，只有当前解题者能解决的任务才会进入动态更新的参考库。该方法把参考负对数似然与梯度投影结合起来，约束那些与已保留参考相冲突的学习更新。",
+        "据摘要称，实验使用 Qwen 和 Gemma 模型，在 API-Bank、ZebraLogic、MATH 和 DeepMath 上评估。结果显示，在所评估的领域中，该方法优于技能自博弈。在 Qwen 的 API-Bank 上提高 **4.61** 个百分点，并改善了 BFCL 上调用阶段的协议遵守。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/0fbc027197844951d1d8d7ddd6773e7fda67de9d.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14114.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

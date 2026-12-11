@@ -1,0 +1,128 @@
+{
+  "id": "nb38dd6483ed8",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": false,
+  "title": "OpenAI 推出 GPT-6.3 Astra，首次原生理解视频和音频",
+  "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "summary": "OpenAI 开始推出旗舰模型 GPT-6.3 Astra。公司称它首次能直接感知音频和视频，不再先把画面和声音拆成静帧与文字稿。新模型已向 ChatGPT 和 Codex 的多类用户开放，用量比上一代提高三倍。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "is_primary": false,
+      "published_at": "2026-12-12T03:00:00+08:00"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "is_primary": false,
+      "published_at": "2026-12-12T04:45:53+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T03:00:00+08:00",
+  "updated_at": "2026-12-12T05:05:42+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 推出 GPT-6.3 Astra，可直接理解视频音频",
+  "lead_zh": "OpenAI 开始推出旗舰模型 GPT-6.3 Astra，称它首次能直接感知音频和视频。新模型已向 ChatGPT 和 Codex 的多类用户开放，用量比上一代提高三倍。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 开始推出旗舰模型 GPT-6.3 Astra。The Verge 报道，公司称这是它首次能原生感知音频和视频的模型。过去要借助工具，先把动态画面拆成静帧、把声音转成文字稿，现在可以直接处理。",
+        "公司展示的视频里，模型通过观察球员和球的运动、并听球拍击球声，重建了一段网球对打。它在生成和编辑视频上也有改进，并把多帧画面一起处理，所用 token 比逐帧处理更少。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "公司怎么说",
+      "paras": [
+        "据 OpenAI 研究副总裁 Mia Glaese 称，这种处理方式让视频分析更快、也更便宜。OpenAI 还称，新模型在衡量多步骤智能体表现的 Terminal-Bench 4.1 上，超过 Gemini 4 Neon 和 Claude Fable 5.2。",
+        "Codex 和 Responses API 新增 persistent 模式。据技术人员 Thibault Sottiaux 称，模型因此可以长时间独立处理复杂任务，需要时常超过 **24 小时**。他又称，对齐表现与 GPT-6.2 Astra 相当。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "安全与开放范围",
+      "paras": [
+        "The Verge 提到，发布正值外界担心 AI 影响密码学之际。OpenAI 称新模型的网络安全能力达到“critical”门槛，生物和化学能力仍为“high”风险，并在部分评估中更可能无视警告继续行动。模型已向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户推出，用量提高到上一代的 **3 倍**。"
+      ],
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ],
+  "image_url": "img/818fae30a0e90763ba78084dc8385587590aacf7.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
+  "fulltext_status": "ok",
+  "read_minutes": 2,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "Emma Roth",
+    "author_title_zh": "",
+    "published_at": "2026-12-11",
+    "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "title_zh": "OpenAI 称 GPT-6.3 Astra 现已能原生理解视频和音频",
+    "dek_en": "GPT-6.3 Astra’s gains span coding, 3D modeling, and engineering as well.",
+    "dek_zh": "GPT-6.3 Astra 的提升还覆盖编程、3D 建模和工程。",
+    "word_count_zh": 728,
+    "read_minutes": 2,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "OpenAI 正在推出 GPT-6.3 Astra，这是其新的、效率更高的旗舰 AI 模型。该公司称，该模型首次能够原生感知音频和视频。现在，GPT-6.3 Astra 不再依赖先把动作和声音拆成静态图像和文字转录的工具，而是可以直接处理这些信息。",
+        "en": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly."
+      },
+      {
+        "t": "p",
+        "zh": "结果是创意任务的性能大幅提升，使它能够察觉说话人语气的变化，并更好地理解声音如何与动作对应。在 OpenAI 分享的一段视频中，该公司展示了 GPT-6.3 Astra 如何通过观察球员和球的移动、并听取球拍击球声，重建一次网球对打。",
+        "en": "The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits."
+      },
+      {
+        "t": "p",
+        "zh": "该模型在创作和编辑视频方面也更好，并且通过把视频帧一起处理而不是逐帧处理，使用更少的 token。“这让视频分析更快、成本更低，”OpenAI 研究副总裁 Mia Glaese 在新闻发布会上说。",
+        "en": "The model is better at creating and editing videos as well, and uses fewer tokens by processing video frames together rather than individually. “That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing."
+      },
+      {
+        "t": "p",
+        "zh": "该模型在性能和效率上的提升也延伸到编程、3D 建模和工程。OpenAI 表示，GPT-6.3 Astra 在 Terminal-Bench 4.1 上的表现优于 Gemini 4 Neon 和 Claude Fable 5.2；该基准衡量智能体在多步骤任务中的表现。据 OpenAI 称，它在表达上也更清晰，并且“更能理解你的意思”。",
+        "en": "The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks. It’s also better at communicating more clearly and “better gets what you mean,” according to OpenAI."
+      },
+      {
+        "t": "p",
+        "zh": "AI 编程应用 Codex 和 Responses API 中还新增了“persistent”模式，使 GPT-6.3 Astra 能够在特定任务上工作更长时间。“它让模型能够在较长时间内独立处理复杂任务，需要时常常超过 24 小时，”OpenAI 技术人员 Thibault Sottiaux 说。“它会更多地质疑自己的假设，并通过自行进行大量实验，对其最初的结果加以证明。”",
+        "en": "There’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer. “It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said. “It challenges its assumptions more, and it proves on its initial results by doing a lot of experimentation itself.”"
+      },
+      {
+        "t": "p",
+        "zh": "GPT-6.3 Astra 发布之际，人们对 AI 对密码学——互联网安全的支柱——的影响日益担忧。OpenAI 和 Anthropic 表示，它们尚未发布的模型发现了密码学中的弱点，并支持推动后量子标准。OpenAI 称，与 GPT-6.2 Astra 类似，新模型在其 Preparedness Framework 的网络安全方面达到“critical”阈值，在生物和化学能力方面仍为“high”风险。",
+        "en": "The launch of GPT-6.3 Astra comes as concerns grow about AI’s impact on cryptography — the backbone of internet security. OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards. Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+      },
+      {
+        "t": "p",
+        "zh": "与此同时，据 OpenAI 技术人员 Thibault Sottiaux 称，它的对齐表现与 GPT-6.2 Astra“相当”。OpenAI 在新闻稿中表示，在一些评估中，新模型“更有可能无视警告继续下去，或采取超出用户要求的行动”。",
+        "en": "Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. In its press release, OpenAI says the new model was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations."
+      },
+      {
+        "t": "p",
+        "zh": "GPT-6.3 Astra 现已开始在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户推出。与 GPT-6.2 Astra 相比，OpenAI 还将 GPT-6.3 的用量提高到原来的三倍。",
+        "en": "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users. OpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra."
+      }
+    ]
+  }
+}

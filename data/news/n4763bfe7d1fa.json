@@ -1,0 +1,56 @@
+{
+  "id": "n4763bfe7d1fa",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "亚马逊云科技预览 Amazon Bedrock 上的 Claude 托管智能体",
+  "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+  "summary": "AWS 宣布 Amazon Bedrock 上的 Claude Managed Agents 进入预览。该服务由 AWS 运行智能体循环并处理数据，工具则在用户控制的环境中执行。开发者可以用现有的 AWS 权限、网络和计费方式，构建长时间运行的自主智能体。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "is_primary": true,
+      "published_at": "2026-12-12T00:12:47+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T00:12:47+08:00",
+  "updated_at": "2026-12-12T00:12:47+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "亚马逊云预览 Bedrock 上的 Claude 托管智能体",
+  "lead_zh": "AWS 宣布 Amazon Bedrock 上的 Claude 托管智能体进入预览。服务由 AWS 运行智能体循环并保存会话状态，工具在用户控制的环境中执行。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "AWS 机器学习博客写道，**12 月 1 日** 宣布 Amazon Bedrock 上的 Claude Managed Agents 进入预览。Bedrock 客户可以构建并运行长时间的自主智能体，由 AWS 运营服务并处理数据。",
+        "自己运行智能体时，团队要编写调用模型、在安全环境执行工具、保存步骤之间的对话，并把进度传回用户的代码。这项服务把循环和基础设施做成 AWS 上的托管能力，工具仍在用户控制的环境中运行。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "服务怎么运作",
+      "paras": [
+        "据 AWS 称，服务负责运行循环并保存每个会话的状态，用户代码只需发送消息并读取进度。运行中可以引导或中断智能体，提示缓存也已内置。会话历史和记忆由 AWS 保存，直到用户删除。",
+        "用户面对四个组成部分：智能体定义、工具运行环境、一次会话，以及双方往来的事件。工具可以跑在 Amazon Bedrock AgentCore 运行时，也可以跑在用户自己的 EC2、ECS、EKS 等计算环境。模型调用通过用户账户中的 IAM 角色完成，用量计入该 AWS 账户。"
+      ],
+      "sources": [
+        "AWS Machine Learning Blog"
+      ]
+    }
+  ],
+  "image_url": "img/f513d97b8c098cbb9ceaaace1b88e615b8dee061.jpg",
+  "image_source": "AWS Machine Learning Blog",
+  "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

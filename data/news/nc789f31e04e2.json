@@ -1,0 +1,56 @@
+{
+  "id": "nc789f31e04e2",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "微软在 NeurIPS 2026 有 175 篇论文入选，其中 7 篇口头报告",
+  "original_title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+  "summary": "微软介绍其研究人员及合作者在 NeurIPS 2026 有 175 篇论文被接收，其中 7 篇入选口头报告。这些工作涉及智能体导航、图像推理定位、公平性评估、三维对齐，以及用更少数据和更小模型取得结果。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Microsoft Research Blog",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "is_primary": true,
+      "published_at": "2026-12-11T10:00:19+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T10:00:19+08:00",
+  "updated_at": "2026-12-11T10:00:19+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "微软在 NeurIPS 2026 有 175 篇论文入选",
+  "lead_zh": "微软研究人员及合作者在 NeurIPS 2026 有 175 篇论文被接收，其中 7 篇入选口头报告，涉及导航、视觉推理、公平性评估和更高效的训练。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "微软研究院博客介绍，在 NeurIPS 2026 上，微软研究人员及合作者有 **175** 篇论文被接收，其中 **7** 篇入选口头报告。文章重点介绍了这 7 篇口头报告。",
+        "一篇导航研究构建了包含 **39016** 条轨迹和 **117048** 条人工核验指令的基准。想象未来画面的方法路径更连贯，统一预测所见与下一步动作的模型则更能适应陌生环境。另一项工作让模型用连续坐标指向图像区域，在三个基准上与 **11** 种方法比较，提高了定位精度和答题准确率。"
+      ],
+      "sources": [
+        "Microsoft Research Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "评估与效率",
+      "paras": [
+        "一篇关于简历筛选公平性的论文回顾了 **40** 项研究，并做了 **762** 次实验。更换简历上的姓名或被测模型等设计选择后，结论在 **38%** 到 **81%** 的情况下发生改变。",
+        "另有研究给出可证明找到全局最优三维对齐的算法，并在照片重建、激光雷达和冷冻电镜等场景测试。还有工作让单个变换器模块循环运行，在五个基准上达到或超过参数量大得多的三维重建模型。微软表示，这些研究共同指向更可靠的评估，以及用更少数据和算力取得进展。"
+      ],
+      "sources": [
+        "Microsoft Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/8fd86968e10138a08965c32195d4096956f38d93.jpg",
+  "image_source": "Microsoft Research Blog",
+  "image_origin_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-Story-FB_X_BSKY_LI_1200x627.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

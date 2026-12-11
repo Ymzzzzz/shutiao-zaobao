@@ -1,0 +1,56 @@
+{
+  "id": "n891a234f842e",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": false,
+  "title": "Anthropic 新论文的多数情景指向 2029 年前 AI 能力快速跃升",
+  "original_title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+  "summary": "The Decoder 报道，Anthropic 经济学家与一位斯坦福教授用经济模型研究 AI 进展加速。论文的 219 个情景都指向未来两年进步快于 2026 年，多数情景在 2028 年底或 2029 年初达到作者所说可能超过顶尖人类专家的水平。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "is_primary": false,
+      "published_at": "2026-12-12T03:28:21+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T03:28:21+08:00",
+  "updated_at": "2026-12-12T03:28:21+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Anthropic 论文多数情景指向 2029 年前能力跃升",
+  "lead_zh": "Anthropic 网站发布的一项研究中，219 个情景都指向未来两年 AI 进步快于 2026 年。论文开头声明，观点仅代表作者，不一定代表 Anthropic。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder 报道，Anthropic 网站发布的一项研究中，几乎每个情景都指向 **2028** 年或 **2029** 年 AI 能力的显著加速。全部 **219** 个情景都显示，未来两年 AI 系统的进步会快于 **2026** 年。多数情景会在 **2028** 年底或 **2029** 年初，达到六位作者所说可能超过顶尖人类专家的水平。",
+        "论文第一段之前有声明，称观点只属于作者，不一定代表 Anthropic 或 The Anthropic Institute。研究询问世界是否接近递归自我改进，并用内部指数衡量进展。历史数据覆盖 Anthropic 从 **2024** 年到 **2026** 年底的 Claude 模型。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "情景与限制",
+      "paras": [
+        "作者把情景分成三组。算力重要性保持现状的 108 个情景中，**44%** 在 **2028** 年底前超过 **300** 分，中位时间是 **2029** 年 **2** 月。算力变得更重要的 108 个情景中，**94%** 在 **2028** 年底前达到这一水平。另外 3 个进展不均衡的情景到达时间更分散。",
+        "作者承认所有数字都不确定，模型也可能在多方面出错。他们还写道，即使完全冻结算力和研究人员数量，在中位情景下也只能争取一年多一点的时间。六位作者在单独部分给出主观判断：若不采取措施放缓，他们认为到 **2028** 年底，AI 在多数认知任务上大幅超过最优秀人类的可能性更大。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/2d1d751535996dc32d47379a0c252d4a1bdcbfaf.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

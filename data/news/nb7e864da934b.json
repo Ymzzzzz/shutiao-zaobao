@@ -1,0 +1,56 @@
+{
+  "id": "nb7e864da934b",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "OpenAI 首次公布用量数据，少数高负载请求拉高平均资源消耗",
+  "original_title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+  "summary": "The Decoder 报道，OpenAI 首次公布 ChatGPT 和 Codex 请求的用电和用水情况。典型请求用电 0.33 瓦时，而平均值为 2.9 瓦时，少数高负载请求拉高了平均资源消耗。OpenAI 称今年单次请求的效率有所提高。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "is_primary": false,
+      "published_at": "2026-12-12T00:19:10+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T00:19:10+08:00",
+  "updated_at": "2026-12-12T00:19:10+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "OpenAI 首次公布用量，少数请求拉高平均消耗",
+  "lead_zh": "OpenAI 首次公布 ChatGPT 和 Codex 请求的用电和用水。典型请求用电 0.33 瓦时，平均值达到 2.9 瓦时，少数高负载请求拉高了平均消耗。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder 报道，OpenAI 首次公布 ChatGPT 和 Codex 请求直接和间接使用的电和水。OpenAI 分析了 **2026** 年 **7** 月全部请求中随机抽取的 **0.1%**，覆盖其推理容量的四分之一多一点。",
+        "典型请求，也就是中位数，冷却用水 **0.002** 毫升；第 90 百分位升至 **1.0** 毫升，是中位数的 **500** 倍，平均值 **0.97** 毫升。用电方面，中位数为 **0.33** 瓦时，第 90 百分位为 **2.7** 瓦时，平均值更高，为 **2.9** 瓦时。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "效率与外界看法",
+      "paras": [
+        "OpenAI 称，**2026** 年 **3** 月到 **7** 月，单次请求平均用电下降 **27%**，主要来自软件优化；同期直接用水下降 **49%**。按美国当地电力结构计算，二氧化碳排放平均每次请求 **1.5** 克。",
+        "加州大学河滨分校教授 Shaolei Ren 对 WIRED 表示，这些效率提升很显著，但也提到杰文斯悖论：效率提高后，使用量可能增加更多，从而抵消单次节省。OpenAI 也承认，即使单次请求更高效，总体消耗仍可能上升。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/07cd1c7b3e856ed703ad0e3ef93e70106fdb6513.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

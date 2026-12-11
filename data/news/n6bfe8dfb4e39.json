@@ -1,0 +1,56 @@
+{
+  "id": "n6bfe8dfb4e39",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "谷歌糖尿病视网膜病变筛查模型已支持超过一百万次筛查",
+  "original_title": "10 years: From a landmark paper to one million AI eye screenings",
+  "summary": "谷歌研究回顾十年前发表的糖尿病视网膜病变深度学习筛查研究。合作方已借助该研究模型，在印度、泰国和澳大利亚的数百家诊所完成超过一百万次筛查。文章总结了本地合作、验证和后续治疗衔接方面的经验。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google Research Blog",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "is_primary": true,
+      "published_at": "2026-12-12T01:00:02+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T01:00:02+08:00",
+  "updated_at": "2026-12-12T01:00:02+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌眼病筛查模型已支持超过一百万次筛查",
+  "lead_zh": "谷歌研究回顾十年前的糖尿病视网膜病变筛查研究。合作方已借助该模型，在印度、泰国和澳大利亚完成超过一百万次筛查。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Google Research 回顾了十年前发表的一项研究：深度学习可以用眼底照片筛查糖尿病视网膜病变，准确度与眼科医生相当。全球有超过 **4 亿** 糖尿病患者面临风险，其中一半以上生活在眼科专科医生严重不足的亚太地区。",
+        "此后，合作方借助这一研究模型，在印度、泰国和澳大利亚的数百家诊所完成了超过 **一百万次** 筛查。**2016** 年发表于 JAMA 的研究用超过 **12.8 万** 张视网膜图像训练模型，并由 **54** 名眼科医生组成的小组给出分级，又在近 **1.2 万** 张图像的两个数据集上验证。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "谷歌怎么说",
+      "paras": [
+        "据谷歌称，实际使用时，护士拍摄眼底照片，合作方软件在就诊当场分析图像并标出疾病迹象，而不必等上数周。需要治疗的患者可以马上转给专科医生。",
+        "谷歌表示，印度的 Forus Health 和 Aurolab、泰国的 Perceptra 已获得当地监管批准。这些合作方的共同目标，是在 **10 年** 内免费提供超过 **600 万次** 筛查。在泰国，模型已接入全国 **140 多家** 医院的筛查项目。"
+      ],
+      "sources": [
+        "Google Research Blog"
+      ]
+    }
+  ],
+  "image_url": "img/86763869e481cf572be171366ccee9e0fb1192a6.jpg",
+  "image_source": "Google Research Blog",
+  "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

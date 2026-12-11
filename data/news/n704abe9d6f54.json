@@ -1,0 +1,56 @@
+{
+  "id": "n704abe9d6f54",
+  "category": "政策与安全",
+  "importance": 1,
+  "verified": false,
+  "title": "评论文章主张机器没有权利，企业应为机器行为负责",
+  "original_title": "Humans Have Rights. Machines Do Not",
+  "summary": "IEEE Spectrum 转载的评论文章讨论人工智能公司在诉讼中的说法。文章回顾 Character.AI 曾请求法院驳回一起诉讼，理由包括聊天机器人的话属于受保护言论。作者主张，制造和部署机器的公司必须为机器所做的事负责。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "is_primary": false,
+      "published_at": "2026-12-11T21:06:01+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T21:06:01+08:00",
+  "updated_at": "2026-12-11T21:06:01+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "评论文章主张机器没有权利，公司应为输出负责",
+  "lead_zh": "一篇评论文章讨论人工智能公司在诉讼中把模型输出说成受保护言论的做法。作者主张，制造和部署机器的公司必须为机器的行为负责。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IEEE Spectrum 转载了一篇原发于 Tech Policy Press 的文章，作者是哈佛肯尼迪学院和多伦多大学的学者 Bruce Schneier。文章回顾，去年 Character.AI 请求佛罗里达一家联邦法院驳回一起不当致死诉讼。诉讼由一名十四岁男孩的母亲提起，男孩在与该公司聊天机器人对话数月后自杀。",
+        "公司提出两点理由：一是聊天机器人的话属于言论，用户有第一修正案权利去接收；二是 Character.AI 是服务而不是产品，因此产品责任法管不到它。文章写道，**2025** 年 **5** 月，法官 Anne Conway 对这两点都没有采纳。"
+      ],
+      "sources": [
+        "IEEE Spectrum"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "文章说，今年春天，马斯克的 xAI 告诉科罗拉多一家联邦法院，构建 Grok 的每项选择都是表达行为，Grok 的输出属于受保护言论。作者认为，输出造成伤害时，公司否认责任；一旦要追究责任，同样的输出又被说成言论。",
+        "作者主张，机器生成的文本是产品，建造模型的公司应当负责。文章提出的规则是：制造和部署机器的公司，必须为机器所做的事负责。作者还写道，权利属于人类，机器再聪明，也应当由制造它们的人来负责。"
+      ],
+      "sources": [
+        "IEEE Spectrum"
+      ]
+    }
+  ],
+  "image_url": "img/35a15551ebe351c12d3fec0ba28fe66b4f616750.jpg",
+  "image_source": "IEEE Spectrum",
+  "image_origin_url": "https://spectrum.ieee.org/media-library/human-hand-and-robot-hand-holding-balanced-scales.jpg?id=68858998&width=980",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

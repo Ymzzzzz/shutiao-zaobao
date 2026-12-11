@@ -1,0 +1,56 @@
+{
+  "id": "n83a565507c1d",
+  "category": "应用案例",
+  "importance": 1,
+  "verified": false,
+  "title": "苹果上海企业活动展示四家公司如何在 Mac 和 iPad 上运行端侧 AI",
+  "original_title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+  "summary": "IT之家报道，12 月初苹果在上海举办 Apple at Work 活动，三顿半、哈啰、小鹏和汪氏皮影分享如何把 AI 模型放进 Mac 和 iPad，并接入日常工作流。案例覆盖门店清点、运维识别、闲置算力和非遗数字化。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/1/040/757.htm",
+      "is_primary": false,
+      "published_at": "2026-12-11T21:27:03+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T21:27:03+08:00",
+  "updated_at": "2026-12-11T21:27:03+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "苹果上海企业活动展示四家公司的端侧 AI 用法",
+  "lead_zh": "苹果在上海举办面向企业的活动，三顿半、哈啰、小鹏和汪氏皮影分享如何在 Mac 和 iPad 上运行端侧 AI，并接入日常工作。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "IT之家报道，12 月初苹果在上海举办 Apple at Work 活动，面向企业客户展示商务方案和案例。到场分享的四家企业是三顿半、哈啰、小鹏和汪氏皮影，分别介绍如何把 AI 模型放进自家的 Mac 和 iPad。",
+        "三顿半的字母系列有 **26** 款风味，散买结账时店员要逐颗清点。现在店员拍照后，本地图像识别模型按字母列出数量。现场分享称，门店识别准确率约 **95%**，回收场景可达 **99.5%**。其空罐回收项目累计回收超过 **4800 万** 颗，全国只部署一台 Mac mini 做统计。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "其他企业案例",
+      "paras": [
+        "哈啰全国每天产生两万多笔故障工单，视觉模型在办公用的 MacBook Pro 上识别 **26** 类故障。小鹏把集团内部 **4000** 多台 Mac 接入共享算力池，只承担推理。现场演示中，**6** 台设备把一份约 **1 万** 字的资料拆成 **546** 段并行翻译，约 **30** 秒完成，单机处理约需 **3** 分钟。",
+        "汪氏皮影设置了五个本地智能体，并已完成 **238** 件老皮影的数字修补。主理人党飞华表示，生成的图形可以开源，但训练数据必须留在本地。报道认为，端侧方案更适合数据敏感、任务重复、响应要求高、且不需要超大参数模型的场景。"
+      ],
+      "sources": [
+        "IT之家"
+      ]
+    }
+  ],
+  "image_url": "img/860e548dd000404270ce188d633a5755558da81a.jpg",
+  "image_source": "IT之家",
+  "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/0c61cb77-f5f7-455f-bcd1-5b1e8284a422.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

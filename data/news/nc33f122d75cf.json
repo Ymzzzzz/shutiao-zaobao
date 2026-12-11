@@ -1,0 +1,56 @@
+{
+  "id": "nc33f122d75cf",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出因果自强制，用因果教师蒸馏交互视频模型",
+  "original_title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+  "summary": "一篇论文讨论少步自回归视频世界模型的蒸馏。常见做法用双向教师做分布匹配蒸馏，与因果学生结构不匹配；因果教师能避免这种不匹配，但此前得到的学生更弱。作者提出因果自强制，让教师在强噪声历史下给学生轨迹打分。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2611.38678",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出因果自强制，改进交互视频模型蒸馏",
+  "lead_zh": "论文提出因果自强制，让因果教师在强噪声历史条件下给学生生成轨迹打分，减少误差传递。基于 Wan2.2-5B 的少步学生超过了对照蒸馏方法。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文指出，当前少步自回归视频世界模型，大多用分布匹配蒸馏从双向教师得到，而双向教师与因果学生在结构上并不匹配。因果教师可以避免这种不匹配，但此前得到的学生更弱。",
+        "这一差距通常被归因于教师自身采样较差：多步自回归生成中误差会累积，并被认为会从教师传到学生。作者提出一个简单观察：在分布匹配蒸馏中，因果教师自己并不生成视频，只给学生的生成轨迹打分。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "方法与结果",
+      "paras": [
+        "据作者称，在干净上下文上采样会累积误差，但打分不必如此。如果教师避免在干净却已经偏移的上下文下给学生轨迹打分，误差传播可以明显减轻。据此提出的因果自强制，让扩散强制教师在历史被强噪声覆盖的条件下，对学生的在线轨迹打分，使轨迹误差大多被掩盖而不是继续传递。",
+        "基于 Wan2.2-5B，少步学生超过了分别使用双向教师或因果教师、且严格匹配的蒸馏基线，也超过了它自己的多步教师。在长达一分钟的生成中，优势进一步扩大，并且达到或超过规模大得多的世界模型。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/0291302033c02fd63db38284a02dd190d9e0f763.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38678.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

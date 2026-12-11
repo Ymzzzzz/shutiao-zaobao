@@ -1,0 +1,1708 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:19:42+08:00",
+  "summary_mode": "ai",
+  "top_items": [
+    "na0beaac744c1",
+    "ndd771960aa9c",
+    "ne9e709dd7903"
+  ],
+  "items": [
+    {
+      "id": "nb38dd6483ed8",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": false,
+      "title": "OpenAI 推出 GPT-6.3 Astra，首次原生理解视频和音频",
+      "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI 开始推出旗舰模型 GPT-6.3 Astra。公司称它首次能直接感知音频和视频，不再先把画面和声音拆成静帧与文字稿。新模型已向 ChatGPT 和 Codex 的多类用户开放，用量比上一代提高三倍。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "is_primary": false,
+          "published_at": "2026-12-12T03:00:00+08:00"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+          "is_primary": false,
+          "published_at": "2026-12-12T04:45:53+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T03:00:00+08:00",
+      "updated_at": "2026-12-12T05:05:42+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 推出 GPT-6.3 Astra，可直接理解视频音频",
+      "lead_zh": "OpenAI 开始推出旗舰模型 GPT-6.3 Astra，称它首次能直接感知音频和视频。新模型已向 ChatGPT 和 Codex 的多类用户开放，用量比上一代提高三倍。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 开始推出旗舰模型 GPT-6.3 Astra。The Verge 报道，公司称这是它首次能原生感知音频和视频的模型。过去要借助工具，先把动态画面拆成静帧、把声音转成文字稿，现在可以直接处理。",
+            "公司展示的视频里，模型通过观察球员和球的运动、并听球拍击球声，重建了一段网球对打。它在生成和编辑视频上也有改进，并把多帧画面一起处理，所用 token 比逐帧处理更少。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 OpenAI 研究副总裁 Mia Glaese 称，这种处理方式让视频分析更快、也更便宜。OpenAI 还称，新模型在衡量多步骤智能体表现的 Terminal-Bench 4.1 上，超过 Gemini 4 Neon 和 Claude Fable 5.2。",
+            "Codex 和 Responses API 新增 persistent 模式。据技术人员 Thibault Sottiaux 称，模型因此可以长时间独立处理复杂任务，需要时常超过 **24 小时**。他又称，对齐表现与 GPT-6.2 Astra 相当。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "安全与开放范围",
+          "paras": [
+            "The Verge 提到，发布正值外界担心 AI 影响密码学之际。OpenAI 称新模型的网络安全能力达到“critical”门槛，生物和化学能力仍为“high”风险，并在部分评估中更可能无视警告继续行动。模型已向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户推出，用量提高到上一代的 **3 倍**。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/818fae30a0e90763ba78084dc8385587590aacf7.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png",
+      "fulltext_status": "ok",
+      "read_minutes": 2
+    },
+    {
+      "id": "na0beaac744c1",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "original_title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，称它更聪明、更快，也更善于协作，并首次能直接感知动态和声音。模型在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 与 Claude Fable 5.2。API 价格与上一代相同，部分用户用量提高到三倍。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "is_primary": true,
+          "published_at": "2026-12-12T03:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T03:00:00+08:00",
+      "updated_at": "2026-12-12T03:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 发布 GPT-6.3 Astra，首次直接感知动态和声音",
+      "lead_zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，称它在编程、视觉设计和专业工作上达到新水平，并首次能直接感知动态和声音。API 价格与上一代相同。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 发布旗舰模型 GPT-6.3 Astra，称它更聪明、更快，也更善于协作。在 Terminal-Bench 4.1 上，它的得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每项任务成本只有 Fable 的十分之一。",
+            "OpenAI 把 Plus、Pro 和 Business 用户的用量提高到上一代的 **3 倍**，API 标准模式和快速模式的服务速度都提高 **25%**。在 **855** 个网站提示中，评审近五分之四更偏好新模型做出的网站。它在代码迁移基准上达到 **89.6%**。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 OpenAI 称，Astra 首次可以直接感知动态和声音，能把语音、音频和动作放在一起理解。模型还可以把视频帧一起编码，使用更少 token，让视频分析更快、更便宜。",
+            "公司称，新增的 persistent 模式让模型独立工作数小时，有时超过一天。在最多 **24 小时** 的条件下，它在一组困难数学研究问题上得分 **78.5%**，高于最高强度设置的 **67.3%**；在 KernelGen 1P 上得分 **76.5%**，高于 **60.8%**。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "安全与价格",
+          "paras": [
+            "OpenAI 称，新模型在准备框架下与上一代处于相同门槛：网络安全为 Critical，生物和化学能力以及 AI 自我改进均为 High。部分对齐评估中，它更可能无视警告继续行动，这些回退主要出现在较轻的行为上。API 名为 gpt-6.3-astra，每百万 token 价格不变：输入 **8 美元**，缓存输入 **0.40 美元**，输出 **40 美元**。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/47b84127e5d82d56bc0e209f66a8b695e390c824.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "fulltext_status": "ok",
+      "read_minutes": 7
+    },
+    {
+      "id": "ndd771960aa9c",
+      "category": "研究与论文",
+      "importance": 2,
+      "verified": true,
+      "title": "谷歌 DeepMind 发布两种模型，可在毫秒级缓解电网拥堵",
+      "original_title": "Easing power grid congestion",
+      "summary": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级寻找绕开输电瓶颈的路径。在基于真实美国输电网的模拟中，CANOS-PST 把线路过载总量降低 31%，速度比传统优化方法快两到三个数量级。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "is_primary": true,
+          "published_at": "2026-12-11T22:59:34+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T22:59:34+08:00",
+      "updated_at": "2026-12-11T22:59:34+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "DeepMind 发布两种模型，毫秒级缓解电网拥堵",
+      "lead_zh": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级找到绕开输电瓶颈的路径。模拟中前者将线路过载总量降低 31%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商更快缓解电力拥堵。即使发电量足够，输电容量也可能不够。线路超过承载限度就会过热，运营商因此常常调整电厂出力。",
+            "文章写道，**2025** 年美国电网拥堵成本超过 **170 亿美元**，欧洲 **2024** 年估计达到 **89 亿欧元**，这些成本往往落到用户身上。日常运行中，运营商常临时下调瓶颈一侧的发电。能改道输电的其他方法，往往慢到来不及实际使用。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "模型怎么做",
+          "paras": [
+            "据 DeepMind 称，两个模型输入电网某一时刻的状态。CANOS-PST 预测移相变压器设置，CANOS-Switch 预测变电站开关开合。它们把图神经网络和可微潮流求解器结合，用来预测电力流动。",
+            "在有 **29** 台移相变压器的合成网络上，CANOS-PST 把线路过载总量降低 **31%**，与传统优化器相当，但快 **2 到 3 个数量级**。在有 **15** 个开关的网络上，CANOS-Switch 把过载降低 **21%**，高于快速近似求解器的 **10%**，并与较慢优化器的 **20%** 相当。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "落地还有距离",
+          "paras": [
+            "DeepMind 表示，从研究走到真实电网仍有不少工作。两个模型分别控制两类设备，而真实控制室会同时协调多种设备。进入控制室前，还需要领域专家做离线测试，并与实际运行对比。"
+          ],
+          "sources": [
+            "Google DeepMind Blog"
+          ]
+        }
+      ],
+      "image_url": "img/52d8c2146b53b1a2829c277647435094fe918960.jpg",
+      "image_source": "Google DeepMind Blog",
+      "image_origin_url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "fulltext_status": "ok",
+      "read_minutes": 5
+    },
+    {
+      "id": "ne9e709dd7903",
+      "category": "大模型与产品",
+      "importance": 2,
+      "verified": true,
+      "title": "Mozilla 用 GPT-6 Cyber 在约三周内发现 146 个 Firefox 缺陷",
+      "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "OpenAI 客户案例称，Mozilla 在约三周的测试中用 GPT-6 Cyber 发现 146 个 Firefox 缺陷，其中 17 个为高严重级别。团队先验证问题，再由浏览器工程师评估证据、完成补丁，并经另一名工程师复核后合入代码。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "火狐团队用安全模型发现 146 个浏览器缺陷",
+      "lead_zh": "Mozilla 在约三周测试中用 GPT-6 Cyber 发现 146 个 Firefox 缺陷，其中 17 个为高严重级别。结果要经过验证，再由浏览器工程师评估并完成修复。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "OpenAI 的客户案例介绍，Mozilla 使用 GPT-6 Cyber 在已经加固数十年的 Firefox 中寻找新漏洞。在针对当前代码、历时约 **三周** 的测试中，Mozilla 报告发现 **146** 个缺陷，其中 **17** 个为高严重级别。",
+            "团队围绕该模型搭建智能体工作流，检查代码，用模糊测试工具验证可疑漏洞，并生成可复现的测试用例和建议修复。验证后的发现进入工程评审，由浏览器工程师完成补丁，再经另一名工程师复核后合入。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "Mozilla 怎么说",
+          "paras": [
+            "发现必须通过确定性检查，例如生成能让 Firefox 崩溃的测试用例。第二个智能体再判断发现是否有效，并按威胁模型评估严重程度。据 Grinstead 称，经过这两道关口，误报率非常低。",
+            "据 Grinstead 称，Mozilla 现在发现和修复的缺陷都大约是 **2025** 年的 **八倍**。他还表示，该模型曾找出绕过现有防护的方法，说明一些原先被认为低风险的漏洞实际上是高严重级别。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "kind": "analysis",
+          "heading": "变体扫描",
+          "paras": [
+            "案例提到，双方合作曾帮助 Mozilla 在 **2026** 年 Pwn2Own 前发布修复。据 Grinstead 称，当场没有参赛者成功攻破 Firefox。一次变体扫描使用 **198** 个目标，发现 **14** 个新缺陷，其中 **3** 个为高严重级别。"
+          ],
+          "sources": [
+            "OpenAI News"
+          ]
+        }
+      ],
+      "image_url": "img/d67f2ed5787d52c70c50e9ea7e8730cde4f6d5cd.jpg",
+      "image_source": "OpenAI News",
+      "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+      "fulltext_status": "ok",
+      "read_minutes": 4
+    },
+    {
+      "id": "n6bfe8dfb4e39",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "谷歌糖尿病视网膜病变筛查模型已支持超过一百万次筛查",
+      "original_title": "10 years: From a landmark paper to one million AI eye screenings",
+      "summary": "谷歌研究回顾十年前发表的糖尿病视网膜病变深度学习筛查研究。合作方已借助该研究模型，在印度、泰国和澳大利亚的数百家诊所完成超过一百万次筛查。文章总结了本地合作、验证和后续治疗衔接方面的经验。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Google Research Blog",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "is_primary": true,
+          "published_at": "2026-12-12T01:00:02+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T01:00:02+08:00",
+      "updated_at": "2026-12-12T01:00:02+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌眼病筛查模型已支持超过一百万次筛查",
+      "lead_zh": "谷歌研究回顾十年前的糖尿病视网膜病变筛查研究。合作方已借助该模型，在印度、泰国和澳大利亚完成超过一百万次筛查。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Google Research 回顾了十年前发表的一项研究：深度学习可以用眼底照片筛查糖尿病视网膜病变，准确度与眼科医生相当。全球有超过 **4 亿** 糖尿病患者面临风险，其中一半以上生活在眼科专科医生严重不足的亚太地区。",
+            "此后，合作方借助这一研究模型，在印度、泰国和澳大利亚的数百家诊所完成了超过 **一百万次** 筛查。**2016** 年发表于 JAMA 的研究用超过 **12.8 万** 张视网膜图像训练模型，并由 **54** 名眼科医生组成的小组给出分级，又在近 **1.2 万** 张图像的两个数据集上验证。"
+          ],
+          "sources": [
+            "Google Research Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "谷歌怎么说",
+          "paras": [
+            "据谷歌称，实际使用时，护士拍摄眼底照片，合作方软件在就诊当场分析图像并标出疾病迹象，而不必等上数周。需要治疗的患者可以马上转给专科医生。",
+            "谷歌表示，印度的 Forus Health 和 Aurolab、泰国的 Perceptra 已获得当地监管批准。这些合作方的共同目标，是在 **10 年** 内免费提供超过 **600 万次** 筛查。在泰国，模型已接入全国 **140 多家** 医院的筛查项目。"
+          ],
+          "sources": [
+            "Google Research Blog"
+          ]
+        }
+      ],
+      "image_url": "img/86763869e481cf572be171366ccee9e0fb1192a6.jpg",
+      "image_source": "Google Research Blog",
+      "image_origin_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n4763bfe7d1fa",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "亚马逊云科技预览 Amazon Bedrock 上的 Claude 托管智能体",
+      "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary": "AWS 宣布 Amazon Bedrock 上的 Claude Managed Agents 进入预览。该服务由 AWS 运行智能体循环并处理数据，工具则在用户控制的环境中执行。开发者可以用现有的 AWS 权限、网络和计费方式，构建长时间运行的自主智能体。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "is_primary": true,
+          "published_at": "2026-12-12T00:12:47+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T00:12:47+08:00",
+      "updated_at": "2026-12-12T00:12:47+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "亚马逊云预览 Bedrock 上的 Claude 托管智能体",
+      "lead_zh": "AWS 宣布 Amazon Bedrock 上的 Claude 托管智能体进入预览。服务由 AWS 运行智能体循环并保存会话状态，工具在用户控制的环境中执行。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "AWS 机器学习博客写道，**12 月 1 日** 宣布 Amazon Bedrock 上的 Claude Managed Agents 进入预览。Bedrock 客户可以构建并运行长时间的自主智能体，由 AWS 运营服务并处理数据。",
+            "自己运行智能体时，团队要编写调用模型、在安全环境执行工具、保存步骤之间的对话，并把进度传回用户的代码。这项服务把循环和基础设施做成 AWS 上的托管能力，工具仍在用户控制的环境中运行。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "服务怎么运作",
+          "paras": [
+            "据 AWS 称，服务负责运行循环并保存每个会话的状态，用户代码只需发送消息并读取进度。运行中可以引导或中断智能体，提示缓存也已内置。会话历史和记忆由 AWS 保存，直到用户删除。",
+            "用户面对四个组成部分：智能体定义、工具运行环境、一次会话，以及双方往来的事件。工具可以跑在 Amazon Bedrock AgentCore 运行时，也可以跑在用户自己的 EC2、ECS、EKS 等计算环境。模型调用通过用户账户中的 IAM 角色完成，用量计入该 AWS 账户。"
+          ],
+          "sources": [
+            "AWS Machine Learning Blog"
+          ]
+        }
+      ],
+      "image_url": "img/f513d97b8c098cbb9ceaaace1b88e615b8dee061.jpg",
+      "image_source": "AWS Machine Learning Blog",
+      "image_origin_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc789f31e04e2",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "微软在 NeurIPS 2026 有 175 篇论文入选，其中 7 篇口头报告",
+      "original_title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "summary": "微软介绍其研究人员及合作者在 NeurIPS 2026 有 175 篇论文被接收，其中 7 篇入选口头报告。这些工作涉及智能体导航、图像推理定位、公平性评估、三维对齐，以及用更少数据和更小模型取得结果。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Microsoft Research Blog",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+          "is_primary": true,
+          "published_at": "2026-12-11T10:00:19+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T10:00:19+08:00",
+      "updated_at": "2026-12-11T10:00:19+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "微软在 NeurIPS 2026 有 175 篇论文入选",
+      "lead_zh": "微软研究人员及合作者在 NeurIPS 2026 有 175 篇论文被接收，其中 7 篇入选口头报告，涉及导航、视觉推理、公平性评估和更高效的训练。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "微软研究院博客介绍，在 NeurIPS 2026 上，微软研究人员及合作者有 **175** 篇论文被接收，其中 **7** 篇入选口头报告。文章重点介绍了这 7 篇口头报告。",
+            "一篇导航研究构建了包含 **39016** 条轨迹和 **117048** 条人工核验指令的基准。想象未来画面的方法路径更连贯，统一预测所见与下一步动作的模型则更能适应陌生环境。另一项工作让模型用连续坐标指向图像区域，在三个基准上与 **11** 种方法比较，提高了定位精度和答题准确率。"
+          ],
+          "sources": [
+            "Microsoft Research Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "评估与效率",
+          "paras": [
+            "一篇关于简历筛选公平性的论文回顾了 **40** 项研究，并做了 **762** 次实验。更换简历上的姓名或被测模型等设计选择后，结论在 **38%** 到 **81%** 的情况下发生改变。",
+            "另有研究给出可证明找到全局最优三维对齐的算法，并在照片重建、激光雷达和冷冻电镜等场景测试。还有工作让单个变换器模块循环运行，在五个基准上达到或超过参数量大得多的三维重建模型。微软表示，这些研究共同指向更可靠的评估，以及用更少数据和算力取得进展。"
+          ],
+          "sources": [
+            "Microsoft Research Blog"
+          ]
+        }
+      ],
+      "image_url": "img/8fd86968e10138a08965c32195d4096956f38d93.jpg",
+      "image_source": "Microsoft Research Blog",
+      "image_origin_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-Story-FB_X_BSKY_LI_1200x627.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n51f2b3cffcab",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Hugging Face 讨论多智能体何时值得互相通信",
+      "original_title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "Hugging Face 博客系列第二部分讨论，在相同生成预算下，让多个智能体互相通信是否比各自作答再投票更好。在 HiddenBench 的实验中，只转发事实的共享留言板帮助四个智能体超过独立投票，即使大家一开始看到的线索相同。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "多智能体何时值得互相通信，实验给出条件",
+      "lead_zh": "Hugging Face 讨论在相同生成预算下，让智能体互相通信是否比独立作答再投票更好。实验中，只转发事实的留言板帮助团队超过独立投票。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Hugging Face 博客系列第二部分讨论：多个智能体互相通信，究竟有没有帮助，还是只是多花了算力。文章比较三种用法：一个智能体用完全部预算，四个智能体独立作答后取多数，以及先通过留言板交流再投票。",
+            "在 HiddenBench 上，普通留言板得分 **36.9%**，已经高于独立投票。要求转发自身证据的做法得分 **95.9%**，比独立的 pass@n 高约 **31** 个百分点。作为对照，同等预算下看到全部事实的单个智能体得分 **94.2%**。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "实验结果",
+          "paras": [
+            "笔记本实验使用同一个四比特模型，在 **60** 道题上比较。线索拆开时，可见留言板在较大上限下比投票多解出 **10** 题，增益为 **16.7** 个百分点。",
+            "线索共享时，留言板没有带来新事实，团队仍解出 **29** 题，比独立投票多 **11** 题。文章结论是，共享既可以补上缺失事实，也可以让被忽略的线索重新得到注意。下一步是检验用成功的团队对话做训练，能否改善协作。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/85aaa68228a3f8fb4bd29aa10342819556b27303.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n347d71f1c41d",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": true,
+      "title": "Hugging Face 发布工具，把 S3 数据大规模复制到存储桶",
+      "original_title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "Hugging Face 发布开源工具 hf-s3ream，把 Amazon S3 中的数据复制到 Hugging Face 存储桶。复制在按分钟计费的 HF Jobs 上并行进行，不经过用户电脑。最大一次测试复制了超过 1000 TiB、共 1170 万个文件，用时不到 6 小时。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Hugging Face 发布工具，大规模复制 S3 数据",
+      "lead_zh": "Hugging Face 发布开源工具 hf-s3ream，把 Amazon S3 数据复制到其存储桶。复制在云端任务上并行完成。最大测试复制超过 1000 TiB，用时不到 6 小时。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "Hugging Face 发布 hf-s3ream，用于把 AWS S3 存储桶中的数据复制到 Hugging Face 存储桶。可以从终端或网页启动，复制本身在按分钟计费的 HF Jobs 上运行，多个任务分担工作，数据不经过用户的电脑或网络。",
+            "工具面向数 TB、数十万个文件的大数据集，并且开源。关闭终端或浏览器后，复制仍会继续。开始前会给出预计时间和费用，结束后再检查目标位置。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "性能与适用场景",
+          "paras": [
+            "据 Hugging Face 称，写入使用 Hub 的 Xet 存储，只上传对方还没有的数据块，失败重试或再次复制时不必重复上传已有数据。最大一次测试复制了超过 **1000 TiB**、共 **1170 万** 个文件，用时不到 **6 小时**，每 TiB 的任务费用不到 **1 美元**。",
+            "文章比较了挂载 S3 后同步、用 rclone 经兼容网关传输，以及在任务中跑脚本等方式。如果现有方法已经够用，可以继续使用。hf-s3ream 针对的是中间那台机器成为瓶颈的情况。"
+          ],
+          "sources": [
+            "Hugging Face Blog"
+          ]
+        }
+      ],
+      "image_url": "img/9d6e50459167b73f8e0633e9c9005e48469bd02b.jpg",
+      "image_source": "Hugging Face Blog",
+      "image_origin_url": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n476289695a64",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "论文提出 EffiMem，联合优化多模态智能体的记忆精度与缓存",
+      "original_title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "summary": "一篇论文提出 EffiMem，用于管理多模态智能体的历史视觉记忆。框架同时考虑记忆保真度和更新缓存历史的成本。在两个基准上，固定批次的记忆控制器达到或超过使用完整历史的表现，并把执行时间降低 61% 到 87%。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.08451",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文提出 EffiMem，降低多模态智能体记忆成本",
+      "lead_zh": "论文提出 EffiMem，同时优化多模态智能体历史记忆的保真度和缓存执行成本。在两个基准上，它达到或超过完整历史的表现，执行时间降低 61% 到 87%。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文指出，多模态智能体依赖历史视觉观察来支持长程决策，但保留这些证据会不断增加上下文、键值缓存和执行成本。有效的记忆管理需要在合适的精度上保留与决策相关的信息，同时考虑更新已缓存历史的代价。",
+            "作者提出 EffiMem，把受压缩条件影响的视觉适配、由损失引导的记忆分配，以及考虑缓存的执行结合在一起。它支持多种历史表示层级，根据预测的决策损失和服务成本，联合决定记忆精度和重写边界，并通过共享的后缀重建来合并记忆更新。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文结果",
+          "paras": [
+            "据论文摘要称，在 AndroTMem-Bench 和 MMLongBench-Doc 上，固定批次的记忆控制器达到或超过使用完整历史时的表现，同时把执行时间降低 **61% 到 87%**，并减少常驻键值缓存占用和未缓存计算。",
+            "联合规划相对于固定批次控制，进一步把历史记忆 token 减少 **50.2%**，把未缓存计算减少 **57.1%**，图形界面任务的完成情况相当。作者据此认为，联合优化记忆精度和缓存执行，可以降低长程多模态智能体的成本，同时保持任务表现。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/9a380ed53df87090dd09587e22593f8d83572742.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.08451.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc9df2f84f92c",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "论文提出保留引导的自博弈，减少任务原则遗忘",
+      "original_title": "Preserving Task Principles in Recursive Self-Play",
+      "summary": "一篇论文指出，生成任务的递归自博弈能让语言模型通过反复出题和学习来提升，但模型可能在总体表现提高的同时，不再可靠地遵守原先遵守的任务原则，作者称之为原则遗忘。他们提出保留引导的自博弈，在多个数据集上优于技能自博弈。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.14114",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文提出方法，减少自博弈中的原则遗忘",
+      "lead_zh": "论文指出，递归自博弈可能让模型在任务表现提高的同时，不再可靠遵守原先的任务原则。作者提出保留引导的自博弈，在多个评测上优于对照方法。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文讨论生成任务的递归自博弈：语言模型通过反复生成任务并学习来提升自己。作者指出，这类学习目标主要关注不断变化的课程上的表现，没有明确要求模型继续遵守有效推理和行为所依据的原则。",
+            "模型可能提高总体任务表现，却变得不再可靠地遵守它原先遵守的任务原则。作者把这一现象称为原则遗忘，并把对原则的遵守落实为约束保真度，覆盖协议、依据和表示三个方面。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "方法与结果",
+          "paras": [
+            "作者提出保留引导的自博弈。提问者生成参考任务，验证步骤检查候选的任务与回答，只有当前解题者能解决的任务才会进入动态更新的参考库。该方法把参考负对数似然与梯度投影结合起来，约束那些与已保留参考相冲突的学习更新。",
+            "据摘要称，实验使用 Qwen 和 Gemma 模型，在 API-Bank、ZebraLogic、MATH 和 DeepMath 上评估。结果显示，在所评估的领域中，该方法优于技能自博弈。在 Qwen 的 API-Bank 上提高 **4.61** 个百分点，并改善了 BFCL 上调用阶段的协议遵守。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/0fbc027197844951d1d8d7ddd6773e7fda67de9d.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14114.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n7d430ea1e860",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "论文发现视频模型判断时间方向时可能借助压缩伪影",
+      "original_title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "summary": "一篇论文重新检查视频和世界模型判断视频是正放还是倒放的评估，也就是时间箭头测试。作者发现，不对称的视频编码伪影会留在视频及其嵌入中，为完成这一判断提供捷径。他们提出两种方法，检查模型是否依赖这些线索。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.17284",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文称视频模型判断时间方向或靠压缩伪影",
+      "lead_zh": "论文重新检查模型判断视频正放还是倒放的时间箭头评估，发现编码伪影可能提供捷径。部分原先归因于语义理解的表现，或许来自这些线索。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文讨论视频和世界模型是否理解时间箭头，也就是能否判断一段视频是正着播放还是倒着播放。作者把这看作对时间理解的一种自然测试，并重新审视了相关评估。",
+            "他们发现，不对称的视频编解码伪影会持续存在于视频及其嵌入表示中，从而为解决时间箭头判断提供捷径。也就是说，模型不一定是理解了画面里事件的先后，而可能利用了压缩过程留下的痕迹。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "论文怎么检验",
+          "paras": [
+            "为了考察模型对这些线索的依赖，作者提出两种互补方法：COCOCHAOS 测量模型对视频编码信息的敏感程度，AoT Codec-Free 则评估在无法利用视频编码线索时的表现。",
+            "据摘要称，作者使用探测和预期违背这两种常见评估范式，发现时间箭头评估对视频编码伪影敏感。这意味着，一些原先被归因于语义层面时间箭头理解的表现，可能其实来自视频编码捷径。论文摘要写明代码已经公开。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/401e052d0015e1bd0d22b951a66baf839d77d147.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17284.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nc33f122d75cf",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "论文提出因果自强制，用因果教师蒸馏交互视频模型",
+      "original_title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "summary": "一篇论文讨论少步自回归视频世界模型的蒸馏。常见做法用双向教师做分布匹配蒸馏，与因果学生结构不匹配；因果教师能避免这种不匹配，但此前得到的学生更弱。作者提出因果自强制，让教师在强噪声历史下给学生轨迹打分。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2611.38678",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文提出因果自强制，改进交互视频模型蒸馏",
+      "lead_zh": "论文提出因果自强制，让因果教师在强噪声历史条件下给学生生成轨迹打分，减少误差传递。基于 Wan2.2-5B 的少步学生超过了对照蒸馏方法。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文指出，当前少步自回归视频世界模型，大多用分布匹配蒸馏从双向教师得到，而双向教师与因果学生在结构上并不匹配。因果教师可以避免这种不匹配，但此前得到的学生更弱。",
+            "这一差距通常被归因于教师自身采样较差：多步自回归生成中误差会累积，并被认为会从教师传到学生。作者提出一个简单观察：在分布匹配蒸馏中，因果教师自己并不生成视频，只给学生的生成轨迹打分。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "方法与结果",
+          "paras": [
+            "据作者称，在干净上下文上采样会累积误差，但打分不必如此。如果教师避免在干净却已经偏移的上下文下给学生轨迹打分，误差传播可以明显减轻。据此提出的因果自强制，让扩散强制教师在历史被强噪声覆盖的条件下，对学生的在线轨迹打分，使轨迹误差大多被掩盖而不是继续传递。",
+            "基于 Wan2.2-5B，少步学生超过了分别使用双向教师或因果教师、且严格匹配的蒸馏基线，也超过了它自己的多步教师。在长达一分钟的生成中，优势进一步扩大，并且达到或超过规模大得多的世界模型。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/0291302033c02fd63db38284a02dd190d9e0f763.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38678.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n46d56f5f1491",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": true,
+      "title": "论文拆解前沿语音识别模型的训练选择",
+      "original_title": "How to Train a Frontier LLM-based ASR Model",
+      "summary": "一篇论文指出，公开语音识别榜单多由声学编码器加大语言模型的系统占据，训练阶段类似预训练、监督微调和强化学习，但技术报告往往省略训练和消融细节。作者端到端搭建了一套系统，并报告哪些选择会改善或损害词错误率。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "Hugging Face Daily Papers",
+          "url": "https://arxiv.org/abs/2612.15931",
+          "is_primary": true,
+          "published_at": "2026-12-11T08:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "updated_at": "2026-12-11T08:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "论文端到端拆解前沿语音识别模型训练",
+      "lead_zh": "论文指出前沿语音识别系统的训练细节常被技术报告省略。作者端到端搭建一套系统并做消融，所得模型在十亿参数级别的英语语音识别中达到当前最佳。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "论文指出，公开的自动语音识别榜单，主要由把声学编码器接到预训练大语言模型上的系统占据。这些模型的训练阶段与大语言模型相似，包括预训练、监督微调和强化学习。",
+            "作者认为，当前最佳语音识别模型的进展，几乎只通过技术报告记录，而报告省略了许多训练和消融细节，因此不清楚究竟哪些决定带来了前沿表现。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么做",
+          "paras": [
+            "为弥补这一空白，作者端到端搭建了一套这样的系统：先用 CTC 预训练声学编码器，再对适配器和语言模型解码器做监督微调，最后用 GRPO 对解码器做强化学习后训练。",
+            "据摘要称，他们在每个阶段都对设计空间做了消融和扫描，并报告哪些结构和训练选择会改善或损害词错误率。所得模型在十亿参数级别的竞争系统中，英语语音识别达到当前最佳表现。"
+          ],
+          "sources": [
+            "Hugging Face Daily Papers"
+          ]
+        }
+      ],
+      "image_url": "img/c28d0408864003b91f40e48c2429d2c572863621.jpg",
+      "image_source": "Hugging Face Daily Papers",
+      "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15931.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n3e6302f57c08",
+      "category": "芯片与算力",
+      "importance": 1,
+      "verified": false,
+      "title": "SpaceX 拟在密西西比数据中心电站周围建 64 英尺高墙",
+      "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "TechCrunch 报道，SpaceX 计划在为 Colossus 数据中心供电的密西西比州 Southaven 电站周围建造一堵六层楼高的墙。当地市长称这堵墙用于降低噪音。邻居投诉噪音已超过一年，并已提起诉讼。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "is_primary": false,
+          "published_at": "2026-12-12T04:57:05+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T04:57:05+08:00",
+      "updated_at": "2026-12-12T04:57:05+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "SpaceX 拟建 64 英尺高墙，应对数据中心噪音投诉",
+      "lead_zh": "SpaceX 计划在密西西比州一座为 Colossus 数据中心供电的电站周围建六层楼高的墙。当地市长称墙用于降噪，邻居已因噪音提起诉讼。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch 报道，SpaceX 计划在密西西比州 Southaven 一座为 Colossus 数据中心供电的电站周围，建造一堵六层楼高的墙。该市市长说，这堵墙是为了降低噪音，而公司一直试图淡化邻居的投诉。",
+            "据 Fox13 Memphis 报道，Southaven 市长 Darren Musselwhite 表示，这堵 **64 英尺** 高的墙预计在 **1 月底** 投入使用。现场已有一堵较矮的墙，但看起来没有燃气轮机的排气烟囱高。邻居投诉噪音已超过一年，并起诉该公司，称居民受到几乎持续不断的噪音影响。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "争议与污染",
+          "paras": [
+            "SpaceX 的抗辩很大程度上依据当地噪音条例中的一项规定：居民不能自行执行该法，而须由警察局长执行。报道还称，SpaceX 曾提出收购邻居的房屋，至少有一人说对方给出的价格只有房屋价值的一半。",
+            "TechCrunch 指出，墙或许能减弱噪音，但对空气污染作用很小。一项近期的 MIT 研究发现，Colossus 2 数据中心周围的氮氧化物排放平均为每小时 **870 千克**，是配备标准排放控制的燃气轮机预期排放的 **19 倍**。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/fe25dd04ea857a214a66bf85759bb7b3f38543be.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n5500ca9b28f6",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "Midjourney 推出 V9 图像模型，并改版网站",
+      "original_title": "Midjourney is back with a major V9 update to its AI image generator",
+      "summary": "The Decoder 报道，Midjourney 正把所有用户切换到新的 V9 图像模型，并改版网站。公司称 V9 能处理更长、更复杂的提示，可生成文字排版、整段文字和简单图表，并提供思考模式。新的 4K 放大功能取代原先的 2K 版本。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "is_primary": false,
+          "published_at": "2026-12-12T03:43:33+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T03:43:33+08:00",
+      "updated_at": "2026-12-12T03:43:33+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Midjourney 推出 V9，支持更长提示和文字生成",
+      "lead_zh": "Midjourney 正把所有用户切换到 V9 图像模型，并改版网站。公司称新模型能处理更长提示，可生成文字和简单图表，并提供思考模式。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder 报道，Midjourney 正在把所有用户切换到新的 V9 图像模型，并改版网站。公司称，V9 能处理更长、更复杂的提示，并呈现更细的细节。它现在可以生成文字排版、整段文字和简单图表。",
+            "面对更难的任务，新增了思考模式。新的编辑模型能让人物面部和角色在不同场景中保持更一致。新的 **4K** 放大功能取代原先的 **2K** 版本，细节更多，同时更接近低分辨率原图。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "公司怎么说",
+          "paras": [
+            "据 Midjourney 称，V9 保留了 V8.2 的许多功能，包括图像提示、Remix 和原生高清支持。新增的单向平铺参数可以只在一个方向重复图案，原来的平铺参数仍会在两个方向重复。公司称，已有的个性化设置、情绪板和风格参考代码应能继续完全兼容，并计划在新年推出更多更新。",
+            "网站改版后，提示栏输入时可以实时预览图像。用户可以在同一视图中创建和整理图片，新的文件夹可以分享，并用于协作空间。用户随时可以切回 V8.2 或旧版网页界面。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/ce2633061dbef77f95a7b2e369b47fe6130a5ef0.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/modjourney_v9_art-scaled-1.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n891a234f842e",
+      "category": "研究与论文",
+      "importance": 1,
+      "verified": false,
+      "title": "Anthropic 新论文的多数情景指向 2029 年前 AI 能力快速跃升",
+      "original_title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "summary": "The Decoder 报道，Anthropic 经济学家与一位斯坦福教授用经济模型研究 AI 进展加速。论文的 219 个情景都指向未来两年进步快于 2026 年，多数情景在 2028 年底或 2029 年初达到作者所说可能超过顶尖人类专家的水平。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+          "is_primary": false,
+          "published_at": "2026-12-12T03:28:21+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T03:28:21+08:00",
+      "updated_at": "2026-12-12T03:28:21+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "Anthropic 论文多数情景指向 2029 年前能力跃升",
+      "lead_zh": "Anthropic 网站发布的一项研究中，219 个情景都指向未来两年 AI 进步快于 2026 年。论文开头声明，观点仅代表作者，不一定代表 Anthropic。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder 报道，Anthropic 网站发布的一项研究中，几乎每个情景都指向 **2028** 年或 **2029** 年 AI 能力的显著加速。全部 **219** 个情景都显示，未来两年 AI 系统的进步会快于 **2026** 年。多数情景会在 **2028** 年底或 **2029** 年初，达到六位作者所说可能超过顶尖人类专家的水平。",
+            "论文第一段之前有声明，称观点只属于作者，不一定代表 Anthropic 或 The Anthropic Institute。研究询问世界是否接近递归自我改进，并用内部指数衡量进展。历史数据覆盖 Anthropic 从 **2024** 年到 **2026** 年底的 Claude 模型。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "情景与限制",
+          "paras": [
+            "作者把情景分成三组。算力重要性保持现状的 108 个情景中，**44%** 在 **2028** 年底前超过 **300** 分，中位时间是 **2029** 年 **2** 月。算力变得更重要的 108 个情景中，**94%** 在 **2028** 年底前达到这一水平。另外 3 个进展不均衡的情景到达时间更分散。",
+            "作者承认所有数字都不确定，模型也可能在多方面出错。他们还写道，即使完全冻结算力和研究人员数量，在中位情景下也只能争取一年多一点的时间。六位作者在单独部分给出主观判断：若不采取措施放缓，他们认为到 **2028** 年底，AI 在多数认知任务上大幅超过最优秀人类的可能性更大。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/2d1d751535996dc32d47379a0c252d4a1bdcbfaf.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n1b10d6a7f715",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "文章提出用“昏暗软件工厂”应对智能体大量产出的代码",
+      "original_title": "Why dim software factories are the way forward",
+      "summary": "MIT Technology Review 刊发的一篇文章讨论编码智能体带来的代码激增。文章引用研究称，开发者采用自主智能体后，代码行数上升 2450%，发布只上升 30%。作者主张在关键环节保留人工，并把质量检查做进流程。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "is_primary": false,
+          "published_at": "2026-12-12T02:23:07+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T02:23:07+08:00",
+      "updated_at": "2026-12-12T02:23:07+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "文章提出昏暗软件工厂，应对智能体写代码",
+      "lead_zh": "一篇文章讨论编码智能体让代码产量大增、发布却难以同步跟上的问题。作者提出昏暗工厂：人在关键环节介入，其余环节把质量检查做进流程。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "MIT Technology Review 刊发的文章把软件开发与上世纪汽车制造做比较。文章说，当时汽车常在下线后还要返工，后来丰田把整个工厂改成一次做对。软件正面临类似问题：编码智能体很擅长产出代码，却还没有解决如何有把握地发布。",
+            "文章引用美国国家经济研究局的一项研究：开发者采用自主智能体后，代码行数上升 **2450%**，发布只上升 **30%**。沃顿商学院的研究中，参与者在 AI 建议正确时有 **93%** 的时候采纳，建议错误时仍有 **80%** 的时候采纳。"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么说",
+          "paras": [
+            "作者区分两端：明亮工厂让人留在环节中审查，速度跟不上智能体的产量；黑暗工厂则让智能体发布没人读过的代码。文章称，目前只有 **5%** 的开发者和工程经理使用智能体软件工厂，但 **34%** 预计一年内采用。作者认为，多数团队最终会建成昏暗工厂。",
+            "昏暗工厂里，人事先决定软件必须做什么、智能体被授权改什么。检查失败可以停下流程。作者主张，规则能抓住的问题用确定性检查，并用与写代码不同的模型审查规则难以判断的意图和业务逻辑，同时不让智能体改动检查本身。文末注明，这篇内容由 Sonar 制作，并非该刊编辑部撰写。"
+          ],
+          "sources": [
+            "MIT Technology Review"
+          ]
+        }
+      ],
+      "image_url": "img/8939f8a45e7aa7ea98020a99a566d28d4dcc2649.jpg",
+      "image_source": "MIT Technology Review",
+      "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nab338dccaee2",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "阿里通义团队发布 Qwen-SVG，用代码生成图像、动画、文字和声音",
+      "original_title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "summary": "The Decoder 报道，阿里巴巴通义团队发布 Qwen-SVG。该模型把图像、动画、字幕和声音都写成代码，生成的短卡通场景可以在浏览器中播放。团队尚未公布基准测试，也没有发布模型权重。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "is_primary": false,
+          "published_at": "2026-12-12T01:47:29+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T01:47:29+08:00",
+      "updated_at": "2026-12-12T01:47:29+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "通义团队发布 Qwen-SVG，用代码生成多媒体场景",
+      "lead_zh": "阿里巴巴通义团队发布 Qwen-SVG，用代码生成图像、动画、字幕和声音。生成的短场景可在浏览器播放，团队尚未公布基准，也未发布权重。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder 报道，阿里巴巴通义团队发布 Qwen-SVG，让模型用代码写出短卡通场景，画面、动画、字幕和声音放在同一个可在浏览器播放的文件里。多模态模型通常把图像和音频映射到难以解释的内部数值表示，而这一模型改用代码表示文字、图像、视频和声音。",
+            "代码中的每个元素都说明要渲染什么，并且可以直接编辑。团队展示了把照片变成矢量图、一只动画蝴蝶，以及带动作、字幕和配音的卡通场景。每个示例都可以下载为 SVG 文件。图形用路径和基本形状绘制，动作用 SVG 动画或 CSS 关键帧完成。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "声音如何编码",
+          "paras": [
+            "据报道，团队为声音设计了 CodeAudio 格式，把语音、音效或音乐切成短的重叠时间窗，每个窗口表示为一组余弦波之和。背景噪声按 **11** 个频带单独描述，播放时由 JavaScript 解码器还原波形。",
+            "一段略多于 **7.3 万** 个采样点的语音，对应 **107** 行代码。报告覆盖九项任务，但团队尚未公布基准或与其他模型的比较，也没有发布权重，基础模型、训练数据和模型规模也未说明。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/9b2b25218a7e4f4848a3e84aa0c43ea8e2efcb8a.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nb7e864da934b",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "OpenAI 首次公布用量数据，少数高负载请求拉高平均资源消耗",
+      "original_title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+      "summary": "The Decoder 报道，OpenAI 首次公布 ChatGPT 和 Codex 请求的用电和用水情况。典型请求用电 0.33 瓦时，而平均值为 2.9 瓦时，少数高负载请求拉高了平均资源消耗。OpenAI 称今年单次请求的效率有所提高。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+          "is_primary": false,
+          "published_at": "2026-12-12T00:19:10+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T00:19:10+08:00",
+      "updated_at": "2026-12-12T00:19:10+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "OpenAI 首次公布用量，少数请求拉高平均消耗",
+      "lead_zh": "OpenAI 首次公布 ChatGPT 和 Codex 请求的用电和用水。典型请求用电 0.33 瓦时，平均值达到 2.9 瓦时，少数高负载请求拉高了平均消耗。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Decoder 报道，OpenAI 首次公布 ChatGPT 和 Codex 请求直接和间接使用的电和水。OpenAI 分析了 **2026** 年 **7** 月全部请求中随机抽取的 **0.1%**，覆盖其推理容量的四分之一多一点。",
+            "典型请求，也就是中位数，冷却用水 **0.002** 毫升；第 90 百分位升至 **1.0** 毫升，是中位数的 **500** 倍，平均值 **0.97** 毫升。用电方面，中位数为 **0.33** 瓦时，第 90 百分位为 **2.7** 瓦时，平均值更高，为 **2.9** 瓦时。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "效率与外界看法",
+          "paras": [
+            "OpenAI 称，**2026** 年 **3** 月到 **7** 月，单次请求平均用电下降 **27%**，主要来自软件优化；同期直接用水下降 **49%**。按美国当地电力结构计算，二氧化碳排放平均每次请求 **1.5** 克。",
+            "加州大学河滨分校教授 Shaolei Ren 对 WIRED 表示，这些效率提升很显著，但也提到杰文斯悖论：效率提高后，使用量可能增加更多，从而抵消单次节省。OpenAI 也承认，即使单次请求更高效，总体消耗仍可能上升。"
+          ],
+          "sources": [
+            "The Decoder"
+          ]
+        }
+      ],
+      "image_url": "img/07cd1c7b3e856ed703ad0e3ef93e70106fdb6513.jpg",
+      "image_source": "The Decoder",
+      "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n5263ad0c38bb",
+      "category": "AI公司与融资",
+      "importance": 1,
+      "verified": false,
+      "title": "热泵初创公司 Karman 融资 3.2 亿美元，转向数据中心冷却",
+      "original_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "TechCrunch 报道，热泵初创公司 Karman Industries 宣布融资 3.2 亿美元，投后估值 16 亿美元，背景是公司从工业供热转向数据中心冷却。公司称其热泵处理单元可转移 10 兆瓦热量，并用二氧化碳作为工质，不使用水。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "is_primary": false,
+          "published_at": "2026-12-12T00:10:27+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T00:10:27+08:00",
+      "updated_at": "2026-12-12T00:10:27+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "热泵公司 Karman 融资 3.2 亿美元，转向冷却数据中心",
+      "lead_zh": "热泵初创公司 Karman Industries 宣布融资 3.2 亿美元，投后估值 16 亿美元。公司从工业供热转向数据中心冷却，并用二氧化碳作为工质。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch 报道，热泵初创公司 Karman Industries 周五宣布融资 **3.2 亿美元**，投后估值 **16 亿美元**。这笔融资建立在公司从工业供热转向数据中心冷却的基础上。",
+            "Karman 两年前多以 **400 万美元** 预种子轮启动时，目标是用类似火箭发动机的涡轮机械制造大功率热泵，替代工业场景中的天然气。随着数据中心扩张，公司利用转移热量的经验，在今年早些时候推出称为热泵处理单元的冷却系统。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "产品与资金用途",
+          "paras": [
+            "报道称，服务器机柜越来越密，管理热量成为数据中心运营方的难题。Karman 称，这套设备占用的空间比传统设备少 **80%**。系统不使用水，而是用二氧化碳把图形处理器产生的热量带出数据中心。",
+            "B 轮由 Interlagos 和 Riot Ventures 领投，Google、Microsoft、Jane Street 等参与。资金将用于在洛杉矶附近建设工厂，计划在 **2027** 年夏季生产首批商用设备。Karman 称，客户对这类设备的需求超过 **3 吉瓦**，约合 **3000** 台。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/db569978386a48b08e840236189fa1261d404259.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nfd1350157aec",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "美国官员讨论人工智能软性国有化，安全审查或成难题",
+      "original_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "TechCrunch 援引 Axios 报道，美国官员与头部人工智能公司正在讨论一种国有化方式，可能把前沿研究列为国家安全秘密，或要求更严格的联邦监督。许多顶尖研究者出生在中国或其他国家，通常难以获得安全许可。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "is_primary": false,
+          "published_at": "2026-12-12T00:05:06+08:00"
+        }
+      ],
+      "published_at": "2026-12-12T00:05:06+08:00",
+      "updated_at": "2026-12-12T00:05:06+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "美国讨论人工智能软性国有化，安全许可成难题",
+      "lead_zh": "TechCrunch 援引报道称，美国官员与头部人工智能公司在讨论软性国有化。许多顶尖研究者并非美国公民，通常难以获得安全许可。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch 援引 Axios 报道，美国官员和头部人工智能公司正在讨论，如何以一种可能把前沿研究列为国家安全秘密、或要求更严格联邦监督的方式，将人工智能国有化。",
+            "问题在于，许多顶尖研究者可能不符合安全许可条件。文章写道，这些研究者的薪酬可达数亿美元，其中许多人出生在中国或其他国家。一般来说，大多数非美国公民无法获得标准安全许可。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "讨论涉及什么",
+          "paras": [
+            "TechCrunch 还写道，硅谷中的多边关系和药物使用，也会让安全许可更难获得，因为通过性或药物接触实施的敲诈更难监控。顶尖研究者是否愿意接受这种对私人生活和职业生活的介入，目前并不清楚。",
+            "据 Axios 称，政府正在考虑软性国有化的做法，包括在公司内部安排国家安全人员，或要求公司在部署最先进模型前获得联邦批准。文章把这些讨论放在未发布模型的安全担忧、近期加密研究突破，以及前沿实验室面临的外国黑客和间谍风险之后。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/6e889132cdd7a5185b33cd2ba7e432870273a143.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n06709e64f546",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "黄仁勋出席国会闭门听证会，议员反应负面",
+      "original_title": "Jensen Huang had another bad day in Congress",
+      "summary": "TechCrunch 报道，英伟达首席执行官黄仁勋再次出席美国国会，这次是众议院情报委员会的保密听证会。由于内容保密，外界不知道具体说了什么，但议员事后的反应相当负面。报道称调查范围还在扩大。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "is_primary": false,
+          "published_at": "2026-12-11T23:59:27+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T23:59:27+08:00",
+      "updated_at": "2026-12-11T23:59:27+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "黄仁勋再出席国会闭门听证，议员反应负面",
+      "lead_zh": "英伟达首席执行官黄仁勋再次出席国会，这次是众议院情报委员会的保密听证会。议员事后反应负面，报道称相关调查范围还在扩大。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "TechCrunch 报道，英伟达首席执行官黄仁勋再次出现在美国立法者面前，这次是众议院情报委员会的保密听证会。因为内容保密，外界并不知道具体说了什么，但立法者最初的反应看起来非常负面。",
+            "得克萨斯州共和党众议员 Pat Fallon 对记者说，他不知道这是犯罪活动还是严重失职，总之不是好事。同为得州共和党众议员的 Dan Crenshaw 对记者表示，他原本希望听完之后不那么担心，结果并没有减轻担忧。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "后续调查",
+          "paras": [
+            "文章写道，听证会前，英伟达准备了迄今最详细的说明，解释如何防止其芯片被走私，但立法者似乎并不满意。",
+            "听证会之后，《华尔街日报》报道，立法者正借英伟达的 Megaspeed 问题，对商务部如何管理出口管制展开更广泛的调查。TechCrunch 认为，黄仁勋仍难以给出具体说明，而调查范围还在继续扩大。"
+          ],
+          "sources": [
+            "TechCrunch"
+          ]
+        }
+      ],
+      "image_url": "img/82da746f7d6f02638ee5c409965b9d6570db2b7a.jpg",
+      "image_source": "TechCrunch",
+      "image_origin_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nac430d3363e0",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "摩托罗拉下一代耳夹式耳机曝光，机身带有摄像头",
+      "original_title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
+      "summary": "IT之家报道，外媒 Android Headlines 曝光摩托罗拉下一代耳夹式耳机，耳机上搭载了摄像头，报道称很可能是为联想 AI 助手 Qira 打造。更多细节预计在明年 1 月 6 日的 CES 2027 联想科技创新大会上公布。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/782.htm",
+          "is_primary": false,
+          "published_at": "2026-12-11T23:38:06+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T23:38:06+08:00",
+      "updated_at": "2026-12-11T23:38:06+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "摩托罗拉带摄像头的耳夹式耳机曝光",
+      "lead_zh": "外媒曝光摩托罗拉下一代耳夹式耳机，机身搭载摄像头，报道称很可能为联想 AI 助手 Qira 打造。更多细节预计在明年 1 月的 CES 上公布。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家 12 月 11 日报道，外媒 Android Headlines 当天曝光了摩托罗拉下一代耳夹式耳机，可以看到耳机上搭载了摄像头。报道称，这款产品很可能是为联想 AI 助手 Qira 打造的。",
+            "外媒表示，更多细节预计将在明年 **1 月 6 日** 的 CES 2027 联想科技创新大会上公布。摩托罗拉尚未公布这款耳机的名称。从设计看，它显然是 Moto Buds Loop 的下一代，外媒猜测命名为 Moto Buds Loop 27。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "相关背景",
+          "paras": [
+            "IT之家回顾，今年 CES 2026 期间，联想推出 AI 助手 Qira，并把它定义为环境感知型智能助手，希望跨越从电脑到手机的设备界限，持续跟随并服务用户。",
+            "联想当时还公布了概念产品 Project Maxwell，这是一个鹅卵石形状的挂件，配有摄像头和麦克风，可充当 AI 感知伴侣。报道还提到，已有多方爆料苹果将推出带摄像头的 AirPods。彭博社的马克·古尔曼曾表示，该产品内部代号为 B790，苹果计划在 **2027** 年发布。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/e934044d00d75b6471ee99131a3f13cfe6199d5f.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/495adae0-89db-4a7f-b2ad-0479be7b81c6.png",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n9cbc67b1f510",
+      "category": "行业动态",
+      "importance": 1,
+      "verified": false,
+      "title": "极简手机开始让用户自己补上所需功能",
+      "original_title": "The minimalist phones are starting to figure it out",
+      "summary": "The Verge 报道，Light Phone III 和 Commodore Callback 8020 两款极简手机，正在用不同方式解决用户总想再多一个功能的问题。Light 推出工具库和开发工具，Commodore 则提供预装应用、精选商店和自行安装选项。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+          "is_primary": false,
+          "published_at": "2026-12-11T23:00:00+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T23:00:00+08:00",
+      "updated_at": "2026-12-11T23:00:00+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "极简手机让用户自己补上所需的那一个功能",
+      "lead_zh": "极简手机长期面对用户总想再多一个功能的难题。报道称，两款新近受到关注的极简手机用不同方式让用户自己补上所需功能，使这类手机不再只像一种牺牲。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "The Verge 写道，十多年来，做 Light Phone 的团队反复听到同一类反馈：我喜欢这款手机，等它再多一个功能，我就买。Light Phone 最早是只能打电话的电子墨水设备，后来加上了触摸屏、相机、导航和音乐播放，但用户仍不断提出新的需求。",
+            "文章认为，如果满足每个人想要的那一个功能，就会重新做出这些公司本想帮人避开的应用商店混乱。最近有公司找到中间地带，借助接口让用户自己做出所需功能，并尽量不违背设备本身的定位。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "两种做法",
+          "paras": [
+            "作者测试了 Light Phone III 和复古翻盖手机 Commodore Callback 8020。后者运行基于安卓、偏重隐私的 Sailfish OS，预装 WhatsApp、Spotify 等应用，并有精选商店。据 Commodore 首席执行官 Christian Simpson 称，用户也可以自行安装应用，但社交媒体和浏览器在系统层面被禁止。",
+            "Light 则在推出一年的手机上加入工具库，并计划在 **2027** 年出货的 Light Flip 上提供。公司还发布开发工具，方便用户为自己的手机做应用。工具库由 Light 团队按自身价值观审核，已有收音机、播客、国际象棋和乐器调音等工具。"
+          ],
+          "sources": [
+            "The Verge"
+          ]
+        }
+      ],
+      "image_url": "img/9a2f730239eb0599fda73da107ac4039ec529282.jpg",
+      "image_source": "The Verge",
+      "image_origin_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0%2C10.579334928726%2C100%2C78.841330142548&w=1200",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "nd3342e4aefeb",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "谷歌发布两款语音转写模型，DeepMind 推出 AlphaFold Kinome",
+      "original_title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "summary": "量子位报道，谷歌发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1，分别负责录音转写和实时语音转录，并同时介绍 DeepMind 的 AlphaFold Kinome。录音转写单次最长支持 8 小时，实时模型登上相关流式榜单第一。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516661.html",
+          "is_primary": false,
+          "published_at": "2026-12-11T22:12:47+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T22:12:47+08:00",
+      "updated_at": "2026-12-11T22:12:47+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "谷歌发布两款语音转写模型和新的蛋白信号模型",
+      "lead_zh": "谷歌发布两款语音模型，分别处理录音转写和实时转录，并介绍 DeepMind 的 AlphaFold Kinome。录音转写单次最长支持 8 小时音频。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道，谷歌一次发布三样新东西：负责录音文件转写的 Gemini Transcribe 1、负责实时语音转录的 Gemini Transcribe Live 1，以及 DeepMind 的新分子生物学模型 AlphaFold Kinome。",
+            "报道称，Gemini Transcribe 1 单次最长支持 **8 小时** 音频，一小时录音转录价格为 **0.19 美元**，比上一代便宜近 **37%**，速度还快了 **30%**。Live 1 支持 **88** 种语言，Transcribe 1 支持 **93** 种语言。两款模型都原生支持普通话和粤语。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "模型与开放数据",
+          "paras": [
+            "报道称，Live 1 在 Voice Arena 流式榜上排名第一，并针对电话音质、嘈杂背景、突然打断和长串字母数字做了优化。开发者可通过 Gemini API 和 Google AI Studio 调用，并有免费额度。免费层提交的数据可能被用于改进产品。",
+            "AlphaFold Kinome 不再只预测蛋白质结构，而是尝试找出蛋白质之间如何传递信号。报道称，谷歌配合欧洲生物信息研究所，公开了超过 **1.5 亿** 条预测数据，面向非商业科研免费开放。在 **372** 种人类活跃激酶的盲测中，模型把正确激酶排到中位第 **12** 名。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n8f079a1364ae",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "商汤开源实时交互数字人模型 SenseNova Realita",
+      "original_title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary": "量子位报道，商汤开源实时交互数字人生成模型 SenseNova Realita，并同步上线实时视频交互接口。模型可做到每秒 24 帧实时生成，动作指令最快每 0.7 秒更新一次。长时测试中，模型连续稳定生成超过 24 小时。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "is_primary": false,
+          "published_at": "2026-12-11T21:53:48+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T21:53:48+08:00",
+      "updated_at": "2026-12-11T21:53:48+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "商汤开源实时交互数字人模型，可连续生成超 24 小时",
+      "lead_zh": "商汤开源实时交互数字人生成模型 SenseNova Realita。模型可按每秒 24 帧实时生成，动作指令最快每 0.7 秒更新一次，长时测试连续生成超过 24 小时。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "量子位报道，商汤正式开源实时交互数字人生成模型 SenseNova Realita，并同步上线实时视频交互接口。使用者可以只提供一张照片，让画面中的人物开口说话、做动作，并在播放过程中继续发出新的动作指令，而不必停下来重新生成。",
+            "报道称，新模型可以做到 **24fps** 实时视频生成，动作指令最快每 **0.7 秒** 更新一次。在商汤的长时生成测试中，只在开场初始化一次，模型就能连续稳定生成超过 **24 小时**，人物长相、穿着和背景仍保持一致。主角也不限于真人，卡通形象和小动物也可以。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "训练与速度",
+          "paras": [
+            "商汤采用两阶段训练。第一阶段按此前已生成的视频内容继续生成下一个音视频块，每个块对应 **17** 帧，按每秒 24 帧计算约 **0.71** 秒。第二阶段引入蒸馏，把扩散过程压缩到 **4** 步去噪。",
+            "报道给出的数据显示，在 **768p** 分辨率、使用 **8** 张 RTX 5090 时，音频驱动视频生成速度达到 **24.8fps**。商汤计划在 **2027** 年上半年发布升级后的自研语音交互能力。"
+          ],
+          "sources": [
+            "量子位"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "ne4b3f95d29bb",
+      "category": "大模型与产品",
+      "importance": 1,
+      "verified": false,
+      "title": "闲鱼规范 AI 商品交易，禁止境外大模型账号和接口中转",
+      "original_title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
+      "summary": "IT之家报道，闲鱼发布规范 AI 相关商品及服务的治理公告，列出六类重点治理对象。平台禁止发布或交易境外大模型账号买卖、出租和共享，也禁止交易大模型接口密钥、中转服务和按 token 计量的调用额度。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/761.htm",
+          "is_primary": false,
+          "published_at": "2026-12-11T21:42:02+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T21:42:02+08:00",
+      "updated_at": "2026-12-11T21:42:02+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "闲鱼禁止境外大模型账号、密钥与接口中转交易",
+      "lead_zh": "闲鱼发布规范人工智能相关商品及服务的治理公告，列出六类重点治理对象，禁止境外大模型账号交易，以及接口密钥、中转服务和调用额度交易。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家 12 月 11 日报道，闲鱼官方当天发布关于规范 AI 相关商品及服务的治理公告，明确重点治理范围、发布与交易要求及处理方式。公告依据《生成式人工智能服务管理暂行办法》等法规制定，旨在维护平台交易秩序，并列出六类重点治理对象。",
+            "第一类是境外大模型相关商品及服务。平台禁止发布或交易境外大模型账号买卖、出租、共享服务，会员订阅代购、代充值服务，以及代注册、代下载、代部署等服务。涉及产品包括但不限于 ChatGPT、Claude、Gemini、Sora。用改名、谐音或暗语发布、实际提供上述服务的，同样属于治理范围。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "其余治理范围",
+          "paras": [
+            "公告还禁止发布或交易大模型接口密钥，以及通过中转站、代理接口、镜像接口等方式提供调用能力的商品，不区分境内境外模型。以 token 计量的调用额度同样禁止交易，无论以额度、积分、充值还是兑换码名义交付。",
+            "其余类别包括以绕过内容安全限制为目的的工具、教程和服务，以删除或隐匿依法应保留的 AI 生成内容标识为目的的商品，以及利用 AI 实施深度伪造、批量骚扰、学术不端或投毒攻击的工具和服务。平台核实后将删除违规商品，视情节限制发布或冻结账号。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "",
+      "image_source": "",
+      "image_origin_url": "",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n83a565507c1d",
+      "category": "应用案例",
+      "importance": 1,
+      "verified": false,
+      "title": "苹果上海企业活动展示四家公司如何在 Mac 和 iPad 上运行端侧 AI",
+      "original_title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "summary": "IT之家报道，12 月初苹果在上海举办 Apple at Work 活动，三顿半、哈啰、小鹏和汪氏皮影分享如何把 AI 模型放进 Mac 和 iPad，并接入日常工作流。案例覆盖门店清点、运维识别、闲置算力和非遗数字化。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/757.htm",
+          "is_primary": false,
+          "published_at": "2026-12-11T21:27:03+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T21:27:03+08:00",
+      "updated_at": "2026-12-11T21:27:03+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "苹果上海企业活动展示四家公司的端侧 AI 用法",
+      "lead_zh": "苹果在上海举办面向企业的活动，三顿半、哈啰、小鹏和汪氏皮影分享如何在 Mac 和 iPad 上运行端侧 AI，并接入日常工作。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IT之家报道，12 月初苹果在上海举办 Apple at Work 活动，面向企业客户展示商务方案和案例。到场分享的四家企业是三顿半、哈啰、小鹏和汪氏皮影，分别介绍如何把 AI 模型放进自家的 Mac 和 iPad。",
+            "三顿半的字母系列有 **26** 款风味，散买结账时店员要逐颗清点。现在店员拍照后，本地图像识别模型按字母列出数量。现场分享称，门店识别准确率约 **95%**，回收场景可达 **99.5%**。其空罐回收项目累计回收超过 **4800 万** 颗，全国只部署一台 Mac mini 做统计。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "其他企业案例",
+          "paras": [
+            "哈啰全国每天产生两万多笔故障工单，视觉模型在办公用的 MacBook Pro 上识别 **26** 类故障。小鹏把集团内部 **4000** 多台 Mac 接入共享算力池，只承担推理。现场演示中，**6** 台设备把一份约 **1 万** 字的资料拆成 **546** 段并行翻译，约 **30** 秒完成，单机处理约需 **3** 分钟。",
+            "汪氏皮影设置了五个本地智能体，并已完成 **238** 件老皮影的数字修补。主理人党飞华表示，生成的图形可以开源，但训练数据必须留在本地。报道认为，端侧方案更适合数据敏感、任务重复、响应要求高、且不需要超大参数模型的场景。"
+          ],
+          "sources": [
+            "IT之家"
+          ]
+        }
+      ],
+      "image_url": "img/860e548dd000404270ce188d633a5755558da81a.jpg",
+      "image_source": "IT之家",
+      "image_origin_url": "https://img.ithome.com/newsuploadfiles/2026/12/0c61cb77-f5f7-455f-bcd1-5b1e8284a422.jpg",
+      "fulltext_status": "",
+      "read_minutes": 0
+    },
+    {
+      "id": "n704abe9d6f54",
+      "category": "政策与安全",
+      "importance": 1,
+      "verified": false,
+      "title": "评论文章主张机器没有权利，企业应为机器行为负责",
+      "original_title": "Humans Have Rights. Machines Do Not",
+      "summary": "IEEE Spectrum 转载的评论文章讨论人工智能公司在诉讼中的说法。文章回顾 Character.AI 曾请求法院驳回一起诉讼，理由包括聊天机器人的话属于受保护言论。作者主张，制造和部署机器的公司必须为机器所做的事负责。",
+      "facts": [],
+      "claims": [],
+      "analysis": [],
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+          "is_primary": false,
+          "published_at": "2026-12-11T21:06:01+08:00"
+        }
+      ],
+      "published_at": "2026-12-11T21:06:01+08:00",
+      "updated_at": "2026-12-11T21:06:01+08:00",
+      "status": "normal",
+      "summary_mode": "ai",
+      "title_zh": "评论文章主张机器没有权利，公司应为输出负责",
+      "lead_zh": "一篇评论文章讨论人工智能公司在诉讼中把模型输出说成受保护言论的做法。作者主张，制造和部署机器的公司必须为机器的行为负责。",
+      "body_zh": [
+        {
+          "kind": "facts",
+          "heading": "发生了什么",
+          "paras": [
+            "IEEE Spectrum 转载了一篇原发于 Tech Policy Press 的文章，作者是哈佛肯尼迪学院和多伦多大学的学者 Bruce Schneier。文章回顾，去年 Character.AI 请求佛罗里达一家联邦法院驳回一起不当致死诉讼。诉讼由一名十四岁男孩的母亲提起，男孩在与该公司聊天机器人对话数月后自杀。",
+            "公司提出两点理由：一是聊天机器人的话属于言论，用户有第一修正案权利去接收；二是 Character.AI 是服务而不是产品，因此产品责任法管不到它。文章写道，**2025** 年 **5** 月，法官 Anne Conway 对这两点都没有采纳。"
+          ],
+          "sources": [
+            "IEEE Spectrum"
+          ]
+        },
+        {
+          "kind": "claims",
+          "heading": "作者怎么说",
+          "paras": [
+            "文章说，今年春天，马斯克的 xAI 告诉科罗拉多一家联邦法院，构建 Grok 的每项选择都是表达行为，Grok 的输出属于受保护言论。作者认为，输出造成伤害时，公司否认责任；一旦要追究责任，同样的输出又被说成言论。",
+            "作者主张，机器生成的文本是产品，建造模型的公司应当负责。文章提出的规则是：制造和部署机器的公司，必须为机器所做的事负责。作者还写道，权利属于人类，机器再聪明，也应当由制造它们的人来负责。"
+          ],
+          "sources": [
+            "IEEE Spectrum"
+          ]
+        }
+      ],
+      "image_url": "img/35a15551ebe351c12d3fec0ba28fe66b4f616750.jpg",
+      "image_source": "IEEE Spectrum",
+      "image_origin_url": "https://spectrum.ieee.org/media-library/human-hand-and-robot-hand-holding-balanced-scales.jpg?id=68858998&width=980",
+      "fulltext_status": "",
+      "read_minutes": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "nab338dccaee2",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "阿里通义团队发布 Qwen-SVG，用代码生成图像、动画、文字和声音",
+  "original_title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+  "summary": "The Decoder 报道，阿里巴巴通义团队发布 Qwen-SVG。该模型把图像、动画、字幕和声音都写成代码，生成的短卡通场景可以在浏览器中播放。团队尚未公布基准测试，也没有发布模型权重。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "is_primary": false,
+      "published_at": "2026-12-12T01:47:29+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T01:47:29+08:00",
+  "updated_at": "2026-12-12T01:47:29+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "通义团队发布 Qwen-SVG，用代码生成多媒体场景",
+  "lead_zh": "阿里巴巴通义团队发布 Qwen-SVG，用代码生成图像、动画、字幕和声音。生成的短场景可在浏览器播放，团队尚未公布基准，也未发布权重。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "The Decoder 报道，阿里巴巴通义团队发布 Qwen-SVG，让模型用代码写出短卡通场景，画面、动画、字幕和声音放在同一个可在浏览器播放的文件里。多模态模型通常把图像和音频映射到难以解释的内部数值表示，而这一模型改用代码表示文字、图像、视频和声音。",
+        "代码中的每个元素都说明要渲染什么，并且可以直接编辑。团队展示了把照片变成矢量图、一只动画蝴蝶，以及带动作、字幕和配音的卡通场景。每个示例都可以下载为 SVG 文件。图形用路径和基本形状绘制，动作用 SVG 动画或 CSS 关键帧完成。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "声音如何编码",
+      "paras": [
+        "据报道，团队为声音设计了 CodeAudio 格式，把语音、音效或音乐切成短的重叠时间窗，每个窗口表示为一组余弦波之和。背景噪声按 **11** 个频带单独描述，播放时由 JavaScript 解码器还原波形。",
+        "一段略多于 **7.3 万** 个采样点的语音，对应 **107** 行代码。报告覆盖九项任务，但团队尚未公布基准或与其他模型的比较，也没有发布权重，基础模型、训练数据和模型规模也未说明。"
+      ],
+      "sources": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "image_url": "img/9b2b25218a7e4f4848a3e84aa0c43ea8e2efcb8a.jpg",
+  "image_source": "The Decoder",
+  "image_origin_url": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

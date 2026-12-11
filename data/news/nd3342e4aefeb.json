@@ -1,0 +1,56 @@
+{
+  "id": "nd3342e4aefeb",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": false,
+  "title": "谷歌发布两款语音转写模型，DeepMind 推出 AlphaFold Kinome",
+  "original_title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+  "summary": "量子位报道，谷歌发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1，分别负责录音转写和实时语音转录，并同时介绍 DeepMind 的 AlphaFold Kinome。录音转写单次最长支持 8 小时，实时模型登上相关流式榜单第一。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "is_primary": false,
+      "published_at": "2026-12-11T22:12:47+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T22:12:47+08:00",
+  "updated_at": "2026-12-11T22:12:47+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "谷歌发布两款语音转写模型和新的蛋白信号模型",
+  "lead_zh": "谷歌发布两款语音模型，分别处理录音转写和实时转录，并介绍 DeepMind 的 AlphaFold Kinome。录音转写单次最长支持 8 小时音频。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "量子位报道，谷歌一次发布三样新东西：负责录音文件转写的 Gemini Transcribe 1、负责实时语音转录的 Gemini Transcribe Live 1，以及 DeepMind 的新分子生物学模型 AlphaFold Kinome。",
+        "报道称，Gemini Transcribe 1 单次最长支持 **8 小时** 音频，一小时录音转录价格为 **0.19 美元**，比上一代便宜近 **37%**，速度还快了 **30%**。Live 1 支持 **88** 种语言，Transcribe 1 支持 **93** 种语言。两款模型都原生支持普通话和粤语。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "模型与开放数据",
+      "paras": [
+        "报道称，Live 1 在 Voice Arena 流式榜上排名第一，并针对电话音质、嘈杂背景、突然打断和长串字母数字做了优化。开发者可通过 Gemini API 和 Google AI Studio 调用，并有免费额度。免费层提交的数据可能被用于改进产品。",
+        "AlphaFold Kinome 不再只预测蛋白质结构，而是尝试找出蛋白质之间如何传递信号。报道称，谷歌配合欧洲生物信息研究所，公开了超过 **1.5 亿** 条预测数据，面向非商业科研免费开放。在 **372** 种人类活跃激酶的盲测中，模型把正确激酶排到中位第 **12** 名。"
+      ],
+      "sources": [
+        "量子位"
+      ]
+    }
+  ],
+  "image_url": "",
+  "image_source": "",
+  "image_origin_url": "",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

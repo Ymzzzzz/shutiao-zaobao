@@ -1,0 +1,172 @@
+{
+  "id": "ne9e709dd7903",
+  "category": "大模型与产品",
+  "importance": 2,
+  "verified": true,
+  "title": "Mozilla 用 GPT-6 Cyber 在约三周内发现 146 个 Firefox 缺陷",
+  "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "summary": "OpenAI 客户案例称，Mozilla 在约三周的测试中用 GPT-6 Cyber 发现 146 个 Firefox 缺陷，其中 17 个为高严重级别。团队先验证问题，再由浏览器工程师评估证据、完成补丁，并经另一名工程师复核后合入代码。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "火狐团队用安全模型发现 146 个浏览器缺陷",
+  "lead_zh": "Mozilla 在约三周测试中用 GPT-6 Cyber 发现 146 个 Firefox 缺陷，其中 17 个为高严重级别。结果要经过验证，再由浏览器工程师评估并完成修复。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "OpenAI 的客户案例介绍，Mozilla 使用 GPT-6 Cyber 在已经加固数十年的 Firefox 中寻找新漏洞。在针对当前代码、历时约 **三周** 的测试中，Mozilla 报告发现 **146** 个缺陷，其中 **17** 个为高严重级别。",
+        "团队围绕该模型搭建智能体工作流，检查代码，用模糊测试工具验证可疑漏洞，并生成可复现的测试用例和建议修复。验证后的发现进入工程评审，由浏览器工程师完成补丁，再经另一名工程师复核后合入。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "Mozilla 怎么说",
+      "paras": [
+        "发现必须通过确定性检查，例如生成能让 Firefox 崩溃的测试用例。第二个智能体再判断发现是否有效，并按威胁模型评估严重程度。据 Grinstead 称，经过这两道关口，误报率非常低。",
+        "据 Grinstead 称，Mozilla 现在发现和修复的缺陷都大约是 **2025** 年的 **八倍**。他还表示，该模型曾找出绕过现有防护的方法，说明一些原先被认为低风险的漏洞实际上是高严重级别。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "变体扫描",
+      "paras": [
+        "案例提到，双方合作曾帮助 Mozilla 在 **2026** 年 Pwn2Own 前发布修复。据 Grinstead 称，当场没有参赛者成功攻破 Firefox。一次变体扫描使用 **198** 个目标，发现 **14** 个新缺陷，其中 **3** 个为高严重级别。"
+      ],
+      "sources": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "image_url": "img/d67f2ed5787d52c70c50e9ea7e8730cde4f6d5cd.jpg",
+  "image_source": "OpenAI News",
+  "image_origin_url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+  "fulltext_status": "ok",
+  "read_minutes": 4,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "",
+    "author_title_zh": "",
+    "published_at": "2026-12-03",
+    "title_en": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
+    "title_zh": "Mozilla 如何使用 GPT‑6 Cyber 发现 146 个 Firefox 缺陷",
+    "dek_en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "dek_zh": "Mozilla 报告称，在使用 GPT-6 Cyber 进行约三周的测试中发现了 146 个 Firefox 缺陷。其浏览器工程师会评估这些发现，并在修复到达用户之前审查修复。",
+    "word_count_zh": 1467,
+    "read_minutes": 4,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "Mozilla 使用 GPT‑6 Cyber 在 Firefox 中识别新的漏洞，而这是一款它花了数十年加固的浏览器。在对当前 Firefox 代码进行约三周的测试中，Mozilla 报告发现了 146 个缺陷，其中 17 个为高严重程度。",
+        "en": "Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity."
+      },
+      {
+        "t": "p",
+        "zh": "该团队围绕 GPT‑6 Cyber 构建了一个智能体工作流，用于检查 Firefox 代码、用 Mozilla 的模糊测试工具测试疑似漏洞，并生成可复现的测试用例和建议修复。经过验证的发现会进入 Mozilla 的工程审查流程：浏览器工程师评估证据、制定最终补丁，并在合并进 Firefox 代码库之前由另一名工程师审查。这一流程把经过验证的发现转化为保护 Firefox 数百万用户的安全改进。",
+        "en": "The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase. This process turns validated findings into security improvements that protect Firefox’s millions of users."
+      },
+      {
+        "t": "p",
+        "zh": "“我们修复的每一个漏洞都会让 Firefox 对用户更安全。像 GPT-6 Cyber 这样的 OpenAI 网络安全模型，帮助我们的工程师发现更多缺陷、修复它们，并向数百万用户发布安全更新。”",
+        "en": "“Every vulnerability we fix makes Firefox safer for our users. OpenAI cyber models, like GPT-6 Cyber, help our engineers find more bugs, fix them, and ship security updates to millions of users.”"
+      },
+      {
+        "t": "h",
+        "zh": "用 GPT‑6 Cyber 发现并验证漏洞",
+        "en": "Finding and verifying vulnerabilities with GPT‑6 Cyber"
+      },
+      {
+        "t": "p",
+        "zh": "Mozilla 围绕其安全研究人员已经在使用的测试工具构建了这一工作流，并用一个围绕 Codex SDK 的薄 Python 封装提供编排。该流水线把对选定代码的扫描、提交扫描，以及针对已知缺陷相关模式的搜索结合起来。Mozilla 的技术文档和威胁模型指导目标选择，同时还会考虑文件级风险因素，例如内存安全以及是否暴露于网页内容。",
+        "en": "Mozilla built the workflow around testing tools its security researchers already used, with a thin Python wrapper around the Codex SDK providing orchestration. The pipeline combines scans of selected code with commit scans and searches for patterns related to known bugs. Mozilla’s technical documentation and threat model guide target selection, alongside file-level risk factors such as memory safety and exposure to web content."
+      },
+      {
+        "t": "p",
+        "zh": "每个目标都会交给一个位于独立虚拟机中的智能体，该智能体可以访问 Firefox 源代码和 Mozilla 的模糊测试工具。智能体会提出关于潜在漏洞的理论并加以测试。一项发现必须通过确定性检查，例如生成一个能使 Firefox 崩溃的测试用例。第二个智能体会检查该发现是否有效，包括第一个智能体是否修改了代码来制造崩溃，并根据 Mozilla 的威胁模型评估其严重程度。“在这两道关卡之间，我们实际上有极低的误报率，”Grinstead 说。",
+        "en": "Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says."
+      },
+      {
+        "t": "p",
+        "zh": "该流水线还会生成建议补丁和测试用例。浏览器工程师评估证据，并检查补丁是否解决了根本问题，而不只是所展示的崩溃。工程师做出必要修改后，将修复提交给另一名工程师审查，审查内容还包括代码规范和回归测试。",
+        "en": "The pipeline also produces a suggested patch and test case. A browser engineer evaluates the evidence and checks whether the patch addresses the underlying problem, rather than only the demonstrated crash. The engineer makes any necessary changes and submits the fix for another engineer’s review, which also covers code conventions and regression testing."
+      },
+      {
+        "t": "p",
+        "zh": "“可复现的测试用例和修好的补丁让我们的工程师掌握主动权，同时帮助他们迅速把修复交付出去。”",
+        "en": "“Reproducible test cases and fixed patches keep our engineers in the driver's seat, but help them get fixes out the door quickly.”"
+      },
+      {
+        "t": "p",
+        "zh": "Mozilla 利用这些工作中的反馈来改进流水线。团队汇集来自 Bugzilla、Slack 和代码审查的评论，以找出生成的补丁和报告中反复出现的问题。例如，如果工程师需要为某个特定测试框架编写测试，团队可以把这项指导加入智能体的指令。工程师日常的审查工作成为改进后续运行的来源。在 Mozilla 更广泛的安全计划中，发现和修复都有大幅增加。",
+        "en": "Mozilla uses the feedback from that work to improve the pipeline. The team brings together comments from Bugzilla, Slack, and code review to identify recurring problems in generated patches and reports. If engineers need a test written for a particular harness, for example, the team can add that guidance to the agent’s instructions. Engineers’ everyday review work becomes a source of improvements to future runs. Across Mozilla’s broader security program, both discovery and fixes have increased substantially."
+      },
+      {
+        "t": "p",
+        "zh": "“我们发现的缺陷大约是 2025 年的八倍。同样重要的是，我们修复的数量也大约是八倍。”",
+        "en": "“We’re finding roughly eight times as many bugs as in 2025. Just as importantly, we’re fixing roughly eight times as many, too.”"
+      },
+      {
+        "t": "p",
+        "zh": "Mozilla 与 OpenAI 的合作此前已经帮助它在 2026 年 Pwn2Own 黑客竞赛之前发布修复。在活动前不久，OpenAI 的网络安全团队报告了一些漏洞，Mozilla 修复了这些漏洞，并将其纳入更新后的 Firefox 版本。据 Grinstead 称，一些已登记的攻击依赖的正是这些相同的缺陷，而没有参赛者在该活动上成功攻破 Firefox。",
+        "en": "Mozilla’s collaboration with OpenAI had already helped it ship fixes ahead of the 2026 Pwn2Own hacking competition. Shortly before the event, OpenAI’s cyber team reported vulnerabilities that Mozilla fixed and moved into updated Firefox releases. According to Grinstead, some registered attacks relied on those same bugs, and no competitor successfully compromised Firefox at the event."
+      },
+      {
+        "t": "h",
+        "zh": "架构加固与变体扫描",
+        "en": "Architectural hardening and variant scanning"
+      },
+      {
+        "t": "p",
+        "zh": "除了发现新缺陷，GPT‑6 Cyber 还改变了 Mozilla 处理已知问题的方式。在一些情况下，GPT‑6 Cyber 找到了绕过现有安全防护的方法，表明先前被认为低风险的漏洞实际上是高严重程度。“GPT‑6 Cyber 帮助我们优先处理最重要的漏洞，并识别我们可以在哪些地方加强 Firefox 的分层防御，”Grinstead 说。",
+        "en": "In addition to finding new bugs, GPT‑6 Cyber has changed how Mozilla approaches known issues. In some cases, GPT‑6 Cyber has found ways around existing security protections, revealing that vulnerabilities previously considered low-risk were actually high-severity. “GPT‑6 Cyber helps us prioritize the vulnerabilities that matter most and identify where we can strengthen Firefox’s layered defenses,” Grinstead says."
+      },
+      {
+        "t": "p",
+        "zh": "Mozilla 也使用 GPT‑6 Cyber 进行变体扫描，即智能体在整个代码库中搜索与已知安全缺陷相关的模式。在一次运行中，团队使用了由 2023 年修复的高严重程度缺陷衍生出的 198 个目标，发现了 14 个新缺陷，其中包括三个被评为高严重程度的缺陷。在团队的扫描计划中，变体扫描占九月所发现缺陷的大多数，使其成为 Mozilla 方法的核心部分。",
+        "en": "Mozilla uses GPT‑6 Cyber for variant scans as well, where the agent searches for patterns related to known security bugs across the codebase. In one run, the team used 198 targets derived from high-severity bugs fixed in 2023 and found 14 new bugs, including three rated high-severity. Across the team’s scanning program, variant scans accounted for the majority of bugs found in September, making them a central part of Mozilla’s approach."
+      },
+      {
+        "t": "p",
+        "zh": "Mozilla 目前专注于改进建议补丁，并扩展提交扫描，以发现新加入代码中的漏洞。“我们正在朝着浏览器安全缺陷变得极难发现的未来努力，”Grinstead 说。“我们不知道具体何时能到达那里，但那会是一个比我们出发时更好的世界。”",
+        "en": "Mozilla is now focused on improving suggested patches and expanding commit scanning to catch vulnerabilities in newly added code. “We’re working toward a future where browser security bugs are tremendously hard to find,” Grinstead says. “We don’t know exactly when we’ll get there, but that would be a better world than the one we started with.”"
+      },
+      {
+        "t": "h",
+        "zh": "加入工作的新时代",
+        "en": "Join the new era of work"
+      },
+      {
+        "t": "h",
+        "zh": "获取 OpenAI for Business 更新",
+        "en": "Get OpenAI for Business updates"
+      },
+      {
+        "t": "p",
+        "zh": "产品更新、实用指南、即将举行的活动等。",
+        "en": "Product updates, practical guides, upcoming events, and more."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "n347d71f1c41d",
+  "category": "大模型与产品",
+  "importance": 1,
+  "verified": true,
+  "title": "Hugging Face 发布工具，把 S3 数据大规模复制到存储桶",
+  "original_title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "summary": "Hugging Face 发布开源工具 hf-s3ream，把 Amazon S3 中的数据复制到 Hugging Face 存储桶。复制在按分钟计费的 HF Jobs 上并行进行，不经过用户电脑。最大一次测试复制了超过 1000 TiB、共 1170 万个文件，用时不到 6 小时。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "Hugging Face 发布工具，大规模复制 S3 数据",
+  "lead_zh": "Hugging Face 发布开源工具 hf-s3ream，把 Amazon S3 数据复制到其存储桶。复制在云端任务上并行完成。最大测试复制超过 1000 TiB，用时不到 6 小时。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Hugging Face 发布 hf-s3ream，用于把 AWS S3 存储桶中的数据复制到 Hugging Face 存储桶。可以从终端或网页启动，复制本身在按分钟计费的 HF Jobs 上运行，多个任务分担工作，数据不经过用户的电脑或网络。",
+        "工具面向数 TB、数十万个文件的大数据集，并且开源。关闭终端或浏览器后，复制仍会继续。开始前会给出预计时间和费用，结束后再检查目标位置。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "性能与适用场景",
+      "paras": [
+        "据 Hugging Face 称，写入使用 Hub 的 Xet 存储，只上传对方还没有的数据块，失败重试或再次复制时不必重复上传已有数据。最大一次测试复制了超过 **1000 TiB**、共 **1170 万** 个文件，用时不到 **6 小时**，每 TiB 的任务费用不到 **1 美元**。",
+        "文章比较了挂载 S3 后同步、用 rclone 经兼容网关传输，以及在任务中跑脚本等方式。如果现有方法已经够用，可以继续使用。hf-s3ream 针对的是中间那台机器成为瓶颈的情况。"
+      ],
+      "sources": [
+        "Hugging Face Blog"
+      ]
+    }
+  ],
+  "image_url": "img/9d6e50459167b73f8e0633e9c9005e48469bd02b.jpg",
+  "image_source": "Hugging Face Blog",
+  "image_origin_url": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

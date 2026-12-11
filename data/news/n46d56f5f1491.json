@@ -1,0 +1,56 @@
+{
+  "id": "n46d56f5f1491",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文拆解前沿语音识别模型的训练选择",
+  "original_title": "How to Train a Frontier LLM-based ASR Model",
+  "summary": "一篇论文指出，公开语音识别榜单多由声学编码器加大语言模型的系统占据，训练阶段类似预训练、监督微调和强化学习，但技术报告往往省略训练和消融细节。作者端到端搭建了一套系统，并报告哪些选择会改善或损害词错误率。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.15931",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文端到端拆解前沿语音识别模型训练",
+  "lead_zh": "论文指出前沿语音识别系统的训练细节常被技术报告省略。作者端到端搭建一套系统并做消融，所得模型在十亿参数级别的英语语音识别中达到当前最佳。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文指出，公开的自动语音识别榜单，主要由把声学编码器接到预训练大语言模型上的系统占据。这些模型的训练阶段与大语言模型相似，包括预训练、监督微调和强化学习。",
+        "作者认为，当前最佳语音识别模型的进展，几乎只通过技术报告记录，而报告省略了许多训练和消融细节，因此不清楚究竟哪些决定带来了前沿表现。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么做",
+      "paras": [
+        "为弥补这一空白，作者端到端搭建了一套这样的系统：先用 CTC 预训练声学编码器，再对适配器和语言模型解码器做监督微调，最后用 GRPO 对解码器做强化学习后训练。",
+        "据摘要称，他们在每个阶段都对设计空间做了消融和扫描，并报告哪些结构和训练选择会改善或损害词错误率。所得模型在十亿参数级别的竞争系统中，英语语音识别达到当前最佳表现。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/c28d0408864003b91f40e48c2429d2c572863621.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15931.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

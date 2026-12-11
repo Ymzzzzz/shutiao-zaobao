@@ -1,0 +1,167 @@
+{
+  "id": "ndd771960aa9c",
+  "category": "研究与论文",
+  "importance": 2,
+  "verified": true,
+  "title": "谷歌 DeepMind 发布两种模型，可在毫秒级缓解电网拥堵",
+  "original_title": "Easing power grid congestion",
+  "summary": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级寻找绕开输电瓶颈的路径。在基于真实美国输电网的模拟中，CANOS-PST 把线路过载总量降低 31%，速度比传统优化方法快两到三个数量级。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "is_primary": true,
+      "published_at": "2026-12-11T22:59:34+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T22:59:34+08:00",
+  "updated_at": "2026-12-11T22:59:34+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "DeepMind 发布两种模型，毫秒级缓解电网拥堵",
+  "lead_zh": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商在毫秒级找到绕开输电瓶颈的路径。模拟中前者将线路过载总量降低 31%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch，帮助电网运营商更快缓解电力拥堵。即使发电量足够，输电容量也可能不够。线路超过承载限度就会过热，运营商因此常常调整电厂出力。",
+        "文章写道，**2025** 年美国电网拥堵成本超过 **170 亿美元**，欧洲 **2024** 年估计达到 **89 亿欧元**，这些成本往往落到用户身上。日常运行中，运营商常临时下调瓶颈一侧的发电。能改道输电的其他方法，往往慢到来不及实际使用。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "模型怎么做",
+      "paras": [
+        "据 DeepMind 称，两个模型输入电网某一时刻的状态。CANOS-PST 预测移相变压器设置，CANOS-Switch 预测变电站开关开合。它们把图神经网络和可微潮流求解器结合，用来预测电力流动。",
+        "在有 **29** 台移相变压器的合成网络上，CANOS-PST 把线路过载总量降低 **31%**，与传统优化器相当，但快 **2 到 3 个数量级**。在有 **15** 个开关的网络上，CANOS-Switch 把过载降低 **21%**，高于快速近似求解器的 **10%**，并与较慢优化器的 **20%** 相当。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    },
+    {
+      "kind": "analysis",
+      "heading": "落地还有距离",
+      "paras": [
+        "DeepMind 表示，从研究走到真实电网仍有不少工作。两个模型分别控制两类设备，而真实控制室会同时协调多种设备。进入控制室前，还需要领域专家做离线测试，并与实际运行对比。"
+      ],
+      "sources": [
+        "Google DeepMind Blog"
+      ]
+    }
+  ],
+  "image_url": "img/52d8c2146b53b1a2829c277647435094fe918960.jpg",
+  "image_source": "Google DeepMind Blog",
+  "image_origin_url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+  "fulltext_status": "ok",
+  "read_minutes": 5,
+  "fulltext": {
+    "status": "ok",
+    "source_lang": "en",
+    "author": "The Energy Grids Team",
+    "author_title_zh": "",
+    "published_at": "2026-12-11",
+    "title_en": "Easing power grid congestion",
+    "title_zh": "缓解电网拥堵",
+    "dek_en": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+    "dek_zh": "CANOS-PST 和 CANOS-Switch 是受物理约束的机器学习模型，帮助电网运营商在毫秒级缓解电网拥堵。",
+    "word_count_zh": 1723,
+    "read_minutes": 5,
+    "omitted_note": "",
+    "disclaimer_zh": "本文由 AI 按原文正文逐段翻译，表格、代码等内容可能未收录；如有出入以原文为准。图片与视频版权归原作者，仅供个人学习交流。",
+    "blocks": [
+      {
+        "t": "p",
+        "zh": "介绍两种可在毫秒级帮助缓解电网拥堵的新方法",
+        "en": "Introducing two new methods that help relieve power grid congestion in milliseconds"
+      },
+      {
+        "t": "p",
+        "zh": "今天，我们介绍两个新的机器学习模型 CANOS-PST 和 CANOS-Switch，它们可以帮助电网运营商在传统工具所需时间的一小部分内缓解电力拥堵。通过找到更聪明的方式让电力绕开瓶颈，这些模型可以支持更可负担、更可靠、更清洁的能源。",
+        "en": "Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy."
+      },
+      {
+        "t": "p",
+        "zh": "随着用电需求增长，电网面临一个问题：即使它们有足够的电力满足需求，也往往缺乏把这些电力输送到需要之处的输电容量。这个问题称为拥堵：每条电力线路只能承载有限的功率，超过这一限度就会开始过热。由于哪怕一条过载线路也会威胁整个电网的安全，运营商必须采取行动，例如削减或调整发电厂出力，以应对拥堵。",
+        "en": "As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion."
+      },
+      {
+        "t": "p",
+        "zh": "这些行动往往代价高昂：2025 年，美国电网拥堵成本超过 170 亿美元，而欧洲拥堵管理成本在 2024 年估计达到 89 亿欧元（8.9 billion）。不幸的是，消费者往往直接通过电费，或间接通过供应合同中包含的溢价来承担这些成本。",
+        "en": "These actions are often costly: in 2025, U.S. grid congestion costs exceeded $17 billion, while European congestion management reached an estimated â¬8.9 billion in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts."
+      },
+      {
+        "t": "p",
+        "zh": "在日常运行中，运营商通常通过对发电计划做最后时刻的调整来缓解拥堵：在瓶颈一侧降低发电，在另一侧提高发电。虽然有办法在不付出这种代价的情况下重新分配电力，但这些方法在实践中往往太慢。借助 CANOS-PST 和 CANOS-Switch，我们应对这一权衡：在基于现实网络的仿真中，我们的模型能在毫秒级找到路由方案——比常规方法快几个数量级，并且不依赖代价高昂的发电调整。",
+        "en": "In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic networks, our models find routing options in millisecondsâorders of magnitude faster than conventional methods and without relying on costly generation changes."
+      },
+      {
+        "t": "h",
+        "zh": "应对能源电网拥堵",
+        "en": "Tackling energy grid congestion"
+      },
+      {
+        "t": "p",
+        "zh": "电网往往有尚未利用的容量：只有少数线路过载，而相邻线路仍有余量。电网运营商可以用两种策略把电力转移到那些未拥堵的线路上：潮流控制，即引导每条输电线路上传输多少电力；以及拓扑优化，即改变电网的连接方式。我们的模型专注于操控实现这两种方法的硬件：用于潮流控制的移相变压器（PST），以及用于拓扑优化、在变电站内打开或闭合连接的开关。",
+        "en": "Grids often have untapped capacity, where only a few lines are overloaded while headroom remains on neighboring lines. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each transmission line, and topology optimization, which changes how the power grid is connected. Our models focus on steering hardware that implements each approach: phase-shifting transformers (PSTs) for power flow control, and switches that open or close connections within substations for topology optimization."
+      },
+      {
+        "t": "p",
+        "zh": "调整单个 PST 或一个开关会影响整个网络，并可能在电网中产生更广泛的影响。传统优化器可以追踪这些影响，但它们必须在求解交流电物理规律的同时，处理大量可能的设置组合。由于这一过程非常慢，即使现有硬件本可以清除瓶颈，运营商仍会退回到昂贵的发电机调整。",
+        "en": "Adjusting a single PST or a switch affects the whole network, and can create wider effects across the grid. Traditional optimizers can trace those effects, but they must solve the physics of alternating current alongside vast combinations of possible settings. Because this process is very slow, operators fall back on expensive generator adjustments even when existing hardware could have cleared the bottleneck."
+      },
+      {
+        "t": "p",
+        "zh": "CANOS-PST 和 CANOS-Switch 是受物理约束的模型，能够以足够快的速度求解这些优化问题，适用于真实世界的电网规模。",
+        "en": "CANOS-PST and CANOS-Switch are physics-constrained models that can solve these optimization problems fast enough for real-world grid scales."
+      },
+      {
+        "t": "p",
+        "zh": "两个模型都以电网的一张快照作为输入，特征包括整体布局以及特定节点的需求和发电。然后，它们通过结合图神经网络和内嵌的可微分潮流求解器，预测物理上有效的电网控制设置——CANOS-PST 预测 PST 设置，CANOS-Switch 预测变电站开关的开或闭——这意味着它们能够准确建模并预测电力如何在网络中流动。",
+        "en": "Both models take a snapshot of the grid as input, with features like overall layout and the demand and generation at particular points. They then predict physically valid grid control settings â PST settings for CANOS-PST, and open or closed substation switches for CANOS-Switch â by pairing a graph neural network and an embedded differentiable power flow solver, which means they can accurately model and predict how power flows across a network."
+      },
+      {
+        "t": "p",
+        "zh": "我们在模拟现实美国输电网络的合成数据集以及 ARPA-E Grid Optimization Competition 的数据上测试了两个模型。在一个拥有一千多个变电站、数千条线路和 29 个 PST 的合成网络上，CANOS-PST 将线路过载总量降低了 31%，与传统优化器相当，但速度快 2–3 个数量级。在一个有 15 个开关的类似网络上，CANOS-Switch 将过载降低了 21%——是快速近似求解器（10%）的两倍多，并与较慢但准确的优化器（20%）相当——同时具有相近的加速幅度。",
+        "en": "We tested both models on synthetic datasets modeled on realistic U.S. transmission networks and data from the ARPA-E Grid Optimization Competition. On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2â3 orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cuts overloads by 21% â more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) â at similar speedups."
+      },
+      {
+        "t": "p",
+        "zh": "这些结果表明，我们的模型可以通过研究数千种优化 PST 设置和网络拓扑的可能情景来帮助电网运营商，而传统优化器分析这些情景则太慢。",
+        "en": "These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze."
+      },
+      {
+        "t": "h",
+        "zh": "合作推动现实影响",
+        "en": "Partnering for real-world impact"
+      },
+      {
+        "t": "p",
+        "zh": "CANOS-PST 和 CANOS-Switch 是我们不断壮大的电网机器学习工具家族的一部分，并建立在我们的 CANOS 模型之上；该模型通过优化发电机调度来降低成本。",
+        "en": "CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our CANOS model, which optimizes generator dispatch to lower costs."
+      },
+      {
+        "t": "p",
+        "zh": "把求解时间降到毫秒级，改变了电网工具能做的事情。短期来看，它可以帮助运营商清除日常瓶颈，而不浪费清洁电力或增加消费者成本。长期来看，这可以通过证明可再生能源不会受拥堵限制，帮助打开更多可再生能源选项。例如，当规划者运行仿真，审查新的太阳能或风电场提案是否会造成拥堵时，一个原本可能被否决的项目，可以通过对 PST 或开关的细致控制而被接纳。虽然传统方法对这一审查过程来说太慢，但 CANOS-PST 和 CANOS-Switch 可以帮助发现那些尚未利用的容量。",
+        "en": "Moving solve times down to milliseconds changes what grid tools can do. In the short term, it could help operators clear daily bottlenecks without wasting clean power or increasing costs for consumers. In the long term, this could help open up more renewable energy options by demonstrating they would not be limited by congestion. For example, when planners run simulations to screen new solar or wind farm proposals for congestion, a project that might otherwise be turned down could be accommodated through careful control of PSTs or switches. While traditional methods are too slow for this screening process, CANOS-PST and CANOS-Switch can help uncover that untapped capacity."
+      },
+      {
+        "t": "p",
+        "zh": "从研究走向实际电网运行，仍有大量工作要做。虽然这两个新模型分别控制 PST 和开关，但真实的控制室会协调多种类型的设备。把这一方法扩展到联合协调更多电网控制，是从现有线路中释放更多容量的自然下一步。在任一模型能够部署到控制室之前，必须由领域专家通过严格的离线测试，并与实际运行进行比较来评估。",
+        "en": "There is still significant work to move from research to live grid operations. While these two new models control PSTs and switches separately, real control rooms coordinate multiple types of equipment together. Extending this approach to jointly coordinate additional grid controls is a natural next step to unlock even more capacity from existing lines. Before either model can be deployed in control rooms, it must be evaluated by domain experts with rigorous offline testing and comparisons against live operations."
+      },
+      {
+        "t": "p",
+        "zh": "我们期待与输电系统运营商、能源研究人员以及更广泛的电力系统社区合作。结合我们在能源天气预报方面的工作，我们希望这些工具为所有人开辟通往可靠、可负担和清洁电力的新路径。如有问题，请联系：canos-grid-ai@google.com",
+        "en": "We look forward to collaborating with transmission system operators, energy researchers, and the wider power systems community. Together with our work on weather forecasting for energy, we hope these tools open new paths toward reliable, affordable, and clean electricity for everyone. For questions, reach out to: canos-grid-ai@google.com"
+      }
+    ]
+  }
+}

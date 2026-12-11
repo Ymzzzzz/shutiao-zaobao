@@ -1,0 +1,56 @@
+{
+  "id": "n1b10d6a7f715",
+  "category": "行业动态",
+  "importance": 1,
+  "verified": false,
+  "title": "文章提出用“昏暗软件工厂”应对智能体大量产出的代码",
+  "original_title": "Why dim software factories are the way forward",
+  "summary": "MIT Technology Review 刊发的一篇文章讨论编码智能体带来的代码激增。文章引用研究称，开发者采用自主智能体后，代码行数上升 2450%，发布只上升 30%。作者主张在关键环节保留人工，并把质量检查做进流程。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "is_primary": false,
+      "published_at": "2026-12-12T02:23:07+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T02:23:07+08:00",
+  "updated_at": "2026-12-12T02:23:07+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "文章提出昏暗软件工厂，应对智能体写代码",
+  "lead_zh": "一篇文章讨论编码智能体让代码产量大增、发布却难以同步跟上的问题。作者提出昏暗工厂：人在关键环节介入，其余环节把质量检查做进流程。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "MIT Technology Review 刊发的文章把软件开发与上世纪汽车制造做比较。文章说，当时汽车常在下线后还要返工，后来丰田把整个工厂改成一次做对。软件正面临类似问题：编码智能体很擅长产出代码，却还没有解决如何有把握地发布。",
+        "文章引用美国国家经济研究局的一项研究：开发者采用自主智能体后，代码行数上升 **2450%**，发布只上升 **30%**。沃顿商学院的研究中，参与者在 AI 建议正确时有 **93%** 的时候采纳，建议错误时仍有 **80%** 的时候采纳。"
+      ],
+      "sources": [
+        "MIT Technology Review"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "作者怎么说",
+      "paras": [
+        "作者区分两端：明亮工厂让人留在环节中审查，速度跟不上智能体的产量；黑暗工厂则让智能体发布没人读过的代码。文章称，目前只有 **5%** 的开发者和工程经理使用智能体软件工厂，但 **34%** 预计一年内采用。作者认为，多数团队最终会建成昏暗工厂。",
+        "昏暗工厂里，人事先决定软件必须做什么、智能体被授权改什么。检查失败可以停下流程。作者主张，规则能抓住的问题用确定性检查，并用与写代码不同的模型审查规则难以判断的意图和业务逻辑，同时不让智能体改动检查本身。文末注明，这篇内容由 Sonar 制作，并非该刊编辑部撰写。"
+      ],
+      "sources": [
+        "MIT Technology Review"
+      ]
+    }
+  ],
+  "image_url": "img/8939f8a45e7aa7ea98020a99a566d28d4dcc2649.jpg",
+  "image_source": "MIT Technology Review",
+  "image_origin_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "n476289695a64",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文提出 EffiMem，联合优化多模态智能体的记忆精度与缓存",
+  "original_title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+  "summary": "一篇论文提出 EffiMem，用于管理多模态智能体的历史视觉记忆。框架同时考虑记忆保真度和更新缓存历史的成本。在两个基准上，固定批次的记忆控制器达到或超过使用完整历史的表现，并把执行时间降低 61% 到 87%。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.08451",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文提出 EffiMem，降低多模态智能体记忆成本",
+  "lead_zh": "论文提出 EffiMem，同时优化多模态智能体历史记忆的保真度和缓存执行成本。在两个基准上，它达到或超过完整历史的表现，执行时间降低 61% 到 87%。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文指出，多模态智能体依赖历史视觉观察来支持长程决策，但保留这些证据会不断增加上下文、键值缓存和执行成本。有效的记忆管理需要在合适的精度上保留与决策相关的信息，同时考虑更新已缓存历史的代价。",
+        "作者提出 EffiMem，把受压缩条件影响的视觉适配、由损失引导的记忆分配，以及考虑缓存的执行结合在一起。它支持多种历史表示层级，根据预测的决策损失和服务成本，联合决定记忆精度和重写边界，并通过共享的后缀重建来合并记忆更新。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文结果",
+      "paras": [
+        "据论文摘要称，在 AndroTMem-Bench 和 MMLongBench-Doc 上，固定批次的记忆控制器达到或超过使用完整历史时的表现，同时把执行时间降低 **61% 到 87%**，并减少常驻键值缓存占用和未缓存计算。",
+        "联合规划相对于固定批次控制，进一步把历史记忆 token 减少 **50.2%**，把未缓存计算减少 **57.1%**，图形界面任务的完成情况相当。作者据此认为，联合优化记忆精度和缓存执行，可以降低长程多模态智能体的成本，同时保持任务表现。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/9a380ed53df87090dd09587e22593f8d83572742.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.08451.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}

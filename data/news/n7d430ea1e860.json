@@ -1,0 +1,56 @@
+{
+  "id": "n7d430ea1e860",
+  "category": "研究与论文",
+  "importance": 1,
+  "verified": true,
+  "title": "论文发现视频模型判断时间方向时可能借助压缩伪影",
+  "original_title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+  "summary": "一篇论文重新检查视频和世界模型判断视频是正放还是倒放的评估，也就是时间箭头测试。作者发现，不对称的视频编码伪影会留在视频及其嵌入中，为完成这一判断提供捷径。他们提出两种方法，检查模型是否依赖这些线索。",
+  "facts": [],
+  "claims": [],
+  "analysis": [],
+  "sources": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://arxiv.org/abs/2612.17284",
+      "is_primary": true,
+      "published_at": "2026-12-11T08:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T08:00:00+08:00",
+  "updated_at": "2026-12-11T08:00:00+08:00",
+  "status": "normal",
+  "summary_mode": "ai",
+  "title_zh": "论文称视频模型判断时间方向或靠压缩伪影",
+  "lead_zh": "论文重新检查模型判断视频正放还是倒放的时间箭头评估，发现编码伪影可能提供捷径。部分原先归因于语义理解的表现，或许来自这些线索。",
+  "body_zh": [
+    {
+      "kind": "facts",
+      "heading": "发生了什么",
+      "paras": [
+        "论文讨论视频和世界模型是否理解时间箭头，也就是能否判断一段视频是正着播放还是倒着播放。作者把这看作对时间理解的一种自然测试，并重新审视了相关评估。",
+        "他们发现，不对称的视频编解码伪影会持续存在于视频及其嵌入表示中，从而为解决时间箭头判断提供捷径。也就是说，模型不一定是理解了画面里事件的先后，而可能利用了压缩过程留下的痕迹。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    },
+    {
+      "kind": "claims",
+      "heading": "论文怎么检验",
+      "paras": [
+        "为了考察模型对这些线索的依赖，作者提出两种互补方法：COCOCHAOS 测量模型对视频编码信息的敏感程度，AoT Codec-Free 则评估在无法利用视频编码线索时的表现。",
+        "据摘要称，作者使用探测和预期违背这两种常见评估范式，发现时间箭头评估对视频编码伪影敏感。这意味着，一些原先被归因于语义层面时间箭头理解的表现，可能其实来自视频编码捷径。论文摘要写明代码已经公开。"
+      ],
+      "sources": [
+        "Hugging Face Daily Papers"
+      ]
+    }
+  ],
+  "image_url": "img/401e052d0015e1bd0d22b951a66baf839d77d147.jpg",
+  "image_source": "Hugging Face Daily Papers",
+  "image_origin_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17284.png",
+  "fulltext_status": "",
+  "read_minutes": 0,
+  "fulltext": null
+}
